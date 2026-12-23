@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "eintraege": [
+    {
+      "id": "ku-allgemein",
+      "name": "Allgemeinzustand und Bewusstsein",
+      "normal": "Guter Allgemein- und Ernährungszustand, wach, voll orientiert."
+    },
+    {
+      "id": "ku-haut",
+      "name": "Haut und Schleimhäute",
+      "normal": "Rosig, gut durchblutet, feuchte Schleimhäute, keine Effloreszenzen."
+    },
+    {
+      "id": "ku-kopf-hals",
+      "name": "Kopf und Hals",
+      "normal": "Pupillen isokor, prompt lichtreagibel; Rachen reizlos; keine vergrößerten Lymphknoten; Halsvenen nicht gestaut."
+    },
+    {
+      "id": "ku-lunge",
+      "name": "Lunge und Atmung",
+      "normal": "Ruhige, regelmäßige Atmung; vesikuläres Atemgeräusch beidseits, keine Nebengeräusche; sonorer Klopfschall."
+    },
+    {
+      "id": "ku-herz",
+      "name": "Herz",
+      "normal": "Herztöne rein, rhythmisch, keine Herzgeräusche."
+    },
+    {
+      "id": "ku-abdomen",
+      "name": "Abdomen",
+      "normal": "Weich, kein Druckschmerz, keine Resistenzen, regelrechte Darmgeräusche."
+    },
+    {
+      "id": "ku-extremitaeten",
+      "name": "Extremitäten und Gefäße",
+      "normal": "Keine Ödeme, keine Umfangsdifferenz, periphere Pulse allseits tastbar."
+    },
+    {
+      "id": "ku-neuro",
+      "name": "Orientierende neurologische Untersuchung",
+      "normal": "Keine Paresen, keine Sensibilitätsstörungen, Reflexe seitengleich, kein Meningismus."
+    },
+    {
+      "id": "ku-wirbelsaeule",
+      "name": "Wirbelsäule und Bewegungsapparat",
+      "normal": "Kein Klopf- oder Druckschmerz, freie Beweglichkeit der Gelenke."
+    }
+  ]
+}

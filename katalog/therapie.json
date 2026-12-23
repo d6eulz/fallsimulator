@@ -1,0 +1,679 @@
+{
+  "schema": 1,
+  "eintraege": [
+    {
+      "id": "med-nacl-iv",
+      "name": "NaCl 0,9 %",
+      "kategorie": "Medikament",
+      "applikationsweg": "i.v.",
+      "suchbegriffe": [
+        "Kochsalz",
+        "Infusion",
+        "Volumen",
+        "Kristalloid"
+      ]
+    },
+    {
+      "id": "med-balanciert-iv",
+      "name": "Balancierte Vollelektrolytlösung",
+      "kategorie": "Medikament",
+      "applikationsweg": "i.v.",
+      "suchbegriffe": [
+        "Ringer",
+        "Jonosteril",
+        "Infusion",
+        "Volumen",
+        "Kristalloid"
+      ]
+    },
+    {
+      "id": "med-glukose5-iv",
+      "name": "Glukose 5 %",
+      "kategorie": "Medikament",
+      "applikationsweg": "i.v.",
+      "suchbegriffe": [
+        "Glucose",
+        "Dextrose",
+        "Infusion"
+      ]
+    },
+    {
+      "id": "med-glukose40-iv",
+      "name": "Glukose 40 %",
+      "kategorie": "Medikament",
+      "applikationsweg": "i.v. als Bolus",
+      "suchbegriffe": [
+        "Glucose",
+        "Hypoglykämie"
+      ]
+    },
+    {
+      "id": "med-insulin-iv",
+      "name": "Normalinsulin",
+      "kategorie": "Medikament",
+      "applikationsweg": "i.v. über Perfusor",
+      "suchbegriffe": [
+        "Insulin",
+        "Altinsulin"
+      ]
+    },
+    {
+      "id": "med-insulin-sc",
+      "name": "Basis-Bolus-Insulin",
+      "kategorie": "Medikament",
+      "applikationsweg": "s.c.",
+      "suchbegriffe": [
+        "Insulin",
+        "Basalinsulin",
+        "Bolusinsulin"
+      ]
+    },
+    {
+      "id": "med-kcl-iv",
+      "name": "Kaliumchlorid",
+      "kategorie": "Medikament",
+      "applikationsweg": "i.v.",
+      "suchbegriffe": [
+        "Kalium",
+        "KCl"
+      ]
+    },
+    {
+      "id": "med-bicarb-iv",
+      "name": "Natriumhydrogencarbonat 8,4 %",
+      "kategorie": "Medikament",
+      "applikationsweg": "i.v.",
+      "suchbegriffe": [
+        "Bicarbonat",
+        "Puffer",
+        "NaHCO3"
+      ]
+    },
+    {
+      "id": "med-metformin-po",
+      "name": "Metformin",
+      "kategorie": "Medikament",
+      "applikationsweg": "p.o.",
+      "suchbegriffe": [
+        "Biguanid",
+        "Antidiabetikum"
+      ]
+    },
+    {
+      "id": "med-enoxaparin-ther-sc",
+      "name": "Enoxaparin, therapeutische Dosis",
+      "kategorie": "Medikament",
+      "applikationsweg": "s.c.",
+      "suchbegriffe": [
+        "NMH",
+        "niedermolekulares Heparin",
+        "Heparin",
+        "Antikoagulation"
+      ]
+    },
+    {
+      "id": "med-enoxaparin-proph-sc",
+      "name": "Enoxaparin, prophylaktische Dosis",
+      "kategorie": "Medikament",
+      "applikationsweg": "s.c.",
+      "suchbegriffe": [
+        "NMH",
+        "Thromboseprophylaxe",
+        "Heparin"
+      ]
+    },
+    {
+      "id": "med-ufh-iv",
+      "name": "Unfraktioniertes Heparin",
+      "kategorie": "Medikament",
+      "applikationsweg": "i.v. über Perfusor",
+      "suchbegriffe": [
+        "UFH",
+        "Heparin",
+        "Antikoagulation"
+      ]
+    },
+    {
+      "id": "med-apixaban-po",
+      "name": "Apixaban",
+      "kategorie": "Medikament",
+      "applikationsweg": "p.o.",
+      "suchbegriffe": [
+        "NOAK",
+        "DOAK",
+        "Antikoagulation"
+      ]
+    },
+    {
+      "id": "med-rivaroxaban-po",
+      "name": "Rivaroxaban",
+      "kategorie": "Medikament",
+      "applikationsweg": "p.o.",
+      "suchbegriffe": [
+        "NOAK",
+        "DOAK",
+        "Antikoagulation"
+      ]
+    },
+    {
+      "id": "med-phenprocoumon-po",
+      "name": "Phenprocoumon",
+      "kategorie": "Medikament",
+      "applikationsweg": "p.o.",
+      "suchbegriffe": [
+        "Marcumar",
+        "Vitamin-K-Antagonist",
+        "VKA"
+      ]
+    },
+    {
+      "id": "med-alteplase-iv",
+      "name": "Alteplase (systemische Thrombolyse)",
+      "kategorie": "Medikament",
+      "applikationsweg": "i.v.",
+      "suchbegriffe": [
+        "rtPA",
+        "Lyse",
+        "Thrombolyse"
+      ]
+    },
+    {
+      "id": "med-ass-po",
+      "name": "Acetylsalicylsäure",
+      "kategorie": "Medikament",
+      "applikationsweg": "p.o.",
+      "suchbegriffe": [
+        "ASS",
+        "Aspirin",
+        "Thrombozytenaggregationshemmer"
+      ]
+    },
+    {
+      "id": "med-clopidogrel-po",
+      "name": "Clopidogrel",
+      "kategorie": "Medikament",
+      "applikationsweg": "p.o.",
+      "suchbegriffe": [
+        "Thrombozytenaggregationshemmer",
+        "P2Y12"
+      ]
+    },
+    {
+      "id": "med-sauerstoff",
+      "name": "Sauerstoff",
+      "kategorie": "Medikament",
+      "applikationsweg": "über Nasenbrille oder Maske",
+      "suchbegriffe": [
+        "O2",
+        "Oxygenierung"
+      ]
+    },
+    {
+      "id": "med-paracetamol-iv",
+      "name": "Paracetamol",
+      "kategorie": "Medikament",
+      "applikationsweg": "i.v.",
+      "suchbegriffe": [
+        "Analgetikum",
+        "Schmerzmittel",
+        "Antipyretikum"
+      ]
+    },
+    {
+      "id": "med-metamizol-iv",
+      "name": "Metamizol",
+      "kategorie": "Medikament",
+      "applikationsweg": "i.v.",
+      "suchbegriffe": [
+        "Novalgin",
+        "Analgetikum",
+        "Schmerzmittel"
+      ]
+    },
+    {
+      "id": "med-ibuprofen-po",
+      "name": "Ibuprofen",
+      "kategorie": "Medikament",
+      "applikationsweg": "p.o.",
+      "suchbegriffe": [
+        "NSAR",
+        "Analgetikum",
+        "Schmerzmittel"
+      ]
+    },
+    {
+      "id": "med-morphin-iv",
+      "name": "Morphin",
+      "kategorie": "Medikament",
+      "applikationsweg": "i.v.",
+      "suchbegriffe": [
+        "Opioid",
+        "Analgetikum"
+      ]
+    },
+    {
+      "id": "med-ondansetron-iv",
+      "name": "Ondansetron",
+      "kategorie": "Medikament",
+      "applikationsweg": "i.v.",
+      "suchbegriffe": [
+        "Antiemetikum",
+        "Übelkeit",
+        "5-HT3"
+      ]
+    },
+    {
+      "id": "med-metoclopramid-iv",
+      "name": "Metoclopramid",
+      "kategorie": "Medikament",
+      "applikationsweg": "i.v.",
+      "suchbegriffe": [
+        "MCP",
+        "Antiemetikum",
+        "Übelkeit"
+      ]
+    },
+    {
+      "id": "med-pantoprazol-iv",
+      "name": "Pantoprazol",
+      "kategorie": "Medikament",
+      "applikationsweg": "i.v.",
+      "suchbegriffe": [
+        "PPI",
+        "Protonenpumpenhemmer"
+      ]
+    },
+    {
+      "id": "med-furosemid-iv",
+      "name": "Furosemid",
+      "kategorie": "Medikament",
+      "applikationsweg": "i.v.",
+      "suchbegriffe": [
+        "Schleifendiuretikum",
+        "Diuretikum",
+        "Lasix"
+      ]
+    },
+    {
+      "id": "med-noradrenalin-iv",
+      "name": "Noradrenalin",
+      "kategorie": "Medikament",
+      "applikationsweg": "i.v. über Perfusor",
+      "suchbegriffe": [
+        "Katecholamin",
+        "Vasopressor"
+      ]
+    },
+    {
+      "id": "med-adrenalin-iv",
+      "name": "Adrenalin",
+      "kategorie": "Medikament",
+      "applikationsweg": "i.v.",
+      "suchbegriffe": [
+        "Epinephrin",
+        "Katecholamin",
+        "Reanimation"
+      ]
+    },
+    {
+      "id": "med-ceftriaxon-iv",
+      "name": "Ceftriaxon",
+      "kategorie": "Medikament",
+      "applikationsweg": "i.v.",
+      "suchbegriffe": [
+        "Antibiotikum",
+        "Cephalosporin"
+      ]
+    },
+    {
+      "id": "med-amoxclav-iv",
+      "name": "Amoxicillin/Clavulansäure",
+      "kategorie": "Medikament",
+      "applikationsweg": "i.v.",
+      "suchbegriffe": [
+        "Antibiotikum",
+        "Aminopenicillin"
+      ]
+    },
+    {
+      "id": "med-piptazo-iv",
+      "name": "Piperacillin/Tazobactam",
+      "kategorie": "Medikament",
+      "applikationsweg": "i.v.",
+      "suchbegriffe": [
+        "Antibiotikum",
+        "Breitspektrum"
+      ]
+    },
+    {
+      "id": "med-prednisolon-po",
+      "name": "Prednisolon",
+      "kategorie": "Medikament",
+      "applikationsweg": "p.o.",
+      "suchbegriffe": [
+        "Kortison",
+        "Glukokortikoid",
+        "Steroid"
+      ]
+    },
+    {
+      "id": "med-methylprednisolon-iv",
+      "name": "Methylprednisolon",
+      "kategorie": "Medikament",
+      "applikationsweg": "i.v.",
+      "suchbegriffe": [
+        "Kortison",
+        "Glukokortikoid",
+        "Steroid"
+      ]
+    },
+    {
+      "id": "med-salbutamol-inh",
+      "name": "Salbutamol",
+      "kategorie": "Medikament",
+      "applikationsweg": "inhalativ",
+      "suchbegriffe": [
+        "Beta-2-Sympathomimetikum",
+        "SABA",
+        "Bronchodilatator"
+      ]
+    },
+    {
+      "id": "med-nitro-sl",
+      "name": "Glyceroltrinitrat",
+      "kategorie": "Medikament",
+      "applikationsweg": "sublingual",
+      "suchbegriffe": [
+        "Nitro",
+        "Nitrat"
+      ]
+    },
+    {
+      "id": "med-metoprolol-iv",
+      "name": "Metoprolol",
+      "kategorie": "Medikament",
+      "applikationsweg": "i.v.",
+      "suchbegriffe": [
+        "Betablocker"
+      ]
+    },
+    {
+      "id": "med-amiodaron-iv",
+      "name": "Amiodaron",
+      "kategorie": "Medikament",
+      "applikationsweg": "i.v.",
+      "suchbegriffe": [
+        "Antiarrhythmikum"
+      ]
+    },
+    {
+      "id": "med-lorazepam-iv",
+      "name": "Lorazepam",
+      "kategorie": "Medikament",
+      "applikationsweg": "i.v.",
+      "suchbegriffe": [
+        "Benzodiazepin",
+        "Sedierung",
+        "Krampfanfall"
+      ]
+    },
+    {
+      "id": "med-levothyroxin-po",
+      "name": "Levothyroxin",
+      "kategorie": "Medikament",
+      "applikationsweg": "p.o.",
+      "suchbegriffe": [
+        "L-Thyroxin",
+        "Schilddrüsenhormon"
+      ]
+    },
+    {
+      "id": "med-glucagon-im",
+      "name": "Glukagon",
+      "kategorie": "Medikament",
+      "applikationsweg": "i.m.",
+      "suchbegriffe": [
+        "Glucagon",
+        "Hypoglykämie"
+      ]
+    },
+    {
+      "id": "med-naloxon-iv",
+      "name": "Naloxon",
+      "kategorie": "Medikament",
+      "applikationsweg": "i.v.",
+      "suchbegriffe": [
+        "Opioidantagonist"
+      ]
+    },
+    {
+      "id": "ein-intubation",
+      "name": "Intubation und maschinelle Beatmung",
+      "kategorie": "Eingriff",
+      "suchbegriffe": [
+        "Atemweg",
+        "Beatmung",
+        "Narkose"
+      ]
+    },
+    {
+      "id": "ein-zvk",
+      "name": "Zentraler Venenkatheter",
+      "kategorie": "Eingriff",
+      "suchbegriffe": [
+        "ZVK",
+        "ZVD"
+      ]
+    },
+    {
+      "id": "ein-arterie",
+      "name": "Arterielle Kanüle",
+      "kategorie": "Eingriff",
+      "suchbegriffe": [
+        "Arterie",
+        "invasive Blutdruckmessung"
+      ]
+    },
+    {
+      "id": "ein-blasenkatheter",
+      "name": "Blasenkatheter",
+      "kategorie": "Eingriff",
+      "suchbegriffe": [
+        "DK",
+        "Dauerkatheter",
+        "Urinausscheidung"
+      ]
+    },
+    {
+      "id": "ein-magensonde",
+      "name": "Magensonde",
+      "kategorie": "Eingriff",
+      "suchbegriffe": [
+        "Ablaufsonde"
+      ]
+    },
+    {
+      "id": "ein-pci",
+      "name": "Koronarangiographie mit PCI",
+      "kategorie": "Eingriff",
+      "suchbegriffe": [
+        "Herzkatheter",
+        "Stent",
+        "PCI"
+      ]
+    },
+    {
+      "id": "ein-katheter-reperfusion",
+      "name": "Kathetergestützte Reperfusion der Pulmonalarterien",
+      "kategorie": "Eingriff",
+      "suchbegriffe": [
+        "Thrombektomie",
+        "Katheterlyse"
+      ]
+    },
+    {
+      "id": "ein-embolektomie",
+      "name": "Chirurgische Embolektomie",
+      "kategorie": "Eingriff",
+      "suchbegriffe": [
+        "Operation",
+        "Thrombektomie"
+      ]
+    },
+    {
+      "id": "ein-cavafilter",
+      "name": "Vena-cava-Filter",
+      "kategorie": "Eingriff",
+      "suchbegriffe": [
+        "Cava-Schirm",
+        "Filter"
+      ]
+    },
+    {
+      "id": "ein-dialyse",
+      "name": "Hämodialyse",
+      "kategorie": "Eingriff",
+      "suchbegriffe": [
+        "Nierenersatzverfahren",
+        "Dialyse"
+      ]
+    },
+    {
+      "id": "ein-laparoskopie",
+      "name": "Diagnostische Laparoskopie",
+      "kategorie": "Eingriff",
+      "suchbegriffe": [
+        "Bauchspiegelung",
+        "Operation"
+      ]
+    },
+    {
+      "id": "ein-thoraxdrainage",
+      "name": "Thoraxdrainage",
+      "kategorie": "Eingriff",
+      "suchbegriffe": [
+        "Bülau",
+        "Pneumothorax"
+      ]
+    },
+    {
+      "id": "allg-intensiv",
+      "name": "Aufnahme auf eine Intensiv- oder Überwachungsstation mit Monitoring",
+      "kategorie": "Allgemeinmaßnahme",
+      "suchbegriffe": [
+        "ICU",
+        "IMC",
+        "Monitor",
+        "Überwachung"
+      ]
+    },
+    {
+      "id": "allg-normalstation",
+      "name": "Aufnahme auf eine Normalstation",
+      "kategorie": "Allgemeinmaßnahme",
+      "suchbegriffe": [
+        "stationär"
+      ]
+    },
+    {
+      "id": "allg-ambulant",
+      "name": "Entlassung zur ambulanten Weiterbehandlung",
+      "kategorie": "Allgemeinmaßnahme",
+      "suchbegriffe": [
+        "ambulant",
+        "Entlassung",
+        "Hausarzt"
+      ]
+    },
+    {
+      "id": "allg-laborkontrollen",
+      "name": "Engmaschige Kontrollen von Blutzucker, Elektrolyten und Blutgasen",
+      "kategorie": "Allgemeinmaßnahme",
+      "suchbegriffe": [
+        "Monitoring",
+        "BZ-Kontrolle",
+        "Kaliumkontrolle"
+      ]
+    },
+    {
+      "id": "allg-bilanz",
+      "name": "Flüssigkeitsbilanzierung",
+      "kategorie": "Allgemeinmaßnahme",
+      "suchbegriffe": [
+        "Ein- und Ausfuhr",
+        "Bilanz"
+      ]
+    },
+    {
+      "id": "allg-bettruhe",
+      "name": "Strenge Bettruhe",
+      "kategorie": "Allgemeinmaßnahme",
+      "suchbegriffe": [
+        "Immobilisation"
+      ]
+    },
+    {
+      "id": "allg-mobilisation",
+      "name": "Frühmobilisation",
+      "kategorie": "Allgemeinmaßnahme",
+      "suchbegriffe": [
+        "Mobilisation",
+        "Physiotherapie"
+      ]
+    },
+    {
+      "id": "allg-kompression",
+      "name": "Medizinische Kompressionsstrümpfe",
+      "kategorie": "Allgemeinmaßnahme",
+      "suchbegriffe": [
+        "Kompression",
+        "Strümpfe"
+      ]
+    },
+    {
+      "id": "allg-diabetesschulung",
+      "name": "Diabetesschulung",
+      "kategorie": "Allgemeinmaßnahme",
+      "suchbegriffe": [
+        "Schulung",
+        "Insulinschulung"
+      ]
+    },
+    {
+      "id": "allg-ernaehrungsberatung",
+      "name": "Ernährungsberatung",
+      "kategorie": "Allgemeinmaßnahme",
+      "suchbegriffe": [
+        "Diät",
+        "Ernährung"
+      ]
+    },
+    {
+      "id": "allg-nahrungskarenz",
+      "name": "Nahrungskarenz",
+      "kategorie": "Allgemeinmaßnahme",
+      "suchbegriffe": [
+        "nüchtern",
+        "NPO"
+      ]
+    },
+    {
+      "id": "allg-rauchstopp",
+      "name": "Rauchstoppberatung",
+      "kategorie": "Allgemeinmaßnahme",
+      "suchbegriffe": [
+        "Nikotin",
+        "Rauchen"
+      ]
+    },
+    {
+      "id": "allg-tumorsuche",
+      "name": "Ausgedehnte Tumorsuche",
+      "kategorie": "Allgemeinmaßnahme",
+      "suchbegriffe": [
+        "Malignomsuche",
+        "Tumorscreening"
+      ]
+    }
+  ]
+}

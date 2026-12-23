@@ -1,0 +1,64 @@
+{
+  "$schema": "../vorlage/fall.schema.json",
+  "schema": 1,
+  "id": "",
+  "kurztitel": "",
+  "krankheitsname": "",
+  "module": [""],
+  "fachgebiete": [""],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+
+  "patient": {
+    "alter": 0,
+    "geschlecht": "w",
+    "gewicht_kg": 0,
+    "setting": "",
+    "vorstellung": "",
+    "leitsymptome": [""],
+    "vitalwerte": {
+      "RR": "",
+      "HF": "",
+      "AF": "",
+      "SpO2": "",
+      "Temp": "",
+      "GCS": ""
+    }
+  },
+
+  "anamnese": [
+    { "katalog_id": "an-aktuell", "antwort": "", "wichtig": true }
+  ],
+
+  "untersuchung": [
+    { "katalog_id": "ku-allgemein", "befund": "", "auffaellig": true, "wichtig": true }
+  ],
+
+  "diagnostik": [
+    { "katalog_id": "lab-glukose", "wert": 0, "bewertung": "obligat", "begruendung": "" },
+    { "katalog_id": "lab-elektrolyte", "werte": { "p-na": 0, "p-k": 0 }, "bewertung": "sinnvoll", "begruendung": "" },
+    { "katalog_id": "dia-ekg", "befund": "", "auffaellig": false, "bewertung": "sinnvoll", "begruendung": "" }
+  ],
+
+  "differenzialdiagnosen": [
+    { "name": "", "spricht_dagegen": "" },
+    { "name": "", "spricht_dagegen": "" }
+  ],
+
+  "therapie": [
+    { "katalog_id": "", "bewertung": "obligat", "alternativgruppe": null, "dosierung": "", "begruendung": "" }
+  ],
+
+  "cave": [
+    { "hinweis": "", "warum": "" }
+  ],
+
+  "musterloesung": "",
+  "merksatz": "",
+
+  "quellen": [
+    { "titel": "", "herausgeber": "", "jahr": 2026, "url": "" }
+  ],
+
+  "stand": "2026-12"
+}

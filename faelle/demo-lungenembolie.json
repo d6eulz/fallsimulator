@@ -1,0 +1,362 @@
+{
+  "schema": 1,
+  "id": "demo-lungenembolie",
+  "kurztitel": "Plötzliche Luftnot zehn Tage nach einer Operation",
+  "krankheitsname": "Lungenembolie mit intermediär-hohem Risiko",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Innere",
+    "Pneumologie",
+    "Angiologie",
+    "Notfallmedizin"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "demo",
+  "patient": {
+    "alter": 52,
+    "geschlecht": "m",
+    "gewicht_kg": 86,
+    "setting": "Notaufnahme",
+    "vorstellung": "Ein 52-jähriger Mann kommt mit dem Rettungsdienst. Seit heute Morgen bekomme er plötzlich schlecht Luft und habe stechende Schmerzen rechts im Brustkorb, vor allem beim Einatmen. Vor zehn Tagen wurde eine Sprunggelenksfraktur rechts operiert, seitdem trägt er einen Unterschenkelgips.",
+    "leitsymptome": [
+      "akute Atemnot",
+      "atemabhängiger Thoraxschmerz rechts",
+      "Herzrasen"
+    ],
+    "vitalwerte": {
+      "RR": "128/82 mmHg",
+      "HF": "114/min",
+      "AF": "24/min",
+      "SpO2": "89 % unter Raumluft",
+      "Temp": "37,6 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Die Luftnot kam heute Morgen beim Aufstehen schlagartig. Der Schmerz rechts sticht beim tiefen Einatmen. Einmal etwas Husten, kein Auswurf, kein Blut.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-voroperationen",
+      "antwort": "Vor zehn Tagen offene Reposition und Osteosynthese einer Sprunggelenksfraktur rechts, seitdem Unterschenkelgips und Gehstützen ohne Belastung.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Ramipril 5 mg morgens. Nach der Operation sollte er sich täglich eine Thrombosespritze geben, hat das aber vor vier Tagen eigenmächtig beendet.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Arterielle Hypertonie. Keine Herz- oder Lungenerkrankung, keine Tumorerkrankung bekannt."
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Bürokaufmann. Raucht seit 30 Jahren etwa 15 Zigaretten am Tag. Alkohol am Wochenende."
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Der Vater hatte mit 60 eine Beinvenenthrombose."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Wach, orientiert, sichtbar dyspnoisch, spricht in kurzen Sätzen, ängstlich.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Tachypnoe. Vesikuläres Atemgeräusch beidseits, keine Rasselgeräusche, kein Pleurareiben, seitengleich sonorer Klopfschall.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-herz",
+      "befund": "Tachykard und rhythmisch, betonter zweiter Herzton, keine Herzgeräusche.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Halsvenen im Sitzen leicht gefüllt, Rachen reizlos, keine Lymphknoten.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Rechter Unterschenkel im Gips, Zehen warm und gut durchblutet. Linkes Bein ohne Schwellung. Fußpulse links und Leistenpulse beidseits tastbar, seitengleiche Pulse an den Armen.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-ekg",
+      "befund": "Sinustachykardie 114/min, SI-QIII-Typ, inkompletter Rechtsschenkelblock, keine ST-Hebungen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Schließt einen ST-Hebungsinfarkt als wichtigste Differenzialdiagnose aus. Rechtsherzbelastungszeichen sind unspezifisch, passen aber zum Verdacht."
+    },
+    {
+      "katalog_id": "bild-ct-pulmonalis",
+      "befund": "Embolien in der rechten und linken Pulmonalarterie bis in die Lappenarterien beidseits. Rechter Ventrikel erweitert, RV/LV-Quotient 1,2. Kein Infiltrat, kein Pneumothorax, Aorta unauffällig.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Bei hoher klinischer Wahrscheinlichkeit und stabilem Kreislauf die Methode der Wahl. Sie sichert die Diagnose und zeigt die Rechtsherzbelastung."
+    },
+    {
+      "katalog_id": "lab-bga-arteriell",
+      "werte": {
+        "p-ph": 7.47,
+        "p-pco2a": 31,
+        "p-po2a": 58,
+        "p-hco3": 23,
+        "p-be": 0,
+        "p-sao2": 90,
+        "p-laktat": 1.4
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Zeigt Hypoxämie und Hypokapnie durch Hyperventilation. Ein normales Laktat spricht gegen eine Minderperfusion."
+    },
+    {
+      "katalog_id": "lab-troponin",
+      "wert": 42,
+      "bewertung": "sinnvoll",
+      "begruendung": "Bei stabilem Kreislauf gehört Troponin zur Risikoeinschätzung. Erhöht zeigt es eine Myokardschädigung des rechten Ventrikels an."
+    },
+    {
+      "katalog_id": "lab-ntprobnp",
+      "wert": 980,
+      "bewertung": "sinnvoll",
+      "begruendung": "Ergänzt die Risikoeinschätzung. Erhöhte Werte sprechen für eine Rechtsherzbelastung."
+    },
+    {
+      "katalog_id": "dia-echo",
+      "befund": "Rechter Ventrikel dilatiert und hypokinetisch, TAPSE 15 mm, linksventrikuläre Funktion normal, kein Perikarderguss.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Bestätigt die rechtsventrikuläre Dysfunktion und hilft, Patienten mit intermediär-hohem Risiko zu erkennen."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-leuko": 10.8,
+        "p-hb": 14.9,
+        "p-thrombo": 245
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausgangswert vor Antikoagulation: Blutungsrisiko und Verlaufskontrolle der Thrombozyten unter Heparin."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 0.9,
+        "p-harnstoff": 34
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Die Nierenfunktion bestimmt Dosis und Wahl der Antikoagulanzien."
+    },
+    {
+      "katalog_id": "lab-gerinnung",
+      "werte": {
+        "p-quick": 98,
+        "p-inr": 1.0,
+        "p-aptt": 29
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausgangswert vor Antikoagulation und Voraussetzung für die Steuerung von unfraktioniertem Heparin."
+    },
+    {
+      "katalog_id": "lab-ddimer",
+      "wert": 4.8,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei hoher klinischer Wahrscheinlichkeit wird direkt eine CT-Angiographie durchgeführt. Ein negativer D-Dimer-Test könnte die Lungenembolie hier nicht ausschließen."
+    },
+    {
+      "katalog_id": "bild-roe-thorax",
+      "befund": "Keine Infiltrate, kein Erguss, kein Pneumothorax.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Unspezifisch und durch die CT-Angiographie ersetzt, die Pneumothorax und Pneumonie mit erfasst."
+    },
+    {
+      "katalog_id": "bild-szinti-lunge",
+      "befund": "Mehrere segmentale Perfusionsausfälle beidseits bei erhaltener Ventilation.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Alternative, wenn eine CT nicht möglich ist, zum Beispiel bei Kontrastmittelallergie oder schwerer Niereninsuffizienz. Hier nicht nötig."
+    },
+    {
+      "katalog_id": "bild-sono-beinvenen",
+      "befund": "Rechter Unterschenkel im Gips nicht beurteilbar. V. poplitea und V. femoralis beidseits komprimierbar.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Die Diagnose ist durch die CT gesichert; ein Thrombusnachweis im Bein würde die Therapie nicht ändern."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Akutes Koronarsyndrom",
+      "spricht_dagegen": "Atemabhängiger Schmerz, keine ST-Hebungen, Troponin nur mäßig erhöht. Die CT zeigt die Embolien."
+    },
+    {
+      "name": "Spontanpneumothorax",
+      "spricht_dagegen": "Seitengleiches Atemgeräusch und seitengleicher Klopfschall, in der CT kein Pneumothorax."
+    },
+    {
+      "name": "Ambulant erworbene Pneumonie",
+      "spricht_dagegen": "Kein Fieber über 38 °C, kein Auswurf, keine Rasselgeräusche, kein Infiltrat."
+    },
+    {
+      "name": "Akute Aortendissektion",
+      "spricht_dagegen": "Kein reißender Schmerz mit Ausstrahlung in den Rücken, seitengleiche Pulse, unauffällige Aorta in der CT."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-enoxaparin-ther-sc",
+      "bewertung": "obligat",
+      "alternativgruppe": "Initiale Antikoagulation",
+      "dosierung": "1 mg/kg KG s.c. alle 12 Stunden, hier 2 × 86 mg; Anpassung bei eingeschränkter Nierenfunktion.",
+      "begruendung": "Antikoagulation verhindert weiteres Thrombuswachstum und neue Embolien. Niedermolekulares Heparin ist bei stabilem Kreislauf Mittel der Wahl."
+    },
+    {
+      "katalog_id": "med-ufh-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": "Initiale Antikoagulation",
+      "dosierung": "Bolus 80 IE/kg KG, dann 18 IE/kg KG pro Stunde, Steuerung nach aPTT.",
+      "begruendung": "Gleichwertige Alternative, wenn eine Reperfusion in Betracht kommt oder die Nierenfunktion stark eingeschränkt ist, weil es kurz wirkt und antagonisierbar ist."
+    },
+    {
+      "katalog_id": "med-sauerstoff",
+      "bewertung": "obligat",
+      "dosierung": "Ziel-SpO₂ mindestens 90 %.",
+      "begruendung": "Die Sauerstoffsättigung liegt unter 90 %."
+    },
+    {
+      "katalog_id": "allg-intensiv",
+      "bewertung": "obligat",
+      "begruendung": "Rechtsherzbelastung in der Bildgebung und erhöhtes Troponin bedeuten ein intermediär-hohes Risiko. In den ersten Tagen ist Monitoring nötig, um eine Verschlechterung früh zu erkennen."
+    },
+    {
+      "katalog_id": "med-apixaban-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Orale Antikoagulation",
+      "dosierung": "Nach der Initialphase: 10 mg 2 × täglich für 7 Tage, dann 5 mg 2 × täglich; Dauer mindestens 3 Monate.",
+      "begruendung": "Direkte orale Antikoagulanzien werden für die Erhaltungstherapie gegenüber Vitamin-K-Antagonisten bevorzugt."
+    },
+    {
+      "katalog_id": "med-rivaroxaban-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Orale Antikoagulation",
+      "dosierung": "15 mg 2 × täglich für 21 Tage, dann 20 mg 1 × täglich; Dauer mindestens 3 Monate.",
+      "begruendung": "Gleichwertige Alternative zu Apixaban."
+    },
+    {
+      "katalog_id": "med-paracetamol-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Analgesie",
+      "dosierung": "1 g bis zu 4 × täglich.",
+      "begruendung": "Lindert den pleuritischen Schmerz, ohne das Blutungsrisiko zu erhöhen."
+    },
+    {
+      "katalog_id": "med-metamizol-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Analgesie",
+      "dosierung": "1 g bis zu 4 × täglich, langsam i.v.",
+      "begruendung": "Alternative zu Paracetamol, ohne Hemmung der Thrombozytenfunktion."
+    },
+    {
+      "katalog_id": "allg-mobilisation",
+      "bewertung": "sinnvoll",
+      "begruendung": "Unter wirksamer Antikoagulation ist eine frühe Mobilisation sicher. Bettruhe bringt keinen Vorteil."
+    },
+    {
+      "katalog_id": "allg-rauchstopp",
+      "bewertung": "sinnvoll",
+      "begruendung": "Rauchen ist ein zusätzlicher Risikofaktor für Thrombosen und Gefäßerkrankungen."
+    },
+    {
+      "katalog_id": "med-alteplase-iv",
+      "bewertung": "kontraindiziert",
+      "begruendung": "Bei stabilem Kreislauf wird eine primäre Thrombolyse nicht empfohlen. Sie verhindert keine Todesfälle, erhöht aber schwere Blutungen und Schlaganfälle; die Operation vor zehn Tagen erhöht das Blutungsrisiko zusätzlich. Nur bei hämodynamischer Verschlechterung als Rescue-Therapie."
+    },
+    {
+      "katalog_id": "allg-ambulant",
+      "bewertung": "kontraindiziert",
+      "begruendung": "Nur Patienten mit niedrigem Risiko kommen für eine ambulante Behandlung in Frage. Hier bestehen Hypoxämie, Tachykardie und Rechtsherzbelastung."
+    },
+    {
+      "katalog_id": "med-ibuprofen-po",
+      "bewertung": "ueberfluessig",
+      "begruendung": "NSAR erhöhen unter Antikoagulation das Blutungsrisiko. Paracetamol oder Metamizol sind vorzuziehen."
+    },
+    {
+      "katalog_id": "ein-cavafilter",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Nur bei Kontraindikation gegen eine Antikoagulation oder bei Rezidiv trotz ausreichender Antikoagulation."
+    },
+    {
+      "katalog_id": "ein-katheter-reperfusion",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Kommt bei hohem Risiko oder Verschlechterung unter Antikoagulation in Betracht, nicht bei stabilem Patienten."
+    },
+    {
+      "katalog_id": "ein-embolektomie",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Reserve bei hohem Risiko, wenn eine Thrombolyse kontraindiziert ist oder versagt."
+    },
+    {
+      "katalog_id": "allg-bettruhe",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Unter Antikoagulation ohne Nutzen und fördert Komplikationen der Immobilisation."
+    },
+    {
+      "katalog_id": "allg-kompression",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne Einfluss auf die Lungenembolie. Am Bein mit Gips nicht anwendbar."
+    },
+    {
+      "katalog_id": "allg-tumorsuche",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Es gibt einen klaren, vorübergehenden Auslöser (Operation und Immobilisation). Eine ausgedehnte Tumorsuche ist ohne weitere Hinweise nicht angezeigt."
+    },
+    {
+      "katalog_id": "med-ass-po",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Thrombozytenaggregationshemmer ersetzen keine Antikoagulation und erhöhen zusätzlich das Blutungsrisiko."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Bei Blutdruckabfall oder Schock sofort Reperfusion erwägen.",
+      "warum": "Patienten mit intermediär-hohem Risiko können sich in den ersten Tagen verschlechtern. Dann ist eine Rescue-Thrombolyse oder kathetergestützte Therapie angezeigt."
+    },
+    {
+      "hinweis": "Thrombozyten unter Heparin kontrollieren.",
+      "warum": "Nach Heparinexposition in den letzten Wochen ist eine heparininduzierte Thrombozytopenie möglich. Typisch ist ein Abfall um mehr als 50 % nach 5–10 Tagen."
+    },
+    {
+      "hinweis": "Kein D-Dimer bei hoher klinischer Wahrscheinlichkeit.",
+      "warum": "Ein negatives Ergebnis schließt eine Lungenembolie dann nicht sicher aus und verzögert nur die Bildgebung."
+    }
+  ],
+  "musterloesung": "Plötzliche Dyspnoe, pleuritischer Thoraxschmerz, Tachykardie und Hypoxämie zehn Tage nach einer Operation am Sprunggelenk mit Immobilisation und abgebrochener Thromboseprophylaxe: hohe klinische Wahrscheinlichkeit einer Lungenembolie. Bei stabilem Kreislauf direkt CT-Pulmonalisangiographie ohne vorherigen D-Dimer-Test. Sie zeigt beidseitige zentrale Embolien mit Rechtsherzbelastung; zusammen mit erhöhtem Troponin besteht ein intermediär-hohes Risiko. Therapie: sofortige Antikoagulation mit niedermolekularem Heparin (oder unfraktioniertem Heparin), Sauerstoff bei SpO₂ unter 90 %, Monitoring auf einer Überwachungsstation, später Umstellung auf ein direktes orales Antikoagulans für mindestens drei Monate. Keine primäre Thrombolyse, Reperfusion nur bei Verschlechterung.",
+  "merksatz": "Stabil heißt antikoagulieren und überwachen, instabil heißt reperfundieren.",
+  "quellen": [
+    {
+      "titel": "2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism",
+      "herausgeber": "Konstantinides SV et al., European Heart Journal 41(4):543–603",
+      "jahr": 2020,
+      "url": "https://doi.org/10.1093/eurheartj/ehz405"
+    },
+    {
+      "titel": "S2k-Leitlinie Diagnostik und Therapie der Venenthrombose und der Lungenembolie",
+      "herausgeber": "AWMF-Register 065-002",
+      "jahr": 2023,
+      "url": "https://register.awmf.org/de/leitlinien/detail/065-002"
+    }
+  ],
+  "stand": "2026-12"
+}

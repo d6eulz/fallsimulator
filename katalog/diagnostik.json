@@ -1,0 +1,883 @@
+{
+  "schema": 1,
+  "hinweis": "Referenzbereiche für Erwachsene, laborabhängig; nur für die Lernanwendung.",
+  "parameter": [
+    {
+      "id": "p-leuko",
+      "name": "Leukozyten",
+      "einheit": "/nl",
+      "normal": 6.8,
+      "referenz": {
+        "min": 4.0,
+        "max": 10.0
+      }
+    },
+    {
+      "id": "p-hb",
+      "name": "Hämoglobin",
+      "einheit": "g/dl",
+      "normal": 14.0,
+      "referenz_w": {
+        "min": 12.0,
+        "max": 16.0
+      },
+      "referenz_m": {
+        "min": 13.5,
+        "max": 17.5
+      }
+    },
+    {
+      "id": "p-thrombo",
+      "name": "Thrombozyten",
+      "einheit": "/nl",
+      "normal": 260,
+      "referenz": {
+        "min": 150,
+        "max": 400
+      }
+    },
+    {
+      "id": "p-na",
+      "name": "Natrium",
+      "einheit": "mmol/l",
+      "normal": 140,
+      "referenz": {
+        "min": 135,
+        "max": 145
+      }
+    },
+    {
+      "id": "p-k",
+      "name": "Kalium",
+      "einheit": "mmol/l",
+      "normal": 4.2,
+      "referenz": {
+        "min": 3.5,
+        "max": 5.1
+      }
+    },
+    {
+      "id": "p-cl",
+      "name": "Chlorid",
+      "einheit": "mmol/l",
+      "normal": 102,
+      "referenz": {
+        "min": 98,
+        "max": 107
+      }
+    },
+    {
+      "id": "p-ca",
+      "name": "Calcium",
+      "einheit": "mmol/l",
+      "normal": 2.4,
+      "referenz": {
+        "min": 2.2,
+        "max": 2.6
+      }
+    },
+    {
+      "id": "p-krea",
+      "name": "Kreatinin",
+      "einheit": "mg/dl",
+      "normal": 0.8,
+      "referenz_w": {
+        "min": 0.5,
+        "max": 0.9
+      },
+      "referenz_m": {
+        "min": 0.7,
+        "max": 1.2
+      }
+    },
+    {
+      "id": "p-harnstoff",
+      "name": "Harnstoff",
+      "einheit": "mg/dl",
+      "normal": 30,
+      "referenz": {
+        "min": 17,
+        "max": 43
+      }
+    },
+    {
+      "id": "p-alt",
+      "name": "ALT (GPT)",
+      "einheit": "U/l",
+      "normal": 22,
+      "referenz_w": {
+        "min": null,
+        "max": 35
+      },
+      "referenz_m": {
+        "min": null,
+        "max": 50
+      }
+    },
+    {
+      "id": "p-ast",
+      "name": "AST (GOT)",
+      "einheit": "U/l",
+      "normal": 24,
+      "referenz_w": {
+        "min": null,
+        "max": 35
+      },
+      "referenz_m": {
+        "min": null,
+        "max": 50
+      }
+    },
+    {
+      "id": "p-ggt",
+      "name": "γ-GT",
+      "einheit": "U/l",
+      "normal": 25,
+      "referenz_w": {
+        "min": null,
+        "max": 40
+      },
+      "referenz_m": {
+        "min": null,
+        "max": 60
+      }
+    },
+    {
+      "id": "p-bili",
+      "name": "Bilirubin gesamt",
+      "einheit": "mg/dl",
+      "normal": 0.6,
+      "referenz": {
+        "max": 1.2
+      }
+    },
+    {
+      "id": "p-crp",
+      "name": "CRP",
+      "einheit": "mg/l",
+      "normal": 2,
+      "referenz": {
+        "max": 5
+      }
+    },
+    {
+      "id": "p-pct",
+      "name": "Procalcitonin",
+      "einheit": "ng/ml",
+      "normal": 0.04,
+      "referenz": {
+        "max": 0.1
+      }
+    },
+    {
+      "id": "p-glukose",
+      "name": "Glukose",
+      "einheit": "mg/dl",
+      "normal": 98,
+      "referenz": {
+        "min": 70,
+        "max": 140
+      },
+      "hinweis": "nicht nüchtern"
+    },
+    {
+      "id": "p-hba1c",
+      "name": "HbA1c",
+      "einheit": "%",
+      "normal": 5.2,
+      "referenz": {
+        "max": 5.6
+      }
+    },
+    {
+      "id": "p-bhb",
+      "name": "β-Hydroxybutyrat",
+      "einheit": "mmol/l",
+      "normal": 0.1,
+      "referenz": {
+        "max": 0.6
+      }
+    },
+    {
+      "id": "p-lipase",
+      "name": "Lipase",
+      "einheit": "U/l",
+      "normal": 30,
+      "referenz": {
+        "min": 13,
+        "max": 60
+      }
+    },
+    {
+      "id": "p-tnt",
+      "name": "hs-Troponin T",
+      "einheit": "ng/l",
+      "normal": 5,
+      "referenz": {
+        "max": 14
+      }
+    },
+    {
+      "id": "p-ntprobnp",
+      "name": "NT-proBNP",
+      "einheit": "pg/ml",
+      "normal": 60,
+      "referenz": {
+        "max": 125
+      },
+      "hinweis": "Grenzwert für Personen unter 75 Jahren"
+    },
+    {
+      "id": "p-ddimer",
+      "name": "D-Dimere",
+      "einheit": "mg/l FEU",
+      "normal": 0.3,
+      "referenz": {
+        "max": 0.5
+      }
+    },
+    {
+      "id": "p-quick",
+      "name": "Quick",
+      "einheit": "%",
+      "normal": 95,
+      "referenz": {
+        "min": 70,
+        "max": 120
+      }
+    },
+    {
+      "id": "p-inr",
+      "name": "INR",
+      "einheit": "",
+      "normal": 1.0,
+      "referenz": {
+        "min": 0.85,
+        "max": 1.15
+      }
+    },
+    {
+      "id": "p-aptt",
+      "name": "aPTT",
+      "einheit": "s",
+      "normal": 30,
+      "referenz": {
+        "min": 25,
+        "max": 37
+      }
+    },
+    {
+      "id": "p-tsh",
+      "name": "TSH",
+      "einheit": "mU/l",
+      "normal": 1.6,
+      "referenz": {
+        "min": 0.4,
+        "max": 4.0
+      }
+    },
+    {
+      "id": "p-osmo",
+      "name": "Osmolalität (Serum)",
+      "einheit": "mosmol/kg",
+      "normal": 290,
+      "referenz": {
+        "min": 280,
+        "max": 300
+      }
+    },
+    {
+      "id": "p-ck",
+      "name": "Kreatinkinase (CK)",
+      "einheit": "U/l",
+      "normal": 90,
+      "referenz_w": {
+        "min": null,
+        "max": 170
+      },
+      "referenz_m": {
+        "min": null,
+        "max": 190
+      }
+    },
+    {
+      "id": "p-ph",
+      "name": "pH",
+      "einheit": "",
+      "normal": 7.4,
+      "referenz": {
+        "min": 7.35,
+        "max": 7.45
+      }
+    },
+    {
+      "id": "p-pco2v",
+      "name": "pCO₂ venös",
+      "einheit": "mmHg",
+      "normal": 45,
+      "referenz": {
+        "min": 41,
+        "max": 51
+      }
+    },
+    {
+      "id": "p-pco2a",
+      "name": "pCO₂ arteriell",
+      "einheit": "mmHg",
+      "normal": 40,
+      "referenz": {
+        "min": 35,
+        "max": 45
+      }
+    },
+    {
+      "id": "p-po2a",
+      "name": "pO₂ arteriell",
+      "einheit": "mmHg",
+      "normal": 90,
+      "referenz": {
+        "min": 75,
+        "max": 100
+      },
+      "hinweis": "altersabhängig"
+    },
+    {
+      "id": "p-hco3",
+      "name": "Bicarbonat (HCO₃⁻)",
+      "einheit": "mmol/l",
+      "normal": 24,
+      "referenz": {
+        "min": 22,
+        "max": 26
+      }
+    },
+    {
+      "id": "p-be",
+      "name": "Base Excess",
+      "einheit": "mmol/l",
+      "normal": 0,
+      "referenz": {
+        "min": -2,
+        "max": 2
+      }
+    },
+    {
+      "id": "p-sao2",
+      "name": "SaO₂",
+      "einheit": "%",
+      "normal": 97,
+      "referenz": {
+        "min": 95,
+        "max": 99
+      }
+    },
+    {
+      "id": "p-laktat",
+      "name": "Laktat",
+      "einheit": "mmol/l",
+      "normal": 1.0,
+      "referenz": {
+        "min": 0.5,
+        "max": 2.2
+      }
+    }
+  ],
+  "eintraege": [
+    {
+      "id": "lab-bb",
+      "name": "Kleines Blutbild",
+      "kategorie": "Labor",
+      "parameter": [
+        "p-leuko",
+        "p-hb",
+        "p-thrombo"
+      ],
+      "suchbegriffe": [
+        "Blutbild",
+        "Leukozyten",
+        "Hämoglobin",
+        "Thrombozyten",
+        "Hb"
+      ]
+    },
+    {
+      "id": "lab-elektrolyte",
+      "name": "Elektrolyte",
+      "kategorie": "Labor",
+      "parameter": [
+        "p-na",
+        "p-k",
+        "p-cl"
+      ],
+      "suchbegriffe": [
+        "Natrium",
+        "Kalium",
+        "Chlorid",
+        "Na",
+        "K"
+      ]
+    },
+    {
+      "id": "lab-calcium",
+      "name": "Calcium",
+      "kategorie": "Labor",
+      "parameter": [
+        "p-ca"
+      ],
+      "suchbegriffe": [
+        "Ca"
+      ]
+    },
+    {
+      "id": "lab-niere",
+      "name": "Nierenwerte",
+      "kategorie": "Labor",
+      "parameter": [
+        "p-krea",
+        "p-harnstoff"
+      ],
+      "suchbegriffe": [
+        "Kreatinin",
+        "Harnstoff",
+        "Retentionswerte"
+      ]
+    },
+    {
+      "id": "lab-leber",
+      "name": "Leberwerte",
+      "kategorie": "Labor",
+      "parameter": [
+        "p-alt",
+        "p-ast",
+        "p-ggt",
+        "p-bili"
+      ],
+      "suchbegriffe": [
+        "Transaminasen",
+        "GPT",
+        "GOT",
+        "Bilirubin",
+        "GGT"
+      ]
+    },
+    {
+      "id": "lab-crp",
+      "name": "C-reaktives Protein (CRP)",
+      "kategorie": "Labor",
+      "parameter": [
+        "p-crp"
+      ],
+      "suchbegriffe": [
+        "Entzündungswerte",
+        "Infektparameter"
+      ]
+    },
+    {
+      "id": "lab-pct",
+      "name": "Procalcitonin",
+      "kategorie": "Labor",
+      "parameter": [
+        "p-pct"
+      ],
+      "suchbegriffe": [
+        "PCT",
+        "Sepsis"
+      ]
+    },
+    {
+      "id": "lab-glukose",
+      "name": "Blutglukose",
+      "kategorie": "Labor",
+      "parameter": [
+        "p-glukose"
+      ],
+      "suchbegriffe": [
+        "Blutzucker",
+        "BZ",
+        "Zucker"
+      ]
+    },
+    {
+      "id": "lab-hba1c",
+      "name": "HbA1c",
+      "kategorie": "Labor",
+      "parameter": [
+        "p-hba1c"
+      ],
+      "suchbegriffe": [
+        "Langzeitzucker",
+        "glykiertes Hämoglobin"
+      ]
+    },
+    {
+      "id": "lab-ketone",
+      "name": "Ketonkörper im Blut (β-Hydroxybutyrat)",
+      "kategorie": "Labor",
+      "parameter": [
+        "p-bhb"
+      ],
+      "suchbegriffe": [
+        "Ketone",
+        "Ketonämie",
+        "Azeton"
+      ]
+    },
+    {
+      "id": "lab-lipase",
+      "name": "Lipase",
+      "kategorie": "Labor",
+      "parameter": [
+        "p-lipase"
+      ],
+      "suchbegriffe": [
+        "Pankreas"
+      ]
+    },
+    {
+      "id": "lab-troponin",
+      "name": "hs-Troponin T",
+      "kategorie": "Labor",
+      "parameter": [
+        "p-tnt"
+      ],
+      "suchbegriffe": [
+        "Troponin",
+        "Herzenzyme"
+      ]
+    },
+    {
+      "id": "lab-ntprobnp",
+      "name": "NT-proBNP",
+      "kategorie": "Labor",
+      "parameter": [
+        "p-ntprobnp"
+      ],
+      "suchbegriffe": [
+        "BNP",
+        "natriuretisches Peptid"
+      ]
+    },
+    {
+      "id": "lab-ddimer",
+      "name": "D-Dimere",
+      "kategorie": "Labor",
+      "parameter": [
+        "p-ddimer"
+      ],
+      "suchbegriffe": [
+        "Fibrinspaltprodukte"
+      ]
+    },
+    {
+      "id": "lab-gerinnung",
+      "name": "Gerinnung",
+      "kategorie": "Labor",
+      "parameter": [
+        "p-quick",
+        "p-inr",
+        "p-aptt"
+      ],
+      "suchbegriffe": [
+        "Quick",
+        "INR",
+        "PTT",
+        "Gerinnungsstatus"
+      ]
+    },
+    {
+      "id": "lab-tsh",
+      "name": "TSH",
+      "kategorie": "Labor",
+      "parameter": [
+        "p-tsh"
+      ],
+      "suchbegriffe": [
+        "Schilddrüse"
+      ]
+    },
+    {
+      "id": "lab-osmolalitaet",
+      "name": "Osmolalität im Serum",
+      "kategorie": "Labor",
+      "parameter": [
+        "p-osmo"
+      ],
+      "suchbegriffe": [
+        "Osmolarität"
+      ]
+    },
+    {
+      "id": "lab-ck",
+      "name": "Kreatinkinase (CK)",
+      "kategorie": "Labor",
+      "parameter": [
+        "p-ck"
+      ],
+      "suchbegriffe": [
+        "CK",
+        "Muskelenzym"
+      ]
+    },
+    {
+      "id": "lab-bga-venoes",
+      "name": "Blutgasanalyse venös",
+      "kategorie": "Blutgase",
+      "parameter": [
+        "p-ph",
+        "p-pco2v",
+        "p-hco3",
+        "p-be",
+        "p-laktat",
+        "p-k"
+      ],
+      "suchbegriffe": [
+        "BGA",
+        "Säure-Basen",
+        "venöse BGA"
+      ]
+    },
+    {
+      "id": "lab-bga-arteriell",
+      "name": "Blutgasanalyse arteriell",
+      "kategorie": "Blutgase",
+      "parameter": [
+        "p-ph",
+        "p-pco2a",
+        "p-po2a",
+        "p-hco3",
+        "p-be",
+        "p-sao2",
+        "p-laktat"
+      ],
+      "suchbegriffe": [
+        "BGA",
+        "arterielle BGA",
+        "Sauerstoffpartialdruck"
+      ]
+    },
+    {
+      "id": "lab-schwangerschaftstest",
+      "name": "β-hCG im Serum (Schwangerschaftstest)",
+      "kategorie": "Labor",
+      "normalbefund": "Negativ.",
+      "suchbegriffe": [
+        "hCG",
+        "Schwangerschaft"
+      ]
+    },
+    {
+      "id": "lab-autoak-diabetes",
+      "name": "Diabetes-Autoantikörper (GADA, IA-2A, ZnT8A)",
+      "kategorie": "Labor",
+      "normalbefund": "Keine Autoantikörper nachweisbar.",
+      "suchbegriffe": [
+        "GAD",
+        "Inselzell-Antikörper"
+      ]
+    },
+    {
+      "id": "lab-drogenscreening",
+      "name": "Drogenscreening im Urin",
+      "kategorie": "Labor",
+      "normalbefund": "Negativ für Amphetamine, Benzodiazepine, Cannabinoide, Kokain und Opiate.",
+      "suchbegriffe": [
+        "Tox",
+        "Urintox"
+      ]
+    },
+    {
+      "id": "lab-ethanol",
+      "name": "Ethanol im Serum",
+      "kategorie": "Labor",
+      "normalbefund": "Nicht nachweisbar.",
+      "suchbegriffe": [
+        "Alkohol",
+        "Promille"
+      ]
+    },
+    {
+      "id": "lab-urinstatus",
+      "name": "Urinstatus (Teststreifen)",
+      "kategorie": "Urin",
+      "normalbefund": "Glukose negativ, Ketone negativ, Leukozyten negativ, Nitrit negativ, Blut negativ, Eiweiß negativ.",
+      "suchbegriffe": [
+        "Urin-Stix",
+        "U-Stix",
+        "Urinteststreifen"
+      ]
+    },
+    {
+      "id": "lab-urinkultur",
+      "name": "Urinkultur",
+      "kategorie": "Mikrobiologie",
+      "normalbefund": "Kein Keimwachstum.",
+      "suchbegriffe": [
+        "Urin"
+      ]
+    },
+    {
+      "id": "lab-blutkultur",
+      "name": "Blutkulturen",
+      "kategorie": "Mikrobiologie",
+      "normalbefund": "Kein Wachstum nach 5 Tagen.",
+      "suchbegriffe": [
+        "BK",
+        "Bakteriämie"
+      ]
+    },
+    {
+      "id": "lab-sars-cov-2",
+      "name": "SARS-CoV-2- und Influenza-PCR",
+      "kategorie": "Mikrobiologie",
+      "normalbefund": "Negativ.",
+      "suchbegriffe": [
+        "Corona",
+        "Grippe",
+        "Abstrich"
+      ]
+    },
+    {
+      "id": "dia-ekg",
+      "name": "12-Kanal-EKG",
+      "kategorie": "EKG und Funktion",
+      "normalbefund": "Sinusrhythmus, Frequenz im Normbereich, Indifferenztyp, regelrechte Erregungsausbreitung und -rückbildung.",
+      "suchbegriffe": [
+        "Elektrokardiogramm"
+      ]
+    },
+    {
+      "id": "dia-echo",
+      "name": "Transthorakale Echokardiographie",
+      "kategorie": "EKG und Funktion",
+      "normalbefund": "Normal große Herzhöhlen, linksventrikuläre Pumpfunktion normal, rechter Ventrikel normal groß und gut kontraktil, kein Perikarderguss.",
+      "suchbegriffe": [
+        "TTE",
+        "Herzultraschall",
+        "Echo"
+      ]
+    },
+    {
+      "id": "dia-spirometrie",
+      "name": "Spirometrie",
+      "kategorie": "EKG und Funktion",
+      "normalbefund": "Normale Lungenfunktion ohne Obstruktion oder Restriktion.",
+      "suchbegriffe": [
+        "Lungenfunktion",
+        "LuFu"
+      ]
+    },
+    {
+      "id": "bild-roe-thorax",
+      "name": "Röntgen-Thorax",
+      "kategorie": "Bildgebung",
+      "normalbefund": "Regelrechte Herzgröße, keine Infiltrate, kein Pleuraerguss, kein Pneumothorax.",
+      "suchbegriffe": [
+        "Röntgen",
+        "Thorax",
+        "Lungenröntgen"
+      ]
+    },
+    {
+      "id": "bild-sono-abdomen",
+      "name": "Sonographie Abdomen",
+      "kategorie": "Bildgebung",
+      "normalbefund": "Leber, Gallenblase, Pankreas, Milz und Nieren unauffällig, keine freie Flüssigkeit.",
+      "suchbegriffe": [
+        "Ultraschall",
+        "Abdomensono"
+      ]
+    },
+    {
+      "id": "bild-sono-beinvenen",
+      "name": "Kompressionssonographie der Beinvenen",
+      "kategorie": "Bildgebung",
+      "normalbefund": "Tiefe Beinvenen beidseits frei komprimierbar, kein Thrombusnachweis.",
+      "suchbegriffe": [
+        "Duplex",
+        "Thrombose",
+        "Venen"
+      ]
+    },
+    {
+      "id": "bild-ct-pulmonalis",
+      "name": "CT-Pulmonalisangiographie",
+      "kategorie": "Bildgebung",
+      "normalbefund": "Kein Füllungsdefekt in den Pulmonalarterien, Lungenparenchym unauffällig, kein Pleuraerguss.",
+      "suchbegriffe": [
+        "CT Thorax",
+        "CTPA",
+        "Angio-CT",
+        "Lungenembolie"
+      ]
+    },
+    {
+      "id": "bild-ct-schaedel",
+      "name": "CT des Schädels (nativ)",
+      "kategorie": "Bildgebung",
+      "normalbefund": "Keine Blutung, keine frische Ischämie, keine Raumforderung, Liquorräume normal weit.",
+      "suchbegriffe": [
+        "cCT",
+        "Kopf-CT",
+        "CCT"
+      ]
+    },
+    {
+      "id": "bild-mrt-schaedel",
+      "name": "MRT des Schädels",
+      "kategorie": "Bildgebung",
+      "normalbefund": "Altersentsprechend unauffälliges Hirnparenchym ohne Diffusionsstörung, keine Raumforderung.",
+      "suchbegriffe": [
+        "cMRT",
+        "Kopf-MRT"
+      ]
+    },
+    {
+      "id": "bild-ct-abdomen",
+      "name": "CT des Abdomens mit Kontrastmittel",
+      "kategorie": "Bildgebung",
+      "normalbefund": "Unauffällige Abdominalorgane, keine freie Flüssigkeit, keine freie Luft.",
+      "suchbegriffe": [
+        "Abdomen-CT"
+      ]
+    },
+    {
+      "id": "bild-szinti-lunge",
+      "name": "Ventilations-Perfusions-Szintigraphie der Lunge",
+      "kategorie": "Bildgebung",
+      "normalbefund": "Homogene Perfusion und Ventilation beider Lungen ohne Mismatch.",
+      "suchbegriffe": [
+        "V/Q",
+        "Lungenszintigraphie"
+      ]
+    },
+    {
+      "id": "endo-gastroskopie",
+      "name": "Ösophagogastroduodenoskopie",
+      "kategorie": "Endoskopie",
+      "normalbefund": "Unauffällige Schleimhaut von Ösophagus, Magen und Duodenum.",
+      "suchbegriffe": [
+        "Magenspiegelung",
+        "ÖGD"
+      ]
+    },
+    {
+      "id": "endo-koloskopie",
+      "name": "Koloskopie",
+      "kategorie": "Endoskopie",
+      "normalbefund": "Unauffällige Schleimhaut bis ins terminale Ileum, keine Polypen.",
+      "suchbegriffe": [
+        "Darmspiegelung"
+      ]
+    },
+    {
+      "id": "dia-lumbalpunktion",
+      "name": "Lumbalpunktion mit Liquordiagnostik",
+      "kategorie": "Sonstige",
+      "normalbefund": "Klarer Liquor, Zellzahl, Eiweiß und Glukose im Normbereich.",
+      "suchbegriffe": [
+        "Liquor",
+        "LP"
+      ]
+    }
+  ]
+}

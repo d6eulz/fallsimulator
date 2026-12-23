@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Fallsimulator</title>
+  <meta name="description" content="Patientenfälle spielerisch durcharbeiten: Anamnese, Untersuchung, Diagnostik, Verdachtsdiagnose, Therapie und Feedback.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Fallsimulator">
+  <script>
+    (function () {
+      try {
+        var t = JSON.parse(localStorage.getItem("fs.theme") || '"auto"');
+        if (t === "dark" || t === "light") document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css?v=1">
+</head>
+<body>
+  <header class="topbar">
+    <button class="brand" id="brand" type="button" title="Zur Übersicht">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32"><rect width="32" height="32" rx="8"/><path d="M5 17h5l2.5-6 4 11 3-8 1.8 3H27"/></svg>
+      </span>
+      <span class="brand-text">Fallsimulator</span>
+    </button>
+    <div class="topbar-center" id="topbarCenter"></div>
+    <div class="topbar-right">
+      <span class="pill" id="pillSerie" title="Serie: Tage in Folge mit mindestens einem abgeschlossenen Fall"></span>
+      <span class="pill" id="pillPunkte" title="Punkte: Summe der besten Ergebnisse je Fall"></span>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Darstellung wechseln"></button>
+    </div>
+  </header>
+
+  <main id="app" class="app" aria-live="polite"></main>
+
+  <footer class="footer">
+    <strong>Lernanwendung, keine Grundlage für Behandlungen.</strong>
+    Alle Fälle sind erfunden. Fortschritt wird nur in diesem Browser gespeichert.
+    <span class="footer-version" id="version"></span>
+  </footer>
+
+  <script src="js/pruefung.js?v=1"></script>
+  <script src="js/logik.js?v=1"></script>
+  <script src="js/app.js?v=1"></script>
+</body>
+</html>

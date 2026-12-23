@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "eintraege": [
+    {
+      "id": "an-aktuell",
+      "name": "Aktuelle Beschwerden und Verlauf",
+      "normal": "Keine weiteren Beschwerden."
+    },
+    {
+      "id": "an-vorerkrankungen",
+      "name": "Vorerkrankungen",
+      "normal": "Keine bekannten Vorerkrankungen."
+    },
+    {
+      "id": "an-voroperationen",
+      "name": "Voroperationen und Krankenhausaufenthalte",
+      "normal": "Keine Operationen, keine Krankenhausaufenthalte."
+    },
+    {
+      "id": "an-medikamente",
+      "name": "Medikamente",
+      "normal": "Keine regelmäßigen Medikamente."
+    },
+    {
+      "id": "an-allergien",
+      "name": "Allergien und Unverträglichkeiten",
+      "normal": "Keine bekannt."
+    },
+    {
+      "id": "an-vegetativ",
+      "name": "Vegetative Anamnese",
+      "normal": "Appetit, Gewicht, Durst, Wasserlassen, Stuhlgang und Schlaf unauffällig, kein Fieber, kein Nachtschweiß."
+    },
+    {
+      "id": "an-familie",
+      "name": "Familienanamnese",
+      "normal": "Keine relevanten Erkrankungen in der Familie bekannt."
+    },
+    {
+      "id": "an-sozial",
+      "name": "Sozialanamnese und Noxen",
+      "normal": "Lebt selbstständig, kein Nikotin, Alkohol selten, keine Drogen."
+    },
+    {
+      "id": "an-reise",
+      "name": "Reisen, Immobilisation und Exposition",
+      "normal": "Keine Reisen, keine Immobilisation, keine Tierkontakte."
+    },
+    {
+      "id": "an-gyn",
+      "name": "Gynäkologische Anamnese",
+      "normal": "Regelmäßiger Zyklus, keine Schwangerschaft bekannt.",
+      "nur_geschlecht": "w"
+    },
+    {
+      "id": "an-impfungen",
+      "name": "Impfungen",
+      "normal": "Impfungen nach Empfehlung vollständig."
+    }
+  ]
+}

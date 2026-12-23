@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "module": [
+    { "id": "diagnostik-therapie-1", "name": "Diagnostik und Therapie I", "semester": [5, 6] },
+    { "id": "neoplasien", "name": "Neoplasien", "semester": [5] },
+    { "id": "trauma-toxikologie", "name": "Trauma und Toxikologie", "semester": [5] },
+    { "id": "schmerz-psyche", "name": "Schmerz, Psyche und Psychosomatik", "semester": [5] },
+    { "id": "kindliche-entwicklung", "name": "Kindliche Entwicklung und angeborene Erkrankungen", "semester": [5] },
+    { "id": "stoffwechsel-endokrinologie", "name": "Stoffwechsel und Endokrinologie", "semester": [5] },
+    { "id": "gefaesse", "name": "Gefäßerkrankungen", "semester": [5] },
+    { "id": "degeneration-regeneration", "name": "Degeneration und Regeneration", "semester": [6] },
+    { "id": "infektionen", "name": "Infektionen", "semester": [6] },
+    { "id": "immunologie", "name": "Immunologische Erkrankungen", "semester": [6] },
+    { "id": "allgemein-notfall-palliativ", "name": "Allgemein-, Notfall- und Palliativmedizin", "semester": [6] },
+    { "id": "innere-chirurgie-1", "name": "Innere Medizin und Chirurgie I", "semester": [7, 8] },
+    { "id": "kind-frau-mann-1", "name": "Pädiatrie, Gynäkologie und Urologie I", "semester": [7] },
+    { "id": "sinnesorgane-haut-1", "name": "Augen, HNO und Dermatologie I", "semester": [7] },
+    { "id": "neurologie-psychiatrie", "name": "Neurologie und Psychiatrie", "semester": [7, 8] },
+    { "id": "diagnostik-therapie-2", "name": "Diagnostik und Therapie II", "semester": [7, 8] },
+    { "id": "praevention-allgemeinmedizin", "name": "Prävention und Allgemeinmedizin", "semester": [7, 8] },
+    { "id": "innere-chirurgie-2", "name": "Innere Medizin und Chirurgie II", "semester": [9] },
+    { "id": "kind-frau-mann-2", "name": "Pädiatrie, Gynäkologie und Urologie II", "semester": [9] },
+    { "id": "sinnesorgane-haut-2", "name": "Augen, HNO und Dermatologie II", "semester": [9] }
+  ]
+}

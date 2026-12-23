@@ -1,0 +1,382 @@
+{
+  "schema": 1,
+  "id": "demo-ketoazidose",
+  "kurztitel": "Übelkeit, Bauchschmerzen und Durst bei 19-Jähriger",
+  "krankheitsname": "Diabetische Ketoazidose bei Erstmanifestation eines Typ-1-Diabetes",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Innere",
+    "Endokrinologie",
+    "Notfallmedizin"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "demo",
+  "patient": {
+    "alter": 19,
+    "geschlecht": "w",
+    "gewicht_kg": 58,
+    "setting": "Notaufnahme",
+    "vorstellung": "Eine 19-jährige Studentin wird von ihrer Mitbewohnerin gebracht. Sie habe seit gestern mehrfach erbrochen, klage über Bauchschmerzen und wirke seit heute Morgen „neben sich“.",
+    "leitsymptome": [
+      "Übelkeit und Erbrechen",
+      "diffuse Bauchschmerzen",
+      "starker Durst",
+      "Müdigkeit"
+    ],
+    "vitalwerte": {
+      "RR": "105/65 mmHg",
+      "HF": "118/min",
+      "AF": "28/min",
+      "SpO2": "98 %",
+      "Temp": "37,2 °C",
+      "GCS": "14"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Seit gestern Übelkeit, sechsmal Erbrechen, krampfartige Bauchschmerzen im ganzen Bauch. Seit heute sehr müde und schwer zu wecken.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vegetativ",
+      "antwort": "Seit etwa zwei Wochen ständig Durst, trinkt vier bis fünf Liter am Tag, muss auch nachts mehrfach Wasser lassen. Hat in dieser Zeit etwa 4 kg abgenommen, ohne es zu wollen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Keine bekannten Vorerkrankungen. Vor zehn Tagen eine Erkältung mit Halsschmerzen."
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine regelmäßigen Medikamente. Gestern zweimal Ibuprofen 400 mg gegen die Bauchschmerzen."
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Die Mutter hat eine Autoimmunthyreoiditis. Diabetes in der Familie nicht bekannt."
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Studentin, Nichtraucherin. Alkohol selten, zuletzt vor einer Woche zwei Gläser Wein. Keine Drogen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Letzte Regelblutung vor zwei Wochen, regelmäßiger Zyklus. Verhütung mit Kondom."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Schläfrig, auf Ansprache erweckbar, orientiert, aber verlangsamt. Fruchtiger, an Aceton erinnernder Mundgeruch.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Trockene Schleimhäute, stehende Hautfalten, kühle Akren.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Vertiefte, regelmäßige und beschleunigte Atmung. Vesikuläres Atemgeräusch beidseits, keine Nebengeräusche.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-herz",
+      "befund": "Tachykard, rhythmisch, keine Herzgeräusche.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Diffuser Druckschmerz ohne Punctum maximum, keine Abwehrspannung, kein Loslassschmerz, spärliche Darmgeräusche.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Keine Paresen, Pupillen isokor und lichtreagibel, kein Meningismus."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 486,
+      "bewertung": "obligat",
+      "begruendung": "Die Blutglukose ist der erste Schritt bei Verdacht auf eine hyperglykämische Entgleisung und lässt sich in Sekunden bestimmen."
+    },
+    {
+      "katalog_id": "lab-bga-venoes",
+      "werte": {
+        "p-ph": 7.12,
+        "p-pco2v": 24,
+        "p-hco3": 8,
+        "p-be": -20,
+        "p-laktat": 1.6,
+        "p-k": 5.3
+      },
+      "bewertung": "obligat",
+      "begruendung": "Die Blutgasanalyse zeigt Ausmaß der metabolischen Azidose und die respiratorische Kompensation. Eine venöse Probe reicht dafür aus."
+    },
+    {
+      "katalog_id": "lab-ketone",
+      "wert": 5.8,
+      "bewertung": "obligat",
+      "begruendung": "Erhöhte Ketonkörper im Blut sichern zusammen mit Hyperglykämie und Azidose die Diagnose und dienen als Verlaufsparameter."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 131,
+        "p-k": 5.3,
+        "p-cl": 98
+      },
+      "bewertung": "obligat",
+      "begruendung": "Das Kalium bestimmt, wann Insulin begonnen werden darf und wie viel Kalium ersetzt werden muss. Natrium und Chlorid ergeben die Anionenlücke."
+    },
+    {
+      "katalog_id": "dia-ekg",
+      "befund": "Sinustachykardie 118/min, Indifferenztyp, keine Zeichen einer Hyper- oder Hypokaliämie.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Unter Insulin und Volumen kann das Kalium rasch fallen. Das EKG ist Ausgangsbefund und Monitoring für Rhythmusstörungen."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 1.2,
+        "p-harnstoff": 52
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Zeigt das prärenale Nierenversagen durch Volumenmangel und ist für die Steuerung der Infusionstherapie und der Kaliumgabe wichtig."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-leuko": 14.2,
+        "p-hb": 14.6,
+        "p-thrombo": 310
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Eine Leukozytose ist bei Ketoazidose häufig und muss nicht auf eine Infektion hinweisen. Zusammen mit CRP hilft sie, einen Infekt als Auslöser einzuordnen."
+    },
+    {
+      "katalog_id": "lab-crp",
+      "wert": 4,
+      "bewertung": "sinnvoll",
+      "begruendung": "Infektionen sind häufige Auslöser einer Ketoazidose. Ein normales CRP spricht gegen eine relevante bakterielle Infektion."
+    },
+    {
+      "katalog_id": "lab-lipase",
+      "wert": 85,
+      "bewertung": "sinnvoll",
+      "begruendung": "Bauchschmerzen bei Ketoazidose sind häufig. Die Lipase ist bei Ketoazidose oft leicht erhöht, ein Anstieg auf weniger als das Dreifache spricht nicht für eine akute Pankreatitis."
+    },
+    {
+      "katalog_id": "lab-osmolalitaet",
+      "wert": 298,
+      "bewertung": "sinnvoll",
+      "begruendung": "Eine stark erhöhte Osmolalität spräche für eine hyperosmolare Komponente und erfordert eine langsamere Korrektur."
+    },
+    {
+      "katalog_id": "lab-hba1c",
+      "wert": 11.8,
+      "bewertung": "sinnvoll",
+      "begruendung": "Ein deutlich erhöhter Wert belegt, dass die Hyperglykämie schon seit Wochen besteht."
+    },
+    {
+      "katalog_id": "lab-urinstatus",
+      "befund": "Glukose +++, Ketone +++, Leukozyten negativ, Nitrit negativ.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Glukosurie und Ketonurie passen zur Diagnose. Ein unauffälliger Leukozyten- und Nitritbefund spricht gegen einen Harnwegsinfekt als Auslöser."
+    },
+    {
+      "katalog_id": "lab-schwangerschaftstest",
+      "befund": "Negativ.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Bei Frauen im gebärfähigen Alter vor weiterer Diagnostik und Therapie angezeigt."
+    },
+    {
+      "katalog_id": "lab-autoak-diabetes",
+      "befund": "GADA und IA-2A positiv (Ergebnis nach einigen Tagen).",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Sichert den autoimmunen Typ-1-Diabetes, ist für die Akuttherapie aber nicht nötig."
+    },
+    {
+      "katalog_id": "bild-ct-abdomen",
+      "befund": "Unauffällige Abdominalorgane, keine freie Flüssigkeit.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Die Bauchschmerzen sind durch die Ketoazidose erklärt und bessern sich meist mit deren Behandlung. Kontrastmittel und Strahlung ohne Nutzen."
+    },
+    {
+      "katalog_id": "bild-ct-schaedel",
+      "befund": "Keine Blutung, keine Ischämie, kein Hirnödem.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Die Bewusstseinsminderung ist durch die Stoffwechselentgleisung erklärt, eine Fokalneurologie fehlt. Bildgebung erst bei neuer Verschlechterung unter Therapie."
+    },
+    {
+      "katalog_id": "bild-roe-thorax",
+      "befund": "Keine Infiltrate, kein Erguss.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Die vertiefte Atmung ist eine Kompensation der Azidose. Ohne Fieber oder Auskultationsbefund kein Hinweis auf eine Pneumonie."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Hyperosmolares hyperglykämisches Syndrom",
+      "spricht_dagegen": "pH und Bicarbonat sind deutlich erniedrigt, die Ketonkörper stark erhöht und die Osmolalität nur leicht erhöht. Typisch wären ältere Menschen mit Typ-2-Diabetes und sehr hoher Osmolalität."
+    },
+    {
+      "name": "Akute Pankreatitis",
+      "spricht_dagegen": "Die Lipase ist nur gering erhöht, der Schmerz diffus ohne gürtelförmige Ausstrahlung. Hyperglykämie, Ketonämie und Polyurie seit Wochen erklären das Bild besser."
+    },
+    {
+      "name": "Alkoholische Ketoazidose",
+      "spricht_dagegen": "Kein relevanter Alkoholkonsum. Bei alkoholischer Ketoazidose ist die Glukose meist normal oder erniedrigt."
+    },
+    {
+      "name": "Akute Appendizitis",
+      "spricht_dagegen": "Kein Druckschmerz im rechten Unterbauch, keine Abwehrspannung, kein Fieber. Die Beschwerden begannen mit Durst und Polyurie."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-nacl-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": "Volumenersatz",
+      "dosierung": "Erwachsene: initial etwa 1–1,5 l in der ersten Stunde, danach nach Kreislauf, Ausscheidung und Natrium.",
+      "begruendung": "Der Volumenmangel ist erheblich. Volumen verbessert die Nierendurchblutung, senkt die Glukose und ist der erste Therapieschritt."
+    },
+    {
+      "katalog_id": "med-balanciert-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": "Volumenersatz",
+      "dosierung": "Wie NaCl 0,9 %: initial etwa 1–1,5 l in der ersten Stunde.",
+      "begruendung": "Balancierte Kristalloide sind gleichwertig und verursachen seltener eine hyperchlorämische Azidose."
+    },
+    {
+      "katalog_id": "med-insulin-iv",
+      "bewertung": "obligat",
+      "dosierung": "0,1 IE/kg KG pro Stunde über Perfusor, hier etwa 6 IE/h; Beginn erst, wenn das Kalium mindestens 3,5 mmol/l beträgt.",
+      "begruendung": "Nur Insulin stoppt die Ketogenese und beendet die Azidose. Die kontinuierliche i.v.-Gabe ist gut steuerbar."
+    },
+    {
+      "katalog_id": "med-kcl-iv",
+      "bewertung": "obligat",
+      "dosierung": "Sobald Kalium unter 5,0 mmol/l fällt und die Urinausscheidung gesichert ist, Kalium mit der Infusion geben; Ziel 4–5 mmol/l, Kontrolle alle 1–2 Stunden.",
+      "begruendung": "Trotz anfangs normalem oder hohem Serumkalium besteht ein Gesamtkörperdefizit. Insulin verschiebt Kalium in die Zellen."
+    },
+    {
+      "katalog_id": "allg-intensiv",
+      "bewertung": "obligat",
+      "begruendung": "pH 7,12, Bewusstseinsminderung und i.v.-Insulin erfordern Monitoring und engmaschige Kontrollen."
+    },
+    {
+      "katalog_id": "allg-laborkontrollen",
+      "bewertung": "obligat",
+      "dosierung": "Blutglukose stündlich, Elektrolyte und Blutgase alle 2–4 Stunden.",
+      "begruendung": "Glukose, Kalium und pH ändern sich unter Therapie schnell. Nur engmaschige Kontrollen verhindern Hypoglykämie und Hypokaliämie."
+    },
+    {
+      "katalog_id": "med-glukose5-iv",
+      "bewertung": "sinnvoll",
+      "dosierung": "Zusätzlich, sobald die Glukose unter etwa 250 mg/dl fällt.",
+      "begruendung": "Erlaubt, die Insulingabe fortzusetzen, bis die Ketoazidose behoben ist, ohne eine Hypoglykämie zu riskieren."
+    },
+    {
+      "katalog_id": "allg-bilanz",
+      "bewertung": "sinnvoll",
+      "begruendung": "Ein- und Ausfuhr zeigen, ob der Volumenersatz ausreicht und die Nieren wieder ausscheiden."
+    },
+    {
+      "katalog_id": "med-ondansetron-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Antiemese",
+      "begruendung": "Lindert Übelkeit und Erbrechen. Ursächlich hilft nur die Behandlung der Ketoazidose."
+    },
+    {
+      "katalog_id": "med-metoclopramid-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Antiemese",
+      "begruendung": "Alternative zur symptomatischen Antiemese."
+    },
+    {
+      "katalog_id": "med-insulin-sc",
+      "bewertung": "sinnvoll",
+      "dosierung": "Nach Rückbildung der Ketoazidose; Basalinsulin 1–2 Stunden vor Ende der i.v.-Gabe beginnen.",
+      "begruendung": "Langfristig notwendig. Als alleinige Akuttherapie ungeeignet, beim Übergang muss es sich mit der i.v.-Gabe überlappen."
+    },
+    {
+      "katalog_id": "allg-diabetesschulung",
+      "bewertung": "sinnvoll",
+      "begruendung": "Nach Stabilisierung Grundlage für die selbstständige Insulintherapie."
+    },
+    {
+      "katalog_id": "med-bicarb-iv",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei pH 7,12 ohne Nutzen. Bicarbonat kommt nur bei sehr schwerer Azidose (pH unter 7,0) in Betracht und kann eine Hypokaliämie verstärken."
+    },
+    {
+      "katalog_id": "med-glukose40-iv",
+      "bewertung": "kontraindiziert",
+      "begruendung": "Verschärft die Hyperglykämie und den Volumenverlust über die Niere."
+    },
+    {
+      "katalog_id": "med-furosemid-iv",
+      "bewertung": "kontraindiziert",
+      "begruendung": "Die Patientin ist ausgeprägt volumendepletiert. Ein Diuretikum verstärkt Volumenmangel, Nierenversagen und Kaliumverlust."
+    },
+    {
+      "katalog_id": "med-metformin-po",
+      "bewertung": "kontraindiziert",
+      "begruendung": "Bei Typ-1-Diabetes ohne Wirkung auf die Ketoazidose und bei Azidose und eingeschränkter Nierenfunktion wegen des Laktatazidoserisikos kontraindiziert."
+    },
+    {
+      "katalog_id": "ein-intubation",
+      "bewertung": "kontraindiziert",
+      "begruendung": "Die vertiefte Atmung kompensiert die Azidose. Eine Beatmung ohne gleich hohes Atemminutenvolumen hebt die Kompensation auf und lässt den pH abstürzen. Die Patientin ist erweckbar und schützt ihre Atemwege."
+    },
+    {
+      "katalog_id": "allg-ambulant",
+      "bewertung": "kontraindiziert",
+      "begruendung": "Eine Ketoazidose ist lebensbedrohlich und muss stationär mit Monitoring behandelt werden."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Vor Insulin das Kalium kennen.",
+      "warum": "Insulin verschiebt Kalium in die Zellen. Bei einem Kalium unter 3,5 mmol/l drohen unter Insulin lebensgefährliche Rhythmusstörungen; dann zuerst Kalium ersetzen."
+    },
+    {
+      "hinweis": "Glukose nicht zu schnell senken.",
+      "warum": "Ein rascher Abfall der Osmolalität begünstigt ein Hirnödem, besonders bei jungen Menschen. Neue Kopfschmerzen oder Eintrübung unter Therapie sind ein Warnzeichen."
+    },
+    {
+      "hinweis": "Insulin i.v. erst beenden, wenn s.c. Basalinsulin wirkt.",
+      "warum": "Ohne Überlappung von 1–2 Stunden kehrt die Ketoazidose innerhalb weniger Stunden zurück."
+    }
+  ],
+  "musterloesung": "Junge Patientin mit Polyurie, Polydipsie und Gewichtsverlust seit Wochen, jetzt Erbrechen, Bauchschmerzen, Kussmaul-Atmung und Bewusstseinsminderung: Glukose 486 mg/dl, pH 7,12, Bicarbonat 8 mmol/l, β-Hydroxybutyrat 5,8 mmol/l. Das ist eine diabetische Ketoazidose bei Erstmanifestation eines Typ-1-Diabetes. Behandlung auf der Intensiv- oder Überwachungsstation: zuerst Volumen mit kristalloider Lösung, dann Insulin 0,1 IE/kg KG/h i.v., sobald das Kalium mindestens 3,5 mmol/l beträgt; Kalium nach Spiegel ersetzen, Glukose 5 % ergänzen, sobald die Glukose unter etwa 250 mg/dl liegt. Stündliche Glukose- und regelmäßige Elektrolyt- und Blutgaskontrollen. Kein Bicarbonat bei pH über 7,0. Nach Rückbildung der Ketoazidose überlappend auf s.c. Insulin umstellen und schulen.",
+  "merksatz": "Bei Ketoazidose zuerst Volumen, dann Insulin – und vor dem Insulin immer das Kalium.",
+  "quellen": [
+    {
+      "titel": "Hyperglycemic Crises in Adults With Diabetes: A Consensus Report",
+      "herausgeber": "Umpierrez GE et al., Diabetes Care 47(8):1257–1275",
+      "jahr": 2024,
+      "url": "https://doi.org/10.2337/dci24-0032"
+    },
+    {
+      "titel": "S3-Leitlinie Therapie des Typ-1-Diabetes, 2. Auflage",
+      "herausgeber": "Deutsche Diabetes Gesellschaft, AWMF-Register 057-013",
+      "jahr": 2018,
+      "url": "https://register.awmf.org/de/leitlinien/detail/057-013"
+    }
+  ],
+  "stand": "2026-12"
+}
