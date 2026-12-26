@@ -65,6 +65,13 @@
   ],
   "diagnostik": [
     {
+      "katalog_id": "dia-vkof",
+      "befund": "Etwa 2 % VKOF, oberflächlich dermal (Grad 2a).",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Ausdehnung (Handflächenregel) und Tiefe bestimmen das Vorgehen."
+    },
+    {
       "katalog_id": "lab-bb",
       "werte": {
         "p-hb": 13.5,

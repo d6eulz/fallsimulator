@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "id": "migraene-2",
+  "kurztitel": "Vor dem Kopfschmerz Zickzacklinien im Gesichtsfeld, jetzt fast jede Woche",
+  "krankheitsname": "Häufige Migräne mit Aura mit Indikation zur Prophylaxe",
+  "module": [
+    "schmerz-psyche"
+  ],
+  "fachgebiete": [
+    "Neurologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 33,
+    "geschlecht": "w",
+    "gewicht_kg": 70,
+    "setting": "Neurologische Praxis",
+    "vorstellung": "Eine 33-jährige Frau hat vor ihren Kopfschmerzen oft flimmernde Zickzacklinien, die sich über 20 Minuten ausbreiten. Die Attacken kommen inzwischen sechs- bis siebenmal im Monat. Sie raucht und nimmt die Pille.",
+    "leitsymptome": [
+      "visuelle Aura",
+      "Kopfschmerzattacken"
+    ],
+    "vitalwerte": {
+      "RR": "122/78 mmHg",
+      "HF": "74/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Aura 20–30 Minuten, rein visuell, danach pochender Kopfschmerz mit Übelkeit. 7 Attacken im letzten Monat, Arbeitsausfall.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Kombinierte Pille (Ethinylestradiol), Ibuprofen bei Bedarf.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Raucht 15 Zigaretten täglich.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Kein aktueller Kinderwunsch, aber Kinderwunsch in einigen Jahren.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Unauffälliger Befund im Intervall.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-herz",
+      "befund": "Unauffällig."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "test-kopfschmerzkalender",
+      "befund": "7 Migränetage pro Monat, Schmerzmittel an 8 Tagen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Attackenfrequenz als Grundlage der Prophylaxeentscheidung."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Unauffällig.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Bei Erstmanifestation einer Aura oder atypischer Aura sinnvoll; hier einmalig zur Abklärung vertretbar."
+    },
+    {
+      "katalog_id": "dia-ekg",
+      "befund": "Sinusrhythmus 74/min.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Vor Betablocker."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Transitorische ischämische Attacke",
+      "spricht_dagegen": "Positive, sich ausbreitende Symptome über 20 Minuten mit nachfolgendem Kopfschmerz, wiederkehrend gleichförmig."
+    },
+    {
+      "name": "Okzipitallappenepilepsie",
+      "spricht_dagegen": "Zickzacklinien statt farbiger runder Muster, Dauer 20 Minuten."
+    },
+    {
+      "name": "Netzhautablösung",
+      "spricht_dagegen": "Beidseitiges, sich ausbreitendes Flimmern mit Rückbildung."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-betablocker-po",
+      "bewertung": "obligat",
+      "alternativgruppe": "Prophylaxe",
+      "dosierung": "Metoprolol 50–200 mg täglich",
+      "begruendung": "Mittel der ersten Wahl in der Prophylaxe bei mehr als drei Attacken im Monat."
+    },
+    {
+      "katalog_id": "med-topiramat-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Prophylaxe",
+      "dosierung": null,
+      "begruendung": "Wirksam, aber teratogen; bei Frauen im gebärfähigen Alter nur mit sicherer Verhütung."
+    },
+    {
+      "katalog_id": "allg-rauchstopp",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Migräne mit Aura plus Rauchen und Östrogen erhöht das Schlaganfallrisiko."
+    },
+    {
+      "katalog_id": "allg-kopfschmerzberatung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ausdauersport, Entspannung, Schlafrhythmus; Schmerzmittel begrenzen."
+    },
+    {
+      "katalog_id": "med-triptan",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Akuttherapie zu Beginn des Kopfschmerzes, nicht während der Aura."
+    },
+    {
+      "katalog_id": "allg-entspannung",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ergänzende nichtmedikamentöse Prophylaxe."
+    },
+    {
+      "katalog_id": "med-kok",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Östrogenhaltige Pille ist bei Migräne mit Aura und Rauchen kontraindiziert; Umstellung auf östrogenfreie Verhütung."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Östrogenhaltige Verhütung",
+      "warum": "Migräne mit Aura, besonders zusammen mit Rauchen, ist eine Kontraindikation für kombinierte Pillen."
+    },
+    {
+      "hinweis": "Prophylaxe bewerten",
+      "warum": "Wirksamkeit nach 2–3 Monaten beurteilen, Ziel: mindestens 50 % weniger Migränetage."
+    }
+  ],
+  "musterloesung": "Eine rauchende 33-Jährige mit kombinierter Pille hat sieben Migräneattacken mit typischer visueller Aura pro Monat. Diagnose: häufige Migräne mit Aura. Therapie: medikamentöse Prophylaxe (Metoprolol, Topiramat nur mit sicherer Verhütung), Triptan zu Beginn des Kopfschmerzes, Lebensstilmaßnahmen, Rauchstopp und Umstellung auf östrogenfreie Verhütung.",
+  "merksatz": "Migräne mit Aura plus Rauchen: keine östrogenhaltige Pille – und ab drei Attacken im Monat Prophylaxe.",
+  "quellen": [
+    {
+      "titel": "Diener HC et al. S1-Leitlinie Therapie der Migräneattacke und Prophylaxe der Migräne (AWMF 030-057), Version 7.1",
+      "herausgeber": "DGN, DMKG",
+      "jahr": 2025,
+      "url": "https://register.awmf.org/de/leitlinien/detail/030-057"
+    }
+  ],
+  "stand": "2026-12"
+}

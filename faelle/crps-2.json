@@ -1,0 +1,189 @@
+{
+  "schema": 1,
+  "id": "crps-2",
+  "kurztitel": "Nach der Sprunggelenkoperation Fuß blau, kalt und kaum belastbar",
+  "krankheitsname": "CRPS Typ II nach Nervenläsion (N. peroneus superficialis) am Sprunggelenk",
+  "module": [
+    "schmerz-psyche"
+  ],
+  "fachgebiete": [
+    "Neurologie",
+    "Schmerzmedizin"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 39,
+    "geschlecht": "m",
+    "gewicht_kg": 86,
+    "setting": "Neurologische Ambulanz",
+    "vorstellung": "Ein 39-jähriger Mann wurde vor vier Monaten an einer Sprunggelenkfraktur operiert. Seitdem brennt der Fußrücken, der Fuß ist bläulich, kühl und schwitzt, er kann ihn kaum belasten.",
+    "leitsymptome": [
+      "brennender Schmerz Fußrücken",
+      "Blaufärbung",
+      "Belastungsunfähigkeit"
+    ],
+    "vitalwerte": {
+      "RR": "132/80 mmHg",
+      "HF": "78/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Brennender, elektrisierender Schmerz am Fußrücken seit der Operation, schon die Bettdecke schmerzt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Ibuprofen und Tramadol ohne ausreichende Wirkung.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Dachdecker, arbeitsunfähig."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Linker Fuß livide, kühler als rechts, Hyperhidrose, Ödem, glänzende Haut, eingeschränkte Zehenbeweglichkeit.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Hypästhesie und Allodynie im Versorgungsgebiet des N. peroneus superficialis, darüber hinaus ausgedehnte Hyperalgesie; Tinel-Zeichen an der Narbe positiv.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-roe-extremitaet",
+      "befund": "Fraktur verheilt, fleckige Entkalkung des Fußskeletts.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Knöcherne Heilung und Implantatlage prüfen."
+    },
+    {
+      "katalog_id": "bild-sono-beinvenen",
+      "befund": "Keine Thrombose.",
+      "bewertung": "obligat",
+      "begruendung": "Thrombose als Ursache von Schwellung und Verfärbung ausschließen."
+    },
+    {
+      "katalog_id": "lab-crp",
+      "wert": 4,
+      "bewertung": "sinnvoll",
+      "begruendung": "Infektion ausschließen."
+    },
+    {
+      "katalog_id": "bild-skelettszinti",
+      "befund": "Gelenknahe Mehranreicherung.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Unterstützt die Diagnose."
+    },
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 92,
+      "bewertung": "sinnvoll",
+      "begruendung": "Diabetische Neuropathie ausschließen."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Isolierte Nervenläsion mit neuropathischem Schmerz",
+      "spricht_dagegen": "Symptome gehen weit über das Nervengebiet hinaus mit vaso- und sudomotorischen Störungen."
+    },
+    {
+      "name": "Tiefe Beinvenenthrombose",
+      "spricht_dagegen": "Sonographie unauffällig."
+    },
+    {
+      "name": "Low-grade-Infekt",
+      "spricht_dagegen": "CRP normal."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-physio",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Funktionsorientierte Physio- und Ergotherapie, Desensibilisierung."
+    },
+    {
+      "katalog_id": "med-gabapentinoid-po",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "z. B. Gabapentin, langsam auftitrieren",
+      "begruendung": "Neuropathische Schmerzkomponente bei Nervenläsion."
+    },
+    {
+      "katalog_id": "med-bisphosphonat-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bisphosphonate sind in den ersten Monaten beim CRPS wirksam (Off-Label)."
+    },
+    {
+      "katalog_id": "allg-spiegeltherapie",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Abgestuftes motorisches Training."
+    },
+    {
+      "katalog_id": "allg-psychotherapie",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Schmerzbewältigung, Angst-Vermeidung abbauen."
+    },
+    {
+      "katalog_id": "med-opioid-po",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Opioide sind beim CRPS wenig wirksam; keine Dosissteigerung."
+    },
+    {
+      "katalog_id": "allg-ruhigstellung",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ruhigstellung fördert Kontrakturen und Chronifizierung."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Typ I und Typ II",
+      "warum": "Typ II setzt eine nachgewiesene Nervenläsion voraus; Diagnose und Therapie sind ansonsten gleich."
+    },
+    {
+      "hinweis": "Kalter CRPS-Typ",
+      "warum": "Primär kalte Verläufe haben eine schlechtere Prognose."
+    }
+  ],
+  "musterloesung": "Vier Monate nach einer Sprunggelenkoperation hat ein Patient brennenden Schmerz mit Allodynie weit über das Gebiet des verletzten N. peroneus superficialis hinaus, dazu einen kalten, lividen, schwitzenden, ödematösen Fuß und Bewegungseinschränkung: CRPS Typ II. Thrombose und Infekt sind ausgeschlossen. Therapie: Physio- und Ergotherapie, Gabapentinoid, Bisphosphonat in der frühen Phase, Spiegeltherapie und psychologische Begleitung; keine Ruhigstellung.",
+  "merksatz": "CRPS Typ II heißt: nachgewiesene Nervenläsion plus CRPS-Kriterien – behandelt wird gleich.",
+  "quellen": [
+    {
+      "titel": "Birklein F et al. S1-Leitlinie Diagnostik und Therapie komplexer regionaler Schmerzsyndrome (AWMF 030-116)",
+      "herausgeber": "DGN",
+      "jahr": 2018,
+      "url": "https://register.awmf.org/de/leitlinien/detail/030-116"
+    },
+    {
+      "titel": "Harden RN et al. Validation of proposed diagnostic criteria (the \"Budapest Criteria\") for Complex Regional Pain Syndrome. Pain 2010;150:268–274",
+      "jahr": 2010,
+      "url": "https://doi.org/10.1016/j.pain.2010.04.030"
+    }
+  ],
+  "stand": "2026-12"
+}

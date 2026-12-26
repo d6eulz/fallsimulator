@@ -1,0 +1,190 @@
+{
+  "schema": 1,
+  "id": "opioidabhaengigkeit-2",
+  "kurztitel": "Bewusstlos auf der Bahnhofstoilette gefunden, atmet kaum",
+  "krankheitsname": "Opioidintoxikation mit Atemdepression",
+  "module": [
+    "schmerz-psyche"
+  ],
+  "fachgebiete": [
+    "Notfallmedizin",
+    "Suchtmedizin"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 34,
+    "geschlecht": "w",
+    "gewicht_kg": 55,
+    "setting": "Notaufnahme",
+    "vorstellung": "Eine 34-jährige Frau wurde bewusstlos auf einer Bahnhofstoilette gefunden, neben ihr eine Spritze. Der Rettungsdienst hat Maskenbeatmung begonnen.",
+    "leitsymptome": [
+      "Bewusstlosigkeit",
+      "Atemdepression"
+    ],
+    "vitalwerte": {
+      "RR": "96/58 mmHg",
+      "HF": "58/min",
+      "AF": "5/min",
+      "SpO2": "82 %",
+      "Temp": "35,8 °C",
+      "GCS": "5"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Fremdanamnese Rettungsdienst: Auffindung vor etwa 15 Minuten, Spritze und Löffel neben ihr.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Unbekannt."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "GCS 5, stecknadelkopfgroße Pupillen beidseits, keine Seitenzeichen.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Flache, seltene Atemzüge, beidseits belüftet.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Frische Einstichstelle in der linken Ellenbeuge.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 96,
+      "bewertung": "obligat",
+      "begruendung": "Hypoglykämie als Ursache der Bewusstlosigkeit ausschließen."
+    },
+    {
+      "katalog_id": "lab-bga-arteriell",
+      "werte": {
+        "p-ph": 7.18,
+        "p-pco2a": 72,
+        "p-po2a": 52,
+        "p-hco3": 26,
+        "p-be": -2,
+        "p-sao2": 82,
+        "p-laktat": 2.8
+      },
+      "bewertung": "obligat",
+      "begruendung": "Hyperkapnie und Hypoxie."
+    },
+    {
+      "katalog_id": "lab-drogenscreening",
+      "befund": "Opiate positiv, Fentanyl positiv.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Mischintoxikation erkennen."
+    },
+    {
+      "katalog_id": "lab-ethanol",
+      "befund": "Negativ.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Mischintoxikation."
+    },
+    {
+      "katalog_id": "dia-ekg",
+      "befund": "Sinusbradykardie.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Rhythmusstörungen, QTc."
+    },
+    {
+      "katalog_id": "bild-ct-schaedel",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei prompter Besserung auf Naloxon und ohne Verletzungszeichen nicht nötig."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Hypoglykämie",
+      "spricht_dagegen": "Glukose normal."
+    },
+    {
+      "name": "Benzodiazepinintoxikation",
+      "spricht_dagegen": "Miosis und Atemdepression sprechen für Opioide; Mischintoxikation möglich."
+    },
+    {
+      "name": "Schädel-Hirn-Trauma",
+      "spricht_dagegen": "Keine Verletzungszeichen, symmetrische Pupillen, Ansprechen auf Naloxon."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-sauerstoff",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Beutel-Masken-Beatmung mit Sauerstoff hat Vorrang."
+    },
+    {
+      "katalog_id": "med-naloxon-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "0,04–0,4 mg i.v. wiederholt, bei Fentanyl evtl. höhere Gesamtdosis",
+      "begruendung": "Antidot titriert gegen die Atmung, nicht bis zum vollen Erwachen, um schweren Entzug zu vermeiden."
+    },
+    {
+      "katalog_id": "allg-intensiv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Überwachung mindestens mehrere Stunden: Naloxon wirkt kürzer als viele Opioide (Rebound-Atemdepression)."
+    },
+    {
+      "katalog_id": "med-naloxon-nasal",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Entlassung Take-home-Naloxon und Suchtberatung."
+    },
+    {
+      "katalog_id": "ein-intubation",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Ansprechen auf Naloxon nicht nötig; nur bei Versagen."
+    },
+    {
+      "katalog_id": "allg-ambulant",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Sofortige Entlassung nach Naloxon ist wegen Rebound gefährlich."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Kurze Wirkdauer von Naloxon",
+      "warum": "Naloxon wirkt 30–90 Minuten; Heroin, Methadon und retardierte Opioide länger."
+    },
+    {
+      "hinweis": "Fentanyl",
+      "warum": "Hochpotente Opioide können wiederholte oder höhere Naloxondosen erfordern."
+    }
+  ],
+  "musterloesung": "Eine bewusstlose Frau mit Einstichstelle, Miosis, Bradypnoe und Hyperkapnie: Opioidintoxikation (Fentanyl nachgewiesen). Nach Beatmung und titrierter Naloxongabe atmet sie wieder. Wegen der kurzen Naloxon-Wirkdauer wird sie mehrere Stunden überwacht und erhält bei Entlassung Take-home-Naloxon und Suchtberatung.",
+  "merksatz": "Opioidintoxikation: erst beatmen, dann Naloxon titrieren – und lange genug überwachen.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Medikamentenbezogene Störungen (AWMF 038-025)",
+      "herausgeber": "DGPPN, DG-Sucht",
+      "jahr": 2020,
+      "url": "https://register.awmf.org/de/leitlinien/detail/038-025"
+    }
+  ],
+  "stand": "2026-12"
+}

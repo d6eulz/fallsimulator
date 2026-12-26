@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "id": "migraene-1",
+  "kurztitel": "Pochende Kopfschmerzen, bei denen nur ein dunkles Zimmer hilft",
+  "krankheitsname": "Episodische Migräne ohne Aura",
+  "module": [
+    "schmerz-psyche"
+  ],
+  "fachgebiete": [
+    "Neurologie",
+    "Allgemeinmedizin"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 26,
+    "geschlecht": "w",
+    "gewicht_kg": 60,
+    "setting": "Hausarztpraxis",
+    "vorstellung": "Eine 26-jährige Studentin hat seit Jahren zwei- bis dreimal im Monat einseitige, pochende Kopfschmerzen mit Übelkeit. Sie muss sich dann hinlegen und verpasst Vorlesungen.",
+    "leitsymptome": [
+      "einseitiger pulsierender Kopfschmerz",
+      "Übelkeit",
+      "Lichtscheu"
+    ],
+    "vitalwerte": {
+      "RR": "114/72 mmHg",
+      "HF": "70/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Attacken von 8–24 Stunden, mittelstark bis stark, Verstärkung durch Treppensteigen, Licht- und Lärmempfindlichkeit, keine Sehstörungen davor.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Paracetamol hilft kaum. Kombinierte Pille.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Mutter hat Migräne.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Attacken häufig um die Periode."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Unauffälliger neurologischer Befund im Intervall.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Kein Meningismus."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "test-kopfschmerzkalender",
+      "befund": "3 Attacken pro Monat, an 4 Tagen Schmerzmittel.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Diagnose sichern, Frequenz und Medikamententage dokumentieren."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei typischer Migräne mit normalem Befund keine Bildgebung."
+    },
+    {
+      "katalog_id": "lab-crp",
+      "wert": 1,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne Hinweis auf sekundären Kopfschmerz nicht nötig."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Kopfschmerz vom Spannungstyp",
+      "spricht_dagegen": "Pulsierend, einseitig, Übelkeit, Verstärkung durch Aktivität."
+    },
+    {
+      "name": "Clusterkopfschmerz",
+      "spricht_dagegen": "Lange Attacken ohne autonome Begleitsymptome, Frau."
+    },
+    {
+      "name": "Sekundärer Kopfschmerz",
+      "spricht_dagegen": "Lange Vorgeschichte, gleichförmige Attacken, normaler Befund."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-ibuprofen-po",
+      "bewertung": "obligat",
+      "alternativgruppe": "Akuttherapie",
+      "dosierung": "400–600 mg",
+      "begruendung": "Leichte bis mittelschwere Attacken: NSAR oder ASS früh in der Attacke, mit Antiemetikum."
+    },
+    {
+      "katalog_id": "med-ass-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Akuttherapie",
+      "dosierung": "1000 mg",
+      "begruendung": "Gleichwertige Alternative."
+    },
+    {
+      "katalog_id": "med-triptan",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "z. B. Sumatriptan 50–100 mg p.o.",
+      "begruendung": "Schwere Attacken oder fehlendes Ansprechen auf Analgetika: Triptan."
+    },
+    {
+      "katalog_id": "med-metoclopramid-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Antiemetikum verbessert auch die Resorption (oral)."
+    },
+    {
+      "katalog_id": "allg-kopfschmerzberatung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kopfschmerzkalender, regelmäßiger Schlaf, Ausdauersport; Schmerzmittel an höchstens 10 Tagen im Monat."
+    },
+    {
+      "katalog_id": "med-opioid-po",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Opioide sind bei Migräne kaum wirksam und fördern Übergebrauch und Abhängigkeit."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Medikamentenübergebrauch",
+      "warum": "Triptane an 10 oder mehr Tagen im Monat können einen Dauerkopfschmerz auslösen."
+    },
+    {
+      "hinweis": "Triptane",
+      "warum": "Kontraindiziert bei koronarer Herzkrankheit, Schlaganfall und pAVK."
+    }
+  ],
+  "musterloesung": "Eine junge Frau hat zwei- bis dreimal monatlich einseitige, pulsierende, mittelstarke bis starke Kopfschmerzen mit Übelkeit sowie Licht- und Lärmempfindlichkeit über 8–24 Stunden, ohne Aura, neurologisch unauffällig: episodische Migräne ohne Aura. Therapie: früh NSAR oder ASS mit Antiemetikum, bei schweren Attacken ein Triptan, Kopfschmerzkalender und Lebensstilberatung; keine Opioide, keine Bildgebung.",
+  "merksatz": "Migräneattacke: früh NSAR, sonst Triptan – an höchstens 10 Tagen im Monat.",
+  "quellen": [
+    {
+      "titel": "Diener HC et al. S1-Leitlinie Therapie der Migräneattacke und Prophylaxe der Migräne (AWMF 030-057), Version 7.1",
+      "herausgeber": "DGN, DMKG",
+      "jahr": 2025,
+      "url": "https://register.awmf.org/de/leitlinien/detail/030-057"
+    }
+  ],
+  "stand": "2026-12"
+}

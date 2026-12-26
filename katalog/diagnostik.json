@@ -653,6 +653,26 @@
     "min": null,
     "max": 150
    }
+  },
+  {
+   "id": "p-b12",
+   "name": "Vitamin B12",
+   "einheit": "pg/ml",
+   "normal": 450,
+   "referenz": {
+    "min": 200,
+    "max": 900
+   }
+  },
+  {
+   "id": "p-folat",
+   "name": "Folsäure",
+   "einheit": "ng/ml",
+   "normal": 9,
+   "referenz": {
+    "min": 3.9,
+    "max": 26.8
+   }
   }
  ],
  "eintraege": [
@@ -1946,6 +1966,122 @@
     "Röntgen",
     "Thorax",
     "Schockraum"
+   ]
+  },
+  {
+   "id": "lab-b12-folat",
+   "name": "Vitamin B12 und Folsäure",
+   "kategorie": "Labor",
+   "parameter": [
+    "p-b12",
+    "p-folat"
+   ],
+   "suchbegriffe": [
+    "Cobalamin",
+    "Vitamine",
+    "Folat"
+   ]
+  },
+  {
+   "id": "test-phq9",
+   "name": "PHQ-9-Fragebogen",
+   "kategorie": "Testverfahren",
+   "normalbefund": "Unter 5 Punkte: keine depressive Symptomatik.",
+   "suchbegriffe": [
+    "Depression",
+    "Screening",
+    "Fragebogen"
+   ]
+  },
+  {
+   "id": "test-suizid",
+   "name": "Strukturierte Abklärung der Suizidalität",
+   "kategorie": "Testverfahren",
+   "normalbefund": "Keine Suizidgedanken, keine Pläne, tragfähige Bindungen.",
+   "suchbegriffe": [
+    "Suizid",
+    "Lebensmüdigkeit",
+    "Risiko"
+   ]
+  },
+  {
+   "id": "test-cam",
+   "name": "Delir-Screening (CAM bzw. CAM-ICU, 4AT)",
+   "kategorie": "Testverfahren",
+   "normalbefund": "Kein Hinweis auf Delir.",
+   "suchbegriffe": [
+    "Delir",
+    "Verwirrtheit",
+    "4AT",
+    "CAM"
+   ]
+  },
+  {
+   "id": "test-kognition",
+   "name": "Kognitiver Kurztest (MoCA oder MMST)",
+   "kategorie": "Testverfahren",
+   "normalbefund": "Altersentsprechende kognitive Leistung.",
+   "suchbegriffe": [
+    "Demenz",
+    "MMST",
+    "MoCA",
+    "Gedächtnis"
+   ]
+  },
+  {
+   "id": "test-schmerz",
+   "name": "Schmerzfragebogen mit Chronifizierungsscreening",
+   "kategorie": "Testverfahren",
+   "normalbefund": "Keine Risikofaktoren für Chronifizierung.",
+   "suchbegriffe": [
+    "Schmerzfragebogen",
+    "Örebro",
+    "STarT Back",
+    "yellow flags"
+   ]
+  },
+  {
+   "id": "test-kopfschmerzkalender",
+   "name": "Kopfschmerzkalender",
+   "kategorie": "Testverfahren",
+   "normalbefund": "Keine relevanten Kopfschmerztage.",
+   "suchbegriffe": [
+    "Kopfschmerztagebuch",
+    "Tagebuch",
+    "Migräne"
+   ]
+  },
+  {
+   "id": "dia-fundoskopie",
+   "name": "Fundoskopie",
+   "kategorie": "Sonstige",
+   "normalbefund": "Papillen scharf begrenzt, kein Papillenödem.",
+   "suchbegriffe": [
+    "Augenhintergrund",
+    "Stauungspapille",
+    "Augenarzt"
+   ]
+  },
+  {
+   "id": "dia-eeg",
+   "name": "EEG",
+   "kategorie": "EKG und Funktion",
+   "normalbefund": "Altersentsprechender Grundrhythmus, keine epilepsietypischen Potenziale.",
+   "suchbegriffe": [
+    "Elektroenzephalographie",
+    "Epilepsie"
+   ]
+  },
+  {
+   "id": "dia-vkof",
+   "name": "Abschätzung von verbrannter Körperoberfläche und Verbrennungstiefe",
+   "kategorie": "Sonstige",
+   "normalbefund": "Keine Verbrennung.",
+   "suchbegriffe": [
+    "Neunerregel",
+    "Handflächenregel",
+    "VKOF",
+    "Verbrennungsgrad"
    ]
   }
  ]

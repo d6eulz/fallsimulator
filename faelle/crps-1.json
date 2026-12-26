@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "id": "crps-1",
+  "kurztitel": "Vier Wochen nach dem Handgelenkbruch ist die Hand geschwollen, rot und überempfindlich",
+  "krankheitsname": "Komplexes regionales Schmerzsyndrom Typ I nach distaler Radiusfraktur (Frühphase)",
+  "module": [
+    "schmerz-psyche"
+  ],
+  "fachgebiete": [
+    "Unfallchirurgie",
+    "Neurologie",
+    "Schmerzmedizin"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 58,
+    "geschlecht": "w",
+    "gewicht_kg": 68,
+    "setting": "Unfallchirurgische Sprechstunde",
+    "vorstellung": "Eine 58-jährige Frau wurde vor vier Wochen wegen einer distalen Radiusfraktur im Gips behandelt. Nach Gipsabnahme ist die Hand geschwollen, gerötet, warm und tut schon bei leichter Berührung weh.",
+    "leitsymptome": [
+      "brennender Schmerz",
+      "Schwellung",
+      "Berührungsempfindlichkeit"
+    ],
+    "vitalwerte": {
+      "RR": "126/80 mmHg",
+      "HF": "76/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,7 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Schmerz stärker als nach der Fraktur zu erwarten, brennend, nachts schlimmer. Die Hand schwitzt mehr.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Ibuprofen bei Bedarf."
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Gesund."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Rechte Hand ödematös, gerötet, wärmer als links, Hyperhidrose, Allodynie bei Bestreichen, Faustschluss eingeschränkt. Röntgenologisch Fraktur in Stellung verheilt.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Kein Hinweis auf Nervenläsion, kein Karpaltunnelsyndrom.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-roe-extremitaet",
+      "befund": "Fraktur in guter Stellung konsolidierend, fleckige gelenknahe Entkalkung.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Fehlstellung, Pseudarthrose oder Implantatprobleme als Schmerzursache ausschließen."
+    },
+    {
+      "katalog_id": "lab-crp",
+      "wert": 3,
+      "bewertung": "sinnvoll",
+      "begruendung": "Infektion abgrenzen."
+    },
+    {
+      "katalog_id": "bild-skelettszinti",
+      "befund": "Gelenknahe Mehranreicherung in der Spätphase an der rechten Hand.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Drei-Phasen-Szintigraphie stützt die Diagnose in den ersten Monaten, ist aber nicht obligat."
+    },
+    {
+      "katalog_id": "bild-sono-beinvenen",
+      "befund": "Nicht indiziert.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Keine Beinsymptomatik."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Infektion bzw. Arthritis",
+      "spricht_dagegen": "CRP normal, kein Fieber."
+    },
+    {
+      "name": "Kompressionssyndrom des N. medianus",
+      "spricht_dagegen": "Keine Sensibilitätsstörung im Medianusgebiet."
+    },
+    {
+      "name": "Normaler Heilungsverlauf",
+      "spricht_dagegen": "Unverhältnismäßiger Schmerz mit Allodynie, vasomotorischen und sudomotorischen Störungen."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-physio",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Schmerzadaptierte Physio- und Ergotherapie von Anfang an, im schmerzfreien Bereich."
+    },
+    {
+      "katalog_id": "med-prednisolon-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": "z. B. 100 mg täglich, über 2–3 Wochen ausschleichen",
+      "begruendung": "In der frühen entzündlichen Phase mit Ödem kann ein Kortisonstoß die Beschwerden lindern."
+    },
+    {
+      "katalog_id": "med-ibuprofen-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Analgesie."
+    },
+    {
+      "katalog_id": "allg-spiegeltherapie",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Spiegeltherapie bzw. abgestuftes motorisches Training verbessern Schmerz und Funktion."
+    },
+    {
+      "katalog_id": "allg-ruhigstellung",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ruhigstellung und Schonung verschlechtern das CRPS."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Budapest-Kriterien",
+      "warum": "Unverhältnismäßiger Schmerz plus Symptome und Befunde in mindestens drei bzw. zwei von vier Kategorien (sensorisch, vasomotorisch, sudomotorisch/Ödem, motorisch/trophisch), andere Ursachen ausgeschlossen."
+    },
+    {
+      "hinweis": "Früh erkennen",
+      "warum": "Je früher behandelt wird, desto besser die Prognose."
+    }
+  ],
+  "musterloesung": "Vier Wochen nach Gipsbehandlung einer Radiusfraktur hat eine Patientin unverhältnismäßigen, brennenden Schmerz mit Allodynie, Ödem, Rötung, Überwärmung, Hyperhidrose und Bewegungseinschränkung, ohne Infekt oder Nervenläsion: CRPS Typ I nach den Budapest-Kriterien. Therapie: Physio- und Ergotherapie, Spiegeltherapie, Analgesie und gegebenenfalls ein Kortisonstoß in der Frühphase; keine Ruhigstellung.",
+  "merksatz": "CRPS: unverhältnismäßiger Schmerz plus autonome und motorische Zeichen – bewegen statt ruhigstellen.",
+  "quellen": [
+    {
+      "titel": "Birklein F et al. S1-Leitlinie Diagnostik und Therapie komplexer regionaler Schmerzsyndrome (AWMF 030-116)",
+      "herausgeber": "DGN",
+      "jahr": 2018,
+      "url": "https://register.awmf.org/de/leitlinien/detail/030-116"
+    },
+    {
+      "titel": "Harden RN et al. Validation of proposed diagnostic criteria (the \"Budapest Criteria\") for Complex Regional Pain Syndrome. Pain 2010;150:268–274",
+      "jahr": 2010,
+      "url": "https://doi.org/10.1016/j.pain.2010.04.030"
+    }
+  ],
+  "stand": "2026-12"
+}

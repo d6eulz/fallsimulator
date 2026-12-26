@@ -1,0 +1,194 @@
+{
+  "schema": 1,
+  "id": "chronischer-schmerz-2",
+  "kurztitel": "Rückenschmerzen seit einem Jahr, die Tabletten helfen nicht mehr",
+  "krankheitsname": "Chronischer nicht-spezifischer Kreuzschmerz mit erfolgloser Opioidtherapie",
+  "module": [
+    "schmerz-psyche"
+  ],
+  "fachgebiete": [
+    "Schmerzmedizin",
+    "Allgemeinmedizin"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 51,
+    "geschlecht": "w",
+    "gewicht_kg": 84,
+    "setting": "Schmerzambulanz",
+    "vorstellung": "Eine 51-jährige Verkäuferin hat seit 14 Monaten Rückenschmerzen, ist seit acht Monaten krankgeschrieben und nimmt Oxycodon. Die Schmerzen seien unverändert stark, sie traue sich kaum noch aus dem Haus.",
+    "leitsymptome": [
+      "chronische Rückenschmerzen",
+      "Rückzug"
+    ],
+    "vitalwerte": {
+      "RR": "138/86 mmHg",
+      "HF": "80/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Oxycodon retard 2 × 40 mg, Ibuprofen 3 × 600 mg, Pantoprazol.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Schmerz 7/10 ohne Ausstrahlung, schläft schlecht, Grübeln, keine Freude mehr. Mehrere MRTs ohne relevante Befunde.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Angst, den Arbeitsplatz zu verlieren; sozialer Rückzug.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Keine Tumorerkrankung."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-wirbelsaeule",
+      "befund": "Diffuser Druckschmerz lumbal, keine Nervendehnungszeichen.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Keine Ausfälle.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Müde, gedrückte Stimmung.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "test-schmerz",
+      "befund": "Hohe schmerzbedingte Beeinträchtigung, Chronifizierungsstadium III nach Gerbershagen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Schmerz, Funktion und psychische Komorbidität (Deutscher Schmerzfragebogen) erfassen."
+    },
+    {
+      "katalog_id": "test-phq9",
+      "befund": "14 Punkte: mittelgradige depressive Symptomatik.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Depression ist häufig komorbid."
+    },
+    {
+      "katalog_id": "bild-mrt-ws",
+      "befund": "Degenerative Veränderungen ohne Nervenkompression.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Wiederholte Bildgebung ohne neue Warnzeichen bringt nichts."
+    },
+    {
+      "katalog_id": "lab-drogenscreening",
+      "befund": "Oxycodon positiv.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne Hinweis auf Missbrauch nicht erforderlich."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Lumbale Radikulopathie",
+      "spricht_dagegen": "Keine Ausstrahlung, kein neurologisches Defizit."
+    },
+    {
+      "name": "Entzündlicher Rückenschmerz",
+      "spricht_dagegen": "Keine Morgensteifigkeit, Beginn nach 40 Jahren."
+    },
+    {
+      "name": "Opioidinduzierte Hyperalgesie",
+      "spricht_dagegen": "Möglicher Beitrag bei steigender Dosis ohne Wirkung."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-multimodal",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei chronischem Kreuzschmerz mit Arbeitsunfähigkeit und psychischer Komorbidität ist eine interdisziplinäre multimodale Schmerztherapie indiziert."
+    },
+    {
+      "katalog_id": "allg-opioid-reduktion",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Opioide ohne relevante Schmerz- oder Funktionsverbesserung sollen reduziert und abgesetzt werden."
+    },
+    {
+      "katalog_id": "allg-psychotherapie",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kognitive Verhaltenstherapie für Schmerzbewältigung und Depression."
+    },
+    {
+      "katalog_id": "allg-physio",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Aktivierende Bewegungstherapie."
+    },
+    {
+      "katalog_id": "med-ssri-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Komorbide Depression behandeln (z. B. auch Duloxetin möglich)."
+    },
+    {
+      "katalog_id": "med-opioid-po",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Weitere Dosissteigerung bei fehlender Wirkung ist kontraindiziert."
+    },
+    {
+      "katalog_id": "med-ibuprofen-po",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "NSAR-Dauertherapie ohne Wirkung bringt Magen-, Nieren- und Herzrisiken."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Opioide bei chronischem Kreuzschmerz",
+      "warum": "Nur kurzzeitige Option; Therapieziel ist Funktion, nicht Schmerzfreiheit."
+    },
+    {
+      "hinweis": "Bio-psycho-sozial",
+      "warum": "Chronischer Schmerz ist ein eigenes Krankheitsbild, nicht nur ein Symptom."
+    }
+  ],
+  "musterloesung": "Eine Patientin hat seit 14 Monaten Kreuzschmerzen ohne Warnzeichen, ist lange arbeitsunfähig, depressiv und trotz hoher Oxycodondosis nicht gebessert: chronischer nicht-spezifischer Kreuzschmerz mit Chronifizierungsstadium III. Therapie: interdisziplinäre multimodale Schmerztherapie, Opioide ausschleichen, Verhaltenstherapie, aktivierende Physiotherapie und Behandlung der Depression.",
+  "merksatz": "Chronischer Schmerz: multimodal behandeln, Funktion statt Schmerzfreiheit, wirkungslose Opioide ausschleichen.",
+  "quellen": [
+    {
+      "titel": "Nationale VersorgungsLeitlinie Nicht-spezifischer Kreuzschmerz, 2. Auflage",
+      "herausgeber": "BÄK, KBV, AWMF",
+      "jahr": 2017,
+      "url": "https://register.awmf.org/de/leitlinien/detail/nvl-007"
+    },
+    {
+      "titel": "S3-Leitlinie Langzeitanwendung von Opioiden bei chronischen nicht-tumorbedingten Schmerzen (LONTS, AWMF 145-003)",
+      "herausgeber": "DGSS",
+      "jahr": 2020,
+      "url": "https://register.awmf.org/de/leitlinien/detail/145-003"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -1,0 +1,206 @@
+{
+  "schema": 1,
+  "id": "depression-2",
+  "kurztitel": "Hat seinen Abschiedsbrief schon geschrieben",
+  "krankheitsname": "Schwere depressive Episode mit akuter Suizidalität",
+  "module": [
+    "schmerz-psyche"
+  ],
+  "fachgebiete": [
+    "Psychiatrie",
+    "Notfallmedizin"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 57,
+    "geschlecht": "m",
+    "gewicht_kg": 74,
+    "setting": "Notaufnahme",
+    "vorstellung": "Ein 57-jähriger Mann wird von seiner Tochter gebracht. Sie hat einen Abschiedsbrief gefunden. Er sitzt still da und sagt, er sei allen nur eine Last.",
+    "leitsymptome": [
+      "Hoffnungslosigkeit",
+      "Suizidgedanken",
+      "Antriebslosigkeit"
+    ],
+    "vitalwerte": {
+      "RR": "134/82 mmHg",
+      "HF": "76/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,5 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Seit drei Monaten zunehmend niedergeschlagen, schläft kaum, hat 8 kg abgenommen. Hat Tabletten gesammelt und plant, sie am Wochenende zu nehmen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Seit einem halben Jahr arbeitslos, lebt allein, trinkt abends mehrere Bier. Besitzt keine Waffe.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Vor 15 Jahren Suizidversuch mit Tabletten.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Zopiclon vom Hausarzt.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Starr, kaum Blickkontakt, ausgeprägt verlangsamt, keine Wahninhalte.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Keine fokalen Defizite."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "test-suizid",
+      "befund": "Konkreter Plan, Tabletten gesammelt, Abschiedsbrief, nicht von der Absicht distanziert.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Konkrete Pläne, Vorbereitungen, früherer Versuch, Alleinleben, Alkohol und männliches Geschlecht zeigen ein hohes Risiko."
+    },
+    {
+      "katalog_id": "lab-ethanol",
+      "befund": "0,3 Promille.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Intoxikation verändert Einschätzung und Risiko."
+    },
+    {
+      "katalog_id": "lab-drogenscreening",
+      "befund": "Negativ.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Eingenommene Substanzen erfassen."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 2.1,
+      "bewertung": "sinnvoll",
+      "begruendung": "Somatische Ursachen."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 139,
+        "p-k": 4.0,
+        "p-cl": 102
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Vor Psychopharmakatherapie und bei Gewichtsverlust."
+    },
+    {
+      "katalog_id": "dia-ekg",
+      "befund": "Sinusrhythmus, QTc 420 ms.",
+      "bewertung": "sinnvoll",
+      "begruendung": "QTc vor Psychopharmaka."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Alkoholbedingte depressive Störung",
+      "spricht_dagegen": "Depressive Symptomatik besteht unabhängig vom Konsum; beide werden behandelt."
+    },
+    {
+      "name": "Psychotische Depression",
+      "spricht_dagegen": "Keine Wahninhalte."
+    },
+    {
+      "name": "Bipolare Depression",
+      "spricht_dagegen": "Keine manischen Phasen bekannt."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-psychiatrie-stationaer",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Akute Suizidalität ohne Distanzierung erfordert stationäre psychiatrische Behandlung; bei Ablehnung ist eine Unterbringung nach Landesrecht zu prüfen."
+    },
+    {
+      "katalog_id": "allg-krisenplan",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Engmaschige Betreuung, Mittel (gesammelte Tabletten) entfernen lassen."
+    },
+    {
+      "katalog_id": "med-ssri-po",
+      "bewertung": "obligat",
+      "alternativgruppe": "Antidepressivum",
+      "dosierung": null,
+      "begruendung": "Schwere Depression: Kombination aus Antidepressivum und Psychotherapie."
+    },
+    {
+      "katalog_id": "med-mirtazapin-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Antidepressivum",
+      "dosierung": null,
+      "begruendung": "Alternative mit schlafanstoßender Wirkung; in Überdosis weniger toxisch als Trizyklika."
+    },
+    {
+      "katalog_id": "allg-psychotherapie",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kombination mit Pharmakotherapie bei schwerer Depression."
+    },
+    {
+      "katalog_id": "med-lithium-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Nichtansprechen Augmentation; Lithium senkt das Suizidrisiko."
+    },
+    {
+      "katalog_id": "med-tca-po",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Trizyklika sind bei Suizidalität wegen hoher Toxizität in Überdosis zu meiden."
+    },
+    {
+      "katalog_id": "allg-ambulant",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Entlassung mit konkretem Plan ist lebensgefährlich."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Hohe Risikofaktoren",
+      "warum": "Älterer Mann, allein lebend, arbeitslos, Alkohol, früherer Versuch, konkreter Plan."
+    },
+    {
+      "hinweis": "Verordnungsmengen",
+      "warum": "Bei Suizidalität nur kleine Packungen verschreiben."
+    }
+  ],
+  "musterloesung": "Ein 57-Jähriger mit schwerer depressiver Episode hat einen konkreten Suizidplan, gesammelte Tabletten und einen Abschiedsbrief und distanziert sich nicht. Viele Risikofaktoren (früherer Versuch, allein lebend, Alkohol, Arbeitslosigkeit). Vorgehen: stationäre psychiatrische Aufnahme, Mittel entfernen, Kombination aus Antidepressivum (SSRI oder Mirtazapin, keine Trizyklika) und Psychotherapie, Lithium bei Bedarf als Augmentation.",
+  "merksatz": "Konkreter Plan ohne Distanzierung heißt stationär – und Trizyklika meiden.",
+  "quellen": [
+    {
+      "titel": "Nationale VersorgungsLeitlinie Unipolare Depression, Version 3.2",
+      "herausgeber": "BÄK, KBV, AWMF",
+      "jahr": 2022,
+      "url": "https://register.awmf.org/de/leitlinien/detail/nvl-005"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -1,0 +1,210 @@
+{
+  "schema": 1,
+  "id": "delir-1",
+  "kurztitel": "Oma ist seit gestern plötzlich durcheinander",
+  "krankheitsname": "Hyperaktives Delir bei Harnwegsinfekt",
+  "module": [
+    "schmerz-psyche"
+  ],
+  "fachgebiete": [
+    "Geriatrie",
+    "Innere"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 86,
+    "geschlecht": "w",
+    "gewicht_kg": 58,
+    "setting": "Notaufnahme",
+    "vorstellung": "Eine 86-jährige Frau wird von ihrer Tochter gebracht. Seit gestern sei sie plötzlich verwirrt, nestle an der Kleidung, sehe Tiere im Zimmer und habe nachts nicht geschlafen. Vorher lebte sie selbstständig.",
+    "leitsymptome": [
+      "akute Verwirrtheit",
+      "Halluzinationen",
+      "Unruhe"
+    ],
+    "vitalwerte": {
+      "RR": "138/76 mmHg",
+      "HF": "98/min",
+      "AF": "18/min",
+      "SpO2": "96 %",
+      "Temp": "37,9 °C",
+      "GCS": "14"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Fremdanamnese: Beginn innerhalb eines Tages, wechselnd mal klar, mal völlig verwirrt. Brennen beim Wasserlassen vor drei Tagen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Seit einer Woche Oxybutynin wegen Harndrang, außerdem Ramipril.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Leichte Schwerhörigkeit, sonst kognitiv fit.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Aufmerksamkeit gestört (kann Monate nicht rückwärts aufzählen), desorientiert, keine fokalen Ausfälle, kein Meningismus.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Druckschmerz suprapubisch, Nierenlager frei.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Trockene Schleimhäute.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "test-cam",
+      "befund": "Akuter Beginn, fluktuierender Verlauf, Aufmerksamkeitsstörung, desorganisiertes Denken: Delir.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Strukturiertes Delir-Screening (z. B. 4AT, CAM)."
+    },
+    {
+      "katalog_id": "lab-urinstatus",
+      "befund": "Leukozyten +++, Nitrit positiv.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Häufige Delirursache."
+    },
+    {
+      "katalog_id": "lab-urinkultur",
+      "befund": "E. coli, sensibel auf Cefuroxim.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Gezielte Antibiose."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 137,
+        "p-k": 4.2,
+        "p-cl": 101
+      },
+      "bewertung": "obligat",
+      "begruendung": "Elektrolytstörungen als Ursache."
+    },
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 118,
+      "bewertung": "obligat",
+      "begruendung": "Hypoglykämie ausschließen."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 1.2,
+        "p-harnstoff": 54
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Exsikkose."
+    },
+    {
+      "katalog_id": "lab-crp",
+      "wert": 64,
+      "bewertung": "sinnvoll",
+      "begruendung": "Infekt."
+    },
+    {
+      "katalog_id": "bild-ct-schaedel",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne fokale Zeichen, Sturz oder Antikoagulation nicht nötig, wenn eine Ursache gefunden ist."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Demenz",
+      "spricht_dagegen": "Akuter Beginn und fluktuierender Verlauf bei vorher kognitiv fitter Patientin."
+    },
+    {
+      "name": "Schlaganfall",
+      "spricht_dagegen": "Keine fokalen Ausfälle."
+    },
+    {
+      "name": "Alkoholentzugsdelir",
+      "spricht_dagegen": "Kein Alkoholkonsum bekannt."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-ceftriaxon-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "2 g i.v. täglich, Umstellung nach Antibiogramm",
+      "begruendung": "Behandlung der Ursache: fieberhafter Harnwegsinfekt."
+    },
+    {
+      "katalog_id": "allg-medikationspruefung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Oxybutynin ist stark anticholinerg und delirogen: absetzen."
+    },
+    {
+      "katalog_id": "allg-delirpraevention",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Reorientierung, Hörgerät, Angehörige einbeziehen, Tag-Nacht-Rhythmus."
+    },
+    {
+      "katalog_id": "med-balanciert-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Exsikkose ausgleichen."
+    },
+    {
+      "katalog_id": "med-haloperidol",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ohne Eigen- oder Fremdgefährdung keine Antipsychotika; nichtmedikamentöse Maßnahmen zuerst."
+    },
+    {
+      "katalog_id": "med-lorazepam-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Benzodiazepine verschlechtern das Delir (Ausnahme Alkoholentzug)."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Delir ist ein Notfall",
+      "warum": "Delir erhöht Sterblichkeit und Pflegebedürftigkeit; immer die Ursache suchen."
+    },
+    {
+      "hinweis": "Anticholinergika",
+      "warum": "Blasenspasmolytika, Antihistaminika und Trizyklika sind häufige Auslöser im Alter."
+    }
+  ],
+  "musterloesung": "Eine bislang kognitiv gesunde 86-Jährige ist seit einem Tag akut und fluktuierend verwirrt mit Aufmerksamkeitsstörung und optischen Halluzinationen: hyperaktives Delir. Auslöser sind ein fieberhafter Harnwegsinfekt und das neu verordnete anticholinerge Oxybutynin. Therapie: Antibiose, Absetzen des Oxybutynins, Flüssigkeit und nichtmedikamentöse Delirmaßnahmen; keine Benzodiazepine.",
+  "merksatz": "Delir: akut und fluktuierend mit Aufmerksamkeitsstörung – Ursache suchen und behandeln, Anticholinergika absetzen.",
+  "quellen": [
+    {
+      "titel": "Delirium: prevention, diagnosis and management in hospital and long-term care (CG103)",
+      "herausgeber": "NICE",
+      "jahr": 2023,
+      "url": "https://www.nice.org.uk/guidance/cg103"
+    }
+  ],
+  "stand": "2026-12"
+}

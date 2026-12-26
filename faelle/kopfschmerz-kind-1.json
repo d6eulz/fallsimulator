@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "id": "kopfschmerz-kind-1",
+  "kurztitel": "Zehnjährige hat nach der Schule oft Kopfweh",
+  "krankheitsname": "Episodischer Kopfschmerz vom Spannungstyp bei einem Kind",
+  "module": [
+    "schmerz-psyche"
+  ],
+  "fachgebiete": [
+    "Pädiatrie",
+    "Neuropädiatrie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 10,
+    "geschlecht": "w",
+    "gewicht_kg": 34,
+    "setting": "Kinderarztpraxis",
+    "vorstellung": "Eine Mutter kommt mit ihrer 10-jährigen Tochter. Das Mädchen habe zwei- bis dreimal pro Woche nachmittags Kopfschmerzen, „wie ein Band um den Kopf“. Sie hat Angst vor einem Hirntumor.",
+    "leitsymptome": [
+      "beidseitiger Kopfschmerz",
+      "drückend"
+    ],
+    "vitalwerte": {
+      "RR": "104/64 mmHg",
+      "HF": "84/min",
+      "AF": "18/min",
+      "SpO2": "99 %",
+      "Temp": "36,7 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Drückender beidseitiger Schmerz, leicht bis mittel, wenige Stunden, kein Erbrechen, keine Licht- oder Lärmempfindlichkeit, Spielen möglich. Kein Aufwachen durch Kopfschmerz.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Neue Schule, viel Bildschirmzeit, trinkt wenig.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Fast täglich Ibuprofen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Keine Migräne in der Familie."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Unauffälliger neurologischer Befund, Gangbild normal, keine Ataxie.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Perikranielle Muskulatur druckschmerzhaft.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Gedeiht normal, Kopfumfang regelrecht.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "test-kopfschmerzkalender",
+      "befund": "10 Kopfschmerztage pro Monat, an 9 Tagen Ibuprofen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Häufigkeit, Auslöser und Schmerzmitteltage erfassen."
+    },
+    {
+      "katalog_id": "dia-fundoskopie",
+      "befund": "Regelrecht, Visus normal.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Stauungspapille ausschließen; augenärztliche Untersuchung bei häufigem Kopfschmerz im Kindesalter."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei typischem Spannungskopfschmerz ohne Warnzeichen ist keine Bildgebung nötig."
+    },
+    {
+      "katalog_id": "dia-eeg",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Kein Hinweis auf Anfälle."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Migräne",
+      "spricht_dagegen": "Beidseitig, drückend, keine Übelkeit oder Licht-/Lärmempfindlichkeit, Aktivität nicht behindert."
+    },
+    {
+      "name": "Hirntumor",
+      "spricht_dagegen": "Keine Warnzeichen (nächtliches Erwachen, Nüchternerbrechen, neurologische Auffälligkeiten)."
+    },
+    {
+      "name": "Kopfschmerz bei Medikamentenübergebrauch",
+      "spricht_dagegen": "Grenzwertig häufige Einnahme; durch Reduktion verhindern."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-kopfschmerzberatung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Beruhigung, Auslöser (Schlaf, Trinken, Bildschirm, Stress) und Schmerzmittelgebrauch besprechen; höchstens 10 Tage im Monat Schmerzmittel."
+    },
+    {
+      "katalog_id": "allg-entspannung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Entspannungsverfahren und Biofeedback sind im Kindesalter gut wirksam."
+    },
+    {
+      "katalog_id": "allg-ausdauertraining",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Regelmäßiger Ausdauersport."
+    },
+    {
+      "katalog_id": "med-ibuprofen-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": "10 mg/kg (hier etwa 300 mg) bei Bedarf",
+      "begruendung": "Nur bei stärkeren Episoden, nicht routinemäßig."
+    },
+    {
+      "katalog_id": "med-tca-po",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Medikamentöse Prophylaxe ist bei episodischem Spannungskopfschmerz eines Kindes nicht indiziert."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Warnzeichen beim Kind",
+      "warum": "Alter unter 4–6 Jahren, nächtliches Erwachen, Nüchternerbrechen, Wesensänderung, neurologische Auffälligkeiten, Wachstumsstörung."
+    },
+    {
+      "hinweis": "Übergebrauch",
+      "warum": "Häufige Schmerzmittel können selbst Kopfschmerzen unterhalten."
+    }
+  ],
+  "musterloesung": "Eine 10-Jährige hat zwei- bis dreimal pro Woche drückende, beidseitige, leichte bis mittelstarke Kopfschmerzen ohne Begleitsymptome, neurologisch unauffällig, ohne Warnzeichen: episodischer Kopfschmerz vom Spannungstyp. Der Kopfschmerzkalender zeigt fast tägliche Ibuprofen-Einnahme. Vorgehen: keine Bildgebung, Beruhigung, Lebensstilberatung, Entspannungsverfahren, Ausdauersport und Begrenzung der Schmerzmittel.",
+  "merksatz": "Kinderkopfschmerz ohne Warnzeichen braucht kein MRT, sondern Kalender, Entspannung und wenig Tabletten.",
+  "quellen": [
+    {
+      "titel": "S2k-Leitlinie Therapie idiopathischer Kopfschmerzen im Kindes- und Jugendalter (AWMF 062-004)",
+      "herausgeber": "DMKG, GNP",
+      "jahr": 2008,
+      "url": "https://register.awmf.org/de/leitlinien/detail/062-004"
+    },
+    {
+      "titel": "S1-Leitlinie Kopfschmerzen bei Kindern und Jugendlichen – bildgebende Diagnostik (AWMF 064-011)",
+      "herausgeber": "GPR",
+      "jahr": 2023,
+      "url": "https://register.awmf.org/de/leitlinien/detail/064-011"
+    }
+  ],
+  "stand": "2026-12"
+}

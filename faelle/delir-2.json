@@ -1,0 +1,229 @@
+{
+  "schema": 1,
+  "id": "delir-2",
+  "kurztitel": "Reißt sich nach der Hüftoperation die Zugänge heraus",
+  "krankheitsname": "Postoperatives hyperaktives Delir mit Eigengefährdung",
+  "module": [
+    "schmerz-psyche"
+  ],
+  "fachgebiete": [
+    "Geriatrie",
+    "Unfallchirurgie",
+    "Anästhesiologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 81,
+    "geschlecht": "m",
+    "gewicht_kg": 70,
+    "setting": "Unfallchirurgische Station",
+    "vorstellung": "Ein 81-jähriger Mann ist am zweiten Tag nach einer Hüftprothese wegen Schenkelhalsfraktur nachts sehr unruhig, schreit, will aufstehen und hat sich den Venenzugang herausgerissen. Er hält die Pflegekraft für einen Einbrecher.",
+    "leitsymptome": [
+      "Agitation",
+      "Desorientierung",
+      "Wahnhafte Verkennung"
+    ],
+    "vitalwerte": {
+      "RR": "162/88 mmHg",
+      "HF": "104/min",
+      "AF": "20/min",
+      "SpO2": "94 %",
+      "Temp": "37,4 °C",
+      "GCS": "14"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Tagsüber ruhiger, nachts deutlich schlechter. Seit der Operation kein Stuhlgang, Blasenkatheter liegt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Laut Ehefrau kein Alkohol.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Leichte kognitive Störung, Parkinson-Syndrom, Prostatahyperplasie.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Postoperativ Piritramid bei Bedarf, L-Dopa, Tamsulosin.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Desorientiert, Aufmerksamkeit gestört, kein Meningismus, keine neuen Ausfälle, Rigor.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Gebläht, Blase nicht tastbar.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "OP-Wunde reizlos, Wade weich.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "test-cam",
+      "befund": "Delir positiv.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Delir sichern und Verlauf dokumentieren."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 131,
+        "p-k": 3.8,
+        "p-cl": 98
+      },
+      "bewertung": "obligat",
+      "begruendung": "Hyponatriämie ist postoperativ häufig."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 9.1,
+        "p-leuko": 10.4,
+        "p-thrombo": 210
+      },
+      "bewertung": "obligat",
+      "begruendung": "Postoperative Anämie."
+    },
+    {
+      "katalog_id": "lab-bga-arteriell",
+      "werte": {
+        "p-ph": 7.43,
+        "p-pco2a": 37,
+        "p-po2a": 70,
+        "p-hco3": 24,
+        "p-be": 0,
+        "p-sao2": 94,
+        "p-laktat": 1.1
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Hypoxie und Hyperkapnie als Ursache."
+    },
+    {
+      "katalog_id": "lab-crp",
+      "wert": 58,
+      "bewertung": "sinnvoll",
+      "begruendung": "Infektion."
+    },
+    {
+      "katalog_id": "lab-urinstatus",
+      "befund": "Unauffällig.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Katheterinfektion."
+    },
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 102,
+      "bewertung": "sinnvoll",
+      "begruendung": "Hypoglykämie."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Alkoholentzugsdelir",
+      "spricht_dagegen": "Kein Alkoholkonsum laut Ehefrau."
+    },
+    {
+      "name": "Demenz mit Verhaltensstörung",
+      "spricht_dagegen": "Akute Verschlechterung, fluktuierend."
+    },
+    {
+      "name": "Postoperative Blutung mit Hypoxie",
+      "spricht_dagegen": "Sättigung und Hb ausreichend."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-delirpraevention",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Grundlage jeder Delirbehandlung: Reorientierung, Brille und Hörgerät, Schlaf, Angehörige, Frühmobilisation."
+    },
+    {
+      "katalog_id": "allg-medikationspruefung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Opioidbedarf prüfen, Obstipation behandeln, Blasenkatheter früh entfernen."
+    },
+    {
+      "katalog_id": "med-paracetamol-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Unbehandelte Schmerzen begünstigen Delir; Basisanalgesie statt nur Opioid bei Bedarf."
+    },
+    {
+      "katalog_id": "med-antipsychotikum-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Antipsychotikum",
+      "dosierung": "12,5–25 mg abends",
+      "begruendung": "Bei Parkinson-Syndrom ist niedrig dosiertes Quetiapin bei Eigengefährdung vorzuziehen, kurzzeitig."
+    },
+    {
+      "katalog_id": "med-haloperidol",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Haloperidol verschlechtert ein Parkinson-Syndrom erheblich."
+    },
+    {
+      "katalog_id": "allg-fixierung",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Fixierung verstärkt Delir, Stürze und Verletzungen; nur als letztes Mittel mit richterlicher Genehmigung."
+    },
+    {
+      "katalog_id": "allg-mobilisation",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Frühmobilisation nach Hüftoperation."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Parkinson und Antipsychotika",
+      "warum": "Klassische Neuroleptika vermeiden; Quetiapin oder Clozapin bevorzugen."
+    },
+    {
+      "hinweis": "Antipsychotika nur kurz",
+      "warum": "Niedrigste Dosis, kürzeste Dauer, nur bei Eigen- oder Fremdgefährdung."
+    }
+  ],
+  "musterloesung": "Am zweiten Tag nach Hüftoperation ist ein 81-Jähriger mit vorbestehender kognitiver Störung und Parkinson-Syndrom nachts agitiert, desorientiert und gefährdet sich: hyperaktives postoperatives Delir mit mehreren Auslösern (Schmerz, Opioide, Obstipation, Katheter, Hyponatriämie, Anämie). Therapie: nichtmedikamentöse Maßnahmen, Basisanalgesie, Auslöser beseitigen, bei Eigengefährdung kurzzeitig niedrig dosiertes Quetiapin statt Haloperidol; keine Fixierung.",
+  "merksatz": "Delir bei Parkinson: kein Haloperidol – Quetiapin niedrig und kurz, Auslöser beseitigen.",
+  "quellen": [
+    {
+      "titel": "Delirium: prevention, diagnosis and management in hospital and long-term care (CG103)",
+      "herausgeber": "NICE",
+      "jahr": 2023,
+      "url": "https://www.nice.org.uk/guidance/cg103"
+    },
+    {
+      "titel": "S3-Leitlinie Analgesie, Sedierung und Delirmanagement in der Intensivmedizin (DAS-Leitlinie, AWMF 001-012)",
+      "herausgeber": "DGAI, DIVI",
+      "jahr": 2021,
+      "url": "https://register.awmf.org/de/leitlinien/detail/001-012"
+    }
+  ],
+  "stand": "2026-12"
+}

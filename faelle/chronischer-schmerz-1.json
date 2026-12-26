@@ -1,0 +1,161 @@
+{
+  "schema": 1,
+  "id": "chronischer-schmerz-1",
+  "kurztitel": "Hexenschuss beim Umzug – und Angst, nie wieder arbeiten zu können",
+  "krankheitsname": "Akuter nicht-spezifischer Kreuzschmerz mit Risikofaktoren für Chronifizierung",
+  "module": [
+    "schmerz-psyche"
+  ],
+  "fachgebiete": [
+    "Allgemeinmedizin",
+    "Orthopädie",
+    "Schmerzmedizin"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 44,
+    "geschlecht": "m",
+    "gewicht_kg": 92,
+    "setting": "Hausarztpraxis",
+    "vorstellung": "Ein 44-jähriger Lagerarbeiter hat sich vor fünf Tagen beim Heben einer Kiste „verhoben“. Er hat Schmerzen im unteren Rücken und möchte ein MRT und eine Krankschreibung für mehrere Wochen.",
+    "leitsymptome": [
+      "Kreuzschmerz"
+    ],
+    "vitalwerte": {
+      "RR": "134/84 mmHg",
+      "HF": "78/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,7 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Schmerzen tief lumbal ohne Ausstrahlung ins Bein, keine Taubheit, kein Fieber, Wasserlassen und Stuhlgang normal.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Unzufrieden mit dem Job, Konflikt mit dem Vorgesetzten. Glaubt, Bewegung schade dem Rücken und er müsse sich schonen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Keine Tumorerkrankung, kein Trauma, kein Gewichtsverlust.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-wirbelsaeule",
+      "befund": "Paravertebraler Muskelhartspann lumbal, Beweglichkeit schmerzbedingt eingeschränkt, Lasègue negativ.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Kraft, Reflexe und Sensibilität der Beine regelrecht.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "test-schmerz",
+      "befund": "Hohes Chronifizierungsrisiko: Angst-Vermeidungs-Überzeugungen, Arbeitsplatzunzufriedenheit.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Psychosoziale Risikofaktoren (yellow flags) früh erkennen; bei Persistenz über 4 Wochen erneut erfassen."
+    },
+    {
+      "katalog_id": "bild-mrt-ws",
+      "befund": "Bandscheibenprotrusion L4/5 ohne Nervenkompression.",
+      "auffaellig": true,
+      "bewertung": "kontraindiziert",
+      "begruendung": "Ohne Warnzeichen keine Bildgebung bei akutem Kreuzschmerz; unnötige Befunde fördern die Chronifizierung."
+    },
+    {
+      "katalog_id": "lab-crp",
+      "wert": 2,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne Hinweis auf Entzündung oder Infekt nicht nötig."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Lumbale Radikulopathie",
+      "spricht_dagegen": "Keine Ausstrahlung, Lasègue negativ, kein neurologisches Defizit."
+    },
+    {
+      "name": "Spondylodiszitis",
+      "spricht_dagegen": "Kein Fieber, keine Risikofaktoren."
+    },
+    {
+      "name": "Wirbelkörpermetastase",
+      "spricht_dagegen": "Keine Tumoranamnese, kein Gewichtsverlust."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-aktivitaet",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Aufklärung über die gute Prognose, aktiv bleiben, keine Bettruhe."
+    },
+    {
+      "katalog_id": "med-ibuprofen-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": "400 mg bis 3 × täglich, höchstens wenige Tage",
+      "begruendung": "NSAR kurzzeitig in niedrigster wirksamer Dosis."
+    },
+    {
+      "katalog_id": "allg-physio",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Risikofaktoren frühe Bewegungstherapie mit verhaltenstherapeutischen Elementen."
+    },
+    {
+      "katalog_id": "allg-bettruhe",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bettruhe verlängert Schmerz und Arbeitsunfähigkeit."
+    },
+    {
+      "katalog_id": "med-opioid-po",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Opioide sind bei akutem nicht-spezifischem Kreuzschmerz nicht Mittel der ersten Wahl und fördern Abhängigkeit."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Red Flags",
+      "warum": "Trauma, Tumor, Fieber, Gewichtsverlust, Lähmungen oder Blasen-Mastdarm-Störung erfordern rasche Diagnostik."
+    },
+    {
+      "hinweis": "Yellow Flags",
+      "warum": "Angst-Vermeidung, Depressivität und Arbeitsplatzprobleme sind die stärksten Prädiktoren für Chronifizierung."
+    }
+  ],
+  "musterloesung": "Ein Lagerarbeiter hat seit fünf Tagen nicht-spezifischen Kreuzschmerz ohne Warnzeichen oder neurologisches Defizit, aber mit deutlichen psychosozialen Risikofaktoren (Angst-Vermeidung, Arbeitsplatzkonflikt). Vorgehen: keine Bildgebung, Aufklärung, aktiv bleiben, kurzzeitig NSAR und frühe Bewegungstherapie, um eine Chronifizierung zu verhindern; keine Bettruhe, keine Opioide.",
+  "merksatz": "Akuter Kreuzschmerz ohne Red Flags: kein MRT, aktiv bleiben – und auf Yellow Flags achten.",
+  "quellen": [
+    {
+      "titel": "Nationale VersorgungsLeitlinie Nicht-spezifischer Kreuzschmerz, 2. Auflage",
+      "herausgeber": "BÄK, KBV, AWMF",
+      "jahr": 2017,
+      "url": "https://register.awmf.org/de/leitlinien/detail/nvl-007"
+    }
+  ],
+  "stand": "2026-12"
+}

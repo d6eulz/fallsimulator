@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "id": "depression-1",
+  "kurztitel": "Seit Wochen erschöpft, schläft schlecht und hat an nichts mehr Freude",
+  "krankheitsname": "Mittelgradige depressive Episode",
+  "module": [
+    "schmerz-psyche"
+  ],
+  "fachgebiete": [
+    "Allgemeinmedizin",
+    "Psychiatrie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 38,
+    "geschlecht": "w",
+    "gewicht_kg": 66,
+    "setting": "Hausarztpraxis",
+    "vorstellung": "Eine 38-jährige Lehrerin kommt wegen Erschöpfung. Seit etwa sechs Wochen sei sie antriebslos, wache um vier Uhr morgens auf und könne sich über nichts mehr freuen.",
+    "leitsymptome": [
+      "Erschöpfung",
+      "Schlafstörung",
+      "Freudlosigkeit"
+    ],
+    "vitalwerte": {
+      "RR": "118/76 mmHg",
+      "HF": "72/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Gedrückte Stimmung fast jeden Tag, Konzentrationsstörung, Schuldgefühle gegenüber den Kindern, Appetitverlust mit 3 kg Gewichtsabnahme. Morgens am schlimmsten.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Vor sieben Jahren nach der Geburt eine ähnliche Phase, unbehandelt abgeklungen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Mutter mit Depression.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Kein Alkohol, keine Drogen. Trennung vom Partner vor drei Monaten.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Gedrückter Affekt, verlangsamt, kaum schwingungsfähig, wach und orientiert.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Schilddrüse nicht vergrößert.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "test-phq9",
+      "befund": "16 Punkte: mittelgradige Depression.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Schweregrad erfassen und Verlauf dokumentieren."
+    },
+    {
+      "katalog_id": "test-suizid",
+      "befund": "Gelegentlich der Gedanke, alles wäre egal; keine Suizidabsicht, keine Pläne, Kinder als starker Halt.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Bei jeder Depression aktiv und direkt nach Suizidgedanken fragen."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 1.8,
+      "bewertung": "obligat",
+      "begruendung": "Hypothyreose als somatische Ursache ausschließen."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 13.2,
+        "p-leuko": 6.4,
+        "p-thrombo": 250
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Anämie als Ursache der Erschöpfung."
+    },
+    {
+      "katalog_id": "lab-b12-folat",
+      "werte": {
+        "p-b12": 380,
+        "p-folat": 7.5
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Mangelzustände abgrenzen."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne neurologische Auffälligkeiten nicht indiziert."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Hypothyreose",
+      "spricht_dagegen": "TSH normal."
+    },
+    {
+      "name": "Anpassungsstörung",
+      "spricht_dagegen": "Volles Bild einer depressiven Episode über mehr als zwei Wochen mit somatischen Symptomen."
+    },
+    {
+      "name": "Bipolare Störung",
+      "spricht_dagegen": "Keine manischen oder hypomanen Phasen in der Anamnese; trotzdem aktiv erfragen."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-psychotherapie",
+      "bewertung": "obligat",
+      "alternativgruppe": "Erstbehandlung",
+      "dosierung": null,
+      "begruendung": "Bei mittelgradiger Depression sind Psychotherapie oder Antidepressivum gleichwertige Optionen; Entscheidung gemeinsam mit der Patientin."
+    },
+    {
+      "katalog_id": "med-ssri-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Erstbehandlung",
+      "dosierung": "z. B. Sertralin 50 mg täglich",
+      "begruendung": "Gleichwertige Alternative zur Psychotherapie, Wirkung nach 2–4 Wochen beurteilen."
+    },
+    {
+      "katalog_id": "allg-krisenplan",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Wiedervorstellung in 1–2 Wochen, Notfallkontakte besprechen."
+    },
+    {
+      "katalog_id": "allg-ausdauertraining",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Körperliche Aktivität verbessert depressive Symptome."
+    },
+    {
+      "katalog_id": "med-benzodiazepin-po",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Benzodiazepine behandeln die Depression nicht und machen abhängig."
+    },
+    {
+      "katalog_id": "allg-psychiatrie-stationaer",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Keine akute Suizidalität, ambulant behandelbar."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Suizidalität direkt erfragen",
+      "warum": "Fragen nach Suizidgedanken erhöht das Risiko nicht, sondern entlastet."
+    },
+    {
+      "hinweis": "Zu Beginn einer Antidepressivatherapie",
+      "warum": "Antrieb kann sich vor der Stimmung bessern; engmaschig sehen."
+    }
+  ],
+  "musterloesung": "Eine 38-Jährige hat seit sechs Wochen gedrückte Stimmung, Freudverlust, Antriebsmangel, Früherwachen, Appetitverlust und Schuldgefühle: mittelgradige depressive Episode (PHQ-9 16 Punkte). Keine akute Suizidalität, TSH normal. Therapie: Psychotherapie oder SSRI nach gemeinsamer Entscheidung, körperliche Aktivität, Krisenplan und Wiedervorstellung in 1–2 Wochen.",
+  "merksatz": "Depression: Suizidalität immer direkt erfragen; mittelgradig heißt Psychotherapie oder Antidepressivum.",
+  "quellen": [
+    {
+      "titel": "Nationale VersorgungsLeitlinie Unipolare Depression, Version 3.2",
+      "herausgeber": "BÄK, KBV, AWMF",
+      "jahr": 2022,
+      "url": "https://register.awmf.org/de/leitlinien/detail/nvl-005"
+    }
+  ],
+  "stand": "2026-12"
+}

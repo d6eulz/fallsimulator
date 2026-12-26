@@ -1,5 +1,5 @@
 {
-  "erzeugt": "2026-12-26T11:26:52.367Z",
+  "erzeugt": "2026-12-26T11:35:12.187Z",
   "dateien": [
     "abdominaltrauma-1.json",
     "abdominaltrauma-2.json",
@@ -22,6 +22,18 @@
     "brca-1.json",
     "brca-2.json",
     "brca-3.json",
+    "chronischer-schmerz-1.json",
+    "chronischer-schmerz-2.json",
+    "chronischer-schmerz-3.json",
+    "crps-1.json",
+    "crps-2.json",
+    "crps-3.json",
+    "delir-1.json",
+    "delir-2.json",
+    "delir-3.json",
+    "depression-1.json",
+    "depression-2.json",
+    "depression-3.json",
     "epiduralhaematom-1.json",
     "epiduralhaematom-2.json",
     "epiduralhaematom-3.json",
@@ -40,6 +52,9 @@
     "kolorektales-karzinom-1.json",
     "kolorektales-karzinom-2.json",
     "kolorektales-karzinom-3.json",
+    "kopfschmerz-kind-1.json",
+    "kopfschmerz-kind-2.json",
+    "kopfschmerz-kind-3.json",
     "leberzirrhose-1.json",
     "leberzirrhose-2.json",
     "leberzirrhose-3.json",
@@ -61,9 +76,15 @@
     "melanom-1.json",
     "melanom-2.json",
     "melanom-3.json",
+    "migraene-1.json",
+    "migraene-2.json",
+    "migraene-3.json",
     "multiples-myelom-1.json",
     "multiples-myelom-2.json",
     "multiples-myelom-3.json",
+    "opioidabhaengigkeit-1.json",
+    "opioidabhaengigkeit-2.json",
+    "opioidabhaengigkeit-3.json",
     "pankreatitis-1.json",
     "pankreatitis-2.json",
     "pankreatitis-3.json",
@@ -74,19 +95,7 @@
     "verbrennung-2.json",
     "verbrennung-3.json"
   ],
-  "gueltig": 72,
-  "pruefung": [
-    {
-      "datei": "faelle/verbrennung-1.json",
-      "fehler": [],
-      "warnungen": [
-        {
-          "datei": "faelle/verbrennung-1.json",
-          "feld": "diagnostik",
-          "meldung": "keine obligate Diagnostik angegeben"
-        }
-      ]
-    }
-  ],
+  "gueltig": 93,
+  "pruefung": [],
   "kataloge": []
 }

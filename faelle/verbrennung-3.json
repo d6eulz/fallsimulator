@@ -71,6 +71,13 @@
   ],
   "diagnostik": [
     {
+      "katalog_id": "dia-vkof",
+      "befund": "Etwa 30 % VKOF, zirkulär Grad 3 am Thorax.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Ausdehnung und Tiefe, zirkuläre Verbrennungen erkennen."
+    },
+    {
       "katalog_id": "lab-cohb",
       "wert": 28,
       "bewertung": "obligat",

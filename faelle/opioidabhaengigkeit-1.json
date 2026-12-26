@@ -1,0 +1,211 @@
+{
+  "schema": 1,
+  "id": "opioidabhaengigkeit-1",
+  "kurztitel": "Möchte vom Heroin wegkommen",
+  "krankheitsname": "Opioidabhängigkeit (Heroin) mit Wunsch nach Substitution",
+  "module": [
+    "schmerz-psyche"
+  ],
+  "fachgebiete": [
+    "Suchtmedizin",
+    "Allgemeinmedizin"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 29,
+    "geschlecht": "m",
+    "gewicht_kg": 64,
+    "setting": "Suchtmedizinische Ambulanz",
+    "vorstellung": "Ein 29-jähriger Mann konsumiert seit vier Jahren täglich Heroin. Er hat mehrere kalte Entzüge abgebrochen und möchte jetzt eine Behandlung.",
+    "leitsymptome": [
+      "Opioidkonsum",
+      "Entzugssymptome"
+    ],
+    "vitalwerte": {
+      "RR": "132/84 mmHg",
+      "HF": "96/min",
+      "AF": "16/min",
+      "SpO2": "98 %",
+      "Temp": "36,9 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Täglich etwa 1 g Heroin intravenös, teilt manchmal Spritzbesteck. Arbeitslos, wohnt bei der Mutter.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Letzter Konsum vor 14 Stunden: Gähnen, Gänsehaut, Unruhe, Bauchkrämpfe.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Zweimal Überdosis mit Notarzteinsatz.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-impfungen",
+      "antwort": "Keine Hepatitis-Impfungen.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Einstichstellen an beiden Ellenbeugen, keine Abszesse.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Mydriasis, Rhinorrhö, Gähnen, Schwitzen.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-herz",
+      "befund": "Kein Herzgeräusch.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-drogenscreening",
+      "befund": "Opiate positiv, Benzodiazepine positiv.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Nachweis des Konsums und Beikonsums vor Substitution."
+    },
+    {
+      "katalog_id": "lab-hepatitis",
+      "befund": "Anti-HCV positiv, HCV-RNA positiv; HBV-Serologie negativ (nicht immun).",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Intravenöser Konsum mit Spritzentausch."
+    },
+    {
+      "katalog_id": "lab-hiv",
+      "befund": "Negativ.",
+      "bewertung": "obligat",
+      "begruendung": "Infektionsrisiko."
+    },
+    {
+      "katalog_id": "lab-leber",
+      "werte": {
+        "p-alt": 88,
+        "p-ast": 64,
+        "p-ggt": 70,
+        "p-bili": 0.8
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Hepatitis."
+    },
+    {
+      "katalog_id": "dia-ekg",
+      "befund": "Sinusrhythmus, QTc 410 ms.",
+      "bewertung": "sinnvoll",
+      "begruendung": "QTc vor Methadon."
+    },
+    {
+      "katalog_id": "lab-schwangerschaftstest",
+      "befund": "Nicht indiziert.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Männlicher Patient."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Polytoxikomanie",
+      "spricht_dagegen": "Beikonsum von Benzodiazepinen muss mitbehandelt werden, Hauptsubstanz Heroin."
+    },
+    {
+      "name": "Akute Infektion (z. B. Endokarditis)",
+      "spricht_dagegen": "Kein Fieber, kein Herzgeräusch."
+    },
+    {
+      "name": "Gastroenteritis",
+      "spricht_dagegen": "Bauchkrämpfe passen zu Entzug mit weiteren Zeichen."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-buprenorphin-subst",
+      "bewertung": "obligat",
+      "alternativgruppe": "Substitution",
+      "dosierung": "2–4 mg s.l., Titration",
+      "begruendung": "Substitution ist die Therapie der Wahl; Buprenorphin erst bei deutlichen Entzugszeichen beginnen, sonst Gefahr eines ausgelösten Entzugs."
+    },
+    {
+      "katalog_id": "med-methadon-subst",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Substitution",
+      "dosierung": null,
+      "begruendung": "Gleichwertige Alternative, QTc beachten."
+    },
+    {
+      "katalog_id": "med-naloxon-nasal",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Take-home-Naloxon für Patient und Angehörige nach zwei Überdosen."
+    },
+    {
+      "katalog_id": "allg-infektionsscreening",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hepatitis-B-Impfung, Safer Use, sterile Spritzen."
+    },
+    {
+      "katalog_id": "med-daa-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hepatitis C behandeln, auch unter Substitution."
+    },
+    {
+      "katalog_id": "allg-psychotherapie",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Psychosoziale Begleitung ist Teil der Substitutionsbehandlung."
+    },
+    {
+      "katalog_id": "med-naloxon-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Naloxon ohne Intoxikation löst einen schweren Entzug aus."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Benzodiazepin-Beikonsum",
+      "warum": "Erhöht unter Substitution das Risiko einer tödlichen Atemdepression."
+    },
+    {
+      "hinweis": "Toleranzverlust",
+      "warum": "Nach Entzug oder Haft drohen tödliche Überdosen bei gewohnter Dosis."
+    }
+  ],
+  "musterloesung": "Ein 29-Jähriger mit langjährigem intravenösem Heroinkonsum, zwei Überdosen und Entzugszeichen wünscht Behandlung. Screening zeigt Opiate und Benzodiazepine, außerdem eine aktive Hepatitis C ohne HBV-Immunität. Therapie: Substitution mit Buprenorphin (bei Entzugszeichen beginnen) oder Methadon, Take-home-Naloxon, psychosoziale Begleitung, HBV-Impfung, Safer Use und Hepatitis-C-Therapie.",
+  "merksatz": "Opioidabhängigkeit: Substitution ist Therapie der Wahl, Naloxon zum Mitnehmen gehört dazu.",
+  "quellen": [
+    {
+      "titel": "Richtlinie der Bundesärztekammer zur Durchführung der substitutionsgestützten Behandlung Opioidabhängiger",
+      "herausgeber": "Bundesärztekammer",
+      "jahr": 2017,
+      "url": "https://www.bundesaerztekammer.de/themen/aerzte/sucht/substitution"
+    },
+    {
+      "titel": "S3-Leitlinie Medikamentenbezogene Störungen (AWMF 038-025)",
+      "herausgeber": "DGPPN, DG-Sucht",
+      "jahr": 2020,
+      "url": "https://register.awmf.org/de/leitlinien/detail/038-025"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "id": "kopfschmerz-kind-3",
+  "kurztitel": "Seit Wochen morgens Kopfschmerzen und Erbrechen, jetzt wackelig beim Laufen",
+  "krankheitsname": "Hirntumor der hinteren Schädelgrube (Medulloblastom) mit Hirndruck",
+  "module": [
+    "schmerz-psyche"
+  ],
+  "fachgebiete": [
+    "Neuropädiatrie",
+    "Kinderonkologie",
+    "Neurochirurgie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 6,
+    "geschlecht": "m",
+    "gewicht_kg": 20,
+    "setting": "Kinder-Notaufnahme",
+    "vorstellung": "Ein 6-jähriger Junge hat seit sechs Wochen Kopfschmerzen, vor allem morgens nach dem Aufwachen, und erbricht dann oft im Schwall. Seit einigen Tagen läuft er breitbeinig und stolpert. Er wurde zweimal wegen „Magen-Darm“ behandelt.",
+    "leitsymptome": [
+      "morgendlicher Kopfschmerz",
+      "Nüchternerbrechen",
+      "Gangunsicherheit"
+    ],
+    "vitalwerte": {
+      "RR": "118/72 mmHg",
+      "HF": "72/min",
+      "AF": "18/min",
+      "SpO2": "99 %",
+      "Temp": "36,7 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Wacht nachts mit Kopfschmerzen auf, nach dem Erbrechen geht es besser. Seit zwei Wochen schielt er manchmal.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Gesund."
+    },
+    {
+      "katalog_id": "an-vegetativ",
+      "antwort": "Kein Durchfall, kein Fieber.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Rumpf- und Gangataxie, Nystagmus, Abduzensparese rechts.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Müde, blass.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-fundoskopie",
+      "befund": "Beidseitige Stauungspapillen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Hirndruckzeichen nachweisen."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Kontrastmittelaufnehmende Raumforderung im Kleinhirnwurm mit Verlegung des 4. Ventrikels und Hydrozephalus.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Warnzeichen beim Kind: MRT mit Kontrastmittel."
+    },
+    {
+      "katalog_id": "bild-mrt-ws",
+      "befund": "Keine spinalen Metastasen.",
+      "bewertung": "obligat",
+      "begruendung": "Medulloblastome metastasieren über den Liquor; Staging der gesamten Neuroachse, idealerweise vor der Operation."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 134,
+        "p-k": 3.4,
+        "p-cl": 95
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Wiederholtes Erbrechen."
+    },
+    {
+      "katalog_id": "dia-lumbalpunktion",
+      "befund": "Nicht durchgeführt.",
+      "bewertung": "kontraindiziert",
+      "begruendung": "Bei Raumforderung der hinteren Schädelgrube und Hydrozephalus droht Einklemmung; Liquordiagnostik erst postoperativ."
+    },
+    {
+      "katalog_id": "hist-ct-biopsie",
+      "befund": "Nicht indiziert.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Die Histologie wird bei der Resektion gewonnen."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Gastroenteritis",
+      "spricht_dagegen": "Kein Durchfall, morgendliches Erbrechen, neurologische Ausfälle."
+    },
+    {
+      "name": "Migräne",
+      "spricht_dagegen": "Zunehmender Verlauf, Ataxie, Stauungspapille."
+    },
+    {
+      "name": "Pilozytisches Astrozytom",
+      "spricht_dagegen": "Kann ähnlich aussehen; Differenzierung histologisch."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-dexamethason",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Senkt das peritumorale Ödem und den Hirndruck bis zur Operation."
+    },
+    {
+      "katalog_id": "ein-kraniotomie",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Möglichst vollständige Resektion in einem kinderneurochirurgischen Zentrum, Liquorableitung bei Bedarf."
+    },
+    {
+      "katalog_id": "allg-tumorboard",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Weitere Therapie (Strahlen- und Chemotherapie je nach Alter und Risikogruppe) in einer kinderonkologischen Studie."
+    },
+    {
+      "katalog_id": "med-ondansetron-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Antiemese."
+    },
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Eltern einbinden, psychosoziale Begleitung."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hydrozephalus mit Hirndruck erfordert rasches Handeln."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Warnzeichen ernst nehmen",
+      "warum": "Morgendlicher Kopfschmerz mit Nüchternerbrechen und neurologischen Zeichen sind beim Kind ein Hirntumor bis zum Beweis des Gegenteils."
+    },
+    {
+      "hinweis": "Keine Lumbalpunktion bei Hirndruck",
+      "warum": "Einklemmungsgefahr."
+    }
+  ],
+  "musterloesung": "Ein 6-Jähriger hat seit Wochen morgendliche Kopfschmerzen mit Nüchternerbrechen, Ataxie, Nystagmus und Abduzensparese, dazu Stauungspapillen. Das MRT zeigt eine Raumforderung im Kleinhirnwurm mit Hydrozephalus, typisch für ein Medulloblastom. Therapie: Dexamethason, Resektion im kinderneurochirurgischen Zentrum nach spinalem Staging und weitere Therapie nach Studienprotokoll; keine Lumbalpunktion.",
+  "merksatz": "Kinderkopfschmerz mit Nüchternerbrechen und Ataxie: sofort MRT – an die hintere Schädelgrube denken.",
+  "quellen": [
+    {
+      "titel": "S1-Leitlinie Kopfschmerzen bei Kindern und Jugendlichen – bildgebende Diagnostik (AWMF 064-011)",
+      "herausgeber": "GPR",
+      "jahr": 2023,
+      "url": "https://register.awmf.org/de/leitlinien/detail/064-011"
+    }
+  ],
+  "stand": "2026-12"
+}

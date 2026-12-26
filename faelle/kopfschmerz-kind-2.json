@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "id": "kopfschmerz-kind-2",
+  "kurztitel": "Achtjähriger muss sich wegen Kopfschmerzen hinlegen und erbricht",
+  "krankheitsname": "Migräne ohne Aura im Kindesalter",
+  "module": [
+    "schmerz-psyche"
+  ],
+  "fachgebiete": [
+    "Pädiatrie",
+    "Neuropädiatrie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 8,
+    "geschlecht": "m",
+    "gewicht_kg": 26,
+    "setting": "Kinderarztpraxis",
+    "vorstellung": "Ein 8-jähriger Junge hat etwa zweimal im Monat starke Kopfschmerzen. Er wird dann blass, muss sich ins dunkle Zimmer legen und erbricht manchmal. Nach dem Schlafen ist alles vorbei.",
+    "leitsymptome": [
+      "Kopfschmerzattacken",
+      "Übelkeit",
+      "Erbrechen"
+    ],
+    "vitalwerte": {
+      "RR": "98/60 mmHg",
+      "HF": "88/min",
+      "AF": "20/min",
+      "SpO2": "99 %",
+      "Temp": "36,8 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Attacken von 2–4 Stunden, Schmerz beidseits frontal, pochend, Licht und Lärm stören. Keine Sehstörungen vorher.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Mutter hat Migräne.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Die Großmutter hat ihm einmal Aspirin gegeben.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Als Kleinkind häufig Reisekrankheit."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Unauffällig, insbesondere Koordination und Hirnnerven.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Im Intervall gesund, normales Wachstum.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "test-kopfschmerzkalender",
+      "befund": "2 Attacken pro Monat, Auslöser Schlafmangel und Hunger.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Attackenfrequenz und Auslöser dokumentieren."
+    },
+    {
+      "katalog_id": "dia-fundoskopie",
+      "befund": "Regelrecht.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausschluss einer Stauungspapille."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei eindeutiger Migräne und normalem Befund keine Bildgebung."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Spannungskopfschmerz",
+      "spricht_dagegen": "Pulsierend, mit Erbrechen und Licht-/Lärmempfindlichkeit, Rückzug."
+    },
+    {
+      "name": "Raumforderung der hinteren Schädelgrube",
+      "spricht_dagegen": "Kopfschmerzfreie Intervalle, normaler neurologischer Befund."
+    },
+    {
+      "name": "Sinusitis",
+      "spricht_dagegen": "Kein Infekt, attackenartiger Verlauf."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-ibuprofen-po",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "10 mg/kg (etwa 250 mg)",
+      "begruendung": "Mittel der ersten Wahl bei kindlicher Migräne, früh in der Attacke."
+    },
+    {
+      "katalog_id": "allg-kopfschmerzberatung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Regelmäßiger Schlaf, Mahlzeiten, Trinken; Rückzug in reizarme Umgebung."
+    },
+    {
+      "katalog_id": "allg-entspannung",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nichtmedikamentöse Prophylaxe hat bei Kindern die beste Evidenz."
+    },
+    {
+      "katalog_id": "med-triptan",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nasale Triptane sind erst ab 12 Jahren zugelassen."
+    },
+    {
+      "katalog_id": "med-ass-po",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Acetylsalicylsäure unter 12 Jahren wegen Gefahr des Reye-Syndroms meiden."
+    },
+    {
+      "katalog_id": "med-topiramat-po",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei zwei Attacken im Monat keine medikamentöse Prophylaxe."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Kindliche Migräne",
+      "warum": "Attacken sind kürzer als bei Erwachsenen und oft beidseitig."
+    },
+    {
+      "hinweis": "Reye-Syndrom",
+      "warum": "ASS bei Kindern kann Leberversagen und Enzephalopathie auslösen."
+    }
+  ],
+  "musterloesung": "Ein 8-Jähriger mit Migräne in der Familie hat zweimal monatlich pochende Kopfschmerzattacken mit Übelkeit, Erbrechen, Licht- und Lärmempfindlichkeit und Rückzug, neurologisch unauffällig: Migräne ohne Aura. Therapie: Ibuprofen 10 mg/kg früh in der Attacke, Reizabschirmung, regelmäßiger Tagesrhythmus und Entspannungsverfahren; keine ASS, keine Bildgebung, keine medikamentöse Prophylaxe.",
+  "merksatz": "Migräne beim Kind: Ibuprofen früh, Schlaf und Rhythmus – ASS erst ab 12 Jahren.",
+  "quellen": [
+    {
+      "titel": "S2k-Leitlinie Therapie idiopathischer Kopfschmerzen im Kindes- und Jugendalter (AWMF 062-004)",
+      "herausgeber": "DMKG, GNP",
+      "jahr": 2008,
+      "url": "https://register.awmf.org/de/leitlinien/detail/062-004"
+    }
+  ],
+  "stand": "2026-12"
+}

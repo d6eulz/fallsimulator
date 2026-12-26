@@ -1,0 +1,221 @@
+{
+  "schema": 1,
+  "id": "opioidabhaengigkeit-3",
+  "kurztitel": "Fieber und Schüttelfrost bei einem Patienten, der Heroin spritzt",
+  "krankheitsname": "Rechtsherzendokarditis bei intravenösem Drogenkonsum mit Opioidentzug",
+  "module": [
+    "schmerz-psyche"
+  ],
+  "fachgebiete": [
+    "Innere",
+    "Kardiologie",
+    "Suchtmedizin"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 31,
+    "geschlecht": "m",
+    "gewicht_kg": 62,
+    "setting": "Notaufnahme",
+    "vorstellung": "Ein 31-jähriger Mann, der Heroin spritzt, hat seit einer Woche Fieber, Schüttelfrost und Husten mit Atemschmerz. In der Notaufnahme ist er unruhig, will gehen und verlangt etwas gegen den Entzug.",
+    "leitsymptome": [
+      "Fieber",
+      "Schüttelfrost",
+      "Pleuritischer Schmerz"
+    ],
+    "vitalwerte": {
+      "RR": "104/62 mmHg",
+      "HF": "118/min",
+      "AF": "24/min",
+      "SpO2": "93 %",
+      "Temp": "39,2 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Intravenöser Heroinkonsum seit Jahren, letzter Konsum vor 20 Stunden.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Fieber, Nachtschweiß, Husten mit etwas Blut, Schmerz beim Einatmen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Hepatitis C bekannt."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-herz",
+      "befund": "Holosystolisches Geräusch am linken unteren Sternalrand, lauter bei Inspiration.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Rasselgeräusche beidseits basal.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Schwitzend, Gähnen, Mydriasis, Gänsehaut.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Frische und alte Einstichstellen."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-blutkultur",
+      "befund": "Staphylococcus aureus (MSSA) in 3 von 3 Paaren.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Mindestens drei Blutkulturpaare vor Antibiose."
+    },
+    {
+      "katalog_id": "dia-echo",
+      "befund": "Vegetation 18 mm an der Trikuspidalklappe mit hochgradiger Insuffizienz.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Vegetationen nachweisen; transösophageal bei unklarem Befund."
+    },
+    {
+      "katalog_id": "bild-ct-thorax",
+      "befund": "Multiple periphere, teils eingeschmolzene Rundherde beidseits.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Septische Lungenembolien."
+    },
+    {
+      "katalog_id": "lab-crp",
+      "wert": 186,
+      "bewertung": "sinnvoll",
+      "begruendung": "Entzündung."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 11.2,
+        "p-leuko": 18.6,
+        "p-thrombo": 140
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Leukozytose."
+    },
+    {
+      "katalog_id": "lab-hiv",
+      "befund": "Negativ.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Infektionsrisiko."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 1.0,
+        "p-harnstoff": 38
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Vor Antibiose."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Ambulant erworbene Pneumonie",
+      "spricht_dagegen": "Multiple periphere Herde, S. aureus in allen Blutkulturen, Vegetation."
+    },
+    {
+      "name": "Linksherzendokarditis",
+      "spricht_dagegen": "Vegetation an der Trikuspidalklappe, keine systemischen Embolien."
+    },
+    {
+      "name": "Tuberkulose",
+      "spricht_dagegen": "Akuter Verlauf, S. aureus-Bakteriämie."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-cefazolin-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "2 g i.v. alle 8 h",
+      "begruendung": "MSSA-Endokarditis: hochdosiertes Cefazolin oder Flucloxacillin über mehrere Wochen."
+    },
+    {
+      "katalog_id": "med-methadon-subst",
+      "bewertung": "obligat",
+      "alternativgruppe": "Substitution",
+      "dosierung": null,
+      "begruendung": "Entzug im Krankenhaus behandeln: Substitution verhindert Therapieabbrüche und Selbstentlassung."
+    },
+    {
+      "katalog_id": "med-buprenorphin-subst",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Substitution",
+      "dosierung": null,
+      "begruendung": "Alternative Substitution."
+    },
+    {
+      "katalog_id": "allg-tumorboard",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Endokarditis-Team: Operationsindikation bei großer Vegetation, persistierender Bakteriämie oder Rechtsherzversagen prüfen."
+    },
+    {
+      "katalog_id": "med-paracetamol-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Fieber und Schmerz."
+    },
+    {
+      "katalog_id": "med-naloxon-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ohne Intoxikation löst Naloxon einen schweren Entzug aus."
+    },
+    {
+      "katalog_id": "med-lorazepam-iv",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Benzodiazepine behandeln den Opioidentzug nicht und erhöhen mit Opioiden das Atemdepressionsrisiko."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Opioidentzug im Krankenhaus behandeln",
+      "warum": "Unbehandelter Entzug führt zur Selbstentlassung und gefährdet die Endokarditistherapie."
+    },
+    {
+      "hinweis": "Rechtsherzendokarditis",
+      "warum": "Typisch bei intravenösem Konsum: Trikuspidalklappe, S. aureus, septische Lungenembolien."
+    }
+  ],
+  "musterloesung": "Ein intravenös Heroin konsumierender Patient hat Fieber, ein Trikuspidalinsuffizienzgeräusch, septische Lungenembolien, S. aureus in allen Blutkulturen und eine große Trikuspidalvegetation: Rechtsherzendokarditis. Gleichzeitig ist er im Opioidentzug. Therapie: hochdosiertes Cefazolin über Wochen, Endokarditis-Team zur OP-Indikation und Opioidsubstitution, damit er die Behandlung durchhält.",
+  "merksatz": "Endokarditis bei Drogenkonsum: Entzug substituieren, damit die Antibiose zu Ende geführt wird.",
+  "quellen": [
+    {
+      "titel": "Delgado V et al. 2023 ESC Guidelines for the management of endocarditis. Eur Heart J 2023;44:3948–4042",
+      "herausgeber": "ESC",
+      "jahr": 2023,
+      "url": "https://doi.org/10.1093/eurheartj/ehad193"
+    },
+    {
+      "titel": "Richtlinie der Bundesärztekammer zur Durchführung der substitutionsgestützten Behandlung Opioidabhängiger",
+      "herausgeber": "Bundesärztekammer",
+      "jahr": 2017,
+      "url": "https://www.bundesaerztekammer.de/themen/aerzte/sucht/substitution"
+    }
+  ],
+  "stand": "2026-12"
+}

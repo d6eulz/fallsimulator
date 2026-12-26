@@ -68,6 +68,13 @@
   ],
   "diagnostik": [
     {
+      "katalog_id": "dia-vkof",
+      "befund": "Etwa 25 % VKOF, Grad 2b und 3.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Ausdehnung nach Neunerregel und Tiefe bestimmen Volumenbedarf und Zentrumsindikation."
+    },
+    {
       "katalog_id": "lab-bga-arteriell",
       "werte": {
         "p-ph": 7.36,

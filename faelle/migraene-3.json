@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "id": "migraene-3",
+  "kurztitel": "Fast jeden Tag Kopfschmerzen und täglich Tabletten",
+  "krankheitsname": "Chronische Migräne mit Kopfschmerz bei Medikamentenübergebrauch",
+  "module": [
+    "schmerz-psyche"
+  ],
+  "fachgebiete": [
+    "Neurologie",
+    "Schmerzmedizin"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 42,
+    "geschlecht": "w",
+    "gewicht_kg": 72,
+    "setting": "Kopfschmerzambulanz",
+    "vorstellung": "Eine 42-jährige Frau mit langjähriger Migräne hat inzwischen an 20 Tagen im Monat Kopfschmerzen. Sie nimmt fast täglich Triptane oder Kombinationspräparate und hat Angst, ohne Tabletten nicht mehr arbeiten zu können.",
+    "leitsymptome": [
+      "fast täglicher Kopfschmerz",
+      "Medikamenteneinnahme"
+    ],
+    "vitalwerte": {
+      "RR": "128/82 mmHg",
+      "HF": "76/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Sumatriptan an 12 Tagen, Kombinationsanalgetikum (ASS, Paracetamol, Coffein) an 10 Tagen im Monat.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Kopfschmerz an 20 Tagen im Monat, davon 10 mit Migränecharakter, seit über drei Monaten.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Depressive Episode vor fünf Jahren, Prophylaxe mit Metoprolol und Amitriptylin erfolglos.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Keine Schwangerschaft geplant, sichere Verhütung."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Unauffälliger Befund.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Erschöpft.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "test-kopfschmerzkalender",
+      "befund": "20 Kopfschmerztage, Akutmedikation an 22 Tagen pro Monat.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Kopfschmerz- und Medikamententage belegen die Diagnose."
+    },
+    {
+      "katalog_id": "test-phq9",
+      "befund": "9 Punkte.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Komorbide Depression erfassen."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei bekannter Migräne und unauffälligem Befund nicht nötig."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Idiopathische intrakranielle Hypertension",
+      "spricht_dagegen": "Kein Papillenödem, normale Fundoskopie."
+    },
+    {
+      "name": "Chronischer Kopfschmerz vom Spannungstyp",
+      "spricht_dagegen": "Migränecharakter an der Hälfte der Tage."
+    },
+    {
+      "name": "Neu aufgetretener täglicher Kopfschmerz",
+      "spricht_dagegen": "Langsamer Übergang aus bekannter Migräne."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-medikamentenpause",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Beratung und Pause bzw. Reduktion der Akutmedikation; Triptane und Analgetika können abrupt abgesetzt werden, oft ambulant."
+    },
+    {
+      "katalog_id": "med-cgrp-ak",
+      "bewertung": "obligat",
+      "alternativgruppe": "Prophylaxe",
+      "dosierung": null,
+      "begruendung": "Prophylaxe der chronischen Migräne nach Versagen klassischer Prophylaktika: CGRP-Antikörper."
+    },
+    {
+      "katalog_id": "med-botox",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Prophylaxe",
+      "dosierung": null,
+      "begruendung": "Zugelassen bei chronischer Migräne."
+    },
+    {
+      "katalog_id": "med-topiramat-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Prophylaxe",
+      "dosierung": null,
+      "begruendung": "Wirksam bei chronischer Migräne, auch mit Übergebrauch; sichere Verhütung vorhanden."
+    },
+    {
+      "katalog_id": "allg-psychotherapie",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Schmerzbewältigung, Stress- und Angstmanagement."
+    },
+    {
+      "katalog_id": "med-opioid-po",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Opioide fördern den Übergebrauchskopfschmerz besonders stark."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Übergebrauch",
+      "warum": "Triptane oder Kombinationsanalgetika an 10 oder mehr, einfache Analgetika an 15 oder mehr Tagen im Monat über drei Monate."
+    },
+    {
+      "hinweis": "Rückfallgefahr",
+      "warum": "Ohne wirksame Prophylaxe kehrt der Übergebrauch häufig zurück."
+    }
+  ],
+  "musterloesung": "Eine Migränepatientin hat an 20 Tagen im Monat Kopfschmerzen und nimmt an über 20 Tagen Triptane und Kombinationsanalgetika: chronische Migräne mit Kopfschmerz bei Medikamentenübergebrauch. Therapie: Beratung und Medikamentenpause, Prophylaxe mit CGRP-Antikörper (alternativ Botulinumtoxin oder Topiramat) und psychologische Schmerztherapie; keine Opioide.",
+  "merksatz": "Chronische Migräne mit Übergebrauch: Akutmittel pausieren und gleichzeitig wirksam prophylaktisch behandeln.",
+  "quellen": [
+    {
+      "titel": "Diener HC et al. S1-Leitlinie Therapie der Migräneattacke und Prophylaxe der Migräne (AWMF 030-057), Version 7.1",
+      "herausgeber": "DGN, DMKG",
+      "jahr": 2025,
+      "url": "https://register.awmf.org/de/leitlinien/detail/030-057"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "id": "crps-3",
+  "kurztitel": "Seit eineinhalb Jahren fühlt sich die Hand fremd an und will amputiert werden",
+  "krankheitsname": "Chronisches CRPS mit Körperwahrnehmungsstörung und Dystonie",
+  "module": [
+    "schmerz-psyche"
+  ],
+  "fachgebiete": [
+    "Schmerzmedizin",
+    "Neurologie",
+    "Psychosomatik"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 47,
+    "geschlecht": "w",
+    "gewicht_kg": 62,
+    "setting": "Schmerzambulanz",
+    "vorstellung": "Eine 47-jährige Frau hat seit 18 Monaten nach einer Bagatellverletzung Schmerzen in der rechten Hand. Die Finger sind verkrampft, die Hand fühle sich „wie nicht zu ihr gehörig“ an. Sie fragt, ob man sie nicht amputieren könne.",
+    "leitsymptome": [
+      "chronischer Handschmerz",
+      "Fehlstellung der Finger",
+      "Fremdheitsgefühl"
+    ],
+    "vitalwerte": {
+      "RR": "122/78 mmHg",
+      "HF": "74/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,5 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Schmerz 8/10 dauerhaft, Hand seit Monaten nicht benutzt, trägt sie in einer Schlinge.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Pregabalin, Amitriptylin, Tapentadol ohne Besserung; mehrere Sympathikusblockaden ohne Effekt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Arbeitsunfähig, sozial zurückgezogen, gedrückte Stimmung.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Rechte Hand kühl, Haut atroph und glänzend, Nägel brüchig, Beugekontrakturen, fixierte Dystonie der Finger.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Hyperalgesie der gesamten Hand, eingeschränkte Zweipunktdiskrimination, verzögertes Erkennen der Handseite in Bildern.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Hand wird in einer Schlinge geschützt getragen.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "test-schmerz",
+      "befund": "Hohe Beeinträchtigung, Angst-Vermeidung.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Schmerz, Beeinträchtigung und psychische Komorbidität strukturiert erfassen."
+    },
+    {
+      "katalog_id": "test-phq9",
+      "befund": "15 Punkte.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Depressive Komorbidität."
+    },
+    {
+      "katalog_id": "bild-roe-extremitaet",
+      "befund": "Diffuse Osteopenie der Hand.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausgeprägte Osteopenie im chronischen Stadium."
+    },
+    {
+      "katalog_id": "bild-skelettszinti",
+      "befund": "Keine Mehranreicherung.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Im chronischen Stadium wenig aussagekräftig."
+    },
+    {
+      "katalog_id": "bild-mrt-ws",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Kein Hinweis auf radikuläre Ursache."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Artifizielle Störung",
+      "spricht_dagegen": "Keine Hinweise auf Manipulation; Befunde passen zu CRPS."
+    },
+    {
+      "name": "Funktionelle (dissoziative) Bewegungsstörung",
+      "spricht_dagegen": "Kann mit CRPS überlappen; Anamnese und autonome Zeichen sprechen für CRPS."
+    },
+    {
+      "name": "Rheumatoide Arthritis",
+      "spricht_dagegen": "Keine Synovitis, einseitig nach Trauma."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-multimodal",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Chronisches CRPS gehört in eine interdisziplinäre multimodale Schmerztherapie."
+    },
+    {
+      "katalog_id": "allg-spiegeltherapie",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Graded Motor Imagery (Lateralitätstraining, Bewegungsvorstellung, Spiegeltherapie) adressiert die gestörte Körperwahrnehmung."
+    },
+    {
+      "katalog_id": "allg-physio",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Expositionsbasierte Physio- und Ergotherapie, Schlinge weglassen."
+    },
+    {
+      "katalog_id": "allg-psychotherapie",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Depression und Angst-Vermeidung behandeln."
+    },
+    {
+      "katalog_id": "ein-scs",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei therapierefraktärem CRPS kann eine Rückenmarkstimulation in spezialisierten Zentren erwogen werden."
+    },
+    {
+      "katalog_id": "allg-opioid-reduktion",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Wirkungslose Opioide ausschleichen."
+    },
+    {
+      "katalog_id": "allg-ruhigstellung",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Schonung und Schlinge unterhalten Dystonie und Kontrakturen."
+    },
+    {
+      "katalog_id": "ein-amputation",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Chirurgische Eingriffe an der Hand verschlechtern ein CRPS häufig; eine Amputation ist keine Therapie."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Amputation",
+      "warum": "Beseitigt den Schmerz meist nicht und kann ein CRPS am Stumpf auslösen."
+    },
+    {
+      "hinweis": "Neglect-ähnliche Symptome",
+      "warum": "Fremdheitsgefühl und gestörte Lateralitätserkennung sind zentrale Merkmale des chronischen CRPS."
+    }
+  ],
+  "musterloesung": "Eine Patientin hat seit 18 Monaten ein CRPS der Hand mit trophischen Störungen, fixierter Dystonie, Körperwahrnehmungsstörung und Depression; mehrere Medikamente und Blockaden waren wirkungslos. Therapie: interdisziplinäre multimodale Schmerztherapie mit Graded Motor Imagery, expositionsbasierter Physio- und Ergotherapie, Psychotherapie, Reduktion wirkungsloser Opioide und gegebenenfalls Rückenmarkstimulation; keine Ruhigstellung, keine Amputation.",
+  "merksatz": "Chronisches CRPS: Gehirn und Körperwahrnehmung mitbehandeln – Bewegung, Spiegel und Psychotherapie statt Schlinge und Skalpell.",
+  "quellen": [
+    {
+      "titel": "Birklein F et al. S1-Leitlinie Diagnostik und Therapie komplexer regionaler Schmerzsyndrome (AWMF 030-116)",
+      "herausgeber": "DGN",
+      "jahr": 2018,
+      "url": "https://register.awmf.org/de/leitlinien/detail/030-116"
+    }
+  ],
+  "stand": "2026-12"
+}

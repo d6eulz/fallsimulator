@@ -1,0 +1,212 @@
+{
+  "schema": 1,
+  "id": "depression-3",
+  "kurztitel": "Isst nichts mehr und ist überzeugt, verarmt und schuldig zu sein",
+  "krankheitsname": "Schwere depressive Episode mit psychotischen Symptomen (wahnhafte Depression)",
+  "module": [
+    "schmerz-psyche"
+  ],
+  "fachgebiete": [
+    "Psychiatrie",
+    "Gerontopsychiatrie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 74,
+    "geschlecht": "w",
+    "gewicht_kg": 49,
+    "setting": "Psychiatrische Klinik",
+    "vorstellung": "Eine 74-jährige Frau wird vom Sohn gebracht. Sie isst und trinkt kaum noch, weil sie das Essen nicht verdient habe. Sie sei bankrott und habe ihre Familie ruiniert, obwohl die Finanzen geordnet sind.",
+    "leitsymptome": [
+      "Nahrungsverweigerung",
+      "Verarmungswahn",
+      "Schuldwahn"
+    ],
+    "vitalwerte": {
+      "RR": "108/66 mmHg",
+      "HF": "96/min",
+      "AF": "16/min",
+      "SpO2": "97 %",
+      "Temp": "36,4 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Seit zwei Monaten zunehmend, 7 kg Gewichtsverlust, trinkt kaum. Sagt, sie werde für ihre Sünden bestraft.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Zwei depressive Episoden im Leben, zuletzt vor zehn Jahren.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Ramipril, Simvastatin."
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Verwitwet, lebt allein."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Ausgeprägt verlangsamt, ratlos, stimmungskongruenter Schuld- und Verarmungswahn, keine Halluzinationen. Exsikkiert.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Stehende Hautfalten, trockene Schleimhäute.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Keine fokalen Ausfälle.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 148,
+        "p-k": 3.6,
+        "p-cl": 108
+      },
+      "bewertung": "obligat",
+      "begruendung": "Exsikkose und Elektrolytstörungen."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 1.6,
+        "p-harnstoff": 78
+      },
+      "bewertung": "obligat",
+      "begruendung": "Prärenales Nierenversagen."
+    },
+    {
+      "katalog_id": "test-kognition",
+      "befund": "MoCA 22, vor allem durch Verlangsamung.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Demenz abgrenzen (eingeschränkt verwertbar in der akuten Depression)."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Altersentsprechende Atrophie, keine Raumforderung, mikroangiopathische Läsionen gering.",
+      "bewertung": "obligat",
+      "begruendung": "Erstmaliges psychotisches Syndrom im Alter: organische Ursachen ausschließen."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 1.4,
+      "bewertung": "sinnvoll",
+      "begruendung": "Somatische Ursachen."
+    },
+    {
+      "katalog_id": "lab-calcium",
+      "wert": 2.4,
+      "bewertung": "sinnvoll",
+      "begruendung": "Hyperkalzämie kann Depression und Verwirrtheit auslösen."
+    },
+    {
+      "katalog_id": "dia-ekg",
+      "befund": "Sinusrhythmus, QTc 430 ms.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Vor Antipsychotikum und EKT."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Demenz mit Wahn",
+      "spricht_dagegen": "Rascher Beginn, frühere depressive Episoden, stimmungskongruenter Wahn."
+    },
+    {
+      "name": "Delir",
+      "spricht_dagegen": "Wach, orientiert, keine fluktuierende Aufmerksamkeitsstörung."
+    },
+    {
+      "name": "Späte Schizophrenie",
+      "spricht_dagegen": "Wahninhalte stimmungskongruent, depressive Kernsymptomatik."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-psychiatrie-stationaer",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Psychotische Depression mit Nahrungsverweigerung ist lebensbedrohlich."
+    },
+    {
+      "katalog_id": "med-balanciert-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Exsikkose und Nierenversagen ausgleichen."
+    },
+    {
+      "katalog_id": "med-ssri-po",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Psychotische Depression: Antidepressivum kombiniert mit Antipsychotikum."
+    },
+    {
+      "katalog_id": "med-antipsychotikum-po",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "z. B. Quetiapin oder Olanzapin niedrig dosiert",
+      "begruendung": "Kombination mit dem Antidepressivum."
+    },
+    {
+      "katalog_id": "ein-ekt",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Elektrokonvulsionstherapie ist bei psychotischer Depression und lebensbedrohlicher Nahrungsverweigerung besonders wirksam und kann früh eingesetzt werden."
+    },
+    {
+      "katalog_id": "allg-psychotherapie",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Im akuten wahnhaften Zustand ist alleinige Psychotherapie nicht ausreichend; später ergänzend."
+    },
+    {
+      "katalog_id": "med-tca-po",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Starke anticholinerge Wirkung erhöht im Alter das Delir- und Sturzrisiko."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Lebensgefahr durch Nahrungsverweigerung",
+      "warum": "Flüssigkeit und Nierenfunktion engmaschig überwachen."
+    },
+    {
+      "hinweis": "Hyponatriämie unter SSRI",
+      "warum": "Im Alter Natrium kontrollieren."
+    }
+  ],
+  "musterloesung": "Eine 74-Jährige mit früheren depressiven Episoden verweigert Essen und Trinken und zeigt stimmungskongruenten Schuld- und Verarmungswahn: schwere Depression mit psychotischen Symptomen. Exsikkose mit Hypernatriämie und prärenalem Nierenversagen, MRT ohne organische Ursache. Therapie: stationär, Flüssigkeitsausgleich, Antidepressivum plus Antipsychotikum, frühe Elektrokonvulsionstherapie.",
+  "merksatz": "Wahnhafte Depression: Antidepressivum plus Antipsychotikum – bei Lebensgefahr früh EKT.",
+  "quellen": [
+    {
+      "titel": "Nationale VersorgungsLeitlinie Unipolare Depression, Version 3.2",
+      "herausgeber": "BÄK, KBV, AWMF",
+      "jahr": 2022,
+      "url": "https://register.awmf.org/de/leitlinien/detail/nvl-005"
+    }
+  ],
+  "stand": "2026-12"
+}

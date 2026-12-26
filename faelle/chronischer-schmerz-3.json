@@ -1,0 +1,215 @@
+{
+  "schema": 1,
+  "id": "chronischer-schmerz-3",
+  "kurztitel": "Tut überall weh, erschöpft und schläft schlecht",
+  "krankheitsname": "Fibromyalgiesyndrom (chronischer Schmerz in mehreren Körperregionen)",
+  "module": [
+    "schmerz-psyche"
+  ],
+  "fachgebiete": [
+    "Rheumatologie",
+    "Schmerzmedizin",
+    "Allgemeinmedizin"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 46,
+    "geschlecht": "w",
+    "gewicht_kg": 70,
+    "setting": "Rheumatologische Ambulanz",
+    "vorstellung": "Eine 46-jährige Frau hat seit zwei Jahren Schmerzen in Nacken, Rücken, Armen und Beinen. Sie sei ständig erschöpft, schlafe nicht erholsam und könne sich schlecht konzentrieren.",
+    "leitsymptome": [
+      "generalisierte Schmerzen",
+      "Erschöpfung",
+      "nicht erholsamer Schlaf"
+    ],
+    "vitalwerte": {
+      "RR": "124/78 mmHg",
+      "HF": "74/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Schmerzen in allen vier Körperquadranten und am Achsenskelett seit über drei Monaten, keine Gelenkschwellungen, keine Morgensteifigkeit über 30 Minuten.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vegetativ",
+      "antwort": "Reizdarmbeschwerden, Kopfschmerzen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Pflegt ihre Mutter, wenig Erholung.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Wechselnde NSAR und seit drei Monaten Tilidin.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Keine Synovitis, freie Gelenkbeweglichkeit, diffuse Druckschmerzhaftigkeit der Muskulatur.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Kein Exanthem, keine Psoriasis.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Kraft, Reflexe und Sensibilität regelrecht.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 13.4,
+        "p-leuko": 6.2,
+        "p-thrombo": 260
+      },
+      "bewertung": "obligat",
+      "begruendung": "Basisdiagnostik zum Ausschluss anderer Ursachen."
+    },
+    {
+      "katalog_id": "lab-crp",
+      "wert": 2,
+      "bewertung": "obligat",
+      "begruendung": "Entzündliche Erkrankung ausschließen."
+    },
+    {
+      "katalog_id": "lab-ck",
+      "wert": 95,
+      "bewertung": "obligat",
+      "begruendung": "Myopathie ausschließen."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 1.6,
+      "bewertung": "obligat",
+      "begruendung": "Hypothyreose ausschließen."
+    },
+    {
+      "katalog_id": "lab-calcium",
+      "wert": 2.38,
+      "bewertung": "sinnvoll",
+      "begruendung": "Hyperparathyreoidismus und Osteomalazie."
+    },
+    {
+      "katalog_id": "test-phq9",
+      "befund": "11 Punkte.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Depressive Komorbidität erfassen."
+    },
+    {
+      "katalog_id": "bild-skelettszinti",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Keine Indikation ohne Hinweise auf Knochenerkrankung."
+    },
+    {
+      "katalog_id": "bild-mrt-ws",
+      "befund": "Altersentsprechend.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Keine Warnzeichen; Bildgebung verunsichert und bringt Zufallsbefunde."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Polymyalgia rheumatica",
+      "spricht_dagegen": "Normales CRP, Alter unter 50."
+    },
+    {
+      "name": "Rheumatoide Arthritis",
+      "spricht_dagegen": "Keine Synovitis, CRP normal."
+    },
+    {
+      "name": "Hypothyreose",
+      "spricht_dagegen": "TSH normal."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-ausdauertraining",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Angepasstes aerobes Training ist die wirksamste Einzelmaßnahme."
+    },
+    {
+      "katalog_id": "allg-psychotherapie",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kognitive Verhaltenstherapie bei Komorbidität und Belastung."
+    },
+    {
+      "katalog_id": "allg-aktivitaet",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Diagnose klar benennen und erklären; Krankheitsmodell entlastet."
+    },
+    {
+      "katalog_id": "med-tca-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": "10–25 mg abends",
+      "begruendung": "Amitriptylin niedrig dosiert zeitlich befristet, verbessert Schlaf und Schmerz."
+    },
+    {
+      "katalog_id": "allg-multimodal",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei schweren Verläufen multimodale Therapie."
+    },
+    {
+      "katalog_id": "med-opioid-po",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Opioide sind beim Fibromyalgiesyndrom nicht wirksam und sollen nicht eingesetzt werden."
+    },
+    {
+      "katalog_id": "med-prednisolon-po",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Keine entzündliche Erkrankung; Kortison ist wirkungslos."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Ausschlussdiagnostik begrenzen",
+      "warum": "Basislabor reicht; immer neue Untersuchungen verstärken die Krankheitsangst."
+    },
+    {
+      "hinweis": "Fibromyalgie ist keine Entzündung",
+      "warum": "Normales CRP und fehlende Synovitis gehören zum Bild."
+    }
+  ],
+  "musterloesung": "Eine 46-Jährige hat seit zwei Jahren Schmerzen in mehreren Körperregionen, nicht erholsamen Schlaf, Erschöpfung und Konzentrationsstörungen. Untersuchung und Basislabor (BB, CRP, CK, TSH, Calcium) sind unauffällig: Fibromyalgiesyndrom. Therapie: Diagnose erklären, aerobes Training, kognitive Verhaltenstherapie, gegebenenfalls niedrig dosiert Amitriptylin; Opioide absetzen, kein Kortison.",
+  "merksatz": "Fibromyalgie: Basislabor statt Endlosdiagnostik, Training und Verhaltenstherapie statt Opioide.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Fibromyalgiesyndrom (AWMF 145-004)",
+      "herausgeber": "DGSS",
+      "url": "https://register.awmf.org/de/leitlinien/detail/145-004"
+    }
+  ],
+  "stand": "2026-12"
+}

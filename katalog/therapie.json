@@ -1932,6 +1932,400 @@
     "Splenektomie",
     "OPSI"
    ]
+  },
+  {
+   "id": "med-ssri-po",
+   "name": "SSRI (z. B. Sertralin, Escitalopram)",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Antidepressivum",
+    "Sertralin",
+    "Escitalopram",
+    "Citalopram"
+   ]
+  },
+  {
+   "id": "med-mirtazapin-po",
+   "name": "Mirtazapin",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Antidepressivum",
+    "schlafanstoßend"
+   ]
+  },
+  {
+   "id": "med-lithium-po",
+   "name": "Lithium",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Augmentation",
+    "Suizidprophylaxe"
+   ]
+  },
+  {
+   "id": "med-antipsychotikum-po",
+   "name": "Atypisches Antipsychotikum (z. B. Quetiapin, Olanzapin)",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Quetiapin",
+    "Olanzapin",
+    "Risperidon",
+    "Neuroleptikum"
+   ]
+  },
+  {
+   "id": "med-haloperidol",
+   "name": "Haloperidol niedrig dosiert",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o./i.v.",
+   "suchbegriffe": [
+    "Neuroleptikum",
+    "Antipsychotikum",
+    "Agitation"
+   ]
+  },
+  {
+   "id": "med-tca-po",
+   "name": "Trizyklisches Antidepressivum (z. B. Amitriptylin)",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Amitriptylin",
+    "TZA",
+    "Schmerz"
+   ]
+  },
+  {
+   "id": "med-gabapentinoid-po",
+   "name": "Gabapentinoid (Gabapentin, Pregabalin)",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Gabapentin",
+    "Pregabalin",
+    "neuropathisch"
+   ]
+  },
+  {
+   "id": "med-opioid-po",
+   "name": "Opioid oral (retardiert)",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Tilidin",
+    "Oxycodon",
+    "Tapentadol",
+    "Morphin oral"
+   ]
+  },
+  {
+   "id": "med-triptan",
+   "name": "Triptan (z. B. Sumatriptan)",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o./nasal/s.c.",
+   "suchbegriffe": [
+    "Sumatriptan",
+    "Zolmitriptan",
+    "Rizatriptan"
+   ]
+  },
+  {
+   "id": "med-betablocker-po",
+   "name": "Betablocker zur Prophylaxe (Metoprolol, Propranolol)",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Metoprolol",
+    "Propranolol",
+    "Prophylaxe"
+   ]
+  },
+  {
+   "id": "med-topiramat-po",
+   "name": "Topiramat",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Prophylaxe",
+    "Antikonvulsivum"
+   ]
+  },
+  {
+   "id": "med-cgrp-ak",
+   "name": "CGRP-Antikörper (z. B. Erenumab, Fremanezumab)",
+   "kategorie": "Medikament",
+   "applikationsweg": "s.c.",
+   "suchbegriffe": [
+    "Erenumab",
+    "Galcanezumab",
+    "Fremanezumab",
+    "monoklonal"
+   ]
+  },
+  {
+   "id": "med-botox",
+   "name": "OnabotulinumtoxinA",
+   "kategorie": "Medikament",
+   "applikationsweg": "i.m.",
+   "suchbegriffe": [
+    "Botulinumtoxin",
+    "Botox",
+    "chronische Migräne"
+   ]
+  },
+  {
+   "id": "med-buprenorphin-subst",
+   "name": "Substitution mit Buprenorphin",
+   "kategorie": "Medikament",
+   "applikationsweg": "s.l.",
+   "suchbegriffe": [
+    "Substitution",
+    "Subutex",
+    "Buprenorphin"
+   ]
+  },
+  {
+   "id": "med-methadon-subst",
+   "name": "Substitution mit Methadon bzw. Levomethadon",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Substitution",
+    "Methadon",
+    "Polamidon"
+   ]
+  },
+  {
+   "id": "med-naloxon-nasal",
+   "name": "Naloxon-Nasenspray zum Mitnehmen",
+   "kategorie": "Medikament",
+   "applikationsweg": "nasal",
+   "suchbegriffe": [
+    "Take-home-Naloxon",
+    "Notfallset"
+   ]
+  },
+  {
+   "id": "med-bisphosphonat-iv",
+   "name": "Bisphosphonat i.v. (z. B. Neridronat, Pamidronat)",
+   "kategorie": "Medikament",
+   "applikationsweg": "i.v.",
+   "suchbegriffe": [
+    "Bisphosphonat",
+    "CRPS"
+   ]
+  },
+  {
+   "id": "allg-psychotherapie",
+   "name": "Psychotherapie (kognitive Verhaltenstherapie)",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "KVT",
+    "Verhaltenstherapie",
+    "Gesprächstherapie"
+   ]
+  },
+  {
+   "id": "allg-psychiatrie-stationaer",
+   "name": "Stationäre psychiatrische Behandlung",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Klinik",
+    "Psychiatrie",
+    "Einweisung"
+   ]
+  },
+  {
+   "id": "allg-krisenplan",
+   "name": "Sicherheitsplan und engmaschige Wiedervorstellung",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Suizidprävention",
+    "Krisenplan",
+    "Absprache"
+   ]
+  },
+  {
+   "id": "ein-ekt",
+   "name": "Elektrokonvulsionstherapie",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "EKT",
+    "Elektrokrampftherapie"
+   ]
+  },
+  {
+   "id": "allg-delirpraevention",
+   "name": "Nichtmedikamentöse Delirmaßnahmen (Reorientierung, Brille und Hörgerät, Schlafrhythmus, Angehörige)",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Reorientierung",
+    "Delir",
+    "HELP"
+   ]
+  },
+  {
+   "id": "allg-medikationspruefung",
+   "name": "Medikationsüberprüfung und Absetzen delirogener Medikamente",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Anticholinergika",
+    "Polypharmazie",
+    "Medikamente absetzen"
+   ]
+  },
+  {
+   "id": "allg-fixierung",
+   "name": "Mechanische Fixierung",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Fixieren",
+    "Gurte"
+   ]
+  },
+  {
+   "id": "allg-multimodal",
+   "name": "Interdisziplinäre multimodale Schmerztherapie",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "IMST",
+    "Schmerzklinik",
+    "multimodal"
+   ]
+  },
+  {
+   "id": "allg-physio",
+   "name": "Physio- und Ergotherapie",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Krankengymnastik",
+    "Bewegungstherapie",
+    "Ergotherapie"
+   ]
+  },
+  {
+   "id": "allg-aktivitaet",
+   "name": "Beratung: aktiv bleiben, keine Schonung",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Bewegung",
+    "Aktivität",
+    "Edukation"
+   ]
+  },
+  {
+   "id": "allg-ausdauertraining",
+   "name": "Angepasstes Ausdauertraining",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Sport",
+    "Training",
+    "aerob"
+   ]
+  },
+  {
+   "id": "allg-entspannung",
+   "name": "Entspannungsverfahren (z. B. progressive Muskelrelaxation)",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "PMR",
+    "Jacobson",
+    "Biofeedback"
+   ]
+  },
+  {
+   "id": "allg-kopfschmerzberatung",
+   "name": "Beratung zu Auslösern, Lebensstil und Medikamenteneinnahme (10-20-Regel)",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Edukation",
+    "Übergebrauch",
+    "Kopfschmerz"
+   ]
+  },
+  {
+   "id": "allg-medikamentenpause",
+   "name": "Medikamentenpause bzw. Entzug der Schmerzmittel",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Übergebrauch",
+    "Entzug",
+    "Medikamentenpause"
+   ]
+  },
+  {
+   "id": "allg-opioid-reduktion",
+   "name": "Opioiddosis schrittweise reduzieren",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Ausschleichen",
+    "Opioide absetzen"
+   ]
+  },
+  {
+   "id": "allg-spiegeltherapie",
+   "name": "Spiegeltherapie und abgestuftes motorisches Training",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Graded motor imagery",
+    "Spiegel",
+    "Körperwahrnehmung"
+   ]
+  },
+  {
+   "id": "ein-scs",
+   "name": "Rückenmarkstimulation",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "SCS",
+    "Neurostimulation",
+    "Spinal cord stimulation"
+   ]
+  },
+  {
+   "id": "allg-ruhigstellung",
+   "name": "Ruhigstellung im Gips bzw. Schonung",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Gips",
+    "Immobilisation",
+    "Schonung"
+   ]
+  },
+  {
+   "id": "allg-infektionsscreening",
+   "name": "Infektionsprophylaxe: Impfungen (Hepatitis A/B), Safer Use, Spritzentausch",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Safer Use",
+    "Impfung",
+    "Harm Reduction"
+   ]
+  },
+  {
+   "id": "ein-amputation",
+   "name": "Amputation",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Absetzen",
+    "Gliedmaße"
+   ]
+  },
+  {
+   "id": "med-kok",
+   "name": "Kombinierte östrogenhaltige Pille",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Pille",
+    "Kontrazeption",
+    "Ethinylestradiol",
+    "Verhütung"
+   ]
   }
  ]
 }
