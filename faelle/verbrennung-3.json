@@ -1,0 +1,222 @@
+{
+  "schema": 1,
+  "id": "verbrennung-3",
+  "kurztitel": "Aus der brennenden Wohnung gerettet, heiser und benommen",
+  "krankheitsname": "Verbrennung mit Inhalationstrauma, CO- und Cyanidvergiftung",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "Notfallmedizin",
+    "Intensivmedizin",
+    "Plastische Chirurgie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 56,
+    "geschlecht": "m",
+    "gewicht_kg": 85,
+    "setting": "Schockraum",
+    "vorstellung": "Ein 56-jähriger Mann wurde von der Feuerwehr aus seiner brennenden Wohnung gerettet. Er ist benommen, heiser und hustet schwarzen Auswurf.",
+    "leitsymptome": [
+      "Heiserkeit",
+      "Benommenheit",
+      "Verbrennungen"
+    ],
+    "vitalwerte": {
+      "RR": "104/62 mmHg",
+      "HF": "124/min",
+      "AF": "28/min",
+      "SpO2": "99 %",
+      "Temp": "36,1 °C",
+      "GCS": "12"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Fremdanamnese Feuerwehr: etwa 15 Minuten in verrauchter Wohnung.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Unbekannt."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Ruß in Mund und Nase, versengte Nasenhaare, Schleimhautschwellung im Rachen, Heiserkeit, inspiratorischer Stridor.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Zirkuläre Verbrennung Grad 3 am Thorax, Gesicht und Arme Grad 2b, insgesamt etwa 30 % VKOF.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Thoraxexkursion durch zirkulären Schorf eingeschränkt, Giemen.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Benommen, GCS 12.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-cohb",
+      "wert": 28,
+      "bewertung": "obligat",
+      "begruendung": "Pulsoxymetrie misst CO-Hb als oxygeniertes Hb und zeigt falsch normale Werte."
+    },
+    {
+      "katalog_id": "lab-bga-arteriell",
+      "werte": {
+        "p-ph": 7.16,
+        "p-pco2a": 48,
+        "p-po2a": 210,
+        "p-hco3": 16,
+        "p-be": -12,
+        "p-sao2": 70,
+        "p-laktat": 11.2
+      },
+      "bewertung": "obligat",
+      "begruendung": "Hohes Laktat bei Brandrauch spricht für Cyanidvergiftung."
+    },
+    {
+      "katalog_id": "endo-bronchoskopie",
+      "befund": "Ruß in Trachea und Hauptbronchien, Schleimhautödem und Erytheme.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Nach Atemwegssicherung zur Graduierung des Inhalationstraumas."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 17.2,
+        "p-leuko": 16.4,
+        "p-thrombo": 270
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausgangswert."
+    },
+    {
+      "katalog_id": "lab-ck",
+      "wert": 1200,
+      "bewertung": "sinnvoll",
+      "begruendung": "Rhabdomyolyse."
+    },
+    {
+      "katalog_id": "bild-roe-thorax",
+      "befund": "Tubus regelrecht, initial unauffällige Lunge.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausgangsbefund, Tubuslage."
+    },
+    {
+      "katalog_id": "bild-ct-schaedel",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bewusstseinsstörung erklärt sich durch CO und Cyanid; CT verzögert die Therapie."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Isolierte CO-Vergiftung",
+      "spricht_dagegen": "Laktat über 10 mmol/l spricht zusätzlich für Cyanid."
+    },
+    {
+      "name": "Schädel-Hirn-Trauma",
+      "spricht_dagegen": "Kein Sturz bekannt, metabolische Erklärung."
+    },
+    {
+      "name": "Alkoholintoxikation",
+      "spricht_dagegen": "Ruß, Stridor und CO-Hb erklären das Bild."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-intubation",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Stridor, Heiserkeit und Schleimhautödem: frühe Intubation, bevor die Schwellung sie unmöglich macht."
+    },
+    {
+      "katalog_id": "med-sauerstoff",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "FiO2 1,0",
+      "begruendung": "100 % Sauerstoff verkürzt die CO-Halbwertszeit deutlich."
+    },
+    {
+      "katalog_id": "med-hydroxocobalamin",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "5 g i.v. über 15 min",
+      "begruendung": "Bei Brandrauch mit Bewusstseinsstörung und Laktat über 8–10 mmol/l Cyanid-Antidot."
+    },
+    {
+      "katalog_id": "ein-escharotomie",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Zirkulärer Schorf am Thorax schränkt die Beatmung ein und wird entlastet."
+    },
+    {
+      "katalog_id": "med-balanciert-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Volumentherapie bei 30 % VKOF, mit Inhalationstrauma oft höherer Bedarf, Steuerung nach Urinausscheidung."
+    },
+    {
+      "katalog_id": "allg-verbrennungszentrum",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Zentrum für Schwerbrandverletzte."
+    },
+    {
+      "katalog_id": "ein-hbo",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hyperbare Sauerstofftherapie ist beim instabilen Schwerbrandverletzten kaum durchführbar und darf die Versorgung nicht verzögern."
+    },
+    {
+      "katalog_id": "med-bicarb-iv",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Die Laktatazidose bessert sich durch Antidot und Sauerstoff; Bicarbonat ist nicht indiziert."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Pulsoxymetrie trügt",
+      "warum": "Bei CO-Vergiftung zeigt das Pulsoxymeter normale Werte; CO-Hb in der BGA messen."
+    },
+    {
+      "hinweis": "Atemweg früh sichern",
+      "warum": "Ödeme nehmen in den ersten Stunden zu; eine verzögerte Intubation kann unmöglich werden."
+    }
+  ],
+  "musterloesung": "Ein Mann wird aus einer brennenden Wohnung gerettet: Ruß im Rachen, Heiserkeit, Stridor, 30 % VKOF mit zirkulärer Thoraxverbrennung. Die BGA zeigt CO-Hb 28 % und Laktat 11 mmol/l bei normaler Pulsoxymetrie: Inhalationstrauma mit CO- und Cyanidvergiftung. Therapie: frühe Intubation, 100 % Sauerstoff, Hydroxocobalamin, Escharotomie, Volumentherapie und Verlegung in ein Verbrennungszentrum.",
+  "merksatz": "Brandrauch: Atemweg früh sichern, 100 % Sauerstoff und bei hohem Laktat Hydroxocobalamin.",
+  "quellen": [
+    {
+      "titel": "S2k-Leitlinie Behandlung thermischer Verletzungen bei Erwachsenen (AWMF 044-001), Version 8.0",
+      "herausgeber": "DGV",
+      "jahr": 2024,
+      "url": "https://register.awmf.org/de/leitlinien/detail/044-001"
+    }
+  ],
+  "stand": "2026-12"
+}

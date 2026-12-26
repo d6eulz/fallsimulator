@@ -1345,6 +1345,593 @@
     "Hyponatriämie",
     "Bolus"
    ]
+  },
+  {
+   "id": "ein-gips",
+   "name": "Geschlossene Reposition und Ruhigstellung",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Gips",
+    "Schiene",
+    "konservativ",
+    "Reposition"
+   ]
+  },
+  {
+   "id": "ein-osteosynthese",
+   "name": "Osteosynthese (Platte, Nagel oder Schrauben)",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Operation",
+    "Fraktur",
+    "ORIF",
+    "Marknagel"
+   ]
+  },
+  {
+   "id": "ein-fixateur",
+   "name": "Fixateur externe",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Damage control",
+    "Stabilisierung"
+   ]
+  },
+  {
+   "id": "ein-pseudarthrose",
+   "name": "Pseudarthrosenrevision mit Spongiosaplastik",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Pseudarthrose",
+    "Knochentransplantation",
+    "Revision"
+   ]
+  },
+  {
+   "id": "ein-fasziotomie",
+   "name": "Fasziotomie",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Kompartmentsyndrom",
+    "Spaltung"
+   ]
+  },
+  {
+   "id": "ein-debridement",
+   "name": "Chirurgisches Wunddebridement",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Wundreinigung",
+    "Débridement",
+    "offene Fraktur"
+   ]
+  },
+  {
+   "id": "med-cefazolin-iv",
+   "name": "Cefazolin",
+   "kategorie": "Medikament",
+   "applikationsweg": "i.v.",
+   "suchbegriffe": [
+    "Antibiotikum",
+    "Cephalosporin",
+    "Prophylaxe"
+   ]
+  },
+  {
+   "id": "med-tetanus",
+   "name": "Tetanusimpfung (Td) ggf. mit Immunglobulin",
+   "kategorie": "Medikament",
+   "applikationsweg": "i.m.",
+   "suchbegriffe": [
+    "Tetanus",
+    "Impfung",
+    "Wundstarrkrampf"
+   ]
+  },
+  {
+   "id": "ein-zervikalstuetze",
+   "name": "Zervikalstütze (Orthese)",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Halskrause",
+    "Stifneck",
+    "Ruhigstellung"
+   ]
+  },
+  {
+   "id": "ein-spondylodese",
+   "name": "Operative Stabilisierung der Wirbelsäule",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Spondylodese",
+    "Fusion",
+    "Wirbelsäulenoperation"
+   ]
+  },
+  {
+   "id": "ein-nadeldekompression",
+   "name": "Nadeldekompression des Thorax",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Spannungspneumothorax",
+    "Entlastung"
+   ]
+  },
+  {
+   "id": "med-txa",
+   "name": "Tranexamsäure",
+   "kategorie": "Medikament",
+   "applikationsweg": "i.v.",
+   "suchbegriffe": [
+    "Antifibrinolytikum",
+    "Blutung",
+    "TXA"
+   ]
+  },
+  {
+   "id": "ein-beckengurt",
+   "name": "Beckengurt (Beckenschlinge)",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Beckenfraktur",
+    "Blutungskontrolle"
+   ]
+  },
+  {
+   "id": "med-ek",
+   "name": "Erythrozytenkonzentrate",
+   "kategorie": "Medikament",
+   "applikationsweg": "i.v.",
+   "suchbegriffe": [
+    "Transfusion",
+    "Blut",
+    "EK"
+   ]
+  },
+  {
+   "id": "med-gerinnung",
+   "name": "Gerinnungstherapie (Plasma, Fibrinogen, Thrombozyten)",
+   "kategorie": "Medikament",
+   "applikationsweg": "i.v.",
+   "suchbegriffe": [
+    "FFP",
+    "Fibrinogen",
+    "Massivtransfusion"
+   ]
+  },
+  {
+   "id": "ein-laparotomie",
+   "name": "Notfall-Laparotomie",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Bauchoperation",
+    "Damage control"
+   ]
+  },
+  {
+   "id": "ein-angioembolisation",
+   "name": "Angioembolisation",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "interventionelle Radiologie",
+    "Embolisation"
+   ]
+  },
+  {
+   "id": "ein-splenektomie",
+   "name": "Splenektomie",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Milzentfernung"
+   ]
+  },
+  {
+   "id": "ein-tevar",
+   "name": "Thorakale endovaskuläre Aortenreparatur (TEVAR)",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Stentgraft",
+    "Aorta"
+   ]
+  },
+  {
+   "id": "med-thiamin-iv",
+   "name": "Thiamin (Vitamin B1)",
+   "kategorie": "Medikament",
+   "applikationsweg": "i.v.",
+   "suchbegriffe": [
+    "Vitamin B1",
+    "Wernicke"
+   ]
+  },
+  {
+   "id": "med-benzodiazepin-po",
+   "name": "Benzodiazepin symptomgesteuert (z. B. Oxazepam, Diazepam)",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Entzug",
+    "Diazepam",
+    "Oxazepam"
+   ]
+  },
+  {
+   "id": "med-rueckfall",
+   "name": "Rückfallprophylaxe (Acamprosat oder Naltrexon)",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Acamprosat",
+    "Naltrexon",
+    "Abstinenz"
+   ]
+  },
+  {
+   "id": "allg-kurzintervention",
+   "name": "Motivierende Kurzintervention",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Beratung",
+    "Motivation"
+   ]
+  },
+  {
+   "id": "allg-entwoehnung",
+   "name": "Qualifizierter Entzug und Entwöhnungsbehandlung",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Suchttherapie",
+    "Entwöhnung",
+    "Rehabilitation"
+   ]
+  },
+  {
+   "id": "allg-alkoholkarenz",
+   "name": "Alkoholkarenz",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Abstinenz"
+   ]
+  },
+  {
+   "id": "allg-selbsthilfe",
+   "name": "Suchtberatung und Selbsthilfegruppe",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Anonyme Alkoholiker",
+    "Beratungsstelle"
+   ]
+  },
+  {
+   "id": "med-albumin-iv",
+   "name": "Humanalbumin",
+   "kategorie": "Medikament",
+   "applikationsweg": "i.v.",
+   "suchbegriffe": [
+    "Albumin",
+    "Parazentese",
+    "SBP"
+   ]
+  },
+  {
+   "id": "med-diuretika-po",
+   "name": "Spironolacton, ggf. plus Furosemid",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Aszites",
+    "Diuretika",
+    "Aldosteronantagonist"
+   ]
+  },
+  {
+   "id": "med-terlipressin-iv",
+   "name": "Terlipressin",
+   "kategorie": "Medikament",
+   "applikationsweg": "i.v.",
+   "suchbegriffe": [
+    "Vasopressin",
+    "Varizenblutung",
+    "hepatorenal"
+   ]
+  },
+  {
+   "id": "ein-ligatur",
+   "name": "Endoskopische Gummibandligatur",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Varizen",
+    "Ösophagusvarizen",
+    "Ligatur"
+   ]
+  },
+  {
+   "id": "ein-tips",
+   "name": "TIPS (transjugulärer intrahepatischer portosystemischer Shunt)",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Shunt",
+    "portale Hypertension"
+   ]
+  },
+  {
+   "id": "med-nsbb-po",
+   "name": "Nicht-selektiver Betablocker (Carvedilol oder Propranolol)",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Propranolol",
+    "Carvedilol",
+    "Varizen"
+   ]
+  },
+  {
+   "id": "med-lactulose-po",
+   "name": "Lactulose",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Enzephalopathie",
+    "Laxans"
+   ]
+  },
+  {
+   "id": "ein-ercp",
+   "name": "ERCP mit Papillotomie und Steinextraktion",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "ERCP",
+    "Gallengangsstein",
+    "Papillotomie"
+   ]
+  },
+  {
+   "id": "ein-cholezystektomie",
+   "name": "Laparoskopische Cholezystektomie",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Gallenblase",
+    "Galle"
+   ]
+  },
+  {
+   "id": "med-pankreasenzyme",
+   "name": "Pankreasenzymsubstitution",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Kreon",
+    "exokrine Insuffizienz",
+    "Lipase"
+   ]
+  },
+  {
+   "id": "ein-nekrosektomie",
+   "name": "Endoskopische Drainage und Nekrosektomie",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Step-up",
+    "Nekrose",
+    "Pankreasnekrose"
+   ]
+  },
+  {
+   "id": "med-meropenem-iv",
+   "name": "Carbapenem (z. B. Meropenem)",
+   "kategorie": "Medikament",
+   "applikationsweg": "i.v.",
+   "suchbegriffe": [
+    "Antibiotikum",
+    "Breitspektrum"
+   ]
+  },
+  {
+   "id": "allg-ernaehrung-enteral",
+   "name": "Frühe enterale Ernährung",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Sonde",
+    "Ernährung",
+    "oral"
+   ]
+  },
+  {
+   "id": "ein-escharotomie",
+   "name": "Escharotomie",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Verbrennung",
+    "Entlastungsschnitt"
+   ]
+  },
+  {
+   "id": "allg-verbrennungszentrum",
+   "name": "Verlegung in ein Verbrennungszentrum",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Brandverletzte",
+    "Zentrum"
+   ]
+  },
+  {
+   "id": "allg-kuehlen",
+   "name": "Kurze Kühlung mit handwarmem Wasser",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Kühlen",
+    "Erste Hilfe"
+   ]
+  },
+  {
+   "id": "allg-eiswasser",
+   "name": "Kühlung mit Eis oder Eiswasser",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Eis",
+    "Kühlen"
+   ]
+  },
+  {
+   "id": "allg-wundversorgung",
+   "name": "Lokale Wundversorgung mit moderner Wundauflage",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Verband",
+    "Wundauflage"
+   ]
+  },
+  {
+   "id": "ein-hbo",
+   "name": "Hyperbare Sauerstofftherapie (Druckkammer)",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Druckkammer",
+    "HBO",
+    "Rekompression"
+   ]
+  },
+  {
+   "id": "med-nasenspray",
+   "name": "Abschwellendes Nasenspray",
+   "kategorie": "Medikament",
+   "applikationsweg": "nasal",
+   "suchbegriffe": [
+    "Xylometazolin",
+    "Tube"
+   ]
+  },
+  {
+   "id": "allg-tauchpause",
+   "name": "Tauch- und Flugpause",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Tauchverbot",
+    "Flugverbot"
+   ]
+  },
+  {
+   "id": "ein-haematomentlastung",
+   "name": "Kraniotomie mit Hämatomausräumung",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Trepanation",
+    "Epiduralhämatom",
+    "Entlastung"
+   ]
+  },
+  {
+   "id": "med-osmotherapie",
+   "name": "Osmotherapie (Mannitol oder hypertone Kochsalzlösung)",
+   "kategorie": "Medikament",
+   "applikationsweg": "i.v.",
+   "suchbegriffe": [
+    "Hirndruck",
+    "Mannitol"
+   ]
+  },
+  {
+   "id": "allg-neuro-ueberwachung",
+   "name": "Engmaschige neurologische Überwachung (GCS, Pupillen)",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Überwachung",
+    "Monitoring",
+    "Pupillen"
+   ]
+  },
+  {
+   "id": "allg-funktionell",
+   "name": "Frühfunktionelle Behandlung ohne Ruhigstellung",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Physiotherapie",
+    "funktionell"
+   ]
+  },
+  {
+   "id": "med-vitamin-d",
+   "name": "Calcium und Vitamin D",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Osteoporose",
+    "Vitamin D"
+   ]
+  },
+  {
+   "id": "med-bisphosphonat-po",
+   "name": "Bisphosphonat oral (z. B. Alendronat)",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Osteoporose",
+    "Alendronat"
+   ]
+  },
+  {
+   "id": "allg-sturzprophylaxe",
+   "name": "Sturzprophylaxe und Osteoporoseabklärung",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Sturz",
+    "Osteoporose"
+   ]
+  },
+  {
+   "id": "med-daa-po",
+   "name": "Direkt wirkende antivirale Therapie gegen Hepatitis C",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "DAA",
+    "Sofosbuvir",
+    "Glecaprevir",
+    "Hepatitis C"
+   ]
+  },
+  {
+   "id": "med-ppsb",
+   "name": "Prothrombinkomplex (PPSB)",
+   "kategorie": "Medikament",
+   "applikationsweg": "i.v.",
+   "suchbegriffe": [
+    "Antagonisierung",
+    "Gerinnungsfaktoren",
+    "Vitamin-K-Antagonist"
+   ]
+  },
+  {
+   "id": "med-vitamin-k",
+   "name": "Vitamin K (Phytomenadion)",
+   "kategorie": "Medikament",
+   "applikationsweg": "i.v.",
+   "suchbegriffe": [
+    "Konakion",
+    "Antagonisierung"
+   ]
+  },
+  {
+   "id": "med-hydroxocobalamin",
+   "name": "Hydroxocobalamin",
+   "kategorie": "Medikament",
+   "applikationsweg": "i.v.",
+   "suchbegriffe": [
+    "Cyanid",
+    "Blausäure",
+    "Cyanokit",
+    "Antidot"
+   ]
+  },
+  {
+   "id": "med-impfung-asplenie",
+   "name": "Impfungen bei Asplenie (Pneumokokken, Meningokokken, Hib, Influenza)",
+   "kategorie": "Medikament",
+   "applikationsweg": "i.m.",
+   "suchbegriffe": [
+    "Impfung",
+    "Splenektomie",
+    "OPSI"
+   ]
   }
  ]
 }

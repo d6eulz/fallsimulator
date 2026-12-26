@@ -558,6 +558,101 @@
     "min": 3.4,
     "max": 7.0
    }
+  },
+  {
+   "id": "p-ammoniak",
+   "name": "Ammoniak",
+   "einheit": "µmol/l",
+   "normal": 35,
+   "referenz": {
+    "min": null,
+    "max": 55
+   }
+  },
+  {
+   "id": "p-afp",
+   "name": "AFP",
+   "einheit": "ng/ml",
+   "normal": 3,
+   "referenz": {
+    "min": null,
+    "max": 7
+   }
+  },
+  {
+   "id": "p-cdt",
+   "name": "CDT",
+   "einheit": "%",
+   "normal": 1.2,
+   "referenz": {
+    "min": null,
+    "max": 1.7
+   }
+  },
+  {
+   "id": "p-mg",
+   "name": "Magnesium",
+   "einheit": "mmol/l",
+   "normal": 0.85,
+   "referenz": {
+    "min": 0.7,
+    "max": 1.05
+   }
+  },
+  {
+   "id": "p-cohb",
+   "name": "CO-Hämoglobin",
+   "einheit": "%",
+   "normal": 1,
+   "referenz": {
+    "min": null,
+    "max": 3
+   },
+   "hinweis": "Raucher bis 10 %"
+  },
+  {
+   "id": "p-chol",
+   "name": "Gesamtcholesterin",
+   "einheit": "mg/dl",
+   "normal": 180,
+   "referenz": {
+    "min": null,
+    "max": 200
+   }
+  },
+  {
+   "id": "p-ldl",
+   "name": "LDL-Cholesterin",
+   "einheit": "mg/dl",
+   "normal": 100,
+   "referenz": {
+    "min": null,
+    "max": 115
+   }
+  },
+  {
+   "id": "p-hdl",
+   "name": "HDL-Cholesterin",
+   "einheit": "mg/dl",
+   "normal": 55,
+   "referenz_w": {
+    "min": 45,
+    "max": null
+   },
+   "referenz_m": {
+    "min": 40,
+    "max": null
+   }
+  },
+  {
+   "id": "p-tg",
+   "name": "Triglyzeride",
+   "einheit": "mg/dl",
+   "normal": 110,
+   "referenz": {
+    "min": null,
+    "max": 150
+   }
   }
  ],
  "eintraege": [
@@ -1604,6 +1699,253 @@
    "suchbegriffe": [
     "HIV",
     "Serologie"
+   ]
+  },
+  {
+   "id": "lab-ammoniak",
+   "name": "Ammoniak",
+   "kategorie": "Labor",
+   "parameter": [
+    "p-ammoniak"
+   ],
+   "suchbegriffe": [
+    "hepatische Enzephalopathie"
+   ]
+  },
+  {
+   "id": "lab-afp",
+   "name": "AFP",
+   "kategorie": "Labor",
+   "parameter": [
+    "p-afp"
+   ],
+   "suchbegriffe": [
+    "Alpha-Fetoprotein",
+    "Tumormarker",
+    "HCC"
+   ]
+  },
+  {
+   "id": "lab-cdt",
+   "name": "CDT (kohlenhydratdefizientes Transferrin)",
+   "kategorie": "Labor",
+   "parameter": [
+    "p-cdt"
+   ],
+   "suchbegriffe": [
+    "Alkoholmarker"
+   ]
+  },
+  {
+   "id": "lab-magnesium",
+   "name": "Magnesium",
+   "kategorie": "Labor",
+   "parameter": [
+    "p-mg"
+   ],
+   "suchbegriffe": [
+    "Elektrolyte"
+   ]
+  },
+  {
+   "id": "lab-cohb",
+   "name": "CO-Hämoglobin",
+   "kategorie": "Blutgase",
+   "parameter": [
+    "p-cohb"
+   ],
+   "suchbegriffe": [
+    "Kohlenmonoxid",
+    "CO-Vergiftung",
+    "Rauchgas"
+   ]
+  },
+  {
+   "id": "lab-lipide",
+   "name": "Lipidstatus",
+   "kategorie": "Labor",
+   "parameter": [
+    "p-chol",
+    "p-ldl",
+    "p-hdl",
+    "p-tg"
+   ],
+   "suchbegriffe": [
+    "Cholesterin",
+    "LDL",
+    "Triglyzeride",
+    "Fette"
+   ]
+  },
+  {
+   "id": "lab-blutgruppe",
+   "name": "Blutgruppe und Kreuzprobe",
+   "kategorie": "Labor",
+   "normalbefund": "Blutgruppe bestimmt, Kreuzprobe verträglich.",
+   "suchbegriffe": [
+    "Kreuzblut",
+    "Transfusion"
+   ]
+  },
+  {
+   "id": "bild-roe-extremitaet",
+   "name": "Röntgen der betroffenen Region in zwei Ebenen",
+   "kategorie": "Bildgebung",
+   "normalbefund": "Keine Fraktur, regelrechte Gelenkstellung.",
+   "suchbegriffe": [
+    "Röntgen",
+    "Fraktur",
+    "Knochen"
+   ]
+  },
+  {
+   "id": "bild-ct-skelett",
+   "name": "CT der betroffenen Skelettregion",
+   "kategorie": "Bildgebung",
+   "normalbefund": "Keine Fraktur.",
+   "suchbegriffe": [
+    "CT",
+    "Fraktur",
+    "Gelenk"
+   ]
+  },
+  {
+   "id": "bild-ct-hws",
+   "name": "CT der Halswirbelsäule",
+   "kategorie": "Bildgebung",
+   "normalbefund": "Keine Fraktur, regelrechtes Alignment.",
+   "suchbegriffe": [
+    "HWS",
+    "Halswirbelsäule",
+    "Wirbelsäule"
+   ]
+  },
+  {
+   "id": "bild-roe-hws",
+   "name": "Röntgen der Halswirbelsäule",
+   "kategorie": "Bildgebung",
+   "normalbefund": "Keine Fraktur, regelrechtes Alignment.",
+   "suchbegriffe": [
+    "HWS",
+    "Röntgen"
+   ]
+  },
+  {
+   "id": "bild-ct-trauma",
+   "name": "Ganzkörper-CT (Traumaspirale)",
+   "kategorie": "Bildgebung",
+   "normalbefund": "Keine traumatischen Verletzungen.",
+   "suchbegriffe": [
+    "Polytrauma-CT",
+    "Schockraum",
+    "Traumaspirale"
+   ]
+  },
+  {
+   "id": "bild-efast",
+   "name": "eFAST-Sonographie",
+   "kategorie": "Bildgebung",
+   "normalbefund": "Keine freie Flüssigkeit, kein Perikarderguss, kein Pneumothorax.",
+   "suchbegriffe": [
+    "FAST",
+    "Notfallsonographie",
+    "freie Flüssigkeit"
+   ]
+  },
+  {
+   "id": "bild-cta-aorta",
+   "name": "CT-Angiographie der Aorta",
+   "kategorie": "Bildgebung",
+   "normalbefund": "Regelrechte Aorta ohne Dissektion, Aneurysma oder Wandverletzung.",
+   "suchbegriffe": [
+    "Aorta",
+    "Angio-CT"
+   ]
+  },
+  {
+   "id": "bild-elastographie",
+   "name": "Transiente Elastographie der Leber",
+   "kategorie": "Bildgebung",
+   "normalbefund": "Lebersteifigkeit 5 kPa, kein Hinweis auf Fibrose.",
+   "suchbegriffe": [
+    "FibroScan",
+    "Lebersteifigkeit",
+    "Fibrose"
+   ]
+  },
+  {
+   "id": "bild-mrcp",
+   "name": "MRCP",
+   "kategorie": "Bildgebung",
+   "normalbefund": "Regelrechte Gallenwege und Pankreasgang, keine Konkremente.",
+   "suchbegriffe": [
+    "Gallengang",
+    "MRT",
+    "Choledocholithiasis"
+   ]
+  },
+  {
+   "id": "dia-logendruck",
+   "name": "Kompartmentdruckmessung",
+   "kategorie": "Sonstige",
+   "normalbefund": "Logendruck unauffällig, Differenz zum diastolischen Druck über 30 mmHg.",
+   "suchbegriffe": [
+    "Kompartment",
+    "Logendruck"
+   ]
+  },
+  {
+   "id": "dia-otoskopie",
+   "name": "Otoskopie",
+   "kategorie": "Sonstige",
+   "normalbefund": "Gehörgang frei, Trommelfell reizlos und intakt.",
+   "suchbegriffe": [
+    "Ohr",
+    "Trommelfell",
+    "Ohrspiegelung"
+   ]
+  },
+  {
+   "id": "dia-audiometrie",
+   "name": "Tonaudiometrie",
+   "kategorie": "EKG und Funktion",
+   "normalbefund": "Normales Hörvermögen beidseits.",
+   "suchbegriffe": [
+    "Hörtest",
+    "Audiogramm"
+   ]
+  },
+  {
+   "id": "test-audit",
+   "name": "AUDIT-Fragebogen",
+   "kategorie": "Testverfahren",
+   "normalbefund": "Unauffälliger Wert, kein riskanter Alkoholkonsum.",
+   "suchbegriffe": [
+    "Alkohol",
+    "Screening",
+    "Fragebogen"
+   ]
+  },
+  {
+   "id": "test-ciwa",
+   "name": "Entzugsskala (CIWA-Ar)",
+   "kategorie": "Testverfahren",
+   "normalbefund": "Keine Entzugssymptome.",
+   "suchbegriffe": [
+    "Alkoholentzug",
+    "Score",
+    "AWS"
+   ]
+  },
+  {
+   "id": "bild-roe-thorax-liegend",
+   "name": "Röntgen-Thorax im Schockraum",
+   "kategorie": "Bildgebung",
+   "normalbefund": "Kein Pneumothorax, kein Hämatothorax, Mediastinum schlank.",
+   "suchbegriffe": [
+    "Röntgen",
+    "Thorax",
+    "Schockraum"
    ]
   }
  ]

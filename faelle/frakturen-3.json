@@ -1,0 +1,221 @@
+{
+  "schema": 1,
+  "id": "frakturen-3",
+  "kurztitel": "Motorradsturz mit offenem Unterschenkelbruch und zunehmenden Schmerzen",
+  "krankheitsname": "Offene Unterschenkelfraktur (Gustilo-Anderson IIIA) mit akutem Kompartmentsyndrom",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "Unfallchirurgie",
+    "Notfallmedizin"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 26,
+    "geschlecht": "m",
+    "gewicht_kg": 80,
+    "setting": "Schockraum",
+    "vorstellung": "Ein 26-jähriger Motorradfahrer ist bei Tempo 60 gestürzt. Am linken Unterschenkel ragt ein Knochenfragment durch eine 8 cm lange Wunde. Trotz Morphin werden die Schmerzen im Unterschenkel stärker.",
+    "leitsymptome": [
+      "offene Fraktur",
+      "zunehmende Schmerzen",
+      "Kribbeln im Fuß"
+    ],
+    "vitalwerte": {
+      "RR": "128/76 mmHg",
+      "HF": "108/min",
+      "AF": "20/min",
+      "SpO2": "98 %",
+      "Temp": "36,4 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Unfall vor 3 Stunden, Schmerzen werden trotz Schmerzmittel immer schlimmer, Kribbeln am Fußrücken.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-impfungen",
+      "antwort": "Letzte Tetanusimpfung vor über zehn Jahren.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-allergien",
+      "antwort": "Keine Allergien.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Gesund."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Linker Unterschenkel: 8 cm Wunde mit Knochenaustritt, verschmutzt. Unterschenkel prall gespannt, massiver Dehnungsschmerz bei passiver Zehenbewegung, Hypästhesie zwischen erster und zweiter Zehe, Fußpulse tastbar.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Primary Survey ohne weitere lebensbedrohliche Verletzung.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Weich, kein Druckschmerz."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-roe-extremitaet",
+      "befund": "Mehrfragmentäre Tibia- und Fibulaschaftfraktur links.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Frakturklassifikation und OP-Planung."
+    },
+    {
+      "katalog_id": "dia-logendruck",
+      "befund": "Logendruck Tibialis-anterior-Loge 52 mmHg, Differenz zum diastolischen Druck 24 mmHg.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Bei eindeutiger Klinik nicht nötig; bei unklarem Befund oder sediertem Patienten entscheidet die Druckmessung."
+    },
+    {
+      "katalog_id": "lab-ck",
+      "wert": 4200,
+      "bewertung": "sinnvoll",
+      "begruendung": "Muskelschaden und Rhabdomyolysegefahr."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 1.0,
+        "p-harnstoff": 32
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Rhabdomyolyse kann die Niere schädigen."
+    },
+    {
+      "katalog_id": "lab-blutgruppe",
+      "befund": "0 Rh positiv, Kreuzprobe verträglich.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Vor der Operation."
+    },
+    {
+      "katalog_id": "bild-ct-trauma",
+      "befund": "Keine weiteren Verletzungen.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Bei Hochrasanztrauma Ganzkörper-CT zum Ausschluss weiterer Verletzungen."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Arterielle Gefäßverletzung",
+      "spricht_dagegen": "Fußpulse tastbar, Schmerz und Spannung der Loge dominieren."
+    },
+    {
+      "name": "Isolierte Nervenläsion des N. peroneus",
+      "spricht_dagegen": "Prall gespannte Loge mit Dehnungsschmerz und erhöhtem Logendruck."
+    },
+    {
+      "name": "Tiefe Beinvenenthrombose",
+      "spricht_dagegen": "Akuter Verlauf nach Fraktur, Dehnungsschmerz, Logendruck erhöht."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-fasziotomie",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Sofort, Zweischnitttechnik",
+      "begruendung": "Das akute Kompartmentsyndrom ist ein chirurgischer Notfall; alle vier Logen werden notfallmäßig gespalten."
+    },
+    {
+      "katalog_id": "med-cefazolin-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "2 g i.v., bei Grad III ggf. ergänzt",
+      "begruendung": "Bei offenen Frakturen soll die Antibiotikaprophylaxe so früh wie möglich, idealerweise innerhalb einer Stunde, beginnen."
+    },
+    {
+      "katalog_id": "med-tetanus",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Verschmutzte Wunde und Impfung über zehn Jahre: Auffrischung."
+    },
+    {
+      "katalog_id": "ein-debridement",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Gründliches Débridement entfernt Fremdkörper und devitales Gewebe."
+    },
+    {
+      "katalog_id": "ein-fixateur",
+      "bewertung": "obligat",
+      "alternativgruppe": "Stabilisierung",
+      "dosierung": null,
+      "begruendung": "Temporäre Stabilisierung bei offener Fraktur mit Weichteilschaden, definitive Osteosynthese später."
+    },
+    {
+      "katalog_id": "ein-osteosynthese",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Stabilisierung",
+      "dosierung": null,
+      "begruendung": "Primäre Marknagelung ist bei sauberer Wunde und stabilem Patienten möglich."
+    },
+    {
+      "katalog_id": "med-morphin-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Analgesie, aber nicht zum Verschleiern der Klinik."
+    },
+    {
+      "katalog_id": "allg-mobilisation",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Erst nach Stabilisierung."
+    },
+    {
+      "katalog_id": "allg-kuehlen",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hochlagern und Kühlen senken beim Kompartmentsyndrom die Perfusion; das Bein wird auf Herzhöhe gelagert und nicht abgeschnürt."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Schmerz außer Verhältnis",
+      "warum": "Zunehmender Schmerz trotz Analgesie und Dehnungsschmerz sind die frühesten Zeichen; fehlende Pulse sind ein Spätzeichen."
+    },
+    {
+      "hinweis": "Zeitfenster",
+      "warum": "Nach etwa 6 Stunden Ischämie drohen irreversible Muskelnekrosen."
+    }
+  ],
+  "musterloesung": "Ein junger Motorradfahrer hat eine offene Unterschenkelfraktur Gustilo-Anderson IIIA. Zunehmende Schmerzen trotz Morphin, passiver Dehnungsschmerz und Hypästhesie im Versorgungsgebiet des N. peroneus profundus zeigen ein akutes Kompartmentsyndrom, der Logendruck bestätigt es. Therapie: frühe Antibiose, Tetanusauffrischung, notfallmäßige Vierlogen-Fasziotomie, Débridement und temporärer Fixateur externe.",
+  "merksatz": "Schmerz außer Verhältnis plus passiver Dehnungsschmerz heißt Kompartmentsyndrom: sofort spalten, nicht auf fehlende Pulse warten.",
+  "quellen": [
+    {
+      "titel": "BOAST – Open Fractures",
+      "herausgeber": "British Orthopaedic Association",
+      "jahr": 2017,
+      "url": "https://www.boa.ac.uk/standards-guidance/boasts.html"
+    },
+    {
+      "titel": "S3-Leitlinie Polytrauma/Schwerverletzten-Behandlung (AWMF 187-023)",
+      "herausgeber": "DGU",
+      "url": "https://register.awmf.org/de/leitlinien/detail/187-023"
+    }
+  ],
+  "stand": "2026-12"
+}

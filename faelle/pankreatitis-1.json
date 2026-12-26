@@ -1,0 +1,230 @@
+{
+  "schema": 1,
+  "id": "pankreatitis-1",
+  "kurztitel": "Nach einem Wochenende mit viel Alkohol gürtelförmige Bauchschmerzen",
+  "krankheitsname": "Akute ödematöse Pankreatitis (milder Verlauf, alkoholtoxisch)",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "Gastroenterologie",
+    "Innere"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 41,
+    "geschlecht": "m",
+    "gewicht_kg": 86,
+    "setting": "Notaufnahme",
+    "vorstellung": "Ein 41-jähriger Mann hat seit gestern Abend starke Oberbauchschmerzen, die gürtelförmig in den Rücken ziehen. Er hat mehrmals erbrochen. Am Wochenende hat er viel getrunken.",
+    "leitsymptome": [
+      "gürtelförmige Oberbauchschmerzen",
+      "Übelkeit",
+      "Erbrechen"
+    ],
+    "vitalwerte": {
+      "RR": "138/82 mmHg",
+      "HF": "102/min",
+      "AF": "18/min",
+      "SpO2": "97 %",
+      "Temp": "37,4 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Trinkt am Wochenende reichlich, unter der Woche wenig.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Schmerzen seit 14 Stunden, Vornüberbeugen lindert etwas.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Keine Gallensteine bekannt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Druckschmerz im Epigastrium, elastische Bauchdecke („Gummibauch“), spärliche Darmgeräusche.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Kein Ikterus, keine Flankenverfärbung.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-lipase",
+      "wert": 1450,
+      "bewertung": "obligat",
+      "begruendung": "Lipase über dem Dreifachen der Norm plus typischer Schmerz sichert die Diagnose."
+    },
+    {
+      "katalog_id": "bild-sono-abdomen",
+      "befund": "Pankreas ödematös aufgetrieben, keine Gallensteine, Gallenwege nicht erweitert.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Gallensteine und erweiterte Gallenwege als Ursache ausschließen."
+    },
+    {
+      "katalog_id": "lab-leber",
+      "werte": {
+        "p-alt": 42,
+        "p-ast": 58,
+        "p-ggt": 180,
+        "p-bili": 0.9
+      },
+      "bewertung": "obligat",
+      "begruendung": "ALT-Erhöhung über 150 U/l spräche für biliäre Genese."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 1.0,
+        "p-harnstoff": 34
+      },
+      "bewertung": "obligat",
+      "begruendung": "Harnstoff und Kreatinin sind Prognosefaktoren."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 15.4,
+        "p-leuko": 13.2,
+        "p-thrombo": 250
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Hämatokrit als Hinweis auf Volumenmangel."
+    },
+    {
+      "katalog_id": "lab-crp",
+      "wert": 48,
+      "bewertung": "sinnvoll",
+      "begruendung": "Verlaufsparameter; Wert über 150 mg/l nach 48 h zeigt schweren Verlauf an."
+    },
+    {
+      "katalog_id": "lab-lipide",
+      "werte": {
+        "p-chol": 190,
+        "p-ldl": 110,
+        "p-hdl": 42,
+        "p-tg": 210
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Hypertriglyzeridämie als Ursache ausschließen."
+    },
+    {
+      "katalog_id": "lab-calcium",
+      "wert": 2.28,
+      "bewertung": "sinnvoll",
+      "begruendung": "Hyperkalzämie als Ursache, Hypokalzämie als Komplikation."
+    },
+    {
+      "katalog_id": "bild-ct-abdomen",
+      "befund": "Ödematöse Pankreatitis.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei gesicherter Diagnose ist ein frühes CT nicht nötig; Nekrosen sind erst nach 72 h sicher beurteilbar."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Perforiertes Ulkus",
+      "spricht_dagegen": "Keine Abwehrspannung, Lipase stark erhöht."
+    },
+    {
+      "name": "Akuter Myokardinfarkt (Hinterwand)",
+      "spricht_dagegen": "Schmerzcharakter gürtelförmig, Lipase erhöht; EKG bei Zweifel."
+    },
+    {
+      "name": "Biliäre Pankreatitis",
+      "spricht_dagegen": "Keine Steine, ALT normal."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-balanciert-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "z. B. 1,5 ml/kg/h nach Bolus bei Hypovolämie, Steuerung nach Klinik",
+      "begruendung": "Frühe, zielgerichtete Volumentherapie mit balancierter Kristalloidlösung, nicht aggressiv."
+    },
+    {
+      "katalog_id": "med-morphin-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": "Analgesie",
+      "dosierung": null,
+      "begruendung": "Ausreichende Analgesie, Opioide sind erlaubt."
+    },
+    {
+      "katalog_id": "med-metamizol-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Analgesie",
+      "dosierung": "1 g i.v.",
+      "begruendung": "Nichtopioid-Analgesie."
+    },
+    {
+      "katalog_id": "allg-ernaehrung-enteral",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Frühe orale Ernährung, sobald der Patient es toleriert; keine Nahrungskarenz bis zur Normalisierung der Lipase."
+    },
+    {
+      "katalog_id": "allg-kurzintervention",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Alkoholverzicht und Beratung senken das Rezidivrisiko."
+    },
+    {
+      "katalog_id": "med-ceftriaxon-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Keine prophylaktische Antibiotikagabe bei akuter Pankreatitis."
+    },
+    {
+      "katalog_id": "allg-nahrungskarenz",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Längere Nahrungskarenz bringt keinen Vorteil."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Lipase nicht zur Verlaufskontrolle",
+      "warum": "Die Höhe der Lipase korreliert nicht mit dem Schweregrad."
+    },
+    {
+      "hinweis": "Schweregrad früh einschätzen",
+      "warum": "Organversagen über 48 h definiert den schweren Verlauf (revidierte Atlanta-Klassifikation)."
+    }
+  ],
+  "musterloesung": "Nach Alkoholexzess hat ein 41-Jähriger gürtelförmige Oberbauchschmerzen und Erbrechen, die Lipase ist fast 25-fach erhöht. Sonographisch ödematöses Pankreas ohne Gallensteine, kein Organversagen: milde akute Pankreatitis. Therapie: moderate Volumengabe, Analgesie inklusive Opioiden, frühe orale Ernährung, keine Antibiotikaprophylaxe und Alkoholberatung.",
+  "merksatz": "Akute Pankreatitis: Volumen, Schmerztherapie und früh essen lassen – keine prophylaktischen Antibiotika.",
+  "quellen": [
+    {
+      "titel": "Beyer G et al. S3-Leitlinie Pankreatitis (AWMF 021-003). Z Gastroenterol 2022;60:419–521",
+      "herausgeber": "DGVS",
+      "jahr": 2022,
+      "url": "https://doi.org/10.1055/a-1735-3864"
+    }
+  ],
+  "stand": "2026-12"
+}

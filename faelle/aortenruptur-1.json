@@ -1,0 +1,197 @@
+{
+  "schema": 1,
+  "id": "aortenruptur-1",
+  "kurztitel": "Frontalcrash, Brustschmerz und ein breites Mediastinum",
+  "krankheitsname": "Traumatische Aortenverletzung Grad III (Pseudoaneurysma am Isthmus)",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "Gefäßchirurgie",
+    "Unfallchirurgie",
+    "Notfallmedizin"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 34,
+    "geschlecht": "m",
+    "gewicht_kg": 82,
+    "setting": "Schockraum",
+    "vorstellung": "Ein 34-jähriger Autofahrer ist mit etwa 80 km/h frontal gegen einen Baum gefahren, angeschnallt, Airbag ausgelöst. Er klagt über Schmerzen zwischen den Schulterblättern.",
+    "leitsymptome": [
+      "Rückenschmerz interskapulär",
+      "Thoraxschmerz"
+    ],
+    "vitalwerte": {
+      "RR": "148/88 mmHg",
+      "HF": "104/min",
+      "AF": "20/min",
+      "SpO2": "96 %",
+      "Temp": "36,5 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Starke Schmerzen zwischen den Schulterblättern seit dem Aufprall, keine Bauchschmerzen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Gesund."
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Gurtmarke über dem Thorax, seitengleiches Atemgeräusch.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Blutdruck rechts 148/88 mmHg, links 146/86 mmHg, Femoralpulse tastbar.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Weich, keine Prellmarken."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-roe-thorax-liegend",
+      "befund": "Mediastinum verbreitert, Aortenknopf unscharf.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Erste Orientierung im Schockraum; ein verbreitertes Mediastinum ist ein Hinweis, aber weder sensitiv noch spezifisch."
+    },
+    {
+      "katalog_id": "bild-ct-trauma",
+      "befund": "Pseudoaneurysma von 2 cm am Aortenisthmus distal der linken A. subclavia, periaortales Hämatom, keine freie Ruptur; keine weiteren Verletzungen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Ganzkörper-CT mit Kontrastmittel ist beim Hochrasanztrauma Standard und erfasst die Aortenverletzung."
+    },
+    {
+      "katalog_id": "bild-cta-aorta",
+      "befund": "Pseudoaneurysma bestätigt, Landungszone ausreichend.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Dezidierte CT-Angiographie zur Planung der endovaskulären Versorgung."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 13.8,
+        "p-leuko": 12.1,
+        "p-thrombo": 230
+      },
+      "bewertung": "obligat",
+      "begruendung": "Ausgangs-Hb."
+    },
+    {
+      "katalog_id": "lab-blutgruppe",
+      "befund": "0 Rh negativ, 4 EK gekreuzt.",
+      "bewertung": "obligat",
+      "begruendung": "Vor Intervention."
+    },
+    {
+      "katalog_id": "dia-echo",
+      "befund": "Kein Perikarderguss.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Transthorakale Echokardiographie stellt den Isthmus nicht zuverlässig dar."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Aortendissektion Typ B (nicht traumatisch)",
+      "spricht_dagegen": "Hochrasanztrauma, typische Lokalisation am Isthmus und Pseudoaneurysma."
+    },
+    {
+      "name": "Sternumfraktur",
+      "spricht_dagegen": "Mediastinales Hämatom geht von der Aorta aus."
+    },
+    {
+      "name": "Wirbelkörperfraktur BWS",
+      "spricht_dagegen": "CT ohne Fraktur."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-tevar",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Zeitnah, bei stabilem Patienten innerhalb von 24 Stunden",
+      "begruendung": "Grad-II- bis -III-Verletzungen werden bevorzugt endovaskulär versorgt; geringere Mortalität und Paraplegierate als die offene Operation."
+    },
+    {
+      "katalog_id": "med-metoprolol-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Titriert i.v.",
+      "begruendung": "Impulskontrolle bis zur Versorgung: Herzfrequenz unter 100/min, systolisch etwa 100–120 mmHg."
+    },
+    {
+      "katalog_id": "med-morphin-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Analgesie senkt auch Herzfrequenz und Blutdruck."
+    },
+    {
+      "katalog_id": "allg-intensiv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Engmaschige Überwachung mit invasiver Blutdruckmessung."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ein Pseudoaneurysma kann jederzeit frei rupturieren."
+    },
+    {
+      "katalog_id": "med-noradrenalin-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hypertension erhöht die Rupturgefahr; hier ist Blutdrucksenkung gefragt."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Mechanismus beachten",
+      "warum": "Plötzliches Abbremsen (Frontalaufprall, Sturz aus Höhe) reißt die Aorta am Isthmus, dem Übergang vom mobilen zum fixierten Teil."
+    },
+    {
+      "hinweis": "Röntgen reicht nicht",
+      "warum": "Ein normales Röntgenbild schließt eine Aortenverletzung nicht aus; CT mit Kontrastmittel."
+    }
+  ],
+  "musterloesung": "Nach einem Dezelerationstrauma hat ein junger Mann interskapuläre Schmerzen und ein verbreitertes Mediastinum. Das Ganzkörper-CT zeigt ein Pseudoaneurysma am Aortenisthmus (Grad III) ohne freie Ruptur. Therapie: Impulskontrolle mit Betablocker und Analgesie, Intensivüberwachung und zeitnahe TEVAR.",
+  "merksatz": "Dezelerationstrauma plus breites Mediastinum: CT-Angiographie, Impulskontrolle und TEVAR.",
+  "quellen": [
+    {
+      "titel": "Lee WA et al. Endovascular repair of traumatic thoracic aortic injury: clinical practice guidelines of the Society for Vascular Surgery. J Vasc Surg 2011;53:187–192",
+      "herausgeber": "SVS",
+      "jahr": 2011,
+      "url": "https://doi.org/10.1016/j.jvs.2010.08.027"
+    },
+    {
+      "titel": "S3-Leitlinie Polytrauma/Schwerverletzten-Behandlung (AWMF 187-023)",
+      "herausgeber": "DGU",
+      "url": "https://register.awmf.org/de/leitlinien/detail/187-023"
+    }
+  ],
+  "stand": "2026-12"
+}

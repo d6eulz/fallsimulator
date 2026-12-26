@@ -1,0 +1,205 @@
+{
+  "schema": 1,
+  "id": "abdominaltrauma-1",
+  "kurztitel": "Beim Fußball gegen das Knie des Gegners gelaufen, Schmerzen links oben",
+  "krankheitsname": "Stumpfes Abdominaltrauma mit Milzlazeration (kreislaufstabil, nichtoperative Therapie)",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "Viszeralchirurgie",
+    "Unfallchirurgie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 22,
+    "geschlecht": "m",
+    "gewicht_kg": 76,
+    "setting": "Notaufnahme",
+    "vorstellung": "Ein 22-jähriger Fußballer ist mit dem Knie eines Gegenspielers gegen die linke Flanke geprallt. Seitdem hat er Schmerzen im linken Oberbauch, die in die linke Schulter ausstrahlen.",
+    "leitsymptome": [
+      "linksseitige Oberbauchschmerzen",
+      "Schulterschmerz links"
+    ],
+    "vitalwerte": {
+      "RR": "126/78 mmHg",
+      "HF": "96/min",
+      "AF": "16/min",
+      "SpO2": "99 %",
+      "Temp": "36,7 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Unfall vor 2 Stunden, Schmerzen gleichbleibend, kein Erbrechen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Vor vier Wochen Pfeiffersches Drüsenfieber.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine Gerinnungshemmer."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Druckschmerz im linken Oberbauch, keine Abwehrspannung, Prellmarke linke Flanke.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Seitengleiches Atemgeräusch, kein Rippenkompressionsschmerz.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Wach, nicht kaltschweißig."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-efast",
+      "befund": "Wenig freie Flüssigkeit perisplenisch.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Erste Untersuchung beim stumpfen Bauchtrauma."
+    },
+    {
+      "katalog_id": "bild-ct-abdomen",
+      "befund": "Milzlazeration 2 cm tief (AAST Grad II–III), kein Kontrastmittelextravasat, keine Hohlorganverletzung.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Beim stabilen Patienten CT mit Kontrastmittel zur Graduierung und zum Ausschluss einer aktiven Blutung."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 13.9,
+        "p-leuko": 11.2,
+        "p-thrombo": 220
+      },
+      "bewertung": "obligat",
+      "begruendung": "Ausgangs-Hb und Verlauf."
+    },
+    {
+      "katalog_id": "lab-blutgruppe",
+      "befund": "A Rh positiv.",
+      "bewertung": "obligat",
+      "begruendung": "Für eventuelle Transfusion."
+    },
+    {
+      "katalog_id": "lab-gerinnung",
+      "werte": {
+        "p-quick": 96,
+        "p-inr": 1.0,
+        "p-aptt": 29
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Vor möglicher Intervention."
+    },
+    {
+      "katalog_id": "lab-urinstatus",
+      "befund": "Kein Blut.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Hämaturie als Hinweis auf Nierenverletzung."
+    },
+    {
+      "katalog_id": "bild-roe-thorax",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Kein Thoraxtrauma; das CT reicht."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Nierenkontusion links",
+      "spricht_dagegen": "Keine Hämaturie, CT zeigt Milzverletzung."
+    },
+    {
+      "name": "Rippenfraktur",
+      "spricht_dagegen": "Kein Rippenkompressionsschmerz, CT ohne Fraktur."
+    },
+    {
+      "name": "Pankreasverletzung",
+      "spricht_dagegen": "Pankreas im CT intakt."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-intensiv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nichtoperative Therapie nur mit engmaschiger Überwachung (Kreislauf, Hb-Kontrollen) und OP-Bereitschaft."
+    },
+    {
+      "katalog_id": "allg-laborkontrollen",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hb-Kontrollen in den ersten 24–48 Stunden."
+    },
+    {
+      "katalog_id": "allg-bettruhe",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kurzzeitige Schonung in den ersten Tagen."
+    },
+    {
+      "katalog_id": "med-metamizol-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": "1 g i.v.",
+      "begruendung": "Analgesie."
+    },
+    {
+      "katalog_id": "ein-splenektomie",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Beim stabilen Patienten ohne aktive Blutung ist die nichtoperative Therapie Standard; Milzerhalt schützt vor OPSI."
+    },
+    {
+      "katalog_id": "allg-ambulant",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Entlassung ohne Überwachung ist in den ersten Tagen gefährlich; danach mehrere Wochen keinen Kontaktsport, die Milz nach Mononukleose ist zusätzlich gefährdet."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Zweizeitige Milzruptur",
+      "warum": "Eine Blutung kann sich noch Tage später manifestieren; über Warnzeichen aufklären."
+    },
+    {
+      "hinweis": "Kehr-Zeichen",
+      "warum": "Schulterschmerz links durch Zwerchfellreizung bei Milzverletzung."
+    }
+  ],
+  "musterloesung": "Ein Fußballer mit kürzlicher Mononukleose hat nach Flankentrauma linksseitige Oberbauch- und Schulterschmerzen. Kreislaufstabil, eFAST zeigt wenig Flüssigkeit, das CT eine Milzlazeration ohne aktive Blutung. Therapie: nichtoperativ mit Überwachung, Hb-Kontrollen und OP-Bereitschaft; Sportkarenz und Aufklärung über die zweizeitige Milzruptur.",
+  "merksatz": "Stabiler Patient mit Milzverletzung ohne Extravasat: nicht operieren, sondern überwachen.",
+  "quellen": [
+    {
+      "titel": "Coccolini F et al. Splenic trauma: WSES classification and guidelines for adult and pediatric patients. World J Emerg Surg 2017;12:40",
+      "herausgeber": "WSES",
+      "jahr": 2017,
+      "url": "https://doi.org/10.1186/s13017-017-0151-4"
+    },
+    {
+      "titel": "S3-Leitlinie Polytrauma/Schwerverletzten-Behandlung (AWMF 187-023)",
+      "herausgeber": "DGU",
+      "url": "https://register.awmf.org/de/leitlinien/detail/187-023"
+    }
+  ],
+  "stand": "2026-12"
+}

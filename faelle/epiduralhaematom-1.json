@@ -1,0 +1,184 @@
+{
+  "schema": 1,
+  "id": "epiduralhaematom-1",
+  "kurztitel": "Mit dem Fahrrad gestürzt, Kopfschmerzen, aber völlig klar",
+  "krankheitsname": "Kleines Epiduralhämatom ohne neurologisches Defizit (konservative Therapie)",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "Neurochirurgie",
+    "Notfallmedizin"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 24,
+    "geschlecht": "m",
+    "gewicht_kg": 72,
+    "setting": "Notaufnahme",
+    "vorstellung": "Ein 24-jähriger Radfahrer ist ohne Helm gestürzt und mit der rechten Schläfe aufgeschlagen. Er war nicht bewusstlos und hat Kopfschmerzen.",
+    "leitsymptome": [
+      "Kopfschmerzen",
+      "Prellung Schläfe"
+    ],
+    "vitalwerte": {
+      "RR": "132/78 mmHg",
+      "HF": "78/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Kopfschmerz rechts temporal, einmal erbrochen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine Gerinnungshemmer.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Kein Alkohol."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Prellmarke und Schwellung rechts temporal.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "GCS 15, Pupillen isokor und lichtreagibel, keine fokalen Ausfälle.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-ct-schaedel",
+      "befund": "Lineare Kalottenfraktur temporal rechts, bikonvexes Epiduralhämatom 9 mm dick (etwa 12 ml), keine Mittellinienverlagerung.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Erbrechen und Schädelprellung sind Indikationen für ein CT."
+    },
+    {
+      "katalog_id": "lab-gerinnung",
+      "werte": {
+        "p-quick": 98,
+        "p-inr": 1.0,
+        "p-aptt": 28
+      },
+      "bewertung": "obligat",
+      "begruendung": "Gerinnungsstörung ausschließen."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 14.8,
+        "p-leuko": 9.0,
+        "p-thrombo": 240
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Thrombozyten."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Epiduralhämatom.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Akut ohne Zusatznutzen, CT-Kontrollen reichen."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Akutes Subduralhämatom",
+      "spricht_dagegen": "Bikonvexe, durch Suturen begrenzte Form."
+    },
+    {
+      "name": "Commotio cerebri",
+      "spricht_dagegen": "Blutung im CT."
+    },
+    {
+      "name": "Kontusionsblutung",
+      "spricht_dagegen": "Blutung liegt extrazerebral."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-neuro-ueberwachung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kleine Epiduralhämatome (unter 30 ml, unter 15 mm, Verlagerung unter 5 mm, GCS über 8 ohne fokale Ausfälle) können konservativ behandelt werden, nur mit engmaschiger neurologischer Überwachung in einem Zentrum mit Neurochirurgie."
+    },
+    {
+      "katalog_id": "allg-laborkontrollen",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kontroll-CT nach 6–8 Stunden bzw. bei jeder Verschlechterung."
+    },
+    {
+      "katalog_id": "med-paracetamol-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Analgesie ohne Thrombozytenhemmung."
+    },
+    {
+      "katalog_id": "ein-haematomentlastung",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei kleinem Hämatom ohne Defizit ist die Operation nicht zwingend."
+    },
+    {
+      "katalog_id": "med-ass-po",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Thrombozytenhemmung kann die Blutung vergrößern."
+    },
+    {
+      "katalog_id": "allg-ambulant",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Epiduralhämatome können rasch wachsen; keine Entlassung."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Hämatomwachstum",
+      "warum": "Die meisten Epiduralhämatome wachsen in den ersten Stunden; Kontroll-CT einplanen."
+    },
+    {
+      "hinweis": "Arteria meningea media",
+      "warum": "Temporale Kalottenfrakturen reißen typischerweise diese Arterie ein."
+    }
+  ],
+  "musterloesung": "Ein junger Radfahrer hat nach temporalem Anprall Kopfschmerzen und Erbrechen bei GCS 15. Das CT zeigt eine Kalottenfraktur mit kleinem Epiduralhämatom ohne Mittellinienverlagerung. Therapie: konservativ mit engmaschiger neurologischer Überwachung in einem Zentrum mit Neurochirurgie, Kontroll-CT und Verzicht auf Thrombozytenhemmer; bei Verschlechterung sofortige Operation.",
+  "merksatz": "Kleines Epiduralhämatom ohne Defizit: beobachten ist erlaubt, aber nur mit Neurochirurgie im Haus.",
+  "quellen": [
+    {
+      "titel": "Bullock MR et al. Surgical management of acute epidural hematomas. Neurosurgery 2006;58(3 Suppl):S7–15",
+      "herausgeber": "Brain Trauma Foundation",
+      "jahr": 2006,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16710967/"
+    },
+    {
+      "titel": "S2e-Leitlinie Schädel-Hirn-Trauma im Erwachsenenalter (AWMF 008-001)",
+      "herausgeber": "DGNC",
+      "jahr": 2015,
+      "url": "https://register.awmf.org/de/leitlinien/detail/008-001"
+    }
+  ],
+  "stand": "2026-12"
+}

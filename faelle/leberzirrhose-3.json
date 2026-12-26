@@ -1,0 +1,240 @@
+{
+  "schema": 1,
+  "id": "leberzirrhose-3",
+  "kurztitel": "Erbricht schwallartig Blut und ist kaltschweißig",
+  "krankheitsname": "Akute Ösophagusvarizenblutung bei Leberzirrhose",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "Gastroenterologie",
+    "Notfallmedizin",
+    "Intensivmedizin"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 55,
+    "geschlecht": "w",
+    "gewicht_kg": 64,
+    "setting": "Notaufnahme",
+    "vorstellung": "Eine 55-jährige Frau mit bekannter Leberzirrhose hat zu Hause zweimal schwallartig hellrotes Blut erbrochen. Sie ist blass und kaltschweißig.",
+    "leitsymptome": [
+      "Hämatemesis",
+      "Schwindel",
+      "Kaltschweißigkeit"
+    ],
+    "vitalwerte": {
+      "RR": "86/52 mmHg",
+      "HF": "122/min",
+      "AF": "22/min",
+      "SpO2": "95 %",
+      "Temp": "36,2 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Zirrhose bei Fettleberhepatitis und Alkohol, große Varizen bekannt, Betablocker vor Wochen eigenmächtig abgesetzt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine Antikoagulation.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Seit gestern schwarzer Stuhl.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Blass, kaltschweißig, wach.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Aszites, Splenomegalie, Caput medusae.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Ikterus, Spider naevi.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 6.4,
+        "p-leuko": 9.2,
+        "p-thrombo": 62
+      },
+      "bewertung": "obligat",
+      "begruendung": "Ausgangswert; Transfusionsschwelle Hb 7 g/dl."
+    },
+    {
+      "katalog_id": "lab-blutgruppe",
+      "befund": "A Rh positiv, 4 EK gekreuzt.",
+      "bewertung": "obligat",
+      "begruendung": "Kreuzblut für Transfusion."
+    },
+    {
+      "katalog_id": "lab-gerinnung",
+      "werte": {
+        "p-quick": 52,
+        "p-inr": 1.6,
+        "p-aptt": 36
+      },
+      "bewertung": "obligat",
+      "begruendung": "MELD und Child-Pugh."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 1.2,
+        "p-harnstoff": 88
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Nierenfunktion als Prognosefaktor."
+    },
+    {
+      "katalog_id": "lab-leber",
+      "werte": {
+        "p-alt": 40,
+        "p-ast": 72,
+        "p-ggt": 96,
+        "p-bili": 2.6
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Child-Pugh."
+    },
+    {
+      "katalog_id": "endo-gastroskopie",
+      "befund": "Große Ösophagusvarizen mit spritzender Blutung aus einem Varizenknoten bei 32 cm.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Innerhalb von 12 Stunden nach Stabilisierung, zur Diagnose und Therapie."
+    },
+    {
+      "katalog_id": "bild-ct-abdomen",
+      "befund": "Zirrhotische Leber, Aszites.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Verzögert die Endoskopie ohne therapeutische Konsequenz."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Ulcus duodeni mit Blutung",
+      "spricht_dagegen": "Zirrhose mit bekannten Varizen, Endoskopie zeigt Varizenblutung."
+    },
+    {
+      "name": "Mallory-Weiss-Läsion",
+      "spricht_dagegen": "Kein vorheriges Würgen, Endoskopie zeigt Varizen."
+    },
+    {
+      "name": "Portal-hypertensive Gastropathie",
+      "spricht_dagegen": "Spritzende Varizenblutung in der Endoskopie."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-terlipressin-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "1–2 mg i.v. alle 4–6 h",
+      "begruendung": "Vasoaktive Therapie schon bei Verdacht beginnen und 2–5 Tage fortführen."
+    },
+    {
+      "katalog_id": "med-ceftriaxon-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "1 g i.v. täglich für bis zu 7 Tage",
+      "begruendung": "Antibiotikaprophylaxe senkt bei Varizenblutung Infektionen, Rezidivblutung und Mortalität."
+    },
+    {
+      "katalog_id": "ein-ligatur",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Endoskopische Gummibandligatur ist die Therapie der Wahl."
+    },
+    {
+      "katalog_id": "med-ek",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Ziel-Hb 7–8 g/dl",
+      "begruendung": "Restriktiv transfundieren mit Ziel-Hb 7–8 g/dl; mehr Volumen erhöht den Pfortaderdruck."
+    },
+    {
+      "katalog_id": "ein-tips",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Präemptiver TIPS innerhalb von 72 Stunden bei Hochrisikopatienten (Child C bis 13 Punkte oder Child B mit aktiver Blutung) verbessert das Überleben."
+    },
+    {
+      "katalog_id": "med-lactulose-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Blut im Darm kann eine hepatische Enzephalopathie auslösen."
+    },
+    {
+      "katalog_id": "allg-intensiv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Überwachung auf der Intensivstation; Intubation bei Bewusstseinsstörung oder massiver Hämatemesis vor der Endoskopie."
+    },
+    {
+      "katalog_id": "med-nacl-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Großzügige Kristalloidgabe mit Ziel normaler Blutdruckwerte erhöht den Pfortaderdruck und das Nachblutungsrisiko."
+    },
+    {
+      "katalog_id": "med-nsbb-po",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Im akuten Schock pausieren; nach Stabilisierung zur Sekundärprophylaxe zusammen mit Ligatur."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Restriktive Transfusion",
+      "warum": "Hb-Ziel 7–8 g/dl; Übertransfusion erhöht die Rezidivblutung."
+    },
+    {
+      "hinweis": "Sekundärprophylaxe",
+      "warum": "Nach Blutung Kombination aus Betablocker und wiederholter Ligatur, sonst hohes Rezidivrisiko."
+    }
+  ],
+  "musterloesung": "Eine Zirrhosepatientin, die ihren Betablocker abgesetzt hat, kommt mit Hämatemesis und hämorrhagischem Schock. Sofort werden Terlipressin, Ceftriaxon und restriktiv Erythrozytenkonzentrate gegeben (Ziel-Hb 7–8 g/dl), die Patientin wird intensivmedizinisch überwacht. Die Gastroskopie zeigt eine spritzende Ösophagusvarizenblutung, die ligiert wird. Bei Child B mit aktiver Blutung ist ein präemptiver TIPS innerhalb von 72 Stunden sinnvoll, danach Sekundärprophylaxe mit Betablocker und Ligatur.",
+  "merksatz": "Varizenblutung: Terlipressin, Antibiotikum, restriktiv transfundieren, ligieren – und an den präemptiven TIPS denken.",
+  "quellen": [
+    {
+      "titel": "de Franchis R et al. Baveno VII – Renewing consensus in portal hypertension. J Hepatol 2022;76:959–974",
+      "herausgeber": "Baveno Cooperation",
+      "jahr": 2022,
+      "url": "https://doi.org/10.1016/j.jhep.2021.12.022"
+    },
+    {
+      "titel": "Gerbes AL et al. Aktualisierte S2k-Leitlinie Komplikationen der Leberzirrhose (AWMF 021-017). Z Gastroenterol 2019;57:611–680",
+      "herausgeber": "DGVS",
+      "jahr": 2019,
+      "url": "https://doi.org/10.1055/a-0873-4658"
+    }
+  ],
+  "stand": "2026-12"
+}

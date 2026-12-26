@@ -1,0 +1,225 @@
+{
+  "schema": 1,
+  "id": "hws-fraktur-3",
+  "kurztitel": "Kopfsprung in den Baggersee, danach kann er die Beine nicht bewegen",
+  "krankheitsname": "Luxationsfraktur C5/C6 mit inkompletter Querschnittlähmung und neurogenem Schock",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "Unfallchirurgie",
+    "Neurochirurgie",
+    "Notfallmedizin"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 19,
+    "geschlecht": "m",
+    "gewicht_kg": 74,
+    "setting": "Schockraum",
+    "vorstellung": "Ein 19-jähriger Mann ist in flaches Wasser gesprungen und mit dem Kopf auf den Grund geprallt. Freunde haben ihn herausgezogen. Er kann die Beine nicht bewegen und die Hände kaum.",
+    "leitsymptome": [
+      "Lähmung",
+      "Nackenschmerz",
+      "Taubheit"
+    ],
+    "vitalwerte": {
+      "RR": "82/44 mmHg",
+      "HF": "52/min",
+      "AF": "22/min",
+      "SpO2": "94 %",
+      "Temp": "35,9 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Sofort nach dem Sprung keine Beinbewegung mehr, Arme schwach. Keine Bewusstlosigkeit.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Zwei Bier vor dem Sprung."
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Bizepskraft 4/5, Handgelenkstrecker 2/5, Finger 0/5, Beine 0/5. Sensibilität ab C6 abwärts gestört, perianale Sensibilität erhalten (inkomplett, ASIA B). Priapismus.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Warme, rosige Haut an den Beinen trotz Hypotonie.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-wirbelsaeule",
+      "befund": "Stufenbildung tastbar C5/C6.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Zwerchfellatmung, Atemhilfsmuskulatur kaum eingesetzt.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-ct-hws",
+      "befund": "Luxationsfraktur C5/C6 mit Verhakung der Facetten, Spinalkanal eingeengt.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Frakturdiagnostik."
+    },
+    {
+      "katalog_id": "bild-mrt-ws",
+      "befund": "Myelonkontusion C5/C6 mit Ödem, traumatischer Bandscheibenvorfall, Ruptur des hinteren Bandkomplexes.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Darstellung von Myelon, Bandscheibe und Bändern vor Reposition und Dekompression."
+    },
+    {
+      "katalog_id": "bild-ct-trauma",
+      "befund": "Keine weiteren Verletzungen.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Begleitverletzungen beim Hochrasanz- bzw. Sprungtrauma."
+    },
+    {
+      "katalog_id": "lab-bga-arteriell",
+      "werte": {
+        "p-ph": 7.33,
+        "p-pco2a": 50,
+        "p-po2a": 72,
+        "p-hco3": 26,
+        "p-be": 0,
+        "p-sao2": 94,
+        "p-laktat": 1.6
+      },
+      "bewertung": "obligat",
+      "begruendung": "Ventilation bei hoher Querschnittlähmung."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 14.6,
+        "p-leuko": 10.2,
+        "p-thrombo": 240
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Blutung als Schockursache ausschließen."
+    },
+    {
+      "katalog_id": "bild-efast",
+      "befund": "Keine freie Flüssigkeit.",
+      "bewertung": "obligat",
+      "begruendung": "Hämorrhagischen Schock ausschließen, bevor der Schock neurogen erklärt wird."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Hämorrhagischer Schock",
+      "spricht_dagegen": "Bradykardie und warme Haut, eFAST negativ, Hb normal."
+    },
+    {
+      "name": "Zentrales Rückenmarksyndrom",
+      "spricht_dagegen": "Beine ebenso betroffen wie Arme, Luxation."
+    },
+    {
+      "name": "Komplette Querschnittlähmung",
+      "spricht_dagegen": "Erhaltene perianale Sensibilität (sakrale Aussparung)."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-zervikalstuetze",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Achsengerechte Immobilisation bis zur Versorgung."
+    },
+    {
+      "katalog_id": "med-noradrenalin-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Neurogener Schock: Vasopressor nach maßvoller Volumengabe; Ziel-MAP 85–90 mmHg zur Myelonperfusion."
+    },
+    {
+      "katalog_id": "med-balanciert-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Maßvolle Volumengabe, Überwässerung vermeiden."
+    },
+    {
+      "katalog_id": "ein-spondylodese",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Frühe Reposition, Dekompression und Stabilisierung (möglichst innerhalb von 24 Stunden) verbessert das neurologische Outcome."
+    },
+    {
+      "katalog_id": "ein-intubation",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hohe Läsion mit Hyperkapnie: Ateminsuffizienz droht; Intubation mit Inline-Stabilisierung."
+    },
+    {
+      "katalog_id": "allg-intensiv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Überwachung von Atmung, Kreislauf und autonomen Störungen."
+    },
+    {
+      "katalog_id": "ein-blasenkatheter",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Neurogene Blasenentleerungsstörung."
+    },
+    {
+      "katalog_id": "med-methylprednisolon-iv",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hochdosiertes Methylprednisolon wird wegen Komplikationen und unsicherem Nutzen nicht routinemäßig empfohlen."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Neurogener Schock",
+      "warum": "Hypotonie mit Bradykardie und warmer Haut; trotzdem immer zuerst Blutung ausschließen."
+    },
+    {
+      "hinweis": "Badeunfall",
+      "warum": "Kopfsprung in flaches Wasser ist eine typische Ursache für HWS-Verletzungen junger Männer."
+    }
+  ],
+  "musterloesung": "Nach einem Kopfsprung in flaches Wasser hat ein 19-Jähriger eine inkomplette Tetraparese (ASIA B) mit Hypotonie, Bradykardie und warmer Haut: neurogener Schock. Blutung ist ausgeschlossen. CT und MRT zeigen eine Luxationsfraktur C5/C6 mit Myelonkontusion. Therapie: Immobilisation, Noradrenalin mit Ziel-MAP 85–90 mmHg, frühe Reposition, Dekompression und Stabilisierung, Intensivtherapie; kein routinemäßiges Methylprednisolon.",
+  "merksatz": "Hypotonie mit Bradykardie und warmer Haut nach HWS-Trauma: neurogener Schock – Vasopressor und früh dekomprimieren.",
+  "quellen": [
+    {
+      "titel": "Schleicher P et al. Treatment of injuries to the subaxial cervical spine: recommendations of the Spine Section of the DGOU. Global Spine J 2018;8(2 Suppl):25S–33S",
+      "herausgeber": "DGOU",
+      "jahr": 2018,
+      "url": "https://doi.org/10.1177/2192568217745062"
+    },
+    {
+      "titel": "S3-Leitlinie Polytrauma/Schwerverletzten-Behandlung (AWMF 187-023)",
+      "herausgeber": "DGU",
+      "url": "https://register.awmf.org/de/leitlinien/detail/187-023"
+    }
+  ],
+  "stand": "2026-12"
+}

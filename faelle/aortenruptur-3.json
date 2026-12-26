@@ -1,0 +1,239 @@
+{
+  "schema": 1,
+  "id": "aortenruptur-3",
+  "kurztitel": "Sturz aus dem dritten Stock, Blutdruck fällt im Schockraum",
+  "krankheitsname": "Traumatische Aortenruptur mit Hämatothorax und Milzverletzung beim Polytrauma",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "Unfallchirurgie",
+    "Gefäßchirurgie",
+    "Notfallmedizin"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 29,
+    "geschlecht": "m",
+    "gewicht_kg": 75,
+    "setting": "Schockraum",
+    "vorstellung": "Ein 29-jähriger Mann ist aus dem dritten Stock gestürzt. Im Schockraum fällt der Blutdruck, er ist kaltschweißig und atmet schnell.",
+    "leitsymptome": [
+      "Schock",
+      "Dyspnoe",
+      "Thoraxschmerz"
+    ],
+    "vitalwerte": {
+      "RR": "78/48 mmHg",
+      "HF": "136/min",
+      "AF": "30/min",
+      "SpO2": "89 %",
+      "Temp": "35,8 °C",
+      "GCS": "13"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Fremdanamnese durch Notarzt: Sturz aus etwa 9 m, kurz bewusstlos, 2 l Kristalloid präklinisch.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Unbekannt."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Atemgeräusch links abgeschwächt, Klopfschall links gedämpft.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Prellmarke linker Oberbauch, Abwehrspannung.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Kaltschweißig, Rekapillarisierung 4 s.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Becken stabil."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-efast",
+      "befund": "Hämatothorax links, freie Flüssigkeit perisplenisch, kein Perikarderguss.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Schnellste Klärung im Schockraum: Hämatothorax, freie Flüssigkeit, Perikarderguss."
+    },
+    {
+      "katalog_id": "bild-roe-thorax-liegend",
+      "befund": "Verschattung links, Mediastinum verbreitert.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Hämatothorax und Mediastinum."
+    },
+    {
+      "katalog_id": "lab-bga-arteriell",
+      "werte": {
+        "p-ph": 7.24,
+        "p-pco2a": 36,
+        "p-po2a": 58,
+        "p-hco3": 15,
+        "p-be": -10,
+        "p-sao2": 88,
+        "p-laktat": 6.2
+      },
+      "bewertung": "obligat",
+      "begruendung": "Laktat und Base Excess zeigen den Schweregrad des Schocks."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 8.1,
+        "p-leuko": 14.0,
+        "p-thrombo": 140
+      },
+      "bewertung": "obligat",
+      "begruendung": "Ausgangswert."
+    },
+    {
+      "katalog_id": "lab-gerinnung",
+      "werte": {
+        "p-quick": 54,
+        "p-inr": 1.5,
+        "p-aptt": 46
+      },
+      "bewertung": "obligat",
+      "begruendung": "Traumainduzierte Koagulopathie."
+    },
+    {
+      "katalog_id": "lab-blutgruppe",
+      "befund": "Notfall-EK 0 negativ, Kreuzprobe läuft.",
+      "bewertung": "obligat",
+      "begruendung": "Massivtransfusion vorbereiten."
+    },
+    {
+      "katalog_id": "bild-ct-trauma",
+      "befund": "Aortenruptur Grad IV am Isthmus mit Extravasat ins Mediastinum, Milzlazeration Grad IV mit aktiver Blutung, Hämatothorax links.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Nach Stabilisierung durch Drainage und Transfusion: Ganzkörper-CT."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Spannungspneumothorax",
+      "spricht_dagegen": "Gedämpfter statt hypersonorer Klopfschall, eFAST zeigt Hämatothorax."
+    },
+    {
+      "name": "Perikardtamponade",
+      "spricht_dagegen": "Kein Perikarderguss im eFAST."
+    },
+    {
+      "name": "Neurogener Schock",
+      "spricht_dagegen": "Tachykardie und Kaltschweißigkeit sprechen für hämorrhagischen Schock."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-thoraxdrainage",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hämatothorax entlasten und Blutverlust quantifizieren."
+    },
+    {
+      "katalog_id": "med-txa",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "1 g über 10 min, dann 1 g über 8 h",
+      "begruendung": "Tranexamsäure so früh wie möglich, innerhalb von 3 Stunden nach Trauma."
+    },
+    {
+      "katalog_id": "med-ek",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hämorrhagischer Schock: frühe Transfusion statt großer Kristalloidmengen."
+    },
+    {
+      "katalog_id": "med-gerinnung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Traumainduzierte Koagulopathie zielgerichtet behandeln (Plasma, Fibrinogen)."
+    },
+    {
+      "katalog_id": "ein-tevar",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Freie Aortenruptur: sofortige endovaskuläre Versorgung im Hybrid-OP."
+    },
+    {
+      "katalog_id": "ein-splenektomie",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Milz",
+      "dosierung": null,
+      "begruendung": "Bei Kreislaufinstabilität und aktiver Milzblutung; alternativ Angioembolisation, wenn sofort verfügbar und Patient ansprechbar auf Volumen."
+    },
+    {
+      "katalog_id": "ein-angioembolisation",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Milz",
+      "dosierung": null,
+      "begruendung": "Bei Ansprechen auf Transfusion im selben Hybrid-Eingriff möglich."
+    },
+    {
+      "katalog_id": "ein-intubation",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hypoxie und Schock; Narkoseeinleitung kreislaufschonend."
+    },
+    {
+      "katalog_id": "med-nacl-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Weitere großzügige Kristalloidgabe verdünnt Gerinnungsfaktoren und verstärkt die Blutung; permissive Hypotension bis zur Blutungskontrolle."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Permissive Hypotension",
+      "warum": "Systolisch 80–90 mmHg bis zur Blutungskontrolle, außer bei Schädel-Hirn-Trauma."
+    },
+    {
+      "hinweis": "Priorisierung",
+      "warum": "Lebensbedrohliche Blutungsquellen gleichzeitig angehen; Hybrid-OP ermöglicht TEVAR und Embolisation in einer Sitzung."
+    }
+  ],
+  "musterloesung": "Nach Sturz aus 9 m zeigt ein Patient einen hämorrhagischen Schock mit Hämatothorax links und freier Flüssigkeit an der Milz. Thoraxdrainage, Tranexamsäure, frühe Transfusion und Gerinnungstherapie stabilisieren ihn. Das CT zeigt eine freie Aortenruptur am Isthmus und eine Milzverletzung Grad IV. Therapie: sofortige TEVAR und Blutungskontrolle der Milz (Splenektomie oder Embolisation), permissive Hypotension statt großer Kristalloidmengen.",
+  "merksatz": "Blutender Polytraumatisierter: Blutstillung, Tranexamsäure und Blut statt Kristalloide.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Polytrauma/Schwerverletzten-Behandlung (AWMF 187-023)",
+      "herausgeber": "DGU",
+      "url": "https://register.awmf.org/de/leitlinien/detail/187-023"
+    },
+    {
+      "titel": "Lee WA et al. Endovascular repair of traumatic thoracic aortic injury: clinical practice guidelines of the Society for Vascular Surgery. J Vasc Surg 2011;53:187–192",
+      "herausgeber": "SVS",
+      "jahr": 2011,
+      "url": "https://doi.org/10.1016/j.jvs.2010.08.027"
+    }
+  ],
+  "stand": "2026-12"
+}

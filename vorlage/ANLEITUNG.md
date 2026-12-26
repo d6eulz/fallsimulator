@@ -155,7 +155,7 @@ Textbefund mit Normalbefund:
 { "id": "bild-mrcp", "name": "MRCP", "kategorie": "Bildgebung", "normalbefund": "Gallenwege und Pankreasgang regelrecht.", "suchbegriffe": ["MRT", "Gallengang"] }
 ```
 
-Kategorien: `Labor`, `Blutgase`, `Urin`, `Mikrobiologie`, `EKG und Funktion`, `Bildgebung`, `Endoskopie`, `Histologie und Genetik`, `Sonstige`. Eine neue Kategorie erscheint automatisch als Filter.
+Kategorien: `Labor`, `Blutgase`, `Urin`, `Mikrobiologie`, `EKG und Funktion`, `Bildgebung`, `Endoskopie`, `Histologie und Genetik`, `Testverfahren`, `Sonstige`. Eine neue Kategorie erscheint automatisch als Filter.
 
 ### Therapie-Eintrag (`katalog/therapie.json`)
 

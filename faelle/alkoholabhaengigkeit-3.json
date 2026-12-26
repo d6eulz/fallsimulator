@@ -1,0 +1,198 @@
+{
+  "schema": 1,
+  "id": "alkoholabhaengigkeit-3",
+  "kurztitel": "Verwirrt, unsicher auf den Beinen und Doppelbilder",
+  "krankheitsname": "Wernicke-Enzephalopathie bei Alkoholabhängigkeit",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "Neurologie",
+    "Psychiatrie",
+    "Notfallmedizin"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 54,
+    "geschlecht": "m",
+    "gewicht_kg": 61,
+    "setting": "Notaufnahme",
+    "vorstellung": "Ein 54-jähriger Mann wird von Nachbarn gebracht. Er sei seit einigen Tagen durcheinander, laufe wie betrunken und sehe doppelt. Er lebt allein und isst kaum.",
+    "leitsymptome": [
+      "Verwirrtheit",
+      "Gangataxie",
+      "Doppelbilder"
+    ],
+    "vitalwerte": {
+      "RR": "118/72 mmHg",
+      "HF": "96/min",
+      "AF": "16/min",
+      "SpO2": "97 %",
+      "Temp": "36,4 °C",
+      "GCS": "13"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Laut Nachbarn täglich Schnaps, seit Wochen kaum gegessen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Kann nicht sagen, welcher Tag ist. Kein Kopfanprall bekannt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Bekannte Alkoholabhängigkeit, mehrere Entzüge.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Desorientiert, horizontaler Blickrichtungsnystagmus, Abduzensparese beidseits, breitbasige Gangataxie, Polyneuropathie mit fehlenden ASR.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Kachektisch, ungepflegt.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Leber tastbar, kein Aszites."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 78,
+      "bewertung": "obligat",
+      "begruendung": "Hypoglykämie als Ursache der Bewusstseinsstörung ausschließen."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 136,
+        "p-k": 3.6,
+        "p-cl": 100
+      },
+      "bewertung": "obligat",
+      "begruendung": "Hyponatriämie ausschließen."
+    },
+    {
+      "katalog_id": "lab-ethanol",
+      "befund": "Ethanol nicht nachweisbar.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Intoxikation abgrenzen."
+    },
+    {
+      "katalog_id": "lab-ammoniak",
+      "wert": 42,
+      "bewertung": "sinnvoll",
+      "begruendung": "Hepatische Enzephalopathie abgrenzen."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Symmetrische Signalanhebung im medialen Thalamus und um den Aquädukt, Corpora mammillaria betont.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Kann typische Signalveränderungen zeigen, ist aber für die Diagnose nicht erforderlich; Therapie nicht verzögern."
+    },
+    {
+      "katalog_id": "bild-ct-schaedel",
+      "befund": "Keine Blutung.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausschluss einer Blutung bei Alkoholkranken mit Verwirrtheit."
+    },
+    {
+      "katalog_id": "dia-lumbalpunktion",
+      "befund": "Nicht indiziert.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Kein Fieber, kein Meningismus."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Alkoholintoxikation",
+      "spricht_dagegen": "Ethanol negativ, Augenmuskelparesen."
+    },
+    {
+      "name": "Hepatische Enzephalopathie",
+      "spricht_dagegen": "Ammoniak normal, Okulomotorikstörung typisch für Wernicke."
+    },
+    {
+      "name": "Kleinhirninfarkt",
+      "spricht_dagegen": "Symmetrische Befunde und typische MRT-Lokalisation."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-thiamin-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "3 × 300–500 mg i.v. täglich über mehrere Tage",
+      "begruendung": "Hochdosiertes Thiamin i.v. sofort bei klinischem Verdacht, ohne auf Bildgebung zu warten."
+    },
+    {
+      "katalog_id": "med-glukose5-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Erst nach Thiamin, um den Mangel nicht zu verschlimmern."
+    },
+    {
+      "katalog_id": "allg-ernaehrung-enteral",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ernährungsaufbau mit Vitaminsubstitution."
+    },
+    {
+      "katalog_id": "allg-entwoehnung",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nach Stabilisierung Suchtbehandlung."
+    },
+    {
+      "katalog_id": "med-glukose40-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Konzentrierte Glukose vor Thiamin kann die Wernicke-Enzephalopathie verschlimmern."
+    },
+    {
+      "katalog_id": "med-benzodiazepin-po",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ohne Entzugssymptome nicht indiziert; verschlechtert die Vigilanz."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Klinische Diagnose",
+      "warum": "Die klassische Trias (Verwirrtheit, Ataxie, Augenmuskelstörung) ist nur bei einem Teil vollständig; bei Verdacht sofort Thiamin."
+    },
+    {
+      "hinweis": "Korsakow-Syndrom",
+      "warum": "Unbehandelt droht ein bleibendes amnestisches Syndrom mit Konfabulationen."
+    }
+  ],
+  "musterloesung": "Ein mangelernährter Alkoholkranker zeigt Verwirrtheit, Gangataxie, Nystagmus und Abduzensparesen: klassische Wernicke-Trias. Glukose, Elektrolyte, Ethanol und Ammoniak schließen andere Ursachen aus, das MRT zeigt typische Veränderungen. Therapie: sofort hochdosiertes Thiamin i.v., erst danach Glukose, Ernährungsaufbau und später Suchtbehandlung.",
+  "merksatz": "Bei Alkoholkranken mit Verwirrtheit: erst Thiamin, dann Glukose.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Screening, Diagnose und Behandlung alkoholbezogener Störungen (AWMF 076-001)",
+      "herausgeber": "DG-Sucht, DGPPN",
+      "jahr": 2021,
+      "url": "https://register.awmf.org/de/leitlinien/detail/076-001"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "id": "hws-fraktur-1",
+  "kurztitel": "Nach einem Auffahrunfall Nackenschmerzen",
+  "krankheitsname": "Stabile Dornfortsatzfraktur C7 nach HWS-Distorsionstrauma",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "Unfallchirurgie",
+    "Orthopädie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 31,
+    "geschlecht": "w",
+    "gewicht_kg": 60,
+    "setting": "Notaufnahme",
+    "vorstellung": "Eine 31-jährige Frau wurde an der Ampel von hinten angefahren (etwa 40 km/h). Sie ist zu Fuß in die Notaufnahme gekommen und hat Schmerzen im unteren Nacken.",
+    "leitsymptome": [
+      "Nackenschmerz"
+    ],
+    "vitalwerte": {
+      "RR": "124/76 mmHg",
+      "HF": "84/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Schmerzen unmittelbar nach dem Unfall, keine Ausstrahlung, kein Kribbeln.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Gesund."
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-wirbelsaeule",
+      "befund": "Druckschmerz über dem Dornfortsatz C7 in der Mittellinie, Rotation eingeschränkt.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Kraft, Sensibilität und Reflexe an allen Extremitäten regelrecht.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Wach, keine Intoxikation, keine ablenkenden Verletzungen.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-ct-hws",
+      "befund": "Isolierte Dornfortsatzfraktur C7 ohne Beteiligung von Wirbelkörper, Bogen oder Facetten, regelrechtes Alignment.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Mittellinien-Druckschmerz ist nach Canadian C-Spine Rule eine Indikation zur Bildgebung; CT ist Methode der Wahl."
+    },
+    {
+      "katalog_id": "bild-roe-hws",
+      "befund": "Fraktur nicht sicher erkennbar.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Das CT ist sensitiver und ersetzt das Röntgen."
+    },
+    {
+      "katalog_id": "bild-mrt-ws",
+      "befund": "Kein Bandschaden.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne neurologisches Defizit und bei isolierter stabiler Fraktur nicht nötig."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "HWS-Distorsion ohne Fraktur",
+      "spricht_dagegen": "CT zeigt Fraktur."
+    },
+    {
+      "name": "Instabile Fraktur mit Bandverletzung",
+      "spricht_dagegen": "Alignment regelrecht, keine Facettenbeteiligung."
+    },
+    {
+      "name": "Bandscheibenvorfall",
+      "spricht_dagegen": "Kein radikuläres Defizit."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-funktionell",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Stabile isolierte Dornfortsatzfrakturen werden funktionell behandelt."
+    },
+    {
+      "katalog_id": "med-ibuprofen-po",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "400–600 mg bis 3 × täglich",
+      "begruendung": "Analgesie."
+    },
+    {
+      "katalog_id": "ein-zervikalstuetze",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kurzzeitig zur Schmerzlinderung möglich, nicht dauerhaft."
+    },
+    {
+      "katalog_id": "ein-spondylodese",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Stabile Fraktur ohne Defizit: keine Operation."
+    },
+    {
+      "katalog_id": "allg-ambulant",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ambulante Behandlung mit Kontrolle."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Canadian C-Spine Rule",
+      "warum": "Hochrisikofaktoren (Alter ab 65, gefährlicher Mechanismus, Parästhesien) und fehlende Niedrigrisikokriterien führen zur Bildgebung."
+    },
+    {
+      "hinweis": "Neurologie dokumentieren",
+      "warum": "Vor und nach jeder Maßnahme."
+    }
+  ],
+  "musterloesung": "Nach einem Heckaufprall hat eine junge Frau Mittellinien-Druckschmerz an C7 ohne neurologische Ausfälle. Nach der Canadian C-Spine Rule ist eine Bildgebung indiziert, das CT zeigt eine isolierte stabile Dornfortsatzfraktur C7. Therapie: funktionell mit Analgesie, eine Zervikalstütze nur kurz zur Schmerzlinderung.",
+  "merksatz": "HWS-Trauma: Canadian C-Spine Rule entscheidet über die Bildgebung, das CT ist Methode der Wahl.",
+  "quellen": [
+    {
+      "titel": "Stiell IG et al. The Canadian C-spine rule for radiography in alert and stable trauma patients. JAMA 2001;286:1841–1848",
+      "jahr": 2001,
+      "url": "https://doi.org/10.1001/jama.286.15.1841"
+    },
+    {
+      "titel": "Schleicher P et al. Treatment of injuries to the subaxial cervical spine: recommendations of the Spine Section of the DGOU. Global Spine J 2018;8(2 Suppl):25S–33S",
+      "herausgeber": "DGOU",
+      "jahr": 2018,
+      "url": "https://doi.org/10.1177/2192568217745062"
+    }
+  ],
+  "stand": "2026-12"
+}

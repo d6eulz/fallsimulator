@@ -1,0 +1,208 @@
+{
+  "schema": 1,
+  "id": "alkoholabhaengigkeit-2",
+  "kurztitel": "Zitternd und schwitzend am zweiten Tag nach einer Operation",
+  "krankheitsname": "Alkoholentzugssyndrom nach Hüftoperation",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "Psychiatrie",
+    "Innere",
+    "Unfallchirurgie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 62,
+    "geschlecht": "m",
+    "gewicht_kg": 74,
+    "setting": "Unfallchirurgische Station",
+    "vorstellung": "Ein 62-jähriger Mann wurde vor 36 Stunden an einer Schenkelhalsfraktur operiert. Die Pflege meldet, er sei unruhig, zittere, schwitze stark und wolle nach Hause.",
+    "leitsymptome": [
+      "Tremor",
+      "Schwitzen",
+      "Unruhe"
+    ],
+    "vitalwerte": {
+      "RR": "168/98 mmHg",
+      "HF": "118/min",
+      "AF": "20/min",
+      "SpO2": "96 %",
+      "Temp": "37,8 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Laut Ehefrau trinkt er seit Jahren täglich eine Flasche Wein und mehrere Schnäpse. Bei Aufnahme hatte er das nicht angegeben.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Fühlt sich ängstlich, sieht keine Dinge, die nicht da sind. Letzter Alkohol vor zwei Tagen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Vor drei Jahren ein Krampfanfall „nach einer Feier“.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Postoperativ Enoxaparin und Metamizol."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Wach, orientiert, grobschlägiger Tremor, keine fokalen Ausfälle, kein Nystagmus.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Schwitzig, unruhig, ängstlich.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Operationswunde Hüfte reizlos."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "test-ciwa",
+      "befund": "CIWA-Ar 19: mittelschweres Entzugssyndrom.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Ein Entzugsscore steuert die symptomgetriggerte Medikation."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 134,
+        "p-k": 3.3,
+        "p-cl": 99
+      },
+      "bewertung": "obligat",
+      "begruendung": "Elektrolytstörungen senken die Krampfschwelle."
+    },
+    {
+      "katalog_id": "lab-magnesium",
+      "wert": 0.58,
+      "bewertung": "obligat",
+      "begruendung": "Hypomagnesiämie ist häufig und begünstigt Krampfanfälle."
+    },
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 94,
+      "bewertung": "sinnvoll",
+      "begruendung": "Hypoglykämie ausschließen."
+    },
+    {
+      "katalog_id": "lab-crp",
+      "wert": 38,
+      "bewertung": "sinnvoll",
+      "begruendung": "Infektion als Ursache von Fieber und Tachykardie ausschließen."
+    },
+    {
+      "katalog_id": "lab-leber",
+      "werte": {
+        "p-alt": 60,
+        "p-ast": 110,
+        "p-ggt": 310,
+        "p-bili": 1.1
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Folgeschäden und Medikamentenwahl."
+    },
+    {
+      "katalog_id": "bild-ct-schaedel",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne fokale Zeichen oder Sturz nicht nötig."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Postoperatives Delir anderer Ursache",
+      "spricht_dagegen": "Orientiert, keine Halluzinationen, typischer Zeitpunkt nach letztem Alkohol."
+    },
+    {
+      "name": "Sepsis",
+      "spricht_dagegen": "Wunde reizlos, CRP nur gering erhöht."
+    },
+    {
+      "name": "Hyperthyreose",
+      "spricht_dagegen": "Zeitlicher Zusammenhang mit Alkoholkarenz."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-benzodiazepin-po",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "z. B. Diazepam 10–20 mg p.o., Wiederholung nach CIWA-Ar; bei Leberschaden Oxazepam oder Lorazepam",
+      "begruendung": "Benzodiazepine sind Mittel der Wahl im Alkoholentzug und verhindern Krampfanfälle und Delir; Gabe nach Score."
+    },
+    {
+      "katalog_id": "med-thiamin-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "100–300 mg i.v. täglich",
+      "begruendung": "Thiamin vor jeder Glukosegabe beugt der Wernicke-Enzephalopathie vor."
+    },
+    {
+      "katalog_id": "med-kcl-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hypokaliämie ausgleichen."
+    },
+    {
+      "katalog_id": "allg-entwoehnung",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nach dem akuten Entzug Motivation zu Entwöhnungsbehandlung und Suchtkonsil."
+    },
+    {
+      "katalog_id": "med-glukose5-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Glukose ohne vorheriges Thiamin kann bei Mangel eine Wernicke-Enzephalopathie auslösen."
+    },
+    {
+      "katalog_id": "med-metoprolol-iv",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Betablocker allein maskieren Entzugssymptome und verhindern keine Krampfanfälle."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Entzug im Krankenhaus",
+      "warum": "Bei jedem Patienten den Alkoholkonsum erfragen; Entzugssyndrome beginnen 6–24 Stunden nach dem letzten Konsum."
+    },
+    {
+      "hinweis": "Krampfanamnese",
+      "warum": "Frühere Entzugskrampfanfälle erhöhen das Risiko für Anfälle und Delir."
+    }
+  ],
+  "musterloesung": "Ein 62-Jähriger entwickelt 36 Stunden nach einer Hüftoperation Tremor, Schwitzen, Tachykardie und Unruhe. Die Fremdanamnese ergibt jahrelangen schweren Alkoholkonsum und einen früheren Entzugskrampfanfall. CIWA-Ar 19, Hypokaliämie und Hypomagnesiämie. Therapie: symptomgetriggerte Benzodiazepine, Thiamin vor Glukose, Kalium- und Magnesiumausgleich und Suchtkonsil.",
+  "merksatz": "Alkoholentzug: Benzodiazepine nach Score und Thiamin vor Glukose.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Screening, Diagnose und Behandlung alkoholbezogener Störungen (AWMF 076-001)",
+      "herausgeber": "DG-Sucht, DGPPN",
+      "jahr": 2021,
+      "url": "https://register.awmf.org/de/leitlinien/detail/076-001"
+    }
+  ],
+  "stand": "2026-12"
+}

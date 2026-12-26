@@ -1,0 +1,204 @@
+{
+  "schema": 1,
+  "id": "abdominaltrauma-3",
+  "kurztitel": "Nach einem Auffahrunfall erst kaum Beschwerden, am nächsten Tag Fieber und harter Bauch",
+  "krankheitsname": "Dünndarmperforation nach Gurttrauma (verzögert erkannte Hohlorganverletzung)",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "Viszeralchirurgie",
+    "Unfallchirurgie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 36,
+    "geschlecht": "w",
+    "gewicht_kg": 62,
+    "setting": "Unfallchirurgische Station",
+    "vorstellung": "Eine 36-jährige Beifahrerin wurde nach einem Frontalunfall mit Beckengurt-Prellmarke zur Überwachung aufgenommen. Das erste CT war bis auf etwas freie Flüssigkeit unauffällig. 20 Stunden später hat sie Fieber und zunehmende Bauchschmerzen.",
+    "leitsymptome": [
+      "zunehmende Bauchschmerzen",
+      "Fieber",
+      "Übelkeit"
+    ],
+    "vitalwerte": {
+      "RR": "108/66 mmHg",
+      "HF": "118/min",
+      "AF": "22/min",
+      "SpO2": "96 %",
+      "Temp": "38,6 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Schmerzen erst mäßig, seit Stunden stark und im ganzen Bauch.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vegetativ",
+      "antwort": "Erbrechen, kein Stuhlgang, keine Winde.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Analgesie mit Metamizol und Piritramid seit Aufnahme.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Quere Gurtmarke im Unterbauch, brettharte Abwehrspannung, Darmgeräusche spärlich.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-wirbelsaeule",
+      "befund": "Druckschmerz LWK 2.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Krank wirkend, schwitzig."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-ct-abdomen",
+      "befund": "Freie Luft, zunehmend freie Flüssigkeit, verdickte Dünndarmwand im Jejunum, Chance-Fraktur LWK 2.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Kontrolle bei klinischer Verschlechterung."
+    },
+    {
+      "katalog_id": "lab-crp",
+      "wert": 168,
+      "bewertung": "obligat",
+      "begruendung": "Peritonitis."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 12.1,
+        "p-leuko": 18.2,
+        "p-thrombo": 240
+      },
+      "bewertung": "obligat",
+      "begruendung": "Leukozytose."
+    },
+    {
+      "katalog_id": "lab-bga-venoes",
+      "werte": {
+        "p-ph": 7.33,
+        "p-pco2v": 42,
+        "p-hco3": 20,
+        "p-be": -5,
+        "p-laktat": 3.1,
+        "p-k": 3.9
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Laktat als Hinweis auf Sepsis bzw. Ischämie."
+    },
+    {
+      "katalog_id": "lab-lipase",
+      "wert": 48,
+      "bewertung": "sinnvoll",
+      "begruendung": "Pankreasverletzung abgrenzen."
+    },
+    {
+      "katalog_id": "lab-blutkultur",
+      "befund": "Ausstehend.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Vor Antibiose."
+    },
+    {
+      "katalog_id": "bild-roe-thorax",
+      "befund": "Subphrenische Luftsichel.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Freie Luft ist im CT bereits nachgewiesen."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Pankreasverletzung",
+      "spricht_dagegen": "Lipase normal, freie Luft."
+    },
+    {
+      "name": "Postoperativer bzw. reflektorischer Ileus",
+      "spricht_dagegen": "Freie Luft und Peritonitis."
+    },
+    {
+      "name": "Mesenterialeinriss mit Darmischämie",
+      "spricht_dagegen": "Freie Luft spricht für Perforation; intraoperativ Mesenterium mitbeurteilen."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-laparotomie",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hohlorganperforation mit Peritonitis: sofortige Operation (Übernähung oder Segmentresektion)."
+    },
+    {
+      "katalog_id": "med-piptazo-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "4,5 g i.v. alle 8 h",
+      "begruendung": "Kalkulierte Antibiose der sekundären Peritonitis."
+    },
+    {
+      "katalog_id": "med-balanciert-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Volumentherapie bei beginnender Sepsis."
+    },
+    {
+      "katalog_id": "ein-spondylodese",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Die Chance-Fraktur ist instabil und wird nach Stabilisierung des Patienten operativ versorgt."
+    },
+    {
+      "katalog_id": "ein-magensonde",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Entlastung bei Erbrechen und Ileus."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Freie Luft mit Peritonitis heißt Operation, weiteres Abwarten erhöht die Letalität."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Gurtzeichen",
+      "warum": "Quere Prellmarke im Unterbauch: an Hohlorgan- und Mesenterialverletzungen sowie Chance-Fraktur denken."
+    },
+    {
+      "hinweis": "CT übersieht Hohlorganverletzungen",
+      "warum": "Freie Flüssigkeit ohne Parenchymverletzung ist verdächtig; klinische Re-Evaluation."
+    }
+  ],
+  "musterloesung": "Nach einem Frontalunfall mit Gurtmarke war das erste CT bis auf etwas freie Flüssigkeit unauffällig. 20 Stunden später entwickelt die Patientin Fieber und Peritonitis, das Kontroll-CT zeigt freie Luft, eine Jejunumwandverdickung und eine Chance-Fraktur LWK 2. Therapie: Antibiose, Volumen und sofortige Laparotomie; die instabile Wirbelfraktur wird danach operativ versorgt.",
+  "merksatz": "Gurtmarke plus freie Flüssigkeit ohne Organverletzung: an Darmperforation denken und klinisch nachuntersuchen.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Polytrauma/Schwerverletzten-Behandlung (AWMF 187-023)",
+      "herausgeber": "DGU",
+      "url": "https://register.awmf.org/de/leitlinien/detail/187-023"
+    }
+  ],
+  "stand": "2026-12"
+}

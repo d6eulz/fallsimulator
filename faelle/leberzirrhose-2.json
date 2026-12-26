@@ -1,0 +1,242 @@
+{
+  "schema": 1,
+  "id": "leberzirrhose-2",
+  "kurztitel": "Dicker Bauch, Fieber und plötzlich verlangsamt",
+  "krankheitsname": "Dekompensierte Leberzirrhose mit spontan bakterieller Peritonitis und hepatischer Enzephalopathie",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "Gastroenterologie",
+    "Innere"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 63,
+    "geschlecht": "m",
+    "gewicht_kg": 78,
+    "setting": "Notaufnahme",
+    "vorstellung": "Ein 63-jähriger Mann mit bekannter alkoholischer Leberzirrhose wird von seiner Frau gebracht. Der Bauch sei in den letzten Wochen dicker geworden, seit zwei Tagen sei er verlangsamt und verwirrt, heute leichtes Fieber.",
+    "leitsymptome": [
+      "Aszites",
+      "Verwirrtheit",
+      "Fieber"
+    ],
+    "vitalwerte": {
+      "RR": "104/62 mmHg",
+      "HF": "96/min",
+      "AF": "18/min",
+      "SpO2": "96 %",
+      "Temp": "38,0 °C",
+      "GCS": "14"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Alkoholische Zirrhose seit drei Jahren, Child B. Trinkt seit einem Jahr nicht mehr.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Spironolacton 100 mg, Propranolol 40 mg zweimal täglich.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Seit drei Tagen kaum Stuhlgang, Bauch diffus druckempfindlich.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-allergien",
+      "antwort": "Keine."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Ausladendes Abdomen mit Aszites, diffuser leichter Druckschmerz, keine Abwehrspannung.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Verlangsamt, zeitlich desorientiert, Flapping-Tremor.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Ikterus, Spider naevi.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-aszitespunktion",
+      "befund": "Trüb, 680 neutrophile Granulozyten/µl, Gesamteiweiß 0,8 g/dl, Kultur ausstehend.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Bei jeder Dekompensation und nicht elektiver Aufnahme soll punktiert werden; über 250 neutrophile Granulozyten/µl sichern die SBP."
+    },
+    {
+      "katalog_id": "lab-blutkultur",
+      "befund": "E. coli in 1 von 2 Flaschen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Vor Antibiose, auch Aszites in Blutkulturflaschen."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 1.6,
+        "p-harnstoff": 58
+      },
+      "bewertung": "obligat",
+      "begruendung": "SBP führt häufig zum Nierenversagen (hepatorenales Syndrom)."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 129,
+        "p-k": 3.2,
+        "p-cl": 96
+      },
+      "bewertung": "obligat",
+      "begruendung": "Hyponatriämie und Hypokaliämie fördern die Enzephalopathie."
+    },
+    {
+      "katalog_id": "lab-leber",
+      "werte": {
+        "p-alt": 38,
+        "p-ast": 64,
+        "p-ggt": 110,
+        "p-bili": 3.8
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Verlauf der Leberfunktion."
+    },
+    {
+      "katalog_id": "lab-gerinnung",
+      "werte": {
+        "p-quick": 48,
+        "p-inr": 1.7,
+        "p-aptt": 38
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "MELD-Score."
+    },
+    {
+      "katalog_id": "lab-crp",
+      "wert": 86,
+      "bewertung": "sinnvoll",
+      "begruendung": "Infektparameter."
+    },
+    {
+      "katalog_id": "lab-ammoniak",
+      "wert": 98,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Die hepatische Enzephalopathie ist eine klinische Diagnose; Ammoniak ändert die Therapie nicht."
+    },
+    {
+      "katalog_id": "bild-ct-schaedel",
+      "befund": "Keine Blutung.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Bei Zirrhose und Gerinnungsstörung mit Verwirrtheit Blutung ausschließen, wenn Sturz nicht sicher ausgeschlossen."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Sekundäre Peritonitis (Perforation)",
+      "spricht_dagegen": "Polymikrobielle Kultur und sehr hohes Eiweiß fehlen, keine freie Luft."
+    },
+    {
+      "name": "Alkoholentzugsdelir",
+      "spricht_dagegen": "Seit einem Jahr abstinent, Flapping-Tremor."
+    },
+    {
+      "name": "Subdurales Hämatom",
+      "spricht_dagegen": "CT ohne Blutung."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-ceftriaxon-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "2 g i.v. täglich",
+      "begruendung": "Ambulant erworbene SBP: Drittgenerations-Cephalosporin sofort nach Punktion."
+    },
+    {
+      "katalog_id": "med-albumin-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "1,5 g/kg an Tag 1, 1 g/kg an Tag 3",
+      "begruendung": "Albumin an Tag 1 und 3 senkt das Risiko für Nierenversagen und Tod bei SBP."
+    },
+    {
+      "katalog_id": "med-lactulose-po",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "3 × 20–30 ml",
+      "begruendung": "Therapie der hepatischen Enzephalopathie, Ziel 2–3 weiche Stühle täglich; Auslöser (Infektion, Obstipation) mitbehandeln."
+    },
+    {
+      "katalog_id": "med-diuretika-po",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei SBP mit Nierenfunktionsverschlechterung und Hyponatriämie Diuretika pausieren."
+    },
+    {
+      "katalog_id": "med-nsbb-po",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei SBP mit Hypotonie und Nierenversagen Betablocker pausieren oder reduzieren."
+    },
+    {
+      "katalog_id": "med-kcl-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hypokaliämie begünstigt die Enzephalopathie."
+    },
+    {
+      "katalog_id": "allg-ernaehrung-enteral",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Keine Eiweißrestriktion bei Enzephalopathie."
+    },
+    {
+      "katalog_id": "med-lorazepam-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Benzodiazepine verschlechtern die hepatische Enzephalopathie."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Punktieren trotz Gerinnungsstörung",
+      "warum": "Eine Aszitespunktion ist trotz erhöhter INR und niedriger Thrombozyten sicher; keine routinemäßige Plasmagabe."
+    },
+    {
+      "hinweis": "Sekundärprophylaxe",
+      "warum": "Nach einer SBP dauerhafte Antibiotikaprophylaxe und Prüfung der Lebertransplantation."
+    }
+  ],
+  "musterloesung": "Ein Patient mit alkoholischer Zirrhose ist mit Aszites, Fieber und hepatischer Enzephalopathie dekompensiert. Die Aszitespunktion zeigt 680 Neutrophile/µl: spontan bakterielle Peritonitis, Kreatinin steigt. Therapie: Ceftriaxon, Albumin an Tag 1 und 3, Lactulose, Diuretika und Betablocker pausieren, Elektrolytausgleich, keine Benzodiazepine; danach Sekundärprophylaxe und Transplantationsabklärung.",
+  "merksatz": "Jede Dekompensation der Zirrhose: Aszites punktieren – über 250 Neutrophile/µl heißt SBP, dann Antibiotikum plus Albumin.",
+  "quellen": [
+    {
+      "titel": "Gerbes AL et al. Aktualisierte S2k-Leitlinie Komplikationen der Leberzirrhose (AWMF 021-017). Z Gastroenterol 2019;57:611–680",
+      "herausgeber": "DGVS",
+      "jahr": 2019,
+      "url": "https://doi.org/10.1055/a-0873-4658"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -1,21 +1,48 @@
 {
-  "erzeugt": "2026-12-26T11:10:27.157Z",
+  "erzeugt": "2026-12-26T11:26:52.367Z",
   "dateien": [
+    "abdominaltrauma-1.json",
+    "abdominaltrauma-2.json",
+    "abdominaltrauma-3.json",
     "acanthosis-nigricans-maligna-1.json",
     "acanthosis-nigricans-maligna-2.json",
     "acanthosis-nigricans-maligna-3.json",
+    "alkoholabhaengigkeit-1.json",
+    "alkoholabhaengigkeit-2.json",
+    "alkoholabhaengigkeit-3.json",
+    "alkoholfolgen-1.json",
+    "alkoholfolgen-2.json",
+    "alkoholfolgen-3.json",
+    "aortenruptur-1.json",
+    "aortenruptur-2.json",
+    "aortenruptur-3.json",
+    "barotrauma-1.json",
+    "barotrauma-2.json",
+    "barotrauma-3.json",
     "brca-1.json",
     "brca-2.json",
     "brca-3.json",
+    "epiduralhaematom-1.json",
+    "epiduralhaematom-2.json",
+    "epiduralhaematom-3.json",
     "fap-1.json",
     "fap-2.json",
     "fap-3.json",
+    "frakturen-1.json",
+    "frakturen-2.json",
+    "frakturen-3.json",
     "hirnmetastasen-1.json",
     "hirnmetastasen-2.json",
     "hirnmetastasen-3.json",
+    "hws-fraktur-1.json",
+    "hws-fraktur-2.json",
+    "hws-fraktur-3.json",
     "kolorektales-karzinom-1.json",
     "kolorektales-karzinom-2.json",
     "kolorektales-karzinom-3.json",
+    "leberzirrhose-1.json",
+    "leberzirrhose-2.json",
+    "leberzirrhose-3.json",
     "lungenkarzinom-1.json",
     "lungenkarzinom-2.json",
     "lungenkarzinom-3.json",
@@ -36,9 +63,30 @@
     "melanom-3.json",
     "multiples-myelom-1.json",
     "multiples-myelom-2.json",
-    "multiples-myelom-3.json"
+    "multiples-myelom-3.json",
+    "pankreatitis-1.json",
+    "pankreatitis-2.json",
+    "pankreatitis-3.json",
+    "polytrauma-1.json",
+    "polytrauma-2.json",
+    "polytrauma-3.json",
+    "verbrennung-1.json",
+    "verbrennung-2.json",
+    "verbrennung-3.json"
   ],
-  "gueltig": 36,
-  "pruefung": [],
+  "gueltig": 72,
+  "pruefung": [
+    {
+      "datei": "faelle/verbrennung-1.json",
+      "fehler": [],
+      "warnungen": [
+        {
+          "datei": "faelle/verbrennung-1.json",
+          "feld": "diagnostik",
+          "meldung": "keine obligate Diagnostik angegeben"
+        }
+      ]
+    }
+  ],
   "kataloge": []
 }

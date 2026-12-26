@@ -1,0 +1,156 @@
+{
+  "schema": 1,
+  "id": "barotrauma-1",
+  "kurztitel": "Nach dem Tauchgang dumpfes Ohr und Ohrenschmerzen",
+  "krankheitsname": "Mittelohrbarotrauma beim Abtauchen",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "HNO",
+    "Tauchmedizin"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 28,
+    "geschlecht": "w",
+    "gewicht_kg": 61,
+    "setting": "HNO-Ambulanz",
+    "vorstellung": "Eine 28-jährige Taucherin hatte beim Abtauchen Probleme mit dem Druckausgleich, weil sie erkältet war. Seitdem hat sie Schmerzen im rechten Ohr und hört dumpf.",
+    "leitsymptome": [
+      "Ohrenschmerzen",
+      "Hörminderung",
+      "Druckgefühl"
+    ],
+    "vitalwerte": {
+      "RR": "118/74 mmHg",
+      "HF": "72/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,8 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Tauchgang auf 12 m, langsamer Aufstieg. Kein Schwindel, kein Ohrgeräusch.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Schnupfen seit drei Tagen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Nasenschleimhaut geschwollen.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Kein Nystagmus, Romberg sicher, Hirnnerven regelrecht.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-otoskopie",
+      "befund": "Rechts gerötetes, retrahiertes Trommelfell mit Einblutungen und Paukenerguss, keine Perforation.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Sichert das Barotrauma und schließt eine Perforation aus."
+    },
+    {
+      "katalog_id": "dia-audiometrie",
+      "befund": "Schallleitungsschwerhörigkeit rechts um 20 dB, Knochenleitung normal.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Schallleitungsstörung bestätigen und Innenohrbeteiligung ausschließen."
+    },
+    {
+      "katalog_id": "bild-ct-schaedel",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Kein Hinweis auf Innenohr- oder zentrale Beteiligung."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Innenohrbarotrauma",
+      "spricht_dagegen": "Knochenleitung normal, kein Schwindel, kein Tinnitus."
+    },
+    {
+      "name": "Akute Otitis media",
+      "spricht_dagegen": "Zeitlicher Zusammenhang mit dem Abtauchen, kein Fieber."
+    },
+    {
+      "name": "Dekompressionskrankheit des Innenohrs",
+      "spricht_dagegen": "Beschwerden beim Abtauchen, keine vestibulären Symptome."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-nasenspray",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "z. B. Xylometazolin bis 3 × täglich, maximal 7 Tage",
+      "begruendung": "Abschwellung der Tubenschleimhaut erleichtert die Belüftung."
+    },
+    {
+      "katalog_id": "med-ibuprofen-po",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "400 mg bei Bedarf",
+      "begruendung": "Analgesie."
+    },
+    {
+      "katalog_id": "allg-tauchpause",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Tauch- und Flugpause bis zur Normalisierung von Trommelfell und Hörvermögen."
+    },
+    {
+      "katalog_id": "allg-ambulant",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "HNO-Kontrolle mit Audiogramm."
+    },
+    {
+      "katalog_id": "ein-hbo",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ein Mittelohrbarotrauma ist keine Indikation für eine Druckkammer; die Kompression würde es verschlechtern."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Nicht erkältet tauchen",
+      "warum": "Geschwollene Schleimhaut verhindert den Druckausgleich."
+    },
+    {
+      "hinweis": "Innenohr mitdenken",
+      "warum": "Schwindel, Tinnitus oder Innenohrschwerhörigkeit erfordern sofortige HNO-Abklärung."
+    }
+  ],
+  "musterloesung": "Eine erkältete Taucherin hat nach Problemen beim Druckausgleich Ohrenschmerzen und Hörminderung. Otoskopisch gerötetes, eingeblutetes Trommelfell mit Paukenerguss, audiometrisch Schallleitungsschwerhörigkeit ohne Innenohrbeteiligung: Mittelohrbarotrauma. Therapie: abschwellendes Nasenspray, Analgesie und Tauch- und Flugpause bis zur Heilung.",
+  "merksatz": "Mittelohrbarotrauma entsteht beim Abtauchen: abschwellen, Schmerz behandeln, Pause bis zur Heilung.",
+  "quellen": [
+    {
+      "titel": "Jüttner B et al. S2k-Leitlinie Tauchunfall (AWMF 072-001). GMS Ger Med Sci 2023;21:Doc01",
+      "herausgeber": "GTÜM, SUHMS",
+      "jahr": 2023,
+      "url": "https://doi.org/10.3205/000315"
+    }
+  ],
+  "stand": "2026-12"
+}

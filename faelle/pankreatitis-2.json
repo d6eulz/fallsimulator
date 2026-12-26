@@ -1,0 +1,217 @@
+{
+  "schema": 1,
+  "id": "pankreatitis-2",
+  "kurztitel": "Oberbauchschmerzen, gelbe Augen und Schüttelfrost",
+  "krankheitsname": "Akute biliäre Pankreatitis mit Cholangitis",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "Gastroenterologie",
+    "Viszeralchirurgie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 67,
+    "geschlecht": "w",
+    "gewicht_kg": 74,
+    "setting": "Notaufnahme",
+    "vorstellung": "Eine 67-jährige Frau hat seit gestern starke Oberbauchschmerzen. Heute kamen Schüttelfrost hinzu, der Urin ist dunkel und die Augen sind gelb.",
+    "leitsymptome": [
+      "Oberbauchschmerz",
+      "Ikterus",
+      "Schüttelfrost"
+    ],
+    "vitalwerte": {
+      "RR": "112/68 mmHg",
+      "HF": "108/min",
+      "AF": "20/min",
+      "SpO2": "96 %",
+      "Temp": "38,9 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Gallensteine seit Jahren bekannt, mehrere Koliken.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Trinkt keinen Alkohol.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Heller Stuhl, dunkler Urin seit heute Morgen.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Druckschmerz im Epigastrium und rechten Oberbauch.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Ikterus.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-lipase",
+      "wert": 2300,
+      "bewertung": "obligat",
+      "begruendung": "Diagnose der Pankreatitis."
+    },
+    {
+      "katalog_id": "lab-leber",
+      "werte": {
+        "p-alt": 320,
+        "p-ast": 260,
+        "p-ggt": 540,
+        "p-bili": 4.8
+      },
+      "bewertung": "obligat",
+      "begruendung": "Cholestase und ALT-Erhöhung sprechen für biliäre Ursache."
+    },
+    {
+      "katalog_id": "bild-sono-abdomen",
+      "befund": "Cholezystolithiasis, DHC auf 11 mm erweitert, präpapillärer Stein vermutet, Pankreas ödematös.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Gallensteine und erweiterter Gallengang."
+    },
+    {
+      "katalog_id": "lab-blutkultur",
+      "befund": "E. coli.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Cholangitis vor Antibiose."
+    },
+    {
+      "katalog_id": "lab-crp",
+      "wert": 142,
+      "bewertung": "sinnvoll",
+      "begruendung": "Entzündung."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 13.0,
+        "p-leuko": 17.8,
+        "p-thrombo": 190
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Leukozytose."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 1.1,
+        "p-harnstoff": 40
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Organfunktion."
+    },
+    {
+      "katalog_id": "bild-endosono",
+      "befund": "Präpapillärer Stein im DHC.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Bei unklarem Steinnachweis vor ERCP; hier bei Cholangitis nicht abwarten."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Alkoholische Pankreatitis",
+      "spricht_dagegen": "Kein Alkohol, Steine und Cholestase."
+    },
+    {
+      "name": "Akute Cholezystitis",
+      "spricht_dagegen": "Lipase stark erhöht, erweiterter Gallengang."
+    },
+    {
+      "name": "Pankreaskopfkarzinom",
+      "spricht_dagegen": "Akuter Beginn mit Fieber und Steinnachweis."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-ercp",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Biliäre Pankreatitis mit Cholangitis: ERCP mit Papillotomie und Steinextraktion innerhalb von 24 Stunden."
+    },
+    {
+      "katalog_id": "med-piptazo-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "4,5 g i.v. alle 8 h",
+      "begruendung": "Cholangitis erfordert Antibiotika (hier nicht prophylaktisch, sondern therapeutisch)."
+    },
+    {
+      "katalog_id": "med-balanciert-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Volumentherapie."
+    },
+    {
+      "katalog_id": "med-morphin-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Analgesie."
+    },
+    {
+      "katalog_id": "ein-cholezystektomie",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei milder biliärer Pankreatitis Cholezystektomie noch während desselben Aufenthalts, um Rezidive zu verhindern."
+    },
+    {
+      "katalog_id": "allg-ernaehrung-enteral",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Früher oraler Kostaufbau."
+    },
+    {
+      "katalog_id": "ein-laparotomie",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Offene Gallengangsrevision ist bei verfügbarer ERCP nicht indiziert."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "ERCP-Indikation",
+      "warum": "Nur bei Cholangitis oder Gallengangsobstruktion; ohne beides keine frühe ERCP."
+    },
+    {
+      "hinweis": "Cholezystektomie nicht aufschieben",
+      "warum": "Wartezeit von Wochen erhöht das Rezidivrisiko deutlich."
+    }
+  ],
+  "musterloesung": "Eine Patientin mit bekannten Gallensteinen hat Oberbauchschmerzen, Lipase-Erhöhung, Ikterus, Fieber und einen erweiterten Gallengang mit präpapillärem Stein: biliäre Pankreatitis mit Cholangitis. Therapie: Antibiose, Volumen, ERCP mit Papillotomie und Steinextraktion innerhalb von 24 Stunden und Cholezystektomie noch im selben Aufenthalt.",
+  "merksatz": "Biliäre Pankreatitis: ERCP nur bei Cholangitis oder Obstruktion, Cholezystektomie im selben Aufenthalt.",
+  "quellen": [
+    {
+      "titel": "Beyer G et al. S3-Leitlinie Pankreatitis (AWMF 021-003). Z Gastroenterol 2022;60:419–521",
+      "herausgeber": "DGVS",
+      "jahr": 2022,
+      "url": "https://doi.org/10.1055/a-1735-3864"
+    }
+  ],
+  "stand": "2026-12"
+}

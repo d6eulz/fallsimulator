@@ -1,0 +1,206 @@
+{
+  "schema": 1,
+  "id": "abdominaltrauma-2",
+  "kurztitel": "Vom Pferd getreten, Bauch wird dick und Blutdruck fällt",
+  "krankheitsname": "Stumpfes Abdominaltrauma mit Leberruptur und hämorrhagischem Schock",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "Viszeralchirurgie",
+    "Notfallmedizin"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 47,
+    "geschlecht": "w",
+    "gewicht_kg": 68,
+    "setting": "Schockraum",
+    "vorstellung": "Eine 47-jährige Reiterin wurde von einem Pferd in den rechten Oberbauch getreten. Sie ist blass, unruhig und klagt über starke Bauchschmerzen.",
+    "leitsymptome": [
+      "Bauchschmerz",
+      "Schwindel",
+      "Blässe"
+    ],
+    "vitalwerte": {
+      "RR": "78/46 mmHg",
+      "HF": "134/min",
+      "AF": "26/min",
+      "SpO2": "96 %",
+      "Temp": "36,0 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Unfall vor 40 Minuten, Schmerzen im ganzen Bauch zunehmend.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Huftrittmarke rechter Oberbauch, Abdomen gespannt, diffuser Druckschmerz.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Kaltschweißig, Rekapillarisierung 4 s.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Seitengleiches Atemgeräusch.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-efast",
+      "befund": "Reichlich freie Flüssigkeit im Morison-Pouch, perisplenisch und im Douglas.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Beim instabilen Patienten zeigt eine positive eFAST die Indikation zur Notfalllaparotomie."
+    },
+    {
+      "katalog_id": "lab-bga-arteriell",
+      "werte": {
+        "p-ph": 7.22,
+        "p-pco2a": 33,
+        "p-po2a": 88,
+        "p-hco3": 14,
+        "p-be": -11,
+        "p-sao2": 96,
+        "p-laktat": 5.8
+      },
+      "bewertung": "obligat",
+      "begruendung": "Schockindikatoren."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 8.8,
+        "p-leuko": 14.6,
+        "p-thrombo": 180
+      },
+      "bewertung": "obligat",
+      "begruendung": "Ausgangswert."
+    },
+    {
+      "katalog_id": "lab-blutgruppe",
+      "befund": "Notfall-EK 0 negativ.",
+      "bewertung": "obligat",
+      "begruendung": "Massivtransfusion."
+    },
+    {
+      "katalog_id": "lab-gerinnung",
+      "werte": {
+        "p-quick": 62,
+        "p-inr": 1.4,
+        "p-aptt": 40
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Koagulopathie."
+    },
+    {
+      "katalog_id": "bild-ct-abdomen",
+      "befund": "Nicht durchgeführt.",
+      "bewertung": "kontraindiziert",
+      "begruendung": "Ein kreislaufinstabiler, nicht auf Volumen ansprechender Patient gehört nicht ins CT, sondern in den OP."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Milzruptur",
+      "spricht_dagegen": "Trittstelle rechts; intraoperativ Leberverletzung, aber zweite Quelle muss exploriert werden."
+    },
+    {
+      "name": "Beckenfraktur mit Blutung",
+      "spricht_dagegen": "Becken stabil, kein entsprechender Mechanismus."
+    },
+    {
+      "name": "Spannungspneumothorax",
+      "spricht_dagegen": "Seitengleiches Atemgeräusch."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-laparotomie",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Instabil plus positive eFAST: sofortige Notfalllaparotomie mit Damage-Control-Prinzip (Blutungskontrolle, Leberpacking)."
+    },
+    {
+      "katalog_id": "med-txa",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "1 g über 10 min, dann 1 g über 8 h",
+      "begruendung": "Früh, innerhalb von 3 Stunden."
+    },
+    {
+      "katalog_id": "med-ek",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Transfusion statt Kristalloide."
+    },
+    {
+      "katalog_id": "med-gerinnung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Plasma und Fibrinogen."
+    },
+    {
+      "katalog_id": "allg-intensiv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nach Damage-Control-OP Stabilisierung, Second-Look nach 24–48 Stunden."
+    },
+    {
+      "katalog_id": "ein-angioembolisation",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei fehlendem Ansprechen auf Volumen ist der OP der schnellere Weg zur Blutstillung."
+    },
+    {
+      "katalog_id": "med-nacl-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Großvolumige Kristalloide verstärken die Koagulopathie."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Responder-Konzept",
+      "warum": "Nur wer auf Volumen anspricht, darf ins CT; Nonresponder direkt in den OP."
+    },
+    {
+      "hinweis": "Damage Control",
+      "warum": "Blutung und Kontamination stoppen, definitive Versorgung erst nach Stabilisierung."
+    }
+  ],
+  "musterloesung": "Nach einem Huftritt in den rechten Oberbauch ist eine Reiterin im hämorrhagischen Schock mit gespanntem Abdomen und reichlich freier Flüssigkeit im eFAST. Sie spricht nicht auf Volumen an und wird ohne CT notfallmäßig laparotomiert (Damage Control mit Leberpacking), begleitet von Tranexamsäure, Transfusion und Gerinnungstherapie.",
+  "merksatz": "Instabil und eFAST positiv: direkt in den OP, nicht ins CT.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Polytrauma/Schwerverletzten-Behandlung (AWMF 187-023)",
+      "herausgeber": "DGU",
+      "url": "https://register.awmf.org/de/leitlinien/detail/187-023"
+    }
+  ],
+  "stand": "2026-12"
+}

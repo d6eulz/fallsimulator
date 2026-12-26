@@ -1,0 +1,190 @@
+{
+  "schema": 1,
+  "id": "aortenruptur-2",
+  "kurztitel": "Nach Motorradsturz kleine Auffälligkeit an der Aorta im CT",
+  "krankheitsname": "Minimale traumatische Aortenverletzung Grad I (Intimaeinriss)",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "Gefäßchirurgie",
+    "Unfallchirurgie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 41,
+    "geschlecht": "w",
+    "gewicht_kg": 64,
+    "setting": "Schockraum",
+    "vorstellung": "Eine 41-jährige Motorradfahrerin ist bei etwa 60 km/h gestürzt und über den Lenker geschleudert worden. Sie ist kreislaufstabil und klagt über Schmerzen im linken Thorax.",
+    "leitsymptome": [
+      "linksthorakale Schmerzen"
+    ],
+    "vitalwerte": {
+      "RR": "132/78 mmHg",
+      "HF": "92/min",
+      "AF": "18/min",
+      "SpO2": "96 %",
+      "Temp": "36,6 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Atemabhängige Schmerzen links, kein Rückenschmerz.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Gesund."
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Prellmarke links lateral, Druckschmerz der 5. bis 7. Rippe, Atemgeräusch seitengleich.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Primary Survey stabil.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Weich."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-ct-trauma",
+      "befund": "Serienrippenfraktur 5–7 links, kleine Lungenkontusion. Kleiner Intimaeinriss unter 10 mm an der Aorta descendens ohne Kontur- oder Durchmesseränderung und ohne periaortales Hämatom.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Hochrasanztrauma mit Thoraxverletzung."
+    },
+    {
+      "katalog_id": "bild-cta-aorta",
+      "befund": "Kontrolle nach 48 h: Befund unverändert, kein Pseudoaneurysma.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Verlaufskontrolle zur Dokumentation der Stabilität bzw. Heilung."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 13.1,
+        "p-leuko": 10.4,
+        "p-thrombo": 260
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausgangswert."
+    },
+    {
+      "katalog_id": "lab-bga-arteriell",
+      "werte": {
+        "p-ph": 7.41,
+        "p-pco2a": 38,
+        "p-po2a": 78,
+        "p-hco3": 24,
+        "p-be": 0,
+        "p-sao2": 96,
+        "p-laktat": 1.2
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Gasaustausch bei Lungenkontusion."
+    },
+    {
+      "katalog_id": "dia-echo",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne Zusatznutzen für die Aortenverletzung."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Aortenverletzung Grad III",
+      "spricht_dagegen": "Kein Pseudoaneurysma, keine Konturänderung."
+    },
+    {
+      "name": "Atherosklerotische Plaque",
+      "spricht_dagegen": "Junge Patientin, frische Läsion nach Trauma."
+    },
+    {
+      "name": "Bewegungsartefakt",
+      "spricht_dagegen": "Konstant in der Kontroll-CT."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-metoprolol-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Ziel systolisch unter 120–140 mmHg",
+      "begruendung": "Konservative Therapie mit Blutdruck- und Frequenzkontrolle bei minimaler Aortenverletzung."
+    },
+    {
+      "katalog_id": "allg-intensiv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Überwachung in den ersten Tagen."
+    },
+    {
+      "katalog_id": "med-morphin-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Analgesie bei Rippenserienfraktur ermöglicht Atemtherapie und senkt Pneumonierisiko."
+    },
+    {
+      "katalog_id": "allg-laborkontrollen",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "CT-Kontrolle im Verlauf (Tage bis Wochen)."
+    },
+    {
+      "katalog_id": "ein-tevar",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Grad-I-Läsionen heilen meist spontan; eine Intervention ist nicht nötig."
+    },
+    {
+      "katalog_id": "med-alteplase-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Lyse ist bei frischer Gefäßverletzung absolut kontraindiziert."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Grade nach SVS",
+      "warum": "I Intimaeinriss, II intramurales Hämatom, III Pseudoaneurysma, IV Ruptur; Grad I meist konservativ."
+    },
+    {
+      "hinweis": "Bildgebende Kontrolle",
+      "warum": "Progredienz zu einem Pseudoaneurysma erfordert dann die Intervention."
+    }
+  ],
+  "musterloesung": "Nach einem Motorradsturz zeigt das CT bei einer kreislaufstabilen Patientin neben einer Rippenserienfraktur einen kleinen Intimaeinriss der Aorta ohne Hämatom: minimale Aortenverletzung Grad I. Therapie: konservativ mit Blutdruck- und Frequenzkontrolle, Analgesie, Überwachung und CT-Kontrollen; keine TEVAR.",
+  "merksatz": "Grad-I-Aortenverletzung: konservativ mit Blutdruckkontrolle und Bildgebung im Verlauf.",
+  "quellen": [
+    {
+      "titel": "Lee WA et al. Endovascular repair of traumatic thoracic aortic injury: clinical practice guidelines of the Society for Vascular Surgery. J Vasc Surg 2011;53:187–192",
+      "herausgeber": "SVS",
+      "jahr": 2011,
+      "url": "https://doi.org/10.1016/j.jvs.2010.08.027"
+    }
+  ],
+  "stand": "2026-12"
+}

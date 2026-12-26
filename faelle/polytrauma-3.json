@@ -1,0 +1,230 @@
+{
+  "schema": 1,
+  "id": "polytrauma-3",
+  "kurztitel": "Motorradfahrer mit instabilem Becken und Blutdruck 70",
+  "krankheitsname": "Polytrauma mit instabiler Beckenringfraktur und hämorrhagischem Schock",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "Unfallchirurgie",
+    "Notfallmedizin",
+    "Anästhesiologie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 38,
+    "geschlecht": "m",
+    "gewicht_kg": 84,
+    "setting": "Schockraum",
+    "vorstellung": "Ein 38-jähriger Motorradfahrer ist mit einem Lkw kollidiert. Bei Ankunft ist er blass, kaltschweißig und unruhig. Präklinisch wurde kein Beckengurt angelegt.",
+    "leitsymptome": [
+      "Schock",
+      "Beckenschmerz"
+    ],
+    "vitalwerte": {
+      "RR": "72/40 mmHg",
+      "HF": "142/min",
+      "AF": "28/min",
+      "SpO2": "94 %",
+      "Temp": "35,4 °C",
+      "GCS": "13"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Fremdanamnese: Kollision bei etwa 70 km/h, 1,5 l Kristalloid präklinisch, Unfall vor 50 Minuten.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Unbekannt."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Beckenkompression schmerzhaft mit Instabilität, Beinlängendifferenz, Skrotalhämatom.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Kaltschweißig, Rekapillarisierung über 3 s, GCS 13.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Seitengleiches Atemgeräusch.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Weich, Prellmarke Unterbauch."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-efast",
+      "befund": "Wenig freie Flüssigkeit im kleinen Becken, Thorax und Perikard unauffällig.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Blutungsquelle im Schockraum eingrenzen."
+    },
+    {
+      "katalog_id": "lab-bga-arteriell",
+      "werte": {
+        "p-ph": 7.18,
+        "p-pco2a": 34,
+        "p-po2a": 82,
+        "p-hco3": 13,
+        "p-be": -13,
+        "p-sao2": 95,
+        "p-laktat": 7.4
+      },
+      "bewertung": "obligat",
+      "begruendung": "Laktat und Base Excess."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 9.2,
+        "p-leuko": 15.0,
+        "p-thrombo": 150
+      },
+      "bewertung": "obligat",
+      "begruendung": "Ausgangswert, im Akutverlauf noch falsch hoch."
+    },
+    {
+      "katalog_id": "lab-gerinnung",
+      "werte": {
+        "p-quick": 48,
+        "p-inr": 1.7,
+        "p-aptt": 52
+      },
+      "bewertung": "obligat",
+      "begruendung": "Traumainduzierte Koagulopathie; besser ergänzt durch viskoelastische Tests."
+    },
+    {
+      "katalog_id": "lab-blutgruppe",
+      "befund": "Notfall-EK, Kreuzprobe läuft.",
+      "bewertung": "obligat",
+      "begruendung": "Massivtransfusion."
+    },
+    {
+      "katalog_id": "bild-ct-trauma",
+      "befund": "Instabile Beckenringfraktur (Open-Book) mit arteriellem Extravasat aus einem Ast der A. iliaca interna; sonst keine relevanten Blutungsquellen.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Nach Beckenstabilisierung und Transfusion, wenn ein Ansprechen erreicht ist."
+    },
+    {
+      "katalog_id": "lab-urinstatus",
+      "befund": "Nicht gewonnen.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei Skrotalhämatom zuerst Harnröhrenverletzung bedenken; kein Blasenkatheter vor Abklärung."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Intraabdominelle Blutung",
+      "spricht_dagegen": "eFAST zeigt nur wenig Flüssigkeit im Becken, Abdomen weich."
+    },
+    {
+      "name": "Spannungspneumothorax",
+      "spricht_dagegen": "Seitengleiches Atemgeräusch."
+    },
+    {
+      "name": "Neurogener Schock",
+      "spricht_dagegen": "Tachykardie und Kaltschweißigkeit."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-beckengurt",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Sofortige Beckenkompression auf Höhe der Trochanteren reduziert das Beckenvolumen und venöse Blutung."
+    },
+    {
+      "katalog_id": "med-txa",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "1 g über 10 min, dann 1 g über 8 h",
+      "begruendung": "Innerhalb von 3 Stunden nach Trauma."
+    },
+    {
+      "katalog_id": "med-ek",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Massivtransfusionsprotokoll mit Erythrozyten, Plasma und Thrombozyten."
+    },
+    {
+      "katalog_id": "med-gerinnung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Fibrinogen und Plasma zielgerichtet; Calcium kontrollieren."
+    },
+    {
+      "katalog_id": "ein-angioembolisation",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Arterielle Blutung aus dem Becken wird embolisiert; bei fehlender Verfügbarkeit präperitoneales Packing."
+    },
+    {
+      "katalog_id": "ein-fixateur",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Notfallstabilisierung des Beckens (Damage Control)."
+    },
+    {
+      "katalog_id": "allg-intensiv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Intensivmedizinische Weiterbehandlung."
+    },
+    {
+      "katalog_id": "ein-blasenkatheter",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Verdacht auf Harnröhrenverletzung (Skrotalhämatom, Blut am Meatus) kein transurethraler Katheter vor Urethrographie."
+    },
+    {
+      "katalog_id": "med-nacl-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Großvolumige Kristalloidgabe verstärkt Koagulopathie und Blutung."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Permissive Hypotension",
+      "warum": "Systolisch 80–90 mmHg bis zur Blutungskontrolle, außer bei Schädel-Hirn-Trauma."
+    },
+    {
+      "hinweis": "Beckengurt richtig anlegen",
+      "warum": "Auf Höhe der Trochanteren, nicht auf den Beckenkämmen."
+    }
+  ],
+  "musterloesung": "Ein Motorradfahrer kommt im hämorrhagischen Schock mit instabilem Becken in den Schockraum. Beckengurt, Tranexamsäure, Massivtransfusion und Gerinnungstherapie werden sofort begonnen, kein Blasenkatheter wegen Verdachts auf Harnröhrenverletzung. Das CT zeigt eine Open-Book-Verletzung mit arterieller Blutung, die embolisiert wird; danach Notfallstabilisierung mit Fixateur und Intensivtherapie.",
+  "merksatz": "Instabiles Becken plus Schock: Beckengurt, Tranexamsäure, Blut – dann Embolisation oder Packing.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Polytrauma/Schwerverletzten-Behandlung (AWMF 187-023)",
+      "herausgeber": "DGU",
+      "url": "https://register.awmf.org/de/leitlinien/detail/187-023"
+    }
+  ],
+  "stand": "2026-12"
+}

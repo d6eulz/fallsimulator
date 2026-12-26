@@ -1,0 +1,178 @@
+{
+  "schema": 1,
+  "id": "frakturen-1",
+  "kurztitel": "Sturz auf die ausgestreckte Hand beim Spaziergang",
+  "krankheitsname": "Distale Radiusfraktur (extraartikulär, dorsal abgekippt) bei Osteoporoseverdacht",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "Unfallchirurgie",
+    "Orthopädie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 71,
+    "geschlecht": "w",
+    "gewicht_kg": 58,
+    "setting": "Notaufnahme",
+    "vorstellung": "Eine 71-jährige Frau ist auf nassem Laub ausgerutscht und hat sich mit der rechten Hand abgefangen. Das Handgelenk ist geschwollen und schmerzt stark.",
+    "leitsymptome": [
+      "Handgelenkschmerz rechts",
+      "Schwellung",
+      "Fehlstellung"
+    ],
+    "vitalwerte": {
+      "RR": "142/84 mmHg",
+      "HF": "84/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Sturz aus dem Gehen auf die ausgestreckte Hand, kein Kopfanprall, keine Bewusstlosigkeit.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Vor zwei Jahren Wirbelkörperbruch nach Heben einer Kiste, nie weiter abgeklärt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine Blutverdünner, kein Kortison.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Lebt allein, Rechtshänderin, malt gern."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Rechtes Handgelenk geschwollen mit Bajonettfehlstellung, Druckschmerz distaler Radius. Durchblutung, Motorik und Sensibilität der Finger intakt, kein Karpaltunnelsyndrom.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Wach, orientiert, keine Verletzungen am Kopf."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-roe-extremitaet",
+      "befund": "Extraartikuläre distale Radiusfraktur (AO 23-A2) mit dorsaler Abkippung von 25°, Radiusverkürzung 3 mm.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Röntgen des Handgelenks in zwei Ebenen sichert und klassifiziert die Fraktur."
+    },
+    {
+      "katalog_id": "bild-ct-skelett",
+      "befund": "Extraartikuläre Fraktur bestätigt.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei eindeutig extraartikulärer Fraktur bringt ein CT keinen Zusatznutzen."
+    },
+    {
+      "katalog_id": "lab-calcium",
+      "wert": 2.35,
+      "bewertung": "sinnvoll",
+      "begruendung": "Teil der Basisdiagnostik bei Verdacht auf Osteoporose."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 12.9,
+        "p-leuko": 7.0,
+        "p-thrombo": 240
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Präoperativ."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Skaphoidfraktur",
+      "spricht_dagegen": "Druckschmerz am distalen Radius statt in der Tabatière, Röntgen zeigt Radiusfraktur."
+    },
+    {
+      "name": "Handgelenksdistorsion",
+      "spricht_dagegen": "Fehlstellung und röntgenologisch gesicherte Fraktur."
+    },
+    {
+      "name": "Pathologische Fraktur bei Metastase",
+      "spricht_dagegen": "Keine Osteolyse, adäquater Sturz, typische Lokalisation."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-metamizol-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "1 g i.v.",
+      "begruendung": "Analgesie vor Reposition."
+    },
+    {
+      "katalog_id": "ein-gips",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Frakturversorgung",
+      "dosierung": "Unterarmschiene, Röntgenkontrolle nach 1 Woche",
+      "begruendung": "Geschlossene Reposition und Ruhigstellung ist bei älteren, wenig anspruchsvollen Patientinnen und stabil reponierbarer Fraktur eine Option."
+    },
+    {
+      "katalog_id": "ein-osteosynthese",
+      "bewertung": "obligat",
+      "alternativgruppe": "Frakturversorgung",
+      "dosierung": "Palmare winkelstabile Platte",
+      "begruendung": "Bei relevanter Abkippung und Verkürzung einer aktiven Patientin ist die palmare winkelstabile Plattenosteosynthese Standard; sie erlaubt frühe Bewegung."
+    },
+    {
+      "katalog_id": "allg-sturzprophylaxe",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Radiusfraktur und Wirbelkörperfraktur nach Bagatelltrauma sind Indikatorfrakturen für Osteoporose; Knochendichtemessung und Therapie einleiten."
+    },
+    {
+      "katalog_id": "med-vitamin-d",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": "1000 IE Vitamin D täglich, Calcium über die Nahrung",
+      "begruendung": "Basis jeder Osteoporosetherapie."
+    },
+    {
+      "katalog_id": "ein-fixateur",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ein Fixateur externe ist bei geschlossener, einfacher Fraktur nicht nötig."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Nervus medianus prüfen",
+      "warum": "Ein akutes Karpaltunnelsyndrom nach Radiusfraktur erfordert rasche Entlastung."
+    },
+    {
+      "hinweis": "Indikatorfraktur",
+      "warum": "Fragilitätsfrakturen ohne Osteoporosediagnostik zu entlassen, verpasst die Sekundärprävention."
+    }
+  ],
+  "musterloesung": "Eine 71-Jährige stürzt auf die ausgestreckte Hand und hat eine dorsal abgekippte, extraartikuläre distale Radiusfraktur (Colles-Typ). Nach Analgesie und Röntgen in zwei Ebenen wird bei aktiver Patientin und relevanter Fehlstellung palmar winkelstabil verplattet; eine Gipsbehandlung ist bei stabiler Reposition eine Alternative. Weil schon eine Wirbelkörperfraktur nach Bagatelltrauma bestand, wird eine Osteoporoseabklärung eingeleitet.",
+  "merksatz": "Distale Radiusfraktur im Alter ist eine Indikatorfraktur: Fraktur versorgen und Osteoporose abklären.",
+  "quellen": [
+    {
+      "titel": "S2e-Leitlinie Distale Radiusfraktur des Erwachsenen (AWMF 187-019, vormals 012-015)",
+      "herausgeber": "DGOU/DGU",
+      "jahr": 2021,
+      "url": "https://register.awmf.org/de/leitlinien/detail/187-019"
+    }
+  ],
+  "stand": "2026-12"
+}

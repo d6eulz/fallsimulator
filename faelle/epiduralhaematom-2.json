@@ -1,0 +1,194 @@
+{
+  "schema": 1,
+  "id": "epiduralhaematom-2",
+  "kurztitel": "Nach der Kneipenschlägerei erst munter, dann nicht mehr erweckbar",
+  "krankheitsname": "Epiduralhämatom mit freiem Intervall",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "Neurochirurgie",
+    "Notfallmedizin"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 29,
+    "geschlecht": "m",
+    "gewicht_kg": 82,
+    "setting": "Notaufnahme",
+    "vorstellung": "Ein 29-jähriger Mann wurde bei einer Schlägerei gegen die Schläfe geschlagen und war kurz bewusstlos. Danach war er wach und hat sich geweigert, ins Krankenhaus zu gehen. Zwei Stunden später finden ihn Freunde schläfrig und kaum erweckbar.",
+    "leitsymptome": [
+      "Bewusstseinstrübung",
+      "Kopfschmerzen",
+      "Erbrechen"
+    ],
+    "vitalwerte": {
+      "RR": "164/88 mmHg",
+      "HF": "58/min",
+      "AF": "12/min",
+      "SpO2": "96 %",
+      "Temp": "36,7 °C",
+      "GCS": "9"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Fremdanamnese: kurz bewusstlos, dann klar und gesprächig, seit 30 Minuten zunehmend schläfrig, hat erbrochen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Etwa drei Bier.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "GCS 9 (Augen 2, Verbal 3, Motorik 4), Pupille links weit und träge, Hemiparese rechts.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Prellmarke und Schwellung links temporal.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-ct-schaedel",
+      "befund": "Bikonvexes Epiduralhämatom links temporal, 25 mm dick, etwa 60 ml, Mittellinienverlagerung 9 mm, Kalottenfraktur.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Sofortige Bildgebung."
+    },
+    {
+      "katalog_id": "lab-gerinnung",
+      "werte": {
+        "p-quick": 96,
+        "p-inr": 1.0,
+        "p-aptt": 29
+      },
+      "bewertung": "obligat",
+      "begruendung": "Vor der Operation."
+    },
+    {
+      "katalog_id": "lab-blutgruppe",
+      "befund": "0 Rh positiv.",
+      "bewertung": "obligat",
+      "begruendung": "Vor der Operation."
+    },
+    {
+      "katalog_id": "lab-ethanol",
+      "befund": "0,6 Promille.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Alkohol erklärt die Bewusstseinsstörung nicht."
+    },
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 102,
+      "bewertung": "obligat",
+      "begruendung": "Hypoglykämie ausschließen."
+    },
+    {
+      "katalog_id": "bild-ct-hws",
+      "befund": "Keine Fraktur.",
+      "bewertung": "sinnvoll",
+      "begruendung": "HWS-Verletzung bei Bewusstseinsstörung ausschließen."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Alkoholintoxikation",
+      "spricht_dagegen": "Niedriger Blutalkohol, Anisokorie und Hemiparese."
+    },
+    {
+      "name": "Akutes Subduralhämatom",
+      "spricht_dagegen": "Bikonvexe Form, freies Intervall typisch für das Epiduralhämatom."
+    },
+    {
+      "name": "Postiktaler Zustand",
+      "spricht_dagegen": "Kein Anfall beobachtet, Raumforderung im CT."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-haematomentlastung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Epiduralhämatom über 30 ml oder mit Anisokorie und GCS unter 9: notfallmäßige Kraniotomie und Hämatomausräumung, so schnell wie möglich."
+    },
+    {
+      "katalog_id": "ein-intubation",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "GCS 9 und sinkend: Atemwegssicherung vor dem Transport in den OP."
+    },
+    {
+      "katalog_id": "med-osmotherapie",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": "Mannitol 0,5–1 g/kg oder hypertone Kochsalzlösung",
+      "begruendung": "Überbrückung bis zur Entlastung bei Einklemmungszeichen."
+    },
+    {
+      "katalog_id": "allg-intensiv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Postoperative Überwachung."
+    },
+    {
+      "katalog_id": "allg-neuro-ueberwachung",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Abwarten ist bei Einklemmungszeichen nicht vertretbar."
+    },
+    {
+      "katalog_id": "med-lorazepam-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Sedierende Medikamente verschleiern die neurologische Beurteilung und dämpfen den Atemantrieb."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Freies Intervall",
+      "warum": "Nach kurzer Bewusstlosigkeit kann der Patient klar sein, bevor das Hämatom ihn eintrübt."
+    },
+    {
+      "hinweis": "Cushing-Reflex",
+      "warum": "Hypertonie mit Bradykardie zeigt erhöhten Hirndruck."
+    }
+  ],
+  "musterloesung": "Nach einem Schlag gegen die Schläfe war ein junger Mann kurz bewusstlos, dann klar und trübt zwei Stunden später ein. GCS 9, Anisokorie links, Hemiparese rechts und Cushing-Reflex. Das CT zeigt ein großes Epiduralhämatom mit Mittellinienverlagerung. Therapie: Intubation, Osmotherapie zur Überbrückung und notfallmäßige Kraniotomie mit Hämatomausräumung.",
+  "merksatz": "Bewusstlos, klar, dann wieder eingetrübt: Epiduralhämatom – sofort operieren.",
+  "quellen": [
+    {
+      "titel": "Bullock MR et al. Surgical management of acute epidural hematomas. Neurosurgery 2006;58(3 Suppl):S7–15",
+      "herausgeber": "Brain Trauma Foundation",
+      "jahr": 2006,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16710967/"
+    },
+    {
+      "titel": "S2e-Leitlinie Schädel-Hirn-Trauma im Erwachsenenalter (AWMF 008-001)",
+      "herausgeber": "DGNC",
+      "jahr": 2015,
+      "url": "https://register.awmf.org/de/leitlinien/detail/008-001"
+    }
+  ],
+  "stand": "2026-12"
+}

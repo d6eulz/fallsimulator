@@ -1,0 +1,241 @@
+{
+  "schema": 1,
+  "id": "leberzirrhose-1",
+  "kurztitel": "Zufällig niedrige Thrombozyten und eine knotige Leber im Ultraschall",
+  "krankheitsname": "Kompensierte Leberzirrhose (Child-Pugh A) bei chronischer Hepatitis C",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "Gastroenterologie",
+    "Hepatologie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 58,
+    "geschlecht": "m",
+    "gewicht_kg": 81,
+    "setting": "Gastroenterologische Ambulanz",
+    "vorstellung": "Ein 58-jähriger Mann wird vom Hausarzt geschickt: Die Thrombozyten seien erniedrigt, im Ultraschall sei die Leber knotig. Er fühlt sich gesund.",
+    "leitsymptome": [
+      "keine Beschwerden",
+      "Thrombozytopenie"
+    ],
+    "vitalwerte": {
+      "RR": "128/80 mmHg",
+      "HF": "72/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Vor 30 Jahren intravenöser Drogenkonsum, seit Langem abstinent. Hepatitis nie getestet.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Trinkt selten Alkohol, Nichtraucher.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vegetativ",
+      "antwort": "Kein Gewichtsverlust, keine Bauchumfangszunahme, keine Schwarzfärbung des Stuhls.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Einzelne Spider naevi am Oberkörper, Palmarerythem, kein Ikterus.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Leber derb, Milz tastbar, kein Aszites.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Kein Flapping-Tremor, orientiert.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-hepatitis",
+      "befund": "Anti-HCV positiv, HCV-RNA 1,2 Mio. IE/ml (Genotyp 1a), HBsAg negativ.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Ätiologieklärung: Anti-HCV und HCV-RNA."
+    },
+    {
+      "katalog_id": "lab-leber",
+      "werte": {
+        "p-alt": 64,
+        "p-ast": 72,
+        "p-ggt": 88,
+        "p-bili": 1.1
+      },
+      "bewertung": "obligat",
+      "begruendung": "Leberfunktion und Child-Pugh-Score."
+    },
+    {
+      "katalog_id": "lab-eiweiss",
+      "werte": {
+        "p-eiweiss": 7.2,
+        "p-albumin": 3.7
+      },
+      "bewertung": "obligat",
+      "begruendung": "Albumin geht in Child-Pugh ein."
+    },
+    {
+      "katalog_id": "lab-gerinnung",
+      "werte": {
+        "p-quick": 82,
+        "p-inr": 1.1,
+        "p-aptt": 32
+      },
+      "bewertung": "obligat",
+      "begruendung": "Syntheseleistung."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 14.2,
+        "p-leuko": 4.8,
+        "p-thrombo": 96
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Thrombozytopenie als Hinweis auf portale Hypertension."
+    },
+    {
+      "katalog_id": "bild-elastographie",
+      "befund": "Lebersteifigkeit 27 kPa.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Lebersteifigkeit über 25 kPa spricht für klinisch signifikante portale Hypertension."
+    },
+    {
+      "katalog_id": "endo-gastroskopie",
+      "befund": "Kleine Ösophagusvarizen ohne Red Spots.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Varizensuche bei Zirrhose; bei klinisch signifikanter portaler Hypertension kann alternativ ohne Spiegelung ein Betablocker begonnen werden."
+    },
+    {
+      "katalog_id": "lab-afp",
+      "wert": 4,
+      "bewertung": "sinnvoll",
+      "begruendung": "Ergänzend zur Ultraschallüberwachung auf HCC."
+    },
+    {
+      "katalog_id": "hist-ct-biopsie",
+      "befund": "Mikronoduläre Zirrhose.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei eindeutiger nichtinvasiver Diagnose ist keine Leberbiopsie nötig."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Nicht-zirrhotische portale Hypertension",
+      "spricht_dagegen": "Hohe Lebersteifigkeit und knotige Leber sprechen für Zirrhose."
+    },
+    {
+      "name": "Immunthrombozytopenie",
+      "spricht_dagegen": "Splenomegalie und Zirrhosezeichen erklären die Thrombozytopenie."
+    },
+    {
+      "name": "Alkoholische Zirrhose",
+      "spricht_dagegen": "Kaum Alkoholkonsum, HCV-RNA positiv."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-nsbb-po",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Carvedilol 6,25 mg, Ziel 12,5 mg täglich",
+      "begruendung": "Bei klinisch signifikanter portaler Hypertension senkt ein nicht-selektiver Betablocker, bevorzugt Carvedilol, das Dekompensationsrisiko."
+    },
+    {
+      "katalog_id": "allg-tumorsuche",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "HCC-Surveillance: Ultraschall alle 6 Monate bei Zirrhose."
+    },
+    {
+      "katalog_id": "allg-alkoholkarenz",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Jeder Alkohol beschleunigt die Progression."
+    },
+    {
+      "katalog_id": "med-daa-po",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "z. B. Sofosbuvir/Velpatasvir 12 Wochen",
+      "begruendung": "Antivirale Therapie der Hepatitis C mit direkt wirkenden Antiviralia heilt über 95 % und senkt das Progressionsrisiko."
+    },
+    {
+      "katalog_id": "allg-ernaehrungsberatung",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ausreichende Eiweißzufuhr, Spätabendmahlzeit."
+    },
+    {
+      "katalog_id": "ein-ligatur",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kleine Varizen ohne Blutung werden nicht ligiert; Betablocker reicht."
+    },
+    {
+      "katalog_id": "med-ibuprofen-po",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "NSAR bei Zirrhose fördern Nierenversagen, Aszites und Blutungen."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "NSAR meiden",
+      "warum": "Bei Zirrhose drohen Nierenversagen und Dekompensation; Paracetamol bis 2 g täglich ist die bessere Wahl."
+    },
+    {
+      "hinweis": "HCC-Überwachung",
+      "warum": "Auch nach erfolgreicher HCV-Therapie bleibt das HCC-Risiko bei Zirrhose bestehen."
+    }
+  ],
+  "musterloesung": "Bei einem früheren Drogenkonsumenten fallen eine Thrombozytopenie, eine knotige Leber und eine Splenomegalie auf. HCV-RNA ist positiv, die Elastographie zeigt 27 kPa, Child-Pugh A. Diagnose: kompensierte Leberzirrhose bei chronischer Hepatitis C mit klinisch signifikanter portaler Hypertension. Vorgehen: antivirale Therapie, Carvedilol, HCC-Ultraschall alle 6 Monate, Alkoholkarenz und Verzicht auf NSAR.",
+  "merksatz": "Zirrhose: Ursache behandeln, portale Hypertension mit Carvedilol senken, alle 6 Monate Ultraschall auf HCC.",
+  "quellen": [
+    {
+      "titel": "Gerbes AL et al. Aktualisierte S2k-Leitlinie Komplikationen der Leberzirrhose (AWMF 021-017). Z Gastroenterol 2019;57:611–680",
+      "herausgeber": "DGVS",
+      "jahr": 2019,
+      "url": "https://doi.org/10.1055/a-0873-4658"
+    },
+    {
+      "titel": "de Franchis R et al. Baveno VII – Renewing consensus in portal hypertension. J Hepatol 2022;76:959–974",
+      "herausgeber": "Baveno Cooperation",
+      "jahr": 2022,
+      "url": "https://doi.org/10.1016/j.jhep.2021.12.022"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -1,0 +1,225 @@
+{
+  "schema": 1,
+  "id": "alkoholfolgen-2",
+  "kurztitel": "Gelbe Augen, Fieber und schmerzhafte große Leber",
+  "krankheitsname": "Schwere alkoholische Steatohepatitis (Maddrey-Score über 32)",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "Gastroenterologie",
+    "Innere"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 44,
+    "geschlecht": "w",
+    "gewicht_kg": 66,
+    "setting": "Notaufnahme",
+    "vorstellung": "Eine 44-jährige Frau ist seit zwei Wochen zunehmend gelb, hat Fieber bis 38 °C und Schmerzen im rechten Oberbauch. Sie trinkt seit Jahren täglich eine Flasche Wein, zuletzt mehr.",
+    "leitsymptome": [
+      "Ikterus",
+      "Fieber",
+      "Oberbauchschmerzen"
+    ],
+    "vitalwerte": {
+      "RR": "106/64 mmHg",
+      "HF": "104/min",
+      "AF": "18/min",
+      "SpO2": "97 %",
+      "Temp": "38,1 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Seit 15 Jahren täglich Wein, in den letzten Monaten nach einer Trennung deutlich mehr. Letzter Alkohol vor drei Tagen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Gelbfärbung, dunkler Urin, heller Stuhl. Keine Schüttelfröste.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine Paracetamol-Einnahme.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Deutlicher Ikterus, Spider naevi, Palmarerythem.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Hepatomegalie, Leber druckschmerzhaft, geringer Aszites.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Kein Flapping-Tremor, orientiert.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-leber",
+      "werte": {
+        "p-alt": 85,
+        "p-ast": 210,
+        "p-ggt": 640,
+        "p-bili": 14.2
+      },
+      "bewertung": "obligat",
+      "begruendung": "Typisch: Bilirubin stark erhöht, AST deutlich über ALT, Transaminasen selten über 300 U/l."
+    },
+    {
+      "katalog_id": "lab-gerinnung",
+      "werte": {
+        "p-quick": 38,
+        "p-inr": 2.1,
+        "p-aptt": 42
+      },
+      "bewertung": "obligat",
+      "begruendung": "Prothrombinzeit geht in den Maddrey-Score ein."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 10.8,
+        "p-mcv": 104,
+        "p-leuko": 16.4,
+        "p-thrombo": 110
+      },
+      "bewertung": "obligat",
+      "begruendung": "Leukozytose ist typisch."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 0.9,
+        "p-harnstoff": 30
+      },
+      "bewertung": "obligat",
+      "begruendung": "Nierenfunktion als Prognosefaktor (hepatorenales Syndrom)."
+    },
+    {
+      "katalog_id": "bild-sono-abdomen",
+      "befund": "Große steatotische Leber, keine erweiterten Gallenwege, Pfortader durchgängig, wenig Aszites.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Gallenwegsobstruktion, Pfortaderthrombose, HCC ausschließen."
+    },
+    {
+      "katalog_id": "dia-aszitespunktion",
+      "befund": "Neutrophile 80/µl, keine SBP.",
+      "bewertung": "obligat",
+      "begruendung": "Spontan bakterielle Peritonitis ausschließen."
+    },
+    {
+      "katalog_id": "lab-blutkultur",
+      "befund": "Steril.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Fieber: Infektion ausschließen, bevor Steroide gegeben werden."
+    },
+    {
+      "katalog_id": "lab-hepatitis",
+      "befund": "Negativ.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Andere Ursachen ausschließen."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Choledocholithiasis mit Cholangitis",
+      "spricht_dagegen": "Keine erweiterten Gallenwege."
+    },
+    {
+      "name": "Akute Virushepatitis",
+      "spricht_dagegen": "Serologie negativ, AST/ALT-Muster und Anamnese."
+    },
+    {
+      "name": "Paracetamolintoxikation",
+      "spricht_dagegen": "Keine Einnahme, Transaminasen nur mäßig erhöht."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-alkoholkarenz",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Abstinenz ist die wichtigste Maßnahme für das Überleben."
+    },
+    {
+      "katalog_id": "med-prednisolon-po",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "40 mg täglich für 28 Tage",
+      "begruendung": "Bei Maddrey-Score über 32 (hier deutlich darüber) ohne Infekt und Blutung verbessern Kortikosteroide das Kurzzeitüberleben; Ansprechen nach 7 Tagen mit dem Lille-Score prüfen."
+    },
+    {
+      "katalog_id": "allg-ernaehrung-enteral",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Mangelernährung ist häufig; ausreichende Kalorien- und Proteinzufuhr."
+    },
+    {
+      "katalog_id": "med-thiamin-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Thiaminmangel ist bei Alkoholkranken häufig."
+    },
+    {
+      "katalog_id": "med-benzodiazepin-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Entzugsprophylaxe vorsichtig dosiert, bei Leberschaden Oxazepam oder Lorazepam."
+    },
+    {
+      "katalog_id": "med-paracetamol-iv",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "In niedriger Dosis möglich, hier aber nicht gefordert."
+    },
+    {
+      "katalog_id": "med-ibuprofen-po",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "NSAR erhöhen das Risiko für Nierenversagen und Blutungen bei schwerer Lebererkrankung."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Infektion vor Steroiden ausschließen",
+      "warum": "Unbehandelte Infektionen sind eine Kontraindikation gegen Prednisolon."
+    },
+    {
+      "hinweis": "Lille-Score",
+      "warum": "Nach 7 Tagen ohne Bilirubinabfall Steroide absetzen; Nichtansprechen hat eine schlechte Prognose."
+    }
+  ],
+  "musterloesung": "Eine 44-Jährige mit langjährigem Alkoholkonsum hat Ikterus, Fieber, druckschmerzhafte Hepatomegalie, AST über ALT, Bilirubin 14 mg/dl, INR 2,1 und Leukozytose. Biliäre und virale Ursachen sowie eine SBP sind ausgeschlossen. Der Maddrey-Score liegt weit über 32: schwere alkoholische Hepatitis. Therapie: Abstinenz, Ernährung, Thiamin und nach Infektausschluss Prednisolon über 28 Tage mit Ansprechkontrolle nach 7 Tagen.",
+  "merksatz": "Schwere alkoholische Hepatitis (Maddrey über 32): Prednisolon nur nach Infektausschluss und mit Lille-Score nach 7 Tagen.",
+  "quellen": [
+    {
+      "titel": "EASL Clinical Practice Guidelines: Management of alcohol-related liver disease. J Hepatol 2018;69:154–181",
+      "herausgeber": "EASL",
+      "jahr": 2018,
+      "url": "https://doi.org/10.1016/j.jhep.2018.03.018"
+    }
+  ],
+  "stand": "2026-12"
+}

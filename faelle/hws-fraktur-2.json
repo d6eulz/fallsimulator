@@ -1,0 +1,202 @@
+{
+  "schema": 1,
+  "id": "hws-fraktur-2",
+  "kurztitel": "Ältere Frau nach Treppensturz mit Nackenschmerzen",
+  "krankheitsname": "Densfraktur Typ II (Anderson-D’Alonzo) beim älteren Menschen",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "Unfallchirurgie",
+    "Geriatrie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 81,
+    "geschlecht": "w",
+    "gewicht_kg": 55,
+    "setting": "Notaufnahme",
+    "vorstellung": "Eine 81-jährige Frau ist zu Hause zwei Stufen hinuntergestürzt und mit der Stirn aufgeschlagen. Sie hat Schmerzen im oberen Nacken und hält den Kopf mit den Händen.",
+    "leitsymptome": [
+      "Nackenschmerz",
+      "Platzwunde Stirn"
+    ],
+    "vitalwerte": {
+      "RR": "156/84 mmHg",
+      "HF": "82/min",
+      "AF": "16/min",
+      "SpO2": "96 %",
+      "Temp": "36,5 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Stolpern, Stirnanprall, keine Bewusstlosigkeit.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Apixaban 2,5 mg zweimal täglich wegen Vorhofflimmern, Ramipril.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Osteoporose, Vorhofflimmern.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Lebt allein, mit Rollator mobil."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-wirbelsaeule",
+      "befund": "Druckschmerz der oberen HWS, Bewegung schmerzbedingt nicht möglich.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Keine sensomotorischen Ausfälle.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Platzwunde an der Stirn.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-ct-hws",
+      "befund": "Densfraktur Typ II mit Dislokation von 4 mm nach dorsal, keine weiteren Frakturen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Alter über 65 ist ein Hochrisikofaktor; CT obligat."
+    },
+    {
+      "katalog_id": "bild-ct-schaedel",
+      "befund": "Keine intrakranielle Blutung.",
+      "bewertung": "obligat",
+      "begruendung": "Kopfanprall unter Antikoagulation."
+    },
+    {
+      "katalog_id": "bild-mrt-ws",
+      "befund": "Kein Myelonödem, Ligamentum transversum intakt.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Bänder und Myelon vor der OP."
+    },
+    {
+      "katalog_id": "lab-gerinnung",
+      "werte": {
+        "p-quick": 74,
+        "p-inr": 1.2,
+        "p-aptt": 34
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Vor Operation."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 12.4,
+        "p-leuko": 8.1,
+        "p-thrombo": 210
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Präoperativ."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 1.1,
+        "p-harnstoff": 42
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Elimination des Apixaban."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Densfraktur Typ III",
+      "spricht_dagegen": "Die Fraktur liegt an der Basis des Dens, nicht im Wirbelkörper."
+    },
+    {
+      "name": "Os odontoideum",
+      "spricht_dagegen": "Frische, unregelmäßige Frakturlinie nach Trauma."
+    },
+    {
+      "name": "HWS-Distorsion",
+      "spricht_dagegen": "CT zeigt Fraktur."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-zervikalstuetze",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Sofortige Ruhigstellung bis zur definitiven Versorgung."
+    },
+    {
+      "katalog_id": "ein-spondylodese",
+      "bewertung": "obligat",
+      "alternativgruppe": "Dens",
+      "dosierung": null,
+      "begruendung": "Dislozierte Typ-II-Frakturen heilen konservativ oft nicht (Pseudarthrose); bei operationsfähigen Älteren wird stabilisiert, z. B. dorsale Fusion C1/C2."
+    },
+    {
+      "katalog_id": "allg-funktionell",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Instabile Fraktur."
+    },
+    {
+      "katalog_id": "med-paracetamol-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Analgesie im Alter."
+    },
+    {
+      "katalog_id": "allg-sturzprophylaxe",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Sturzursache, Osteoporosetherapie, Rehabilitation."
+    },
+    {
+      "katalog_id": "med-apixaban-po",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Perioperativ pausieren und Thromboseprophylaxe überbrücken; Weitergabe erhöht das Blutungsrisiko an der Wirbelsäule."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Häufigste HWS-Fraktur im Alter",
+      "warum": "Bagatellsturz plus Nackenschmerz: an Densfraktur denken."
+    },
+    {
+      "hinweis": "Halo meiden",
+      "warum": "Halofixateure werden von Älteren schlecht toleriert (Pneumonie, Stürze)."
+    }
+  ],
+  "musterloesung": "Eine 81-jährige antikoagulierte Patientin stürzt auf die Stirn und hat Schmerzen in der oberen HWS. Das CT zeigt eine dislozierte Densfraktur Typ II, das Schädel-CT keine Blutung. Therapie: Zervikalstütze, Pausieren des Apixaban und operative Stabilisierung, dazu Analgesie, Sturzprophylaxe und Osteoporosebehandlung.",
+  "merksatz": "Älterer Mensch mit Stirnanprall und Nackenschmerz: an die Densfraktur denken.",
+  "quellen": [
+    {
+      "titel": "Schleicher P et al. Treatment of injuries to the subaxial cervical spine: recommendations of the Spine Section of the DGOU. Global Spine J 2018;8(2 Suppl):25S–33S",
+      "herausgeber": "DGOU",
+      "jahr": 2018,
+      "url": "https://doi.org/10.1177/2192568217745062"
+    }
+  ],
+  "stand": "2026-12"
+}

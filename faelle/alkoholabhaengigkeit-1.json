@@ -1,0 +1,201 @@
+{
+  "schema": 1,
+  "id": "alkoholabhaengigkeit-1",
+  "kurztitel": "Ständig müde und Ärger bei der Arbeit",
+  "krankheitsname": "Alkoholabhängigkeit (Erstdiagnose in der Hausarztpraxis)",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "Allgemeinmedizin",
+    "Psychiatrie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 45,
+    "geschlecht": "m",
+    "gewicht_kg": 88,
+    "setting": "Hausarztpraxis",
+    "vorstellung": "Ein 45-jähriger Mann kommt wegen Schlafstörungen und Müdigkeit. Er habe Stress im Job, die Frau mache sich Sorgen. Er riecht leicht nach Alkohol.",
+    "leitsymptome": [
+      "Schlafstörungen",
+      "Müdigkeit"
+    ],
+    "vitalwerte": {
+      "RR": "152/94 mmHg",
+      "HF": "92/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,8 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Trinkt täglich 4–5 Flaschen Bier, am Wochenende mehr. Morgens zittere er manchmal, dann helfe ein Bier. Mehrere Versuche, weniger zu trinken, sind gescheitert. Abmahnung wegen Zuspätkommens.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Schläft schlecht ein, wacht nachts schweißgebadet auf.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Arterielle Hypertonie, unbehandelt."
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Gerötetes Gesicht, leichter Fingertremor.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Leber 2 cm unter dem Rippenbogen tastbar, weich.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Teleangiektasien an den Wangen.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "test-audit",
+      "befund": "24 Punkte: Hinweis auf Abhängigkeit.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Der AUDIT ist das empfohlene Screeninginstrument für riskanten und abhängigen Konsum."
+    },
+    {
+      "katalog_id": "lab-leber",
+      "werte": {
+        "p-alt": 48,
+        "p-ast": 82,
+        "p-ggt": 260,
+        "p-bili": 0.9
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Hinweise auf Folgeschäden."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 14.6,
+        "p-mcv": 102,
+        "p-leuko": 6.8,
+        "p-thrombo": 145
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Makrozytose ist ein Hinweis auf chronischen Alkoholkonsum."
+    },
+    {
+      "katalog_id": "lab-cdt",
+      "wert": 2.8,
+      "bewertung": "sinnvoll",
+      "begruendung": "CDT erfasst Konsum der letzten Wochen und eignet sich zur Verlaufskontrolle."
+    },
+    {
+      "katalog_id": "bild-sono-abdomen",
+      "befund": "Vergrößerte, echoreiche Leber (Steatose), keine Zirrhosezeichen.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Fettleber, Zirrhosezeichen."
+    },
+    {
+      "katalog_id": "bild-ct-schaedel",
+      "befund": "Leichte Atrophie.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne neurologische Symptome nicht indiziert."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Riskanter Alkoholkonsum ohne Abhängigkeit",
+      "spricht_dagegen": "Kontrollverlust, Toleranz, Entzugszeichen und erfolglose Reduktionsversuche erfüllen die Abhängigkeitskriterien."
+    },
+    {
+      "name": "Depression mit Schlafstörung",
+      "spricht_dagegen": "Leitsymptom ist der Alkoholkonsum mit Entzugszeichen."
+    },
+    {
+      "name": "Hyperthyreose",
+      "spricht_dagegen": "Tremor und Schwitzen durch morgendliche Entzugssymptomatik."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-kurzintervention",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Wertfreie, motivierende Gesprächsführung erhöht die Bereitschaft zur Veränderung."
+    },
+    {
+      "katalog_id": "allg-entwoehnung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Abhängigkeit wird ein qualifizierter Entzug mit anschließender Entwöhnung empfohlen."
+    },
+    {
+      "katalog_id": "allg-selbsthilfe",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Suchtberatung und Selbsthilfe verbessern die Abstinenzrate."
+    },
+    {
+      "katalog_id": "med-rueckfall",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nach dem Entzug unterstützen Acamprosat oder Naltrexon die Abstinenz."
+    },
+    {
+      "katalog_id": "med-benzodiazepin-po",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Benzodiazepine nur im begleiteten Entzug, nicht als Schlafmittel; Abhängigkeitsgefahr."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Eine erkannte Abhängigkeit unbesprochen zu lassen, verschenkt die Chance zur Intervention."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Kein abrupter Entzug ohne Begleitung",
+      "warum": "Bei körperlicher Abhängigkeit drohen Krampfanfälle und Delir; Entzug ärztlich begleitet."
+    },
+    {
+      "hinweis": "Stigma vermeiden",
+      "warum": "Konfrontative Gesprächsführung senkt die Veränderungsbereitschaft."
+    }
+  ],
+  "musterloesung": "Ein 45-Jähriger mit Schlafstörungen trinkt täglich große Mengen, hat morgendliches Zittern, Kontrollverlust und berufliche Folgen. Der AUDIT ergibt 24 Punkte, Labor und Sonographie zeigen erhöhtes GGT, Makrozytose und Fettleber. Diagnose: Alkoholabhängigkeit. Vorgehen: motivierende Kurzintervention, Vermittlung in einen qualifizierten Entzug und eine Entwöhnungsbehandlung, Selbsthilfe und medikamentöse Rückfallprophylaxe.",
+  "merksatz": "Alkohol aktiv erfragen und mit AUDIT screenen – motivieren statt konfrontieren.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Screening, Diagnose und Behandlung alkoholbezogener Störungen (AWMF 076-001)",
+      "herausgeber": "DG-Sucht, DGPPN",
+      "jahr": 2021,
+      "url": "https://register.awmf.org/de/leitlinien/detail/076-001"
+    }
+  ],
+  "stand": "2026-12"
+}

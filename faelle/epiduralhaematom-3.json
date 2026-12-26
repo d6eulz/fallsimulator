@@ -1,0 +1,196 @@
+{
+  "schema": 1,
+  "id": "epiduralhaematom-3",
+  "kurztitel": "Kind vom Klettergerüst gefallen, wird immer müder",
+  "krankheitsname": "Epiduralhämatom beim Kind mit beginnender Einklemmung",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "Kinderchirurgie",
+    "Neurochirurgie",
+    "Pädiatrie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 7,
+    "geschlecht": "m",
+    "gewicht_kg": 24,
+    "setting": "Kinder-Notaufnahme",
+    "vorstellung": "Ein 7-jähriger Junge ist vom Klettergerüst etwa 2 m tief auf den Hinterkopf gefallen. Er hat kurz geweint, war wach und hat weitergespielt. Drei Stunden später hat er zweimal erbrochen und wird immer müder.",
+    "leitsymptome": [
+      "Erbrechen",
+      "Somnolenz",
+      "Kopfschmerzen"
+    ],
+    "vitalwerte": {
+      "RR": "128/72 mmHg",
+      "HF": "64/min",
+      "AF": "16/min",
+      "SpO2": "97 %",
+      "Temp": "36,8 °C",
+      "GCS": "10"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Fremdanamnese Mutter: Sturz vor drei Stunden, kein Krampfanfall, keine Vorerkrankungen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine."
+    },
+    {
+      "katalog_id": "an-impfungen",
+      "antwort": "Altersgerecht geimpft."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "GCS 10, Pupille rechts weiter als links, Lichtreaktion rechts träge, Hemiparese links.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Weiche Schwellung okzipital und rechts parietal.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Herzfrequenz für das Alter auffallend niedrig bei erhöhtem Blutdruck.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-ct-schaedel",
+      "befund": "Epiduralhämatom rechts parietal, 22 mm dick, Mittellinienverlagerung 7 mm, Kalottenfraktur.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Bei Bewusstseinsminderung und Erbrechen nach Sturz sofortiges CT (bei Kindern sonst strenge Indikation wegen Strahlung)."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 10.2,
+        "p-leuko": 11.0,
+        "p-thrombo": 280
+      },
+      "bewertung": "obligat",
+      "begruendung": "Bei Kindern kann ein großes Epiduralhämatom relevanten Blutverlust bedeuten."
+    },
+    {
+      "katalog_id": "lab-gerinnung",
+      "werte": {
+        "p-quick": 92,
+        "p-inr": 1.1,
+        "p-aptt": 31
+      },
+      "bewertung": "obligat",
+      "begruendung": "Vor der Operation."
+    },
+    {
+      "katalog_id": "lab-blutgruppe",
+      "befund": "A Rh positiv, Kreuzprobe läuft.",
+      "bewertung": "obligat",
+      "begruendung": "Transfusion vorbereiten."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Nicht durchgeführt.",
+      "bewertung": "kontraindiziert",
+      "begruendung": "Zeitaufwendig, verzögert die Entlastung bei Einklemmungszeichen."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Commotio cerebri mit Erbrechen",
+      "spricht_dagegen": "Fokale Zeichen und Bewusstseinsminderung."
+    },
+    {
+      "name": "Kindesmisshandlung mit Subduralhämatom",
+      "spricht_dagegen": "Beobachteter Sturz, epidurale Lage; trotzdem Plausibilität prüfen."
+    },
+    {
+      "name": "Gastroenteritis",
+      "spricht_dagegen": "Neurologische Ausfälle und Trauma."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-haematomentlastung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Sofortige Kraniotomie in einem Zentrum mit Kinderneurochirurgie."
+    },
+    {
+      "katalog_id": "ein-intubation",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "GCS 10 mit Einklemmungszeichen: Atemwegssicherung, Normokapnie anstreben."
+    },
+    {
+      "katalog_id": "med-osmotherapie",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": "z. B. hypertone Kochsalzlösung 3 % 2–5 ml/kg",
+      "begruendung": "Kurzfristig zur Überbrückung bis zur OP."
+    },
+    {
+      "katalog_id": "med-ek",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Hb-Abfall Transfusion; bei kleinen Kindern kann die Blutung kreislaufrelevant werden."
+    },
+    {
+      "katalog_id": "allg-intensiv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kinderintensivstation."
+    },
+    {
+      "katalog_id": "allg-neuro-ueberwachung",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Einklemmungszeichen nicht ausreichend."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Kinder kompensieren lange",
+      "warum": "Kinder wirken lange unauffällig und verschlechtern sich dann rasch."
+    },
+    {
+      "hinweis": "Cushing-Reflex beim Kind",
+      "warum": "Bradykardie ist beim Kind ein spätes und bedrohliches Zeichen."
+    }
+  ],
+  "musterloesung": "Ein 7-Jähriger stürzt vom Klettergerüst, ist zunächst unauffällig und wird nach drei Stunden somnolent mit Erbrechen, Anisokorie, Hemiparese und Cushing-Reflex. Das CT zeigt ein großes Epiduralhämatom mit Mittellinienverlagerung, das Hb ist bereits gefallen. Therapie: Intubation, Osmotherapie zur Überbrückung, sofortige Kraniotomie, Transfusionsbereitschaft und Kinderintensivstation.",
+  "merksatz": "Kind nach Sturz zunächst munter, dann müde und erbricht: Epiduralhämatom bis zum Beweis des Gegenteils.",
+  "quellen": [
+    {
+      "titel": "S2k-Leitlinie Das Schädel-Hirn-Trauma im Kindes- und Jugendalter (AWMF 024-018)",
+      "herausgeber": "GNPI",
+      "url": "https://register.awmf.org/de/leitlinien/detail/024-018"
+    },
+    {
+      "titel": "Bullock MR et al. Surgical management of acute epidural hematomas. Neurosurgery 2006;58(3 Suppl):S7–15",
+      "herausgeber": "Brain Trauma Foundation",
+      "jahr": 2006,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16710967/"
+    }
+  ],
+  "stand": "2026-12"
+}

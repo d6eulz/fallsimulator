@@ -1,0 +1,196 @@
+{
+  "schema": 1,
+  "id": "barotrauma-3",
+  "kurztitel": "Kurz nach dem Auftauchen halbseitig gelähmt",
+  "krankheitsname": "Arterielle Gasembolie nach Lungenbarotrauma",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "Tauchmedizin",
+    "Notfallmedizin",
+    "Neurologie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 46,
+    "geschlecht": "w",
+    "gewicht_kg": 66,
+    "setting": "Notaufnahme",
+    "vorstellung": "Eine 46-jährige Taucherin ist in Panik aus 20 m aufgestiegen. Zwei Minuten nach dem Auftauchen konnte sie den linken Arm und das linke Bein nicht mehr bewegen und war kurz verwirrt. Der Rettungsdienst hat Sauerstoff gegeben.",
+    "leitsymptome": [
+      "Hemiparese links",
+      "Verwirrtheit",
+      "Sehstörung"
+    ],
+    "vitalwerte": {
+      "RR": "146/90 mmHg",
+      "HF": "96/min",
+      "AF": "18/min",
+      "SpO2": "99 %",
+      "Temp": "36,5 °C",
+      "GCS": "14"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Panischer Aufstieg vor 70 Minuten, Symptome innerhalb von Minuten nach dem Auftauchen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Gesund."
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Armbetonte Hemiparese links (Kraft 3/5), Hemianopsie nach links, verlangsamt.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Seitengleiches Atemgeräusch.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Marmorierung der Zunge, sonst unauffällig.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-roe-thorax",
+      "befund": "Kein Pneumothorax, kleines Mediastinalemphysem.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Pneumothorax vor der Druckkammer ausschließen."
+    },
+    {
+      "katalog_id": "dia-ekg",
+      "befund": "Sinusrhythmus, unauffällig.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Koronare Gasembolie mit Ischämie oder Rhythmusstörung."
+    },
+    {
+      "katalog_id": "lab-bga-arteriell",
+      "werte": {
+        "p-ph": 7.41,
+        "p-pco2a": 37,
+        "p-po2a": 380,
+        "p-hco3": 24,
+        "p-be": 0,
+        "p-sao2": 99,
+        "p-laktat": 1.4
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Oxygenierung."
+    },
+    {
+      "katalog_id": "lab-ck",
+      "wert": 480,
+      "bewertung": "sinnvoll",
+      "begruendung": "Ein CK-Anstieg kann das Ausmaß einer Gasembolie anzeigen."
+    },
+    {
+      "katalog_id": "bild-ct-schaedel",
+      "befund": "Keine Blutung, keine Gasbläschen.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Gas ist oft schon resorbiert; ein unauffälliges CT schließt die Gasembolie nicht aus und verzögert die Rekompression."
+    },
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 108,
+      "bewertung": "obligat",
+      "begruendung": "Hypoglykämie als Ursache fokaler Ausfälle ausschließen."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Ischämischer Schlaganfall",
+      "spricht_dagegen": "Plötzlicher Beginn Minuten nach panischem Aufstieg bei gesunder Patientin."
+    },
+    {
+      "name": "Dekompressionskrankheit des Rückenmarks",
+      "spricht_dagegen": "Zerebrale Ausfälle (Hemianopsie, Verwirrtheit) innerhalb von Minuten."
+    },
+    {
+      "name": "Hypoglykämie",
+      "spricht_dagegen": "Glukose normal."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-sauerstoff",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Höchstmögliche Konzentration, Demand-Ventil oder Reservoirmaske",
+      "begruendung": "100 % Sauerstoff so früh wie möglich, unabhängig von der Sättigung."
+    },
+    {
+      "katalog_id": "ein-hbo",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Arterielle Gasembolie: schnellstmögliche Rekompression in der Druckkammer, auch wenn sich die Symptome bessern."
+    },
+    {
+      "katalog_id": "med-balanciert-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "500–1000 ml/h initial",
+      "begruendung": "Flüssigkeitsgabe verbessert die Mikrozirkulation."
+    },
+    {
+      "katalog_id": "allg-bettruhe",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Flache Rückenlage; keine Kopftieflage."
+    },
+    {
+      "katalog_id": "med-alteplase-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Eine Lyse hilft bei Gasembolie nicht und erhöht das Blutungsrisiko nach Barotrauma."
+    },
+    {
+      "katalog_id": "ein-thoraxdrainage",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kein Pneumothorax vorhanden."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Druckkammer auch bei Besserung",
+      "warum": "Rückfälle sind häufig; jede Gasembolie gehört in die Druckkammer."
+    },
+    {
+      "hinweis": "Transport",
+      "warum": "Bei Hubschraubertransport möglichst niedrige Flughöhe, damit sich Gasblasen nicht ausdehnen."
+    }
+  ],
+  "musterloesung": "Eine Taucherin entwickelt Minuten nach einem panischen Aufstieg eine Hemiparese, Hemianopsie und Verwirrtheit: arterielle Gasembolie nach Lungenbarotrauma. Das Röntgen schließt einen Pneumothorax aus, die Glukose ist normal. Therapie: 100 % Sauerstoff, Flüssigkeit, flache Rückenlage und schnellstmögliche hyperbare Rekompression; keine Lyse.",
+  "merksatz": "Neurologische Ausfälle kurz nach dem Auftauchen: arterielle Gasembolie – Sauerstoff und Druckkammer.",
+  "quellen": [
+    {
+      "titel": "Jüttner B et al. S2k-Leitlinie Tauchunfall (AWMF 072-001). GMS Ger Med Sci 2023;21:Doc01",
+      "herausgeber": "GTÜM, SUHMS",
+      "jahr": 2023,
+      "url": "https://doi.org/10.3205/000315"
+    }
+  ],
+  "stand": "2026-12"
+}

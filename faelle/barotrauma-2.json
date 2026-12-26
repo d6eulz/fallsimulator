@@ -1,0 +1,187 @@
+{
+  "schema": 1,
+  "id": "barotrauma-2",
+  "kurztitel": "Nach schnellem Aufstieg stechender Brustschmerz und Atemnot",
+  "krankheitsname": "Lungenbarotrauma mit Pneumothorax nach Tauchgang",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "Tauchmedizin",
+    "Notfallmedizin",
+    "Thoraxchirurgie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 35,
+    "geschlecht": "m",
+    "gewicht_kg": 78,
+    "setting": "Notaufnahme",
+    "vorstellung": "Ein 35-jähriger Taucher ist nach einem Problem mit dem Atemregler aus 15 m Tiefe mit angehaltener Luft schnell aufgestiegen. Seitdem hat er stechende Schmerzen links im Thorax und ist kurzatmig.",
+    "leitsymptome": [
+      "Thoraxschmerz",
+      "Dyspnoe"
+    ],
+    "vitalwerte": {
+      "RR": "128/80 mmHg",
+      "HF": "108/min",
+      "AF": "24/min",
+      "SpO2": "92 %",
+      "Temp": "36,6 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Notaufstieg vor 50 Minuten, keine Lähmungen, keine Sehstörungen, kein Hautausschlag.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Gesund, Nichtraucher."
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Links abgeschwächtes Atemgeräusch, hypersonorer Klopfschall.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Knistern supraklavikulär (Hautemphysem), Stimme leicht nasal.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Keine fokalen Ausfälle, orientiert.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-herz",
+      "befund": "Rhythmisch, keine gestauten Halsvenen."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-roe-thorax",
+      "befund": "Pneumothorax links mit 3 cm Saum, Mediastinalemphysem, keine Mittellinienverlagerung.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Vor jeder Druckkammerbehandlung muss ein Pneumothorax ausgeschlossen bzw. versorgt sein."
+    },
+    {
+      "katalog_id": "bild-ct-thorax",
+      "befund": "Pneumothorax links, Pneumomediastinum.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausdehnung von Pneumothorax und Mediastinalemphysem."
+    },
+    {
+      "katalog_id": "lab-bga-arteriell",
+      "werte": {
+        "p-ph": 7.44,
+        "p-pco2a": 34,
+        "p-po2a": 64,
+        "p-hco3": 23,
+        "p-be": 0,
+        "p-sao2": 92,
+        "p-laktat": 1.3
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Oxygenierung."
+    },
+    {
+      "katalog_id": "dia-ekg",
+      "befund": "Sinustachykardie.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Kardiale Ursache ausschließen."
+    },
+    {
+      "katalog_id": "bild-ct-schaedel",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne neurologische Symptome nicht indiziert."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Arterielle Gasembolie",
+      "spricht_dagegen": "Keine neurologischen oder kardialen Ausfälle."
+    },
+    {
+      "name": "Dekompressionskrankheit",
+      "spricht_dagegen": "Kurzer, flacher Tauchgang, Symptome sofort nach Aufstieg, Pneumothorax nachgewiesen."
+    },
+    {
+      "name": "Akutes Koronarsyndrom",
+      "spricht_dagegen": "Junger Mann, unauffälliges EKG, Pneumothorax."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-sauerstoff",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "100 % Sauerstoff bei jedem Tauchunfall, beschleunigt auch die Resorption der Luft."
+    },
+    {
+      "katalog_id": "ein-thoraxdrainage",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Symptomatischer Pneumothorax wird drainiert."
+    },
+    {
+      "katalog_id": "allg-tauchpause",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nach Lungenbarotrauma ist die Tauchtauglichkeit grundsätzlich neu zu bewerten."
+    },
+    {
+      "katalog_id": "allg-normalstation",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Stationäre Überwachung."
+    },
+    {
+      "katalog_id": "ein-hbo",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ohne neurologische Symptome nicht indiziert; ein undrainierter Pneumothorax wird bei Dekompression aus der Kammer zum Spannungspneumothorax."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Atem nie anhalten",
+      "warum": "Beim Aufstieg dehnt sich die Lungenluft aus; mit angehaltenem Atem reißen Alveolen."
+    },
+    {
+      "hinweis": "Neurologie kontrollieren",
+      "warum": "Ein Lungenbarotrauma kann gleichzeitig eine arterielle Gasembolie verursachen."
+    }
+  ],
+  "musterloesung": "Nach einem Notaufstieg mit angehaltenem Atem hat ein Taucher Thoraxschmerz, Dyspnoe und Hautemphysem. Röntgen und CT zeigen Pneumothorax und Mediastinalemphysem, neurologisch ist er unauffällig: Lungenbarotrauma. Therapie: 100 % Sauerstoff, Thoraxdrainage, Überwachung und Neubewertung der Tauchtauglichkeit; keine Druckkammer bei fehlender Gasembolie.",
+  "merksatz": "Lungenbarotrauma entsteht beim Aufstieg mit angehaltenem Atem: Pneumothorax vor jeder Druckkammer ausschließen.",
+  "quellen": [
+    {
+      "titel": "Jüttner B et al. S2k-Leitlinie Tauchunfall (AWMF 072-001). GMS Ger Med Sci 2023;21:Doc01",
+      "herausgeber": "GTÜM, SUHMS",
+      "jahr": 2023,
+      "url": "https://doi.org/10.3205/000315"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -1,0 +1,225 @@
+{
+  "schema": 1,
+  "id": "verbrennung-2",
+  "kurztitel": "Brennspiritus auf den Grill geschüttet",
+  "krankheitsname": "Verbrennung Grad 2b–3 von 25 % der Körperoberfläche",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "Plastische Chirurgie",
+    "Notfallmedizin",
+    "Intensivmedizin"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 42,
+    "geschlecht": "m",
+    "gewicht_kg": 80,
+    "setting": "Notaufnahme",
+    "vorstellung": "Ein 42-jähriger Mann hat Brennspiritus auf einen Holzkohlegrill nachgegossen, eine Stichflamme hat Oberkörper und Arme erfasst. Er ist wach und hat starke Schmerzen. Der Unfall war vor einer Stunde.",
+    "leitsymptome": [
+      "Verbrennung Rumpf und Arme",
+      "Schmerzen"
+    ],
+    "vitalwerte": {
+      "RR": "132/84 mmHg",
+      "HF": "112/min",
+      "AF": "20/min",
+      "SpO2": "98 %",
+      "Temp": "36,0 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Kein Brand in geschlossenem Raum, keine Heiserkeit, kein Husten.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-impfungen",
+      "antwort": "Tetanus unklar.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Gesund."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Vorderer Rumpf und beide Arme betroffen (etwa 25 % VKOF nach Neunerregel): teils weiße, ledrige, schmerzlose Areale (Grad 3), teils blasse Areale mit verzögerter Rekapillarisierung (Grad 2b). Gesicht nur gerötet, keine Rußspuren, Nasenhaare intakt.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Seitengleiches Atemgeräusch, kein Stridor.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Fröstelt.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-bga-arteriell",
+      "werte": {
+        "p-ph": 7.36,
+        "p-pco2a": 37,
+        "p-po2a": 92,
+        "p-hco3": 21,
+        "p-be": -3,
+        "p-sao2": 98,
+        "p-laktat": 2.2
+      },
+      "bewertung": "obligat",
+      "begruendung": "Ausgangswerte, CO-Hb bei Brandunfall."
+    },
+    {
+      "katalog_id": "lab-cohb",
+      "wert": 2,
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausschluss einer CO-Vergiftung."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 16.8,
+        "p-leuko": 14.0,
+        "p-thrombo": 260
+      },
+      "bewertung": "obligat",
+      "begruendung": "Hämokonzentration."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 141,
+        "p-k": 4.6,
+        "p-cl": 104
+      },
+      "bewertung": "obligat",
+      "begruendung": "Volumentherapie steuern."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 1.0,
+        "p-harnstoff": 30
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausgangswert."
+    },
+    {
+      "katalog_id": "lab-ck",
+      "wert": 380,
+      "bewertung": "sinnvoll",
+      "begruendung": "Muskelschädigung."
+    },
+    {
+      "katalog_id": "endo-bronchoskopie",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Kein Hinweis auf Inhalationstrauma (offenes Feuer, keine Rußspuren, kein Stridor)."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Inhalationstrauma",
+      "spricht_dagegen": "Offener Raum, keine Rußspuren, kein Stridor, CO-Hb normal."
+    },
+    {
+      "name": "Verbrennung Grad 2a",
+      "spricht_dagegen": "Weiße, schmerzlose Areale und verzögerte Rekapillarisierung."
+    },
+    {
+      "name": "Stromunfall",
+      "spricht_dagegen": "Stichflamme als Mechanismus."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-balanciert-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Parkland 4 ml × 80 kg × 25 % = 8000 ml in 24 h, davon die Hälfte in den ersten 8 h ab Unfallzeitpunkt",
+      "begruendung": "Volumentherapie ab etwa 15–20 % VKOF; Parkland-Formel als Startwert, Steuerung nach Urinausscheidung (0,5 ml/kg/h)."
+    },
+    {
+      "katalog_id": "ein-blasenkatheter",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Stündliche Urinbilanz zur Steuerung."
+    },
+    {
+      "katalog_id": "allg-verbrennungszentrum",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Tiefe Verbrennungen auf großer Fläche gehören in ein Zentrum für Schwerbrandverletzte."
+    },
+    {
+      "katalog_id": "med-morphin-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Starke Schmerzen."
+    },
+    {
+      "katalog_id": "med-tetanus",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Impfstatus unklar."
+    },
+    {
+      "katalog_id": "allg-wundversorgung",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Steril abdecken, später Débridement und Hauttransplantation."
+    },
+    {
+      "katalog_id": "allg-kuehlen",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Großflächige Verbrennungen nicht kühlen: Hypothermie verschlechtert die Prognose; aktiv wärmen."
+    },
+    {
+      "katalog_id": "med-ceftriaxon-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Keine systemische Antibiotikaprophylaxe; fördert Resistenzen ohne Nutzen."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Überinfusion vermeiden",
+      "warum": "Zu viel Volumen (fluid creep) führt zu Ödemen, Kompartmentsyndrom und Lungenversagen."
+    },
+    {
+      "hinweis": "Grad 1 zählt nicht",
+      "warum": "Bei der VKOF-Schätzung werden nur Grad-2- und Grad-3-Areale gezählt."
+    }
+  ],
+  "musterloesung": "Ein Mann hat sich durch eine Stichflamme tiefe Verbrennungen Grad 2b bis 3 an Rumpf und Armen (etwa 25 % VKOF) zugezogen, ohne Hinweis auf Inhalationstrauma. Therapie: Volumen mit balancierter Kristalloidlösung nach Parkland als Startwert und Steuerung nach Urinausscheidung, Blasenkatheter, Analgesie, Tetanus, Wärmeerhalt und Verlegung in ein Verbrennungszentrum; keine Antibiotikaprophylaxe.",
+  "merksatz": "Große Verbrennung: Volumen nach Parkland, nach Urin steuern, warm halten, ins Zentrum.",
+  "quellen": [
+    {
+      "titel": "S2k-Leitlinie Behandlung thermischer Verletzungen bei Erwachsenen (AWMF 044-001), Version 8.0",
+      "herausgeber": "DGV",
+      "jahr": 2024,
+      "url": "https://register.awmf.org/de/leitlinien/detail/044-001"
+    }
+  ],
+  "stand": "2026-12"
+}

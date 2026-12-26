@@ -1,0 +1,204 @@
+{
+  "schema": 1,
+  "id": "pankreatitis-3",
+  "kurztitel": "Drei Wochen nach schwerer Bauchspeicheldrüsenentzündung wieder Fieber",
+  "krankheitsname": "Nekrotisierende Pankreatitis mit infizierter Nekrose",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "Gastroenterologie",
+    "Intensivmedizin",
+    "Viszeralchirurgie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 53,
+    "geschlecht": "m",
+    "gewicht_kg": 92,
+    "setting": "Intensivstation",
+    "vorstellung": "Ein 53-jähriger Mann liegt seit drei Wochen wegen schwerer akuter Pankreatitis auf der Intensivstation. Nach anfänglicher Besserung hat er erneut Fieber, die Entzündungswerte steigen.",
+    "leitsymptome": [
+      "Fieber",
+      "Bauchschmerzen",
+      "Kreislaufinstabilität"
+    ],
+    "vitalwerte": {
+      "RR": "98/56 mmHg",
+      "HF": "118/min",
+      "AF": "24/min",
+      "SpO2": "93 %",
+      "Temp": "39,0 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Pankreatitis bei Hypertriglyzeridämie und Alkohol, Nierenversagen in der ersten Woche, inzwischen rückläufig.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Ernährung über nasojejunale Sonde, Noradrenalin niedrig dosiert.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Typ-2-Diabetes, Hypertriglyzeridämie."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Gespannt, druckschmerzhaft im Oberbauch, tastbare Resistenz.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Septisch, schwitzig.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-ct-abdomen",
+      "befund": "Abgekapselte Nekrose (walled-off necrosis) 12 cm im Pankreaskorpus mit Gaseinschlüssen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Kontrastmittel-CT nach 4 Wochen zeigt die Ausdehnung der Nekrose und Gaseinschlüsse."
+    },
+    {
+      "katalog_id": "lab-pct",
+      "wert": 4.6,
+      "bewertung": "sinnvoll",
+      "begruendung": "Hinweis auf bakterielle Infektion."
+    },
+    {
+      "katalog_id": "lab-crp",
+      "wert": 268,
+      "bewertung": "sinnvoll",
+      "begruendung": "Verlauf."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 9.8,
+        "p-leuko": 22.4,
+        "p-thrombo": 310
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Leukozytose."
+    },
+    {
+      "katalog_id": "lab-blutkultur",
+      "befund": "Klebsiella pneumoniae.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Bakteriämie, Erregernachweis."
+    },
+    {
+      "katalog_id": "lab-bga-arteriell",
+      "werte": {
+        "p-ph": 7.32,
+        "p-pco2a": 34,
+        "p-po2a": 70,
+        "p-hco3": 18,
+        "p-be": -7,
+        "p-sao2": 93,
+        "p-laktat": 3.4
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Sepsis, Laktat."
+    },
+    {
+      "katalog_id": "lab-lipase",
+      "wert": 210,
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Für die Verlaufsbeurteilung wertlos."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Katheterassoziierte Infektion",
+      "spricht_dagegen": "Gas in der Nekrose und Klinik am Pankreas."
+    },
+    {
+      "name": "Sterile Nekrose",
+      "spricht_dagegen": "Gaseinschlüsse, Bakteriämie und Sepsis."
+    },
+    {
+      "name": "Pseudoaneurysma mit Blutung",
+      "spricht_dagegen": "Fieber statt Hb-Abfall, keine Blutung im CT."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-meropenem-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "1 g i.v. alle 8 h",
+      "begruendung": "Infizierte Nekrose: Carbapenem mit guter Penetration in Pankreasgewebe, Anpassung nach Antibiogramm."
+    },
+    {
+      "katalog_id": "ein-nekrosektomie",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Step-up-Ansatz: zuerst endoskopisch transgastrale (oder perkutane) Drainage, bei Bedarf Nekrosektomie; möglichst nach Abkapselung (über 4 Wochen)."
+    },
+    {
+      "katalog_id": "allg-ernaehrung-enteral",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Enterale Ernährung fortsetzen, sie senkt Infektionen."
+    },
+    {
+      "katalog_id": "allg-intensiv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Organunterstützung."
+    },
+    {
+      "katalog_id": "med-noradrenalin-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kreislaufunterstützung im septischen Schock."
+    },
+    {
+      "katalog_id": "ein-laparotomie",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Primäre offene Nekrosektomie hat eine höhere Komplikationsrate und Letalität als der Step-up-Ansatz."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Zeitpunkt",
+      "warum": "Interventionen an Nekrosen möglichst erst nach Abkapselung, etwa 4 Wochen nach Beginn."
+    },
+    {
+      "hinweis": "Gas in der Nekrose",
+      "warum": "Spricht für Infektion; eine Feinnadelpunktion ist meist nicht nötig."
+    }
+  ],
+  "musterloesung": "Drei Wochen nach schwerer nekrotisierender Pankreatitis entwickelt ein Patient erneut Sepsis. Das CT zeigt eine abgekapselte Nekrose mit Gaseinschlüssen, die Blutkultur Klebsiellen: infizierte Nekrose. Therapie: Carbapenem, enterale Ernährung fortführen, Intensivtherapie und Step-up-Ansatz mit endoskopischer Drainage und gegebenenfalls Nekrosektomie statt offener Operation.",
+  "merksatz": "Infizierte Pankreasnekrose: Antibiotika und Step-up – endoskopisch drainieren statt primär laparotomieren.",
+  "quellen": [
+    {
+      "titel": "Beyer G et al. S3-Leitlinie Pankreatitis (AWMF 021-003). Z Gastroenterol 2022;60:419–521",
+      "herausgeber": "DGVS",
+      "jahr": 2022,
+      "url": "https://doi.org/10.1055/a-1735-3864"
+    }
+  ],
+  "stand": "2026-12"
+}

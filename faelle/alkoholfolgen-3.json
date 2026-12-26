@@ -1,0 +1,200 @@
+{
+  "schema": 1,
+  "id": "alkoholfolgen-3",
+  "kurztitel": "Bauchschmerzen nach dem Essen, fettige Stühle und Gewichtsverlust",
+  "krankheitsname": "Chronische Pankreatitis mit exokriner und endokriner Insuffizienz (alkoholtoxisch)",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "Gastroenterologie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 52,
+    "geschlecht": "m",
+    "gewicht_kg": 59,
+    "setting": "Gastroenterologische Ambulanz",
+    "vorstellung": "Ein 52-jähriger Mann hat seit einem Jahr wiederkehrende Oberbauchschmerzen, die in den Rücken ausstrahlen. Die Stühle seien voluminös, fettig glänzend und schwer wegzuspülen. Er hat 9 kg abgenommen.",
+    "leitsymptome": [
+      "gürtelförmige Oberbauchschmerzen",
+      "Steatorrhö",
+      "Gewichtsverlust"
+    ],
+    "vitalwerte": {
+      "RR": "128/78 mmHg",
+      "HF": "82/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,7 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Seit 25 Jahren täglich Bier und Schnaps, raucht 20 Zigaretten täglich.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Schmerzen nach dem Essen, deshalb isst er wenig. Durst und häufiges Wasserlassen seit einigen Monaten.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Zwei Episoden akuter Pankreatitis in den letzten vier Jahren.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Druckschmerz im Epigastrium, keine Resistenz.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Untergewichtig, BMI 18.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-ct-abdomen",
+      "befund": "Multiple Pankreasverkalkungen, erweiterter Pankreasgang mit Konkrementen, keine Raumforderung.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Zeigt Verkalkungen und Gangveränderungen; Ausschluss eines Pankreaskarzinoms."
+    },
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 248,
+      "bewertung": "obligat",
+      "begruendung": "Pankreopriver Diabetes (Typ 3c)."
+    },
+    {
+      "katalog_id": "lab-hba1c",
+      "wert": 8.9,
+      "bewertung": "obligat",
+      "begruendung": "Langzeiteinstellung."
+    },
+    {
+      "katalog_id": "lab-lipase",
+      "wert": 28,
+      "bewertung": "sinnvoll",
+      "begruendung": "Bei chronischer Pankreatitis oft normal; nicht diagnostisch."
+    },
+    {
+      "katalog_id": "bild-sono-abdomen",
+      "befund": "Echoreiches Pankreas mit Verkalkungen.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Erste Bildgebung, zeigt Verkalkungen."
+    },
+    {
+      "katalog_id": "lab-ca199",
+      "wert": 28,
+      "bewertung": "sinnvoll",
+      "begruendung": "Ergänzend bei Karzinomverdacht, unspezifisch."
+    },
+    {
+      "katalog_id": "lab-leber",
+      "werte": {
+        "p-alt": 30,
+        "p-ast": 38,
+        "p-ggt": 120,
+        "p-bili": 0.8
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Begleitende Lebererkrankung, Gallengangsstenose."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Pankreaskarzinom",
+      "spricht_dagegen": "Keine Raumforderung, typische Verkalkungen und Vorgeschichte."
+    },
+    {
+      "name": "Zöliakie",
+      "spricht_dagegen": "Pankreasverkalkungen erklären die Steatorrhö."
+    },
+    {
+      "name": "Typ-2-Diabetes",
+      "spricht_dagegen": "Diabetes als Folge der Pankreaszerstörung, untergewichtiger Patient."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-alkoholkarenz",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Abstinenz verlangsamt die Progression und reduziert Schmerzen."
+    },
+    {
+      "katalog_id": "allg-rauchstopp",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Rauchen ist ein unabhängiger Progressionsfaktor."
+    },
+    {
+      "katalog_id": "med-pankreasenzyme",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "z. B. 40 000–50 000 Lipase-Einheiten zur Hauptmahlzeit",
+      "begruendung": "Exokrine Insuffizienz mit Steatorrhö und Gewichtsverlust wird mit Enzymen zu den Mahlzeiten behandelt."
+    },
+    {
+      "katalog_id": "med-insulin-sc",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Pankreopriver Diabetes ist oft insulinpflichtig; Hypoglykämierisiko wegen fehlendem Glukagon beachten."
+    },
+    {
+      "katalog_id": "allg-ernaehrungsberatung",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Normale Fettzufuhr mit Enzymen, keine Fettrestriktion; fettlösliche Vitamine prüfen."
+    },
+    {
+      "katalog_id": "med-metamizol-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Schmerztherapie nach Stufenschema (oral)."
+    },
+    {
+      "katalog_id": "allg-nahrungskarenz",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kein Akutschub; Fettrestriktion verschlimmert die Mangelernährung."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Hypoglykämien beim Typ-3c-Diabetes",
+      "warum": "Fehlendes Glukagon und Alkohol erhöhen das Risiko schwerer Unterzuckerungen."
+    },
+    {
+      "hinweis": "Karzinomrisiko",
+      "warum": "Chronische Pankreatitis erhöht das Pankreaskarzinomrisiko; neue Beschwerden abklären."
+    }
+  ],
+  "musterloesung": "Ein alkohol- und nikotinabhängiger 52-Jähriger mit früheren akuten Pankreatitiden hat gürtelförmige Schmerzen, Steatorrhö, Gewichtsverlust und einen neuen Diabetes. Das CT zeigt Verkalkungen und Gangkonkremente ohne Raumforderung: chronische Pankreatitis mit exo- und endokriner Insuffizienz. Therapie: Alkohol- und Rauchstopp, Enzymsubstitution, Insulin mit Vorsicht vor Hypoglykämien, Ernährungstherapie und Analgesie.",
+  "merksatz": "Chronische Pankreatitis: Schmerz, Steatorrhö und Diabetes – Enzyme zu den Mahlzeiten statt Fettrestriktion.",
+  "quellen": [
+    {
+      "titel": "Beyer G et al. S3-Leitlinie Pankreatitis (AWMF 021-003). Z Gastroenterol 2022;60:419–521",
+      "herausgeber": "DGVS",
+      "jahr": 2022,
+      "url": "https://doi.org/10.1055/a-1735-3864"
+    }
+  ],
+  "stand": "2026-12"
+}

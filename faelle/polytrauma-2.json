@@ -1,0 +1,194 @@
+{
+  "schema": 1,
+  "id": "polytrauma-2",
+  "kurztitel": "Fahrradsturz, plötzlich zunehmende Atemnot und fallender Blutdruck",
+  "krankheitsname": "Spannungspneumothorax beim Polytrauma",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "Unfallchirurgie",
+    "Notfallmedizin"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 52,
+    "geschlecht": "m",
+    "gewicht_kg": 79,
+    "setting": "Schockraum",
+    "vorstellung": "Ein 52-jähriger Rennradfahrer ist bei hoher Geschwindigkeit gestürzt. Bei Ankunft im Schockraum wird er zunehmend luftnötig, der Blutdruck fällt.",
+    "leitsymptome": [
+      "Dyspnoe",
+      "Thoraxschmerz",
+      "Hypotonie"
+    ],
+    "vitalwerte": {
+      "RR": "82/50 mmHg",
+      "HF": "132/min",
+      "AF": "34/min",
+      "SpO2": "82 %",
+      "Temp": "36,4 °C",
+      "GCS": "14"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Sturz auf die rechte Seite, Schmerzen im rechten Thorax und im rechten Unterarm.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Rechts kein Atemgeräusch, hypersonorer Klopfschall, Hautemphysem rechts.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Gestaute Halsvenen, Trachea nach links verlagert.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Fehlstellung rechter Unterarm, Durchblutung intakt.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Weich."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-efast",
+      "befund": "Rechts kein Lungengleiten, kein Lungenpuls.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Fehlendes Lungengleiten bestätigt den Pneumothorax, darf die Entlastung aber nicht verzögern."
+    },
+    {
+      "katalog_id": "bild-roe-thorax-liegend",
+      "befund": "Spannungspneumothorax rechts.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ein Spannungspneumothorax ist eine klinische Diagnose; Bildgebung verzögert die Entlastung."
+    },
+    {
+      "katalog_id": "lab-bga-arteriell",
+      "werte": {
+        "p-ph": 7.28,
+        "p-pco2a": 52,
+        "p-po2a": 50,
+        "p-hco3": 23,
+        "p-be": -2,
+        "p-sao2": 82,
+        "p-laktat": 3.4
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Nach Entlastung Verlauf."
+    },
+    {
+      "katalog_id": "bild-ct-trauma",
+      "befund": "Nach Drainage Lunge entfaltet, Rippenserienfraktur 3–8 rechts, distale Radiusfraktur rechts, keine weiteren Verletzungen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Nach Stabilisierung weitere Verletzungen ausschließen."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 13.4,
+        "p-leuko": 12.8,
+        "p-thrombo": 220
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausgangswert."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Perikardtamponade",
+      "spricht_dagegen": "Hypersonorer Klopfschall und fehlendes Atemgeräusch einseitig."
+    },
+    {
+      "name": "Massiver Hämatothorax",
+      "spricht_dagegen": "Klopfschall hypersonor statt gedämpft."
+    },
+    {
+      "name": "Hämorrhagischer Schock",
+      "spricht_dagegen": "Gestaute statt kollabierte Halsvenen."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-nadeldekompression",
+      "bewertung": "obligat",
+      "alternativgruppe": "Entlastung",
+      "dosierung": "2. ICR medioklavikulär oder 4.–5. ICR vordere Axillarlinie",
+      "begruendung": "Sofortige Entlastung bei Kreislaufinstabilität; alternativ direkt chirurgische Thorakostomie."
+    },
+    {
+      "katalog_id": "ein-thoraxdrainage",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Definitive Versorgung nach Entlastung, 4.–5. ICR vordere bis mittlere Axillarlinie."
+    },
+    {
+      "katalog_id": "med-sauerstoff",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hypoxie."
+    },
+    {
+      "katalog_id": "med-morphin-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Analgesie nach Entlastung."
+    },
+    {
+      "katalog_id": "ein-gips",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Radiusfraktur zunächst ruhigstellen, definitive Versorgung später."
+    },
+    {
+      "katalog_id": "ein-intubation",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nach Entlastung meist nicht nötig; Überdruckbeatmung vor Entlastung verschlechtert den Spannungspneumothorax."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Nicht auf das Röntgen warten",
+      "warum": "Spannungspneumothorax ist klinisch zu diagnostizieren und sofort zu entlasten."
+    },
+    {
+      "hinweis": "Überdruckbeatmung",
+      "warum": "Intubation und Beatmung ohne Entlastung verstärken die Spannung und können zum Kreislaufstillstand führen."
+    }
+  ],
+  "musterloesung": "Ein gestürzter Radfahrer entwickelt im Schockraum Hypoxie und Hypotonie mit fehlendem Atemgeräusch, hypersonorem Klopfschall, Hautemphysem und gestauten Halsvenen rechts: Spannungspneumothorax. Sofortige Nadeldekompression bzw. Thorakostomie und Thoraxdrainage stabilisieren ihn. Das anschließende CT zeigt eine Rippenserienfraktur und eine distale Radiusfraktur.",
+  "merksatz": "Spannungspneumothorax ist eine klinische Diagnose: erst entlasten, dann röntgen.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Polytrauma/Schwerverletzten-Behandlung (AWMF 187-023)",
+      "herausgeber": "DGU",
+      "url": "https://register.awmf.org/de/leitlinien/detail/187-023"
+    }
+  ],
+  "stand": "2026-12"
+}

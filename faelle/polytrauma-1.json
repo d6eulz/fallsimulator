@@ -1,0 +1,234 @@
+{
+  "schema": 1,
+  "id": "polytrauma-1",
+  "kurztitel": "Autounfall mit eingeklemmtem Fahrer, jetzt im Schockraum",
+  "krankheitsname": "Polytrauma mit Lungenkontusion, Femurschaftfraktur und leichtem Schädel-Hirn-Trauma (kreislaufstabil)",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "Unfallchirurgie",
+    "Notfallmedizin",
+    "Anästhesiologie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 45,
+    "geschlecht": "m",
+    "gewicht_kg": 88,
+    "setting": "Schockraum",
+    "vorstellung": "Ein 45-jähriger Autofahrer war nach einem Seitenaufprall 30 Minuten eingeklemmt. Der Notarzt übergibt einen wachen Patienten mit Schmerzen im linken Oberschenkel und im Thorax.",
+    "leitsymptome": [
+      "Oberschenkelschmerz",
+      "Thoraxschmerz",
+      "kurze Bewusstlosigkeit"
+    ],
+    "vitalwerte": {
+      "RR": "124/76 mmHg",
+      "HF": "104/min",
+      "AF": "22/min",
+      "SpO2": "93 %",
+      "Temp": "36,2 °C",
+      "GCS": "14"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Kurz bewusstlos, erinnert sich nicht an den Aufprall. Atemabhängige Schmerzen rechts.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine Gerinnungshemmer.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-allergien",
+      "antwort": "Keine."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "ABCDE: Atemweg frei, Atmung beschleunigt, Kreislauf stabil, GCS 14, Pupillen isokor, Körpertemperatur leicht erniedrigt.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Atemgeräusch rechts leicht abgeschwächt, Prellmarke rechts.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Linker Oberschenkel verkürzt, außenrotiert, geschwollen; Fußpulse tastbar.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Weich, keine Prellmarken.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-wirbelsaeule",
+      "befund": "Immobilisiert, kein Stufenbefund."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-efast",
+      "befund": "Keine freie Flüssigkeit, kein Perikarderguss, Lungengleiten beidseits vorhanden.",
+      "bewertung": "obligat",
+      "begruendung": "Teil des Primary Survey."
+    },
+    {
+      "katalog_id": "bild-ct-trauma",
+      "befund": "Lungenkontusion rechts, Rippenserienfraktur 4–6 rechts ohne Pneumothorax, Femurschaftfraktur links, kein intrakranielles Hämatom, HWS ohne Fraktur.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Ganzkörper-CT beim Polytrauma; enthält kraniale und zervikale Bildgebung."
+    },
+    {
+      "katalog_id": "lab-bga-arteriell",
+      "werte": {
+        "p-ph": 7.36,
+        "p-pco2a": 38,
+        "p-po2a": 68,
+        "p-hco3": 22,
+        "p-be": -3,
+        "p-sao2": 93,
+        "p-laktat": 2.4
+      },
+      "bewertung": "obligat",
+      "begruendung": "Gasaustausch, Laktat, Base Excess."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 11.4,
+        "p-leuko": 13.2,
+        "p-thrombo": 210
+      },
+      "bewertung": "obligat",
+      "begruendung": "Blutverlust durch Femurfraktur (bis 1,5 l)."
+    },
+    {
+      "katalog_id": "lab-gerinnung",
+      "werte": {
+        "p-quick": 84,
+        "p-inr": 1.1,
+        "p-aptt": 30
+      },
+      "bewertung": "obligat",
+      "begruendung": "Koagulopathie früh erkennen."
+    },
+    {
+      "katalog_id": "lab-blutgruppe",
+      "befund": "B Rh positiv, Kreuzprobe verträglich.",
+      "bewertung": "obligat",
+      "begruendung": "Vor Operation."
+    },
+    {
+      "katalog_id": "lab-ethanol",
+      "befund": "Negativ.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Beeinflusst die neurologische Beurteilung."
+    },
+    {
+      "katalog_id": "bild-roe-extremitaet",
+      "befund": "Femurschaftfraktur.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bereits im CT erfasst, außer zur OP-Planung."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Isoliertes Femurtrauma",
+      "spricht_dagegen": "Lungenkontusion und Schädel-Hirn-Trauma: mehrere Körperregionen betroffen."
+    },
+    {
+      "name": "Intrakranielle Blutung",
+      "spricht_dagegen": "CT ohne Hämatom; neurologische Verlaufskontrolle bleibt nötig."
+    },
+    {
+      "name": "Pneumothorax",
+      "spricht_dagegen": "Lungengleiten vorhanden, CT ohne Pneumothorax."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-sauerstoff",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "SpO2 93 %: Sauerstoffgabe."
+    },
+    {
+      "katalog_id": "med-morphin-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Suffiziente Analgesie bei Femur- und Rippenfrakturen."
+    },
+    {
+      "katalog_id": "ein-osteosynthese",
+      "bewertung": "obligat",
+      "alternativgruppe": "Femur",
+      "dosierung": null,
+      "begruendung": "Femurschaftfraktur beim stabilen Patienten früh definitiv mit Marknagel versorgen (Early Total Care)."
+    },
+    {
+      "katalog_id": "ein-fixateur",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Femur",
+      "dosierung": null,
+      "begruendung": "Bei Verschlechterung (Damage Control Orthopedics) temporär stabilisieren."
+    },
+    {
+      "katalog_id": "allg-neuro-ueberwachung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nach Bewusstlosigkeit engmaschige GCS- und Pupillenkontrollen."
+    },
+    {
+      "katalog_id": "med-enoxaparin-proph-sc",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Thromboseprophylaxe nach Blutungsausschluss früh beginnen."
+    },
+    {
+      "katalog_id": "allg-kuehlen",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hypothermie verschlechtert Gerinnung und Prognose; aktiv wärmen."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Tödliche Trias",
+      "warum": "Hypothermie, Azidose und Koagulopathie verstärken sich gegenseitig."
+    },
+    {
+      "hinweis": "Fettembolie",
+      "warum": "Nach Femurfraktur können Dyspnoe, Verwirrtheit und Petechien auftreten; frühe Stabilisierung senkt das Risiko."
+    }
+  ],
+  "musterloesung": "Nach einem Seitenaufprall mit Einklemmung wird ein kreislaufstabiler Patient im Schockraum nach ABCDE versorgt. eFAST und Ganzkörper-CT zeigen Lungenkontusion mit Rippenserienfraktur, eine Femurschaftfraktur und ein leichtes Schädel-Hirn-Trauma ohne Blutung. Therapie: Sauerstoff, Analgesie, Wärmeerhalt, neurologische Überwachung und frühe Marknagelung des Femurs bei stabilem Zustand.",
+  "merksatz": "Schockraum: ABCDE, eFAST, Ganzkörper-CT – und den Patienten warm halten.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Polytrauma/Schwerverletzten-Behandlung (AWMF 187-023)",
+      "herausgeber": "DGU",
+      "url": "https://register.awmf.org/de/leitlinien/detail/187-023"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -1,0 +1,196 @@
+{
+  "schema": 1,
+  "id": "frakturen-2",
+  "kurztitel": "Der Unterschenkel tut fünf Monate nach der Operation immer noch weh",
+  "krankheitsname": "Atrophe Pseudarthrose der Tibia nach Marknagelung",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "Unfallchirurgie",
+    "Orthopädie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 48,
+    "geschlecht": "m",
+    "gewicht_kg": 96,
+    "setting": "Unfallchirurgische Sprechstunde",
+    "vorstellung": "Ein 48-jähriger Mann hatte vor fünf Monaten eine Unterschenkelfraktur, die mit einem Marknagel versorgt wurde. Er kann noch immer nicht schmerzfrei auftreten.",
+    "leitsymptome": [
+      "Belastungsschmerz Unterschenkel",
+      "eingeschränkte Gehfähigkeit"
+    ],
+    "vitalwerte": {
+      "RR": "138/86 mmHg",
+      "HF": "76/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,7 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Schmerzen beim Gehen an der Bruchstelle, besser in Ruhe. Kein Fieber, keine Wundsekretion.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Raucht 25 Zigaretten täglich, arbeitet als Lagerist.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Nimmt seit Monaten täglich Ibuprofen 800 mg gegen die Schmerzen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Typ-2-Diabetes, schlecht eingestellt.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Reizlose Narben, Druck- und Bewegungsschmerz an der Frakturstelle mittlere Tibia, keine Rötung, keine Fistel, Durchblutung intakt.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Adipös, guter Allgemeinzustand."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-roe-extremitaet",
+      "befund": "Persistierender Frakturspalt der Tibiaschaftmitte ohne Kallus, abgerundete sklerosierte Fragmentenden, Marknagel regelrecht.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Röntgenverlauf zeigt fehlende Kallusbildung und durchgehenden Frakturspalt."
+    },
+    {
+      "katalog_id": "bild-ct-skelett",
+      "befund": "Keine knöcherne Überbrückung in allen Kortizes, atrophe Pseudarthrose.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Das CT beurteilt die knöcherne Überbrückung zuverlässiger als das Röntgen."
+    },
+    {
+      "katalog_id": "lab-crp",
+      "wert": 4,
+      "bewertung": "obligat",
+      "begruendung": "Eine Infektpseudarthrose muss ausgeschlossen werden."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 14.8,
+        "p-leuko": 7.2,
+        "p-thrombo": 250
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Infektzeichen."
+    },
+    {
+      "katalog_id": "lab-hba1c",
+      "wert": 8.6,
+      "bewertung": "sinnvoll",
+      "begruendung": "Schlecht eingestellter Diabetes stört die Knochenheilung."
+    },
+    {
+      "katalog_id": "lab-calcium",
+      "wert": 2.32,
+      "bewertung": "sinnvoll",
+      "begruendung": "Stoffwechselursachen der Heilungsstörung."
+    },
+    {
+      "katalog_id": "bild-skelettszinti",
+      "befund": "Mäßige Mehranreicherung.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Kein Zusatznutzen gegenüber dem CT für die Fragestellung."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Verzögerte Frakturheilung",
+      "spricht_dagegen": "Nach über sechs Monaten ohne Heilungsfortschritt und mit sklerosierten Enden liegt eine Pseudarthrose vor."
+    },
+    {
+      "name": "Infektpseudarthrose",
+      "spricht_dagegen": "Normales CRP, keine Fistel, keine Rötung."
+    },
+    {
+      "name": "Implantatbruch",
+      "spricht_dagegen": "Marknagel intakt."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-pseudarthrose",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Spongiosa vom Beckenkamm, ggf. Aufbohren und dickerer Nagel",
+      "begruendung": "Atrophe Pseudarthrosen brauchen biologische Stimulation: Anfrischen, autologe Spongiosa und stabile Fixation (z. B. Nagelwechsel)."
+    },
+    {
+      "katalog_id": "allg-rauchstopp",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Rauchen ist einer der stärksten Risikofaktoren für Pseudarthrosen."
+    },
+    {
+      "katalog_id": "med-ibuprofen-po",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "NSAR-Dauertherapie kann die Knochenheilung beeinträchtigen; auf andere Analgetika umstellen."
+    },
+    {
+      "katalog_id": "med-metamizol-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": "500 mg bis 4 × täglich",
+      "begruendung": "Analgesie ohne Einfluss auf die Knochenheilung (oral als Dauertherapie)."
+    },
+    {
+      "katalog_id": "allg-laborkontrollen",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Diabeteseinstellung verbessern."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Eine atrophe Pseudarthrose heilt ohne operative Revision nicht."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Pseudarthrose",
+      "warum": "Ausbleibende knöcherne Heilung nach sechs Monaten; atroph (biologisches Problem) versus hypertroph (mechanisches Problem) bestimmt die Therapie."
+    },
+    {
+      "hinweis": "Infekt ausschließen",
+      "warum": "Vor jeder Revision CRP, ggf. Biopsien zur Keimdiagnostik."
+    }
+  ],
+  "musterloesung": "Fünf Monate nach Marknagelung einer Tibiaschaftfraktur hat ein rauchender Diabetiker weiter Belastungsschmerzen. Röntgen und CT zeigen eine atrophe Pseudarthrose ohne Infektzeichen. Therapie: Revision mit Anfrischen, autologer Spongiosaplastik und stabiler Fixation, dazu Rauchstopp, Absetzen der NSAR-Dauertherapie und Diabeteseinstellung.",
+  "merksatz": "Atrophe Pseudarthrose braucht Biologie (Spongiosa), hypertrophe Pseudarthrose braucht Stabilität.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Polytrauma/Schwerverletzten-Behandlung (AWMF 187-023)",
+      "herausgeber": "DGU",
+      "url": "https://register.awmf.org/de/leitlinien/detail/187-023"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "id": "verbrennung-1",
+  "kurztitel": "Heißes Nudelwasser über den Unterarm gekippt",
+  "krankheitsname": "Oberflächliche Verbrühung Grad 2a von etwa 2 % der Körperoberfläche",
+  "module": [
+    "trauma-toxikologie"
+  ],
+  "fachgebiete": [
+    "Chirurgie",
+    "Allgemeinmedizin"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 34,
+    "geschlecht": "w",
+    "gewicht_kg": 65,
+    "setting": "Notaufnahme",
+    "vorstellung": "Eine 34-jährige Frau hat sich beim Abgießen kochendes Nudelwasser über den linken Unterarm gegossen. Sie hat den Arm kurz unter den Wasserhahn gehalten.",
+    "leitsymptome": [
+      "brennender Schmerz",
+      "Blasen am Unterarm"
+    ],
+    "vitalwerte": {
+      "RR": "128/80 mmHg",
+      "HF": "88/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,7 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Unfall vor einer Stunde, starke Schmerzen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-impfungen",
+      "antwort": "Letzte Tetanusimpfung vor zwölf Jahren.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Gesund."
+    },
+    {
+      "katalog_id": "an-allergien",
+      "antwort": "Keine."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Beugeseite linker Unterarm: etwa zwei Handflächen große Rötung mit intakten Blasen, Wundgrund rosig, Rekapillarisierung prompt, schmerzhaft bei Berührung. Hand und Gelenke frei.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Durchblutung, Motorik, Sensibilität der Hand intakt.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 13.5,
+        "p-leuko": 7.0,
+        "p-thrombo": 240
+      },
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei kleiner oberflächlicher Verbrühung ohne Konsequenz."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 140,
+        "p-k": 4.1,
+        "p-cl": 103
+      },
+      "bewertung": "ueberfluessig",
+      "begruendung": "Keine relevante Flüssigkeitsverschiebung bei 2 %."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Tiefe dermale Verbrennung Grad 2b",
+      "spricht_dagegen": "Wundgrund rosig, prompte Rekapillarisierung, schmerzhaft."
+    },
+    {
+      "name": "Verbrennung Grad 1",
+      "spricht_dagegen": "Blasenbildung zeigt Grad 2."
+    },
+    {
+      "name": "Chemische Verätzung",
+      "spricht_dagegen": "Heißes Wasser als Ursache."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-wundversorgung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Reinigung und feuchte, nicht haftende Wundauflage; oberflächliche Grad-2a-Wunden heilen in 2–3 Wochen narbenfrei."
+    },
+    {
+      "katalog_id": "med-ibuprofen-po",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "400 mg bis 3 × täglich",
+      "begruendung": "Analgesie."
+    },
+    {
+      "katalog_id": "med-tetanus",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Verbrennungen sind tetanusgefährdete Wunden; Auffrischung nach mehr als 10 Jahren."
+    },
+    {
+      "katalog_id": "allg-ambulant",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ambulante Behandlung mit Verbandwechsel und Wundkontrolle."
+    },
+    {
+      "katalog_id": "allg-verbrennungszentrum",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kleine oberflächliche Verbrühung ohne Beteiligung von Hand, Gesicht oder Gelenken."
+    },
+    {
+      "katalog_id": "allg-eiswasser",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Eis vertieft die Gewebeschädigung durch Vasokonstriktion und fördert Unterkühlung."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Kühlen nur kurz",
+      "warum": "Kühlung mit handwarmem Wasser nur kurz und nur bei kleinen Flächen; nie Eis."
+    },
+    {
+      "hinweis": "Tiefe beurteilen",
+      "warum": "Eine Grad-2a-Wunde kann sich in den ersten Tagen vertiefen; Wundkontrolle nach 48 Stunden."
+    }
+  ],
+  "musterloesung": "Eine Frau hat sich mit kochendem Wasser eine etwa 2 % große, oberflächlich dermale Verbrühung (Grad 2a) am Unterarm zugezogen: Blasen, rosiger Wundgrund, prompte Rekapillarisierung, sehr schmerzhaft. Therapie: ambulante Wundversorgung mit feuchter Wundauflage, Analgesie und Tetanusauffrischung; kein Eis, kein Verbrennungszentrum.",
+  "merksatz": "Kleine Verbrühung: kurz handwarm kühlen, nie Eis, Tetanus nicht vergessen.",
+  "quellen": [
+    {
+      "titel": "S2k-Leitlinie Behandlung thermischer Verletzungen bei Erwachsenen (AWMF 044-001), Version 8.0",
+      "herausgeber": "DGV",
+      "jahr": 2024,
+      "url": "https://register.awmf.org/de/leitlinien/detail/044-001"
+    }
+  ],
+  "stand": "2026-12"
+}
