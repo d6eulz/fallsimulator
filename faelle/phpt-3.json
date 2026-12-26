@@ -1,0 +1,213 @@
+{
+  "schema": 1,
+  "id": "phpt-3",
+  "kurztitel": "Erbricht, ist verwirrt und das Calcium liegt bei 3,9",
+  "krankheitsname": "Hyperkalzämische Krise bei primärem Hyperparathyreoidismus",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Endokrinologie",
+    "Intensivmedizin",
+    "Nephrologie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 72,
+    "geschlecht": "w",
+    "gewicht_kg": 58,
+    "setting": "Notaufnahme",
+    "vorstellung": "Eine 72-jährige Frau wird von der Tochter gebracht. Seit Tagen erbricht sie, trinkt kaum, ist schläfrig und verwirrt. Der Hausarzt hatte vor Monaten ein erhöhtes Calcium gesehen.",
+    "leitsymptome": [
+      "Erbrechen",
+      "Verwirrtheit",
+      "Exsikkose"
+    ],
+    "vitalwerte": {
+      "RR": "98/56 mmHg",
+      "HF": "104/min",
+      "AF": "18/min",
+      "SpO2": "96 %",
+      "Temp": "36,8 °C",
+      "GCS": "12"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Seit einer Woche Erbrechen und Polyurie; Hydrochlorothiazid wurde vor 3 Wochen neu angesetzt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Bekannte Hyperkalzämie 2,8 mmol/l, nicht weiter abgeklärt; keine Tumorerkrankung.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Hydrochlorothiazid 25 mg.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Somnolent, desorientiert, keine Seitenzeichen.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Exsikkiert.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Diffuser Druckschmerz.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-calcium",
+      "wert": 3.92,
+      "bewertung": "obligat",
+      "begruendung": "Hyperkalzämische Krise."
+    },
+    {
+      "katalog_id": "lab-pth",
+      "wert": 420,
+      "bewertung": "obligat",
+      "begruendung": "Erhöhtes PTH spricht für pHPT statt Tumorhyperkalzämie."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 2.3,
+        "p-harnstoff": 98
+      },
+      "bewertung": "obligat",
+      "begruendung": "Akutes Nierenversagen durch Volumenmangel."
+    },
+    {
+      "katalog_id": "dia-ekg",
+      "befund": "QTc 340 ms.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Verkürzte QT-Zeit, Rhythmusstörungen."
+    },
+    {
+      "katalog_id": "lab-lipase",
+      "wert": 180,
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Hyperkalzämie kann eine Pankreatitis auslösen."
+    },
+    {
+      "katalog_id": "lab-pthrp",
+      "wert": 0.4,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei erhöhtem PTH ist PTHrP-Bestimmung nicht nötig."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Tumorhyperkalzämie",
+      "spricht_dagegen": "PTH deutlich erhöht statt supprimiert."
+    },
+    {
+      "name": "Vitamin-D-Intoxikation",
+      "spricht_dagegen": "Keine Einnahme, PTH erhöht."
+    },
+    {
+      "name": "Thiazidbedingte Hyperkalzämie allein",
+      "spricht_dagegen": "PTH stark erhöht, vorbestehende Hyperkalzämie."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-nacl-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "200–300 ml/h nach Kreislauf und Herz",
+      "begruendung": "Wichtigste Maßnahme: Rehydratation mit isotoner Kochsalzlösung."
+    },
+    {
+      "katalog_id": "med-zoledronat",
+      "bewertung": "obligat",
+      "alternativgruppe": "Antiresorptiv",
+      "dosierung": null,
+      "begruendung": "Bisphosphonat senkt das Calcium innerhalb von 2–4 Tagen; Dosis an Nierenfunktion anpassen."
+    },
+    {
+      "katalog_id": "med-denosumab",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Antiresorptiv",
+      "dosierung": null,
+      "begruendung": "Alternative bei Niereninsuffizienz."
+    },
+    {
+      "katalog_id": "med-cinacalcet",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Senkt das Calcium beim pHPT bis zur Operation."
+    },
+    {
+      "katalog_id": "ein-ptx",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Zeitnahe Parathyreoidektomie nach Stabilisierung."
+    },
+    {
+      "katalog_id": "ein-dialyse",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei refraktärer Hyperkalzämie mit Nierenversagen calciumarme Dialyse."
+    },
+    {
+      "katalog_id": "med-thiazid",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Thiazide hemmen die Calciumausscheidung; absetzen."
+    },
+    {
+      "katalog_id": "med-furosemid-iv",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Schleifendiuretika nur bei Volumenüberladung, nicht routinemäßig."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Krise",
+      "warum": "Calcium über 3,5 mmol/l mit Polyurie, Exsikkose, Bewusstseinsstörung und Rhythmusstörungen ist lebensbedrohlich."
+    },
+    {
+      "hinweis": "Thiazide",
+      "warum": "Können einen bekannten pHPT entgleisen lassen."
+    }
+  ],
+  "musterloesung": "Eine 72-Jährige mit bekanntem, nicht abgeklärtem Hyperkalzämie entgleist nach Thiazid-Ansetzung mit Erbrechen, Exsikkose, Verwirrtheit, Nierenversagen und Calcium 3,92 mmol/l bei PTH 420 pg/ml: hyperkalzämische Krise bei primärem Hyperparathyreoidismus. Therapie: Thiazid absetzen, isotone Rehydratation, Bisphosphonat (oder Denosumab), Cinacalcet, bei Refraktärität Dialyse und zeitnahe Parathyreoidektomie.",
+  "merksatz": "Hyperkalzämische Krise: Volumen, Volumen, Volumen – dann Bisphosphonat, Ursache beseitigen.",
+  "quellen": [
+    {
+      "titel": "Bilezikian JP et al. Evaluation and management of primary hyperparathyroidism: summary statement and guidelines from the Fifth International Workshop. J Bone Miner Res 2022;37:2293–2314",
+      "jahr": 2022,
+      "url": "https://doi.org/10.1002/jbmr.4677"
+    },
+    {
+      "titel": "El-Hajj Fuleihan G et al. Treatment of hypercalcemia of malignancy in adults: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab 2023;108:507–528",
+      "herausgeber": "Endocrine Society",
+      "jahr": 2023,
+      "url": "https://doi.org/10.1210/clinem/dgac621"
+    }
+  ],
+  "stand": "2026-12"
+}

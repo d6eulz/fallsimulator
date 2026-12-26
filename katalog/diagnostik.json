@@ -726,6 +726,265 @@
     "max": 400
    },
    "hinweis": "Referenz zyklusabhängig"
+  },
+  {
+   "id": "p-egfr",
+   "name": "eGFR (CKD-EPI)",
+   "einheit": "ml/min/1,73 m²",
+   "normal": 95,
+   "referenz": {
+    "min": 90,
+    "max": null
+   }
+  },
+  {
+   "id": "p-uacr",
+   "name": "Albumin-Kreatinin-Quotient im Urin",
+   "einheit": "mg/g",
+   "normal": 10,
+   "referenz": {
+    "min": null,
+    "max": 30
+   }
+  },
+  {
+   "id": "p-uprot",
+   "name": "Protein-Kreatinin-Quotient im Urin",
+   "einheit": "mg/g",
+   "normal": 80,
+   "referenz": {
+    "min": null,
+    "max": 150
+   }
+  },
+  {
+   "id": "p-phosphat",
+   "name": "Phosphat",
+   "einheit": "mmol/l",
+   "normal": 1.1,
+   "referenz": {
+    "min": 0.8,
+    "max": 1.5
+   }
+  },
+  {
+   "id": "p-ap",
+   "name": "Alkalische Phosphatase",
+   "einheit": "U/l",
+   "normal": 70,
+   "referenz": {
+    "min": 40,
+    "max": 130
+   }
+  },
+  {
+   "id": "p-25ohd",
+   "name": "25-OH-Vitamin D",
+   "einheit": "ng/ml",
+   "normal": 35,
+   "referenz": {
+    "min": 30,
+    "max": 100
+   }
+  },
+  {
+   "id": "p-pthrp",
+   "name": "PTHrP",
+   "einheit": "pmol/l",
+   "normal": 0.5,
+   "referenz": {
+    "min": null,
+    "max": 1.3
+   }
+  },
+  {
+   "id": "p-igf1",
+   "name": "IGF-1",
+   "einheit": "ng/ml",
+   "normal": 180,
+   "referenz": {
+    "min": 90,
+    "max": 280
+   },
+   "hinweis": "Referenz alters- und geschlechtsabhängig"
+  },
+  {
+   "id": "p-cortisol",
+   "name": "Cortisol (morgens)",
+   "einheit": "µg/dl",
+   "normal": 13,
+   "referenz": {
+    "min": 6.2,
+    "max": 19.4
+   }
+  },
+  {
+   "id": "p-acth",
+   "name": "ACTH",
+   "einheit": "pg/ml",
+   "normal": 25,
+   "referenz": {
+    "min": 7,
+    "max": 63
+   }
+  },
+  {
+   "id": "p-prl",
+   "name": "Prolaktin",
+   "einheit": "ng/ml",
+   "normal": 12,
+   "referenz_w": {
+    "min": 4.8,
+    "max": 23.3
+   },
+   "referenz_m": {
+    "min": 4.0,
+    "max": 15.2
+   }
+  },
+  {
+   "id": "p-testo",
+   "name": "Testosteron",
+   "einheit": "ng/ml",
+   "normal": 0.3,
+   "referenz_w": {
+    "min": 0.1,
+    "max": 0.5
+   },
+   "referenz_m": {
+    "min": 2.5,
+    "max": 8.4
+   }
+  },
+  {
+   "id": "p-17ohp",
+   "name": "17-OH-Progesteron",
+   "einheit": "ng/ml",
+   "normal": 1.0,
+   "referenz": {
+    "min": null,
+    "max": 2.0
+   }
+  },
+  {
+   "id": "p-insulin",
+   "name": "Insulin",
+   "einheit": "µU/ml",
+   "normal": 8,
+   "referenz": {
+    "min": 2,
+    "max": 25
+   }
+  },
+  {
+   "id": "p-cpeptid",
+   "name": "C-Peptid",
+   "einheit": "ng/ml",
+   "normal": 2.0,
+   "referenz": {
+    "min": 0.8,
+    "max": 3.9
+   }
+  },
+  {
+   "id": "p-phe",
+   "name": "Phenylalanin",
+   "einheit": "µmol/l",
+   "normal": 60,
+   "referenz": {
+    "min": null,
+    "max": 120
+   }
+  },
+  {
+   "id": "p-trak",
+   "name": "TSH-Rezeptor-Antikörper",
+   "einheit": "IU/l",
+   "normal": 0.5,
+   "referenz": {
+    "min": null,
+    "max": 1.75
+   }
+  },
+  {
+   "id": "p-ogtt0",
+   "name": "Glukose nüchtern (OGTT)",
+   "einheit": "mg/dl",
+   "normal": 88,
+   "referenz": {
+    "min": null,
+    "max": 100
+   }
+  },
+  {
+   "id": "p-ogtt60",
+   "name": "Glukose nach 60 min (OGTT)",
+   "einheit": "mg/dl",
+   "normal": 140,
+   "referenz": {
+    "min": null,
+    "max": 180
+   }
+  },
+  {
+   "id": "p-ogtt120",
+   "name": "Glukose nach 120 min (OGTT)",
+   "einheit": "mg/dl",
+   "normal": 110,
+   "referenz": {
+    "min": null,
+    "max": 140
+   }
+  },
+  {
+   "id": "p-urin-na",
+   "name": "Natrium im Urin",
+   "einheit": "mmol/l",
+   "normal": 60,
+   "referenz": {
+    "min": null,
+    "max": null
+   }
+  },
+  {
+   "id": "p-urin-k",
+   "name": "Kalium im Urin",
+   "einheit": "mmol/l",
+   "normal": 40,
+   "referenz": {
+    "min": null,
+    "max": null
+   }
+  },
+  {
+   "id": "p-urin-cl",
+   "name": "Chlorid im Urin",
+   "einheit": "mmol/l",
+   "normal": 70,
+   "referenz": {
+    "min": null,
+    "max": null
+   }
+  },
+  {
+   "id": "p-urin-ph",
+   "name": "Urin-pH",
+   "einheit": "",
+   "normal": 6.0,
+   "referenz": {
+    "min": 5.0,
+    "max": 7.0
+   }
+  },
+  {
+   "id": "p-amh",
+   "name": "Anti-Müller-Hormon",
+   "einheit": "ng/ml",
+   "normal": 2.5,
+   "referenz": {
+    "min": 1.0,
+    "max": 6.0
+   }
   }
  ],
  "eintraege": [
@@ -2469,6 +2728,459 @@
     "Bronchoskopie",
     "Fistel",
     "Trachea"
+   ]
+  },
+  {
+   "id": "lab-egfr",
+   "name": "eGFR (CKD-EPI)",
+   "kategorie": "Labor",
+   "parameter": [
+    "p-egfr"
+   ],
+   "suchbegriffe": [
+    "GFR",
+    "Nierenfunktion",
+    "Clearance"
+   ]
+  },
+  {
+   "id": "lab-uacr",
+   "name": "Albumin-Kreatinin-Quotient im Urin",
+   "kategorie": "Urin",
+   "parameter": [
+    "p-uacr"
+   ],
+   "suchbegriffe": [
+    "Albuminurie",
+    "Mikroalbuminurie",
+    "UACR"
+   ]
+  },
+  {
+   "id": "lab-uprot",
+   "name": "Protein-Kreatinin-Quotient im Urin",
+   "kategorie": "Urin",
+   "parameter": [
+    "p-uprot"
+   ],
+   "suchbegriffe": [
+    "Proteinurie",
+    "Eiweiß im Urin",
+    "UPCR"
+   ]
+  },
+  {
+   "id": "lab-knochen",
+   "name": "Phosphat, alkalische Phosphatase und 25-OH-Vitamin D",
+   "kategorie": "Labor",
+   "parameter": [
+    "p-phosphat",
+    "p-ap",
+    "p-25ohd"
+   ],
+   "suchbegriffe": [
+    "Vitamin D",
+    "Phosphat",
+    "AP",
+    "Knochenstoffwechsel"
+   ]
+  },
+  {
+   "id": "lab-pthrp",
+   "name": "PTHrP",
+   "kategorie": "Labor",
+   "parameter": [
+    "p-pthrp"
+   ],
+   "suchbegriffe": [
+    "Parathormon-related Peptide",
+    "Tumorhyperkalzämie"
+   ]
+  },
+  {
+   "id": "lab-igf1",
+   "name": "IGF-1",
+   "kategorie": "Labor",
+   "parameter": [
+    "p-igf1"
+   ],
+   "suchbegriffe": [
+    "Somatomedin",
+    "Wachstumshormon",
+    "Akromegalie"
+   ]
+  },
+  {
+   "id": "lab-gh-ogtt",
+   "name": "GH-Suppressionstest im oGTT",
+   "kategorie": "Labor",
+   "normalbefund": "GH unter 0,4 ng/ml supprimiert.",
+   "suchbegriffe": [
+    "Wachstumshormon",
+    "Suppression",
+    "Akromegalie"
+   ]
+  },
+  {
+   "id": "lab-cortisol",
+   "name": "Cortisol und ACTH (morgens)",
+   "kategorie": "Labor",
+   "parameter": [
+    "p-cortisol",
+    "p-acth"
+   ],
+   "suchbegriffe": [
+    "Nebenniere",
+    "Hydrocortison",
+    "Kortisol"
+   ]
+  },
+  {
+   "id": "lab-acth-test",
+   "name": "ACTH-Stimulationstest",
+   "kategorie": "Labor",
+   "normalbefund": "Cortisolanstieg über 18 µg/dl.",
+   "suchbegriffe": [
+    "Synacthen",
+    "Nebenniereninsuffizienz"
+   ]
+  },
+  {
+   "id": "lab-prl",
+   "name": "Prolaktin",
+   "kategorie": "Labor",
+   "parameter": [
+    "p-prl"
+   ],
+   "suchbegriffe": [
+    "Prolaktinom",
+    "Hyperprolaktinämie"
+   ]
+  },
+  {
+   "id": "lab-testo",
+   "name": "Testosteron",
+   "kategorie": "Labor",
+   "parameter": [
+    "p-testo"
+   ],
+   "suchbegriffe": [
+    "Androgene",
+    "Hyperandrogenämie",
+    "Hypogonadismus"
+   ]
+  },
+  {
+   "id": "lab-17ohp",
+   "name": "17-OH-Progesteron",
+   "kategorie": "Labor",
+   "parameter": [
+    "p-17ohp"
+   ],
+   "suchbegriffe": [
+    "AGS",
+    "21-Hydroxylase"
+   ]
+  },
+  {
+   "id": "lab-insulin",
+   "name": "Insulin und C-Peptid",
+   "kategorie": "Labor",
+   "parameter": [
+    "p-insulin",
+    "p-cpeptid"
+   ],
+   "suchbegriffe": [
+    "C-Peptid",
+    "Hyperinsulinismus",
+    "Insulinom"
+   ]
+  },
+  {
+   "id": "lab-phe",
+   "name": "Phenylalanin im Blut",
+   "kategorie": "Labor",
+   "parameter": [
+    "p-phe"
+   ],
+   "suchbegriffe": [
+    "PKU",
+    "Phenylketonurie"
+   ]
+  },
+  {
+   "id": "lab-trak",
+   "name": "TSH-Rezeptor-Antikörper (TRAK)",
+   "kategorie": "Labor",
+   "parameter": [
+    "p-trak"
+   ],
+   "suchbegriffe": [
+    "Basedow",
+    "TRAK",
+    "Graves"
+   ]
+  },
+  {
+   "id": "lab-ogtt",
+   "name": "Oraler Glukosetoleranztest (75 g)",
+   "kategorie": "Labor",
+   "parameter": [
+    "p-ogtt0",
+    "p-ogtt60",
+    "p-ogtt120"
+   ],
+   "suchbegriffe": [
+    "oGTT",
+    "Glukosebelastung",
+    "Gestationsdiabetes"
+   ]
+  },
+  {
+   "id": "lab-urin-elyte",
+   "name": "Natrium, Kalium und Chlorid im Urin",
+   "kategorie": "Urin",
+   "parameter": [
+    "p-urin-na",
+    "p-urin-k",
+    "p-urin-cl"
+   ],
+   "suchbegriffe": [
+    "Urin-Anionenlücke",
+    "Urinelektrolyte"
+   ]
+  },
+  {
+   "id": "lab-urin-ph",
+   "name": "Urin-pH (frisch, mit pH-Meter)",
+   "kategorie": "Urin",
+   "parameter": [
+    "p-urin-ph"
+   ],
+   "suchbegriffe": [
+    "pH",
+    "RTA"
+   ]
+  },
+  {
+   "id": "lab-amh",
+   "name": "Anti-Müller-Hormon",
+   "kategorie": "Labor",
+   "parameter": [
+    "p-amh"
+   ],
+   "suchbegriffe": [
+    "AMH",
+    "ovarielle Reserve"
+   ]
+  },
+  {
+   "id": "lab-sammelurin",
+   "name": "24-h-Sammelurin (Calcium, Oxalat, Citrat, Harnsäure)",
+   "kategorie": "Urin",
+   "normalbefund": "Lithogene Faktoren im Normbereich.",
+   "suchbegriffe": [
+    "Metaphylaxe",
+    "Sammelurin",
+    "Hyperkalziurie"
+   ]
+  },
+  {
+   "id": "lab-steinanalyse",
+   "name": "Steinanalyse",
+   "kategorie": "Sonstige",
+   "normalbefund": "Kein Stein vorhanden.",
+   "suchbegriffe": [
+    "Harnstein",
+    "Infrarotspektroskopie"
+   ]
+  },
+  {
+   "id": "lab-nbs",
+   "name": "Erweitertes Neugeborenenscreening (Trockenblut)",
+   "kategorie": "Labor",
+   "normalbefund": "Alle Zielkrankheiten unauffällig.",
+   "suchbegriffe": [
+    "Screening",
+    "Guthrie",
+    "Trockenblutkarte",
+    "Fersenblut"
+   ]
+  },
+  {
+   "id": "lab-stoffwechsel",
+   "name": "Aminosäuren im Plasma, Acylcarnitine, organische Säuren und Orotsäure im Urin",
+   "kategorie": "Labor",
+   "normalbefund": "Keine pathologischen Metabolite.",
+   "suchbegriffe": [
+    "Aminosäuren",
+    "Acylcarnitin",
+    "organische Säuren",
+    "Orotsäure",
+    "Stoffwechseldiagnostik"
+   ]
+  },
+  {
+   "id": "lab-gerinnung-vwf",
+   "name": "Von-Willebrand-Diagnostik",
+   "kategorie": "Labor",
+   "normalbefund": "Von-Willebrand-Faktor und Aktivität im Normbereich.",
+   "suchbegriffe": [
+    "vWF",
+    "Blutungsneigung",
+    "Von-Willebrand"
+   ]
+  },
+  {
+   "id": "bild-ct-steinprotokoll",
+   "name": "Native Low-dose-CT Abdomen (Steinprotokoll)",
+   "kategorie": "Bildgebung",
+   "normalbefund": "Kein Konkrement, keine Harnstauung.",
+   "suchbegriffe": [
+    "Stein-CT",
+    "Urolithiasis",
+    "Nierenstein"
+   ]
+  },
+  {
+   "id": "bild-sono-hals",
+   "name": "Sonographie von Schilddrüse und Hals",
+   "kategorie": "Bildgebung",
+   "normalbefund": "Schilddrüse normal groß, homogen, keine Knoten, keine Nebenschilddrüsenadenome.",
+   "suchbegriffe": [
+    "Schilddrüsensonographie",
+    "Nebenschilddrüse",
+    "Halsultraschall"
+   ]
+  },
+  {
+   "id": "bild-nsd-lokalisation",
+   "name": "Lokalisationsdiagnostik der Nebenschilddrüsen (MIBI-Szintigraphie bzw. Cholin-PET/CT)",
+   "kategorie": "Bildgebung",
+   "normalbefund": "Kein Adenomnachweis.",
+   "suchbegriffe": [
+    "Sestamibi",
+    "Cholin-PET",
+    "Nebenschilddrüsenadenom"
+   ]
+  },
+  {
+   "id": "bild-mrt-hypophyse",
+   "name": "MRT der Sellaregion",
+   "kategorie": "Bildgebung",
+   "normalbefund": "Regelrechte Hypophyse.",
+   "suchbegriffe": [
+    "Hypophyse",
+    "Sella",
+    "Adenom"
+   ]
+  },
+  {
+   "id": "bild-mrt-orbita",
+   "name": "MRT der Orbita",
+   "kategorie": "Bildgebung",
+   "normalbefund": "Augenmuskeln normal kalibriert, keine Entzündung.",
+   "suchbegriffe": [
+    "Orbita",
+    "Augenmuskeln"
+   ]
+  },
+  {
+   "id": "bild-dxa",
+   "name": "Knochendichtemessung (DXA)",
+   "kategorie": "Bildgebung",
+   "normalbefund": "T-Score über −1.",
+   "suchbegriffe": [
+    "Osteodensitometrie",
+    "T-Score",
+    "Knochendichte"
+   ]
+  },
+  {
+   "id": "bild-roe-ws",
+   "name": "Röntgen von BWS und LWS seitlich",
+   "kategorie": "Bildgebung",
+   "normalbefund": "Keine Wirbelkörperfrakturen.",
+   "suchbegriffe": [
+    "Wirbelsäule",
+    "Wirbelkörperfraktur",
+    "Röntgen"
+   ]
+  },
+  {
+   "id": "dia-perimetrie",
+   "name": "Perimetrie (Gesichtsfeld)",
+   "kategorie": "Sonstige",
+   "normalbefund": "Regelrechtes Gesichtsfeld.",
+   "suchbegriffe": [
+    "Gesichtsfeld",
+    "Hemianopsie"
+   ]
+  },
+  {
+   "id": "dia-oct",
+   "name": "Optische Kohärenztomographie (OCT) der Makula",
+   "kategorie": "Sonstige",
+   "normalbefund": "Regelrechte Makula ohne Ödem.",
+   "suchbegriffe": [
+    "OCT",
+    "Makulaödem",
+    "Netzhaut"
+   ]
+  },
+  {
+   "id": "dia-fluoreszenzangio",
+   "name": "Fluoreszenzangiographie",
+   "kategorie": "Sonstige",
+   "normalbefund": "Regelrechte Netzhautgefäße.",
+   "suchbegriffe": [
+    "Angiographie",
+    "Ischämie",
+    "Neovaskularisation"
+   ]
+  },
+  {
+   "id": "hist-nierenbiopsie",
+   "name": "Nierenbiopsie",
+   "kategorie": "Histologie und Genetik",
+   "normalbefund": "Regelrechtes Nierengewebe.",
+   "suchbegriffe": [
+    "Biopsie",
+    "Glomerulonephritis",
+    "Histologie"
+   ]
+  },
+  {
+   "id": "hist-muskelbiopsie",
+   "name": "Muskelbiopsie",
+   "kategorie": "Histologie und Genetik",
+   "normalbefund": "Regelrechte Muskulatur.",
+   "suchbegriffe": [
+    "Ragged red fibers",
+    "Myopathie"
+   ]
+  },
+  {
+   "id": "gen-panel",
+   "name": "Genpanel bzw. Exomsequenzierung (inkl. mitochondrialer DNA)",
+   "kategorie": "Histologie und Genetik",
+   "normalbefund": "Keine pathogene Variante.",
+   "suchbegriffe": [
+    "Exom",
+    "Panel",
+    "mtDNA",
+    "Sequenzierung"
+   ]
+  },
+  {
+   "id": "endo-hysteroskopie",
+   "name": "Hysteroskopie",
+   "kategorie": "Endoskopie",
+   "normalbefund": "Regelrechtes Cavum uteri.",
+   "suchbegriffe": [
+    "Gebärmutterspiegelung",
+    "Polyp",
+    "Myom"
    ]
   }
  ]

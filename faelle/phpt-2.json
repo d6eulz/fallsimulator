@@ -1,0 +1,192 @@
+{
+  "schema": 1,
+  "id": "phpt-2",
+  "kurztitel": "Zweiter Nierenstein und Knochenschmerzen",
+  "krankheitsname": "Symptomatischer primärer Hyperparathyreoidismus durch Nebenschilddrüsenadenom",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Endokrinologie",
+    "Endokrine Chirurgie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 48,
+    "geschlecht": "m",
+    "gewicht_kg": 82,
+    "setting": "Endokrinologische Ambulanz",
+    "vorstellung": "Ein 48-jähriger Mann hatte den zweiten Nierenstein in drei Jahren. Er ist müde, hat Durst, Verstopfung und Rückenschmerzen.",
+    "leitsymptome": [
+      "Nephrolithiasis",
+      "Müdigkeit",
+      "Polydipsie"
+    ],
+    "vitalwerte": {
+      "RR": "146/90 mmHg",
+      "HF": "76/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Niedergeschlagen, Konzentrationsschwäche, Obstipation.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Zwei Calciumoxalatsteine.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Keine endokrinen Tumoren bekannt.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Kein Knoten tastbar.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-wirbelsaeule",
+      "befund": "Klopfschmerz BWS.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-calcium",
+      "wert": 2.96,
+      "bewertung": "obligat",
+      "begruendung": "Hyperkalzämie."
+    },
+    {
+      "katalog_id": "lab-pth",
+      "wert": 186,
+      "bewertung": "obligat",
+      "begruendung": "PTH erhöht."
+    },
+    {
+      "katalog_id": "lab-knochen",
+      "werte": {
+        "p-phosphat": 0.68,
+        "p-ap": 168,
+        "p-25ohd": 26
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Phosphat erniedrigt, AP erhöht."
+    },
+    {
+      "katalog_id": "bild-dxa",
+      "befund": "T-Score Radius −2,8.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Osteoporose."
+    },
+    {
+      "katalog_id": "bild-sono-hals",
+      "befund": "Echoarmer Knoten 14 mm dorsal des rechten unteren Schilddrüsenpols.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Lokalisationsdiagnostik vor minimalinvasiver Operation."
+    },
+    {
+      "katalog_id": "bild-nsd-lokalisation",
+      "befund": "Mehrspeicherung rechts kaudal, solitäres Adenom.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Funktionelle Bestätigung der Lokalisation."
+    },
+    {
+      "katalog_id": "bild-ct-skelett",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Keine Indikation."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Mehrdrüsenerkrankung (MEN 1)",
+      "spricht_dagegen": "Solitäres Adenom, keine Familienanamnese; bei Patienten unter 40 genetisch prüfen."
+    },
+    {
+      "name": "Sekundärer Hyperparathyreoidismus",
+      "spricht_dagegen": "Calcium erhöht statt niedrig-normal."
+    },
+    {
+      "name": "Sarkoidose",
+      "spricht_dagegen": "PTH erhöht statt supprimiert."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-ptx",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Symptomatischer pHPT: gezielte Entfernung des Adenoms mit intraoperativer PTH-Bestimmung."
+    },
+    {
+      "katalog_id": "med-vitamin-d",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Vitamin-D-Mangel vorsichtig ausgleichen."
+    },
+    {
+      "katalog_id": "med-bisphosphonat-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Osteoporose nach Operation, falls Knochendichte nicht ausreichend steigt."
+    },
+    {
+      "katalog_id": "allg-ernaehrungsberatung",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Trinkmenge, normale Calciumzufuhr."
+    },
+    {
+      "katalog_id": "med-cinacalcet",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nur bei Inoperabilität."
+    },
+    {
+      "katalog_id": "med-thiazid",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Verstärkt Hyperkalzämie."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Hungry-Bone-Syndrom",
+      "warum": "Nach Operation kann das Calcium stark abfallen; Kontrollen."
+    },
+    {
+      "hinweis": "Steine, Bein, Magenpein",
+      "warum": "Merkhilfe für die Symptome: Nierensteine, Knochen, Magen-Darm, Psyche."
+    }
+  ],
+  "musterloesung": "Ein 48-Jähriger mit rezidivierenden Nierensteinen, Polydipsie, Obstipation und Müdigkeit hat Calcium 2,96 mmol/l, PTH 186 pg/ml, niedriges Phosphat und eine Osteoporose am Radius. Sonographie und Szintigraphie lokalisieren ein solitäres Adenom: symptomatischer primärer Hyperparathyreoidismus. Therapie: gezielte Parathyreoidektomie mit intraoperativem PTH-Monitoring, danach Kontrolle von Calcium und Knochendichte.",
+  "merksatz": "Symptomatischer pHPT gehört operiert – Lokalisation mit Sonographie und Szintigraphie.",
+  "quellen": [
+    {
+      "titel": "Bilezikian JP et al. Evaluation and management of primary hyperparathyroidism: summary statement and guidelines from the Fifth International Workshop. J Bone Miner Res 2022;37:2293–2314",
+      "jahr": 2022,
+      "url": "https://doi.org/10.1002/jbmr.4677"
+    }
+  ],
+  "stand": "2026-12"
+}

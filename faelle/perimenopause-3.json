@@ -1,0 +1,187 @@
+{
+  "schema": 1,
+  "id": "perimenopause-3",
+  "kurztitel": "Mit 39 seit Monaten keine Periode und Hitzewallungen",
+  "krankheitsname": "Prämature Ovarialinsuffizienz",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Gynäkologie",
+    "Endokrinologie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 38,
+    "geschlecht": "w",
+    "gewicht_kg": 60,
+    "setting": "Gynäkologische Endokrinologie",
+    "vorstellung": "Eine 38-jährige Frau hat seit sieben Monaten keine Regelblutung mehr, leidet unter Hitzewallungen und Scheidentrockenheit. Sie wünscht sich noch ein zweites Kind.",
+    "leitsymptome": [
+      "sekundäre Amenorrhö",
+      "Hitzewallungen",
+      "Kinderwunsch"
+    ],
+    "vitalwerte": {
+      "RR": "118/74 mmHg",
+      "HF": "72/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Bisher regelmäßige Zyklen, ein Kind vor 5 Jahren, keine Verhütung.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Mutter mit 41 Jahren in der Menopause; ein Cousin mit geistiger Behinderung.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Keine Chemo- oder Strahlentherapie.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Normalgewichtig.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-schwangerschaftstest",
+      "befund": "Negativ.",
+      "bewertung": "obligat",
+      "begruendung": "Zuerst ausschließen."
+    },
+    {
+      "katalog_id": "lab-gonadotropine",
+      "werte": {
+        "p-fsh": 62,
+        "p-lh": 38,
+        "p-e2": 15
+      },
+      "bewertung": "obligat",
+      "begruendung": "FSH über 25 IE/l zweimal im Abstand von 4 Wochen sichert die Diagnose."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 2.6,
+      "bewertung": "obligat",
+      "begruendung": "Schilddrüse und Autoimmunerkrankungen."
+    },
+    {
+      "katalog_id": "lab-prl",
+      "wert": 11,
+      "bewertung": "sinnvoll",
+      "begruendung": "Hyperprolaktinämie."
+    },
+    {
+      "katalog_id": "gen-karyotyp",
+      "befund": "46,XX.",
+      "bewertung": "obligat",
+      "begruendung": "Chromosomenstörungen."
+    },
+    {
+      "katalog_id": "gen-gezielt",
+      "befund": "FMR1-Prämutation (90 CGG-Repeats).",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "FMR1-Prämutation bei Familienanamnese."
+    },
+    {
+      "katalog_id": "bild-dxa",
+      "befund": "T-Score −1,4 an der LWS.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Knochendichte als Ausgangswert."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Hypothalamische Amenorrhö",
+      "spricht_dagegen": "FSH hoch statt niedrig."
+    },
+    {
+      "name": "Hyperprolaktinämie",
+      "spricht_dagegen": "Prolaktin normal."
+    },
+    {
+      "name": "Schwangerschaft",
+      "spricht_dagegen": "Test negativ."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-hormonersatz",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hormonersatz bis zum durchschnittlichen Menopausealter schützt Knochen, Herz und Gehirn."
+    },
+    {
+      "katalog_id": "allg-humangenetik",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "FMR1-Prämutation: Risiko für Fragiles-X-Syndrom bei Nachkommen, Kaskadentestung der Familie."
+    },
+    {
+      "katalog_id": "allg-schwangerschaftsplanung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Fertilitätsberatung: spontane Schwangerschaften selten möglich, Eizellspende als Option (rechtliche Lage beachten)."
+    },
+    {
+      "katalog_id": "med-vitamin-d",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Knochengesundheit."
+    },
+    {
+      "katalog_id": "allg-psychotherapie",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Belastende Diagnose begleiten."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Unbehandelter Östrogenmangel erhöht Osteoporose- und Herz-Kreislauf-Risiko."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Definition",
+      "warum": "Ovarialinsuffizienz vor dem 40. Lebensjahr mit Amenorrhö und erhöhtem FSH."
+    },
+    {
+      "hinweis": "Ursachen suchen",
+      "warum": "Karyotyp, FMR1, Autoimmunität, iatrogene Ursachen."
+    }
+  ],
+  "musterloesung": "Eine 38-Jährige hat seit sieben Monaten Amenorrhö mit Hitzewallungen und stark erhöhtem FSH bei niedrigem Östradiol: prämature Ovarialinsuffizienz. Der Karyotyp ist normal, es findet sich eine FMR1-Prämutation; Knochendichte leicht vermindert. Therapie: Hormonersatz bis etwa 51 Jahre, genetische Beratung der Familie, Fertilitätsberatung und Knochenschutz.",
+  "merksatz": "Amenorrhö mit hohem FSH vor 40: POI – Karyotyp und FMR1 prüfen, Hormone bis zum Menopausealter ersetzen.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Peri- und Postmenopause – Diagnostik und Interventionen (AWMF 015-062)",
+      "herausgeber": "DGGG",
+      "jahr": 2020,
+      "url": "https://register.awmf.org/de/leitlinien/detail/015-062"
+    }
+  ],
+  "stand": "2026-12"
+}

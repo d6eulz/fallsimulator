@@ -1,0 +1,211 @@
+{
+  "schema": 1,
+  "id": "ckd-3",
+  "kurztitel": "Zystennieren-Patient mit Brustschmerz, Übelkeit und Juckreiz",
+  "krankheitsname": "Terminale Niereninsuffizienz bei ADPKD mit urämischer Perikarditis",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Nephrologie",
+    "Kardiologie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 54,
+    "geschlecht": "m",
+    "gewicht_kg": 70,
+    "setting": "Notaufnahme",
+    "vorstellung": "Ein 54-jähriger Mann mit Zystennieren, der den Dialysebeginn bislang abgelehnt hat, kommt mit atemabhängigen Brustschmerzen, Übelkeit, Juckreiz und Konzentrationsstörungen.",
+    "leitsymptome": [
+      "Brustschmerz",
+      "Übelkeit",
+      "Pruritus"
+    ],
+    "vitalwerte": {
+      "RR": "168/96 mmHg",
+      "HF": "104/min",
+      "AF": "22/min",
+      "SpO2": "95 %",
+      "Temp": "37,6 °C",
+      "GCS": "14"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Autosomal-dominante polyzystische Nierenerkrankung, eGFR vor drei Monaten 12 ml/min.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Vater an der Dialyse verstorben.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Seit Wochen Appetitlosigkeit, Geschmack nach Metall, Schlafstörung.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-herz",
+      "befund": "Perikardreiben, leise Herztöne.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Asterixis, verlangsamt.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Beidseits große, höckrige Nieren tastbar.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 11.4,
+        "p-harnstoff": 310
+      },
+      "bewertung": "obligat",
+      "begruendung": "Urämie."
+    },
+    {
+      "katalog_id": "lab-egfr",
+      "wert": 5,
+      "bewertung": "obligat",
+      "begruendung": "Terminale Niereninsuffizienz."
+    },
+    {
+      "katalog_id": "dia-echo",
+      "befund": "Zirkulärer Perikarderguss 12 mm ohne Tamponade.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Perikarderguss und Tamponadezeichen."
+    },
+    {
+      "katalog_id": "dia-ekg",
+      "befund": "Diffuse ST-Hebungen, keine spitzen T-Wellen.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Perikarditis, Hyperkaliämie."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 134,
+        "p-k": 5.7,
+        "p-cl": 104
+      },
+      "bewertung": "obligat",
+      "begruendung": "Kalium."
+    },
+    {
+      "katalog_id": "lab-bga-venoes",
+      "werte": {
+        "p-ph": 7.26,
+        "p-pco2v": 34,
+        "p-hco3": 14,
+        "p-be": -12,
+        "p-laktat": 1.2,
+        "p-k": 5.7
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Azidose."
+    },
+    {
+      "katalog_id": "lab-troponin",
+      "wert": 24,
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Myokardinfarkt abgrenzen."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Akutes Koronarsyndrom",
+      "spricht_dagegen": "Diffuse ST-Hebungen, Perikardreiben, Perikarderguss bei Urämie."
+    },
+    {
+      "name": "Virale Perikarditis",
+      "spricht_dagegen": "Urämie als naheliegende Ursache."
+    },
+    {
+      "name": "Lungenembolie",
+      "spricht_dagegen": "Atemabhängiger Schmerz durch Perikarditis, Erguss."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-dialyse",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Urämische Perikarditis und Enzephalopathie sind absolute Dialyseindikationen; Dialyse über Katheter mit wenig Antikoagulation."
+    },
+    {
+      "katalog_id": "ein-zvk",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Dialysekatheter, bis ein Shunt angelegt ist."
+    },
+    {
+      "katalog_id": "allg-dialysevorbereitung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Langfristig Shunt oder Peritonealdialyse und Transplantationslistung."
+    },
+    {
+      "katalog_id": "allg-intensiv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Überwachung auf Tamponade."
+    },
+    {
+      "katalog_id": "med-ibuprofen-po",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "NSAR helfen bei urämischer Perikarditis kaum und schaden der Restfunktion."
+    },
+    {
+      "katalog_id": "med-tolvaptan",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei terminaler Niereninsuffizienz ohne Nutzen."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Urämische Zeichen",
+      "warum": "Perikarditis, Enzephalopathie, Blutungsneigung, therapierefraktäre Überwässerung oder Hyperkaliämie."
+    },
+    {
+      "hinweis": "ADPKD",
+      "warum": "Familienscreening, intrakranielle Aneurysmen bei familiärer Belastung."
+    }
+  ],
+  "musterloesung": "Ein Patient mit ADPKD und eGFR 5 ml/min hat atemabhängigen Brustschmerz, Perikardreiben, diffuse ST-Hebungen, einen Perikarderguss ohne Tamponade, Asterixis und urämische Symptome: terminale Niereninsuffizienz mit urämischer Perikarditis. Therapie: sofortige Dialyse über Katheter mit sparsamer Antikoagulation, Überwachung auf Tamponade, danach dauerhafte Nierenersatztherapie und Transplantationslistung.",
+  "merksatz": "Urämische Perikarditis ist eine Dialyseindikation – nicht NSAR, sondern Dialyse.",
+  "quellen": [
+    {
+      "titel": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. Kidney Int 2024;105(4S):S117–S314",
+      "herausgeber": "KDIGO",
+      "jahr": 2024,
+      "url": "https://doi.org/10.1016/j.kint.2023.10.018"
+    }
+  ],
+  "stand": "2026-12"
+}

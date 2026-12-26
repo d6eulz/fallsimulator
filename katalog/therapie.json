@@ -2709,6 +2709,596 @@
     "Polypen",
     "Schlafapnoe"
    ]
+  },
+  {
+   "id": "med-glp1",
+   "name": "GLP-1-Rezeptoragonist (z. B. Semaglutid)",
+   "kategorie": "Medikament",
+   "applikationsweg": "s.c.",
+   "suchbegriffe": [
+    "Semaglutid",
+    "Liraglutid",
+    "Tirzepatid",
+    "Inkretin"
+   ]
+  },
+  {
+   "id": "med-sglt2",
+   "name": "SGLT2-Hemmer (z. B. Empagliflozin, Dapagliflozin)",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Gliflozin",
+    "SGLT2"
+   ]
+  },
+  {
+   "id": "med-sulfonylharnstoff",
+   "name": "Sulfonylharnstoff (z. B. Glimepirid)",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Glimepirid",
+    "Glibenclamid"
+   ]
+  },
+  {
+   "id": "allg-cgm",
+   "name": "Kontinuierliche Glukosemessung und ggf. Insulinpumpe",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "CGM",
+    "Sensor",
+    "Pumpe",
+    "AID"
+   ]
+  },
+  {
+   "id": "allg-lebensstil",
+   "name": "Strukturiertes Lebensstilprogramm (Ernährung, Bewegung, Verhalten)",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Lebensstil",
+    "Gewichtsreduktion",
+    "Schulung"
+   ]
+  },
+  {
+   "id": "ein-bariatrisch",
+   "name": "Bariatrische Operation (Schlauchmagen oder Magenbypass)",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Magenbypass",
+    "Sleeve",
+    "Adipositaschirurgie",
+    "metabolische Chirurgie"
+   ]
+  },
+  {
+   "id": "med-supplement-bariatrie",
+   "name": "Lebenslange Substitution nach bariatrischer Operation (B12, Eisen, Calcium, Vitamin D, Multivitamin)",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o./i.m.",
+   "suchbegriffe": [
+    "Mikronährstoffe",
+    "Vitamin B12",
+    "Nachsorge"
+   ]
+  },
+  {
+   "id": "med-tamsulosin",
+   "name": "Tamsulosin (medikamentöse Expulsionstherapie)",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Alphablocker",
+    "MET",
+    "Steinabgang"
+   ]
+  },
+  {
+   "id": "ein-urs",
+   "name": "Ureterorenoskopie mit Steinentfernung",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "URS",
+    "Laserlithotripsie"
+   ]
+  },
+  {
+   "id": "ein-eswl",
+   "name": "Extrakorporale Stoßwellenlithotripsie",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "ESWL",
+    "Stoßwelle"
+   ]
+  },
+  {
+   "id": "ein-harnableitung",
+   "name": "Harnableitung (Harnleiterschiene oder Nephrostomie)",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "DJ-Katheter",
+    "Doppel-J",
+    "Nephrostomie",
+    "Entlastung"
+   ]
+  },
+  {
+   "id": "med-citrat",
+   "name": "Alkalicitrat",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Kaliumcitrat",
+    "Harnalkalisierung",
+    "Metaphylaxe"
+   ]
+  },
+  {
+   "id": "med-thiazid",
+   "name": "Thiaziddiuretikum (z. B. Hydrochlorothiazid)",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "HCT",
+    "Hyperkalziurie"
+   ]
+  },
+  {
+   "id": "med-gestagen",
+   "name": "Gestagen (zyklisch oder kontinuierlich)",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Progesteron",
+    "Dydrogesteron",
+    "Norethisteron"
+   ]
+  },
+  {
+   "id": "ein-lng-iup",
+   "name": "Levonorgestrel-Intrauterinpessar",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Hormonspirale",
+    "LNG-IUS",
+    "Mirena"
+   ]
+  },
+  {
+   "id": "ein-ablation",
+   "name": "Endometriumablation",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Ablation",
+    "Endometrium"
+   ]
+  },
+  {
+   "id": "med-letrozol",
+   "name": "Letrozol zur Ovulationsinduktion",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Ovulationsinduktion",
+    "Clomifen",
+    "Kinderwunsch"
+   ]
+  },
+  {
+   "id": "med-antiandrogen",
+   "name": "Antiandrogene Therapie (z. B. Spironolacton, Cyproteronacetat)",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Hirsutismus",
+    "Antiandrogen"
+   ]
+  },
+  {
+   "id": "med-glukose10-iv",
+   "name": "Glukose 10 % i.v. (hohe Glukosezufuhr)",
+   "kategorie": "Medikament",
+   "applikationsweg": "i.v.",
+   "suchbegriffe": [
+    "Glukoseinfusion",
+    "Anabolie",
+    "Glukose 10"
+   ]
+  },
+  {
+   "id": "allg-eiweissstopp",
+   "name": "Vorübergehender Stopp der Eiweißzufuhr",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Proteinrestriktion",
+    "Eiweiß"
+   ]
+  },
+  {
+   "id": "med-scavenger",
+   "name": "Ammoniak-Entgifter (Natriumbenzoat, Natriumphenylbutyrat) und L-Arginin",
+   "kategorie": "Medikament",
+   "applikationsweg": "i.v.",
+   "suchbegriffe": [
+    "Benzoat",
+    "Phenylbutyrat",
+    "Arginin",
+    "Hyperammonämie"
+   ]
+  },
+  {
+   "id": "allg-diaet-pku",
+   "name": "Phenylalaninarme Diät mit Aminosäuremischung",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Diät",
+    "PKU",
+    "Eiweißarm"
+   ]
+  },
+  {
+   "id": "allg-notfallplan",
+   "name": "Notfallausweis und Notfallplan",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Notfallbrief",
+    "Notfallausweis",
+    "Krisenplan"
+   ]
+  },
+  {
+   "id": "med-diazoxid",
+   "name": "Diazoxid",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "KATP",
+    "Hyperinsulinismus"
+   ]
+  },
+  {
+   "id": "med-somatostatinanalog",
+   "name": "Somatostatinanalogon (z. B. Octreotid, Lanreotid)",
+   "kategorie": "Medikament",
+   "applikationsweg": "s.c./i.m.",
+   "suchbegriffe": [
+    "Octreotid",
+    "Lanreotid",
+    "Pasireotid"
+   ]
+  },
+  {
+   "id": "ein-pankreasresektion",
+   "name": "Partielle Pankreasresektion",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Pankreatektomie",
+    "fokale Läsion"
+   ]
+  },
+  {
+   "id": "med-hydrocortison",
+   "name": "Hydrocortison",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o./i.v.",
+   "suchbegriffe": [
+    "Glukokortikoid",
+    "Cortisol",
+    "Stressdosis"
+   ]
+  },
+  {
+   "id": "med-fludrocortison",
+   "name": "Fludrocortison",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Mineralokortikoid",
+    "Aldosteron"
+   ]
+  },
+  {
+   "id": "ein-transsphenoidal",
+   "name": "Transsphenoidale Hypophysenoperation",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Hypophysenadenom",
+    "Adenomektomie"
+   ]
+  },
+  {
+   "id": "med-pegvisomant",
+   "name": "Pegvisomant",
+   "kategorie": "Medikament",
+   "applikationsweg": "s.c.",
+   "suchbegriffe": [
+    "GH-Rezeptorantagonist"
+   ]
+  },
+  {
+   "id": "med-testosteron",
+   "name": "Testosteronersatz",
+   "kategorie": "Medikament",
+   "applikationsweg": "transdermal/i.m.",
+   "suchbegriffe": [
+    "Testosteron",
+    "Hypogonadismus"
+   ]
+  },
+  {
+   "id": "med-desmopressin",
+   "name": "Desmopressin",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o./nasal",
+   "suchbegriffe": [
+    "Diabetes insipidus",
+    "ADH",
+    "Minirin"
+   ]
+  },
+  {
+   "id": "ein-ptx",
+   "name": "Parathyreoidektomie",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Nebenschilddrüsenoperation",
+    "Adenomentfernung",
+    "PTX"
+   ]
+  },
+  {
+   "id": "med-cinacalcet",
+   "name": "Calcimimetikum (Cinacalcet, Etelcalcetid)",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o./i.v.",
+   "suchbegriffe": [
+    "Cinacalcet",
+    "Calcimimetikum"
+   ]
+  },
+  {
+   "id": "med-calcitriol",
+   "name": "Calcitriol (aktives Vitamin D)",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Calcitriol",
+    "Alfacalcidol",
+    "aktives Vitamin D"
+   ]
+  },
+  {
+   "id": "med-phosphatbinder",
+   "name": "Phosphatbinder",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Sevelamer",
+    "Calciumacetat"
+   ]
+  },
+  {
+   "id": "med-osteoanabol",
+   "name": "Osteoanabole Therapie (Teriparatid, Romosozumab)",
+   "kategorie": "Medikament",
+   "applikationsweg": "s.c.",
+   "suchbegriffe": [
+    "Teriparatid",
+    "Romosozumab",
+    "Abaloparatid"
+   ]
+  },
+  {
+   "id": "med-thiamazol",
+   "name": "Thiamazol",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Thyreostatikum",
+    "Basedow"
+   ]
+  },
+  {
+   "id": "med-selen",
+   "name": "Selen",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Selen",
+    "Orbitopathie"
+   ]
+  },
+  {
+   "id": "ein-orbitadekompression",
+   "name": "Orbitadekompression",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Dekompression",
+    "Orbitachirurgie"
+   ]
+  },
+  {
+   "id": "ein-radiojod",
+   "name": "Radiojodtherapie",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "RJT",
+    "Radioiod"
+   ]
+  },
+  {
+   "id": "ein-thyreoidektomie",
+   "name": "Thyreoidektomie",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Schilddrüsenoperation",
+    "Strumektomie"
+   ]
+  },
+  {
+   "id": "med-antivegf",
+   "name": "Intravitreale Anti-VEGF-Injektionen",
+   "kategorie": "Medikament",
+   "applikationsweg": "intravitreal",
+   "suchbegriffe": [
+    "Aflibercept",
+    "Ranibizumab",
+    "Faricimab",
+    "IVOM"
+   ]
+  },
+  {
+   "id": "ein-laserkoagulation",
+   "name": "Panretinale Laserkoagulation",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Laser",
+    "PRP",
+    "Netzhautlaser"
+   ]
+  },
+  {
+   "id": "ein-vitrektomie",
+   "name": "Vitrektomie",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Glaskörperoperation",
+    "Glaskörperblutung"
+   ]
+  },
+  {
+   "id": "allg-nephrotox-stopp",
+   "name": "Nephrotoxische Medikamente absetzen und Dosisanpassung",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Nephrotoxine",
+    "NSAR absetzen",
+    "Dosisanpassung"
+   ]
+  },
+  {
+   "id": "med-ras-blocker",
+   "name": "ACE-Hemmer bzw. AT1-Rezeptorblocker",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Ramipril",
+    "Candesartan",
+    "RAAS"
+   ]
+  },
+  {
+   "id": "med-statin",
+   "name": "Statin",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Atorvastatin",
+    "Simvastatin",
+    "Lipidsenker"
+   ]
+  },
+  {
+   "id": "med-esa",
+   "name": "Erythropoese-stimulierende Substanzen",
+   "kategorie": "Medikament",
+   "applikationsweg": "s.c./i.v.",
+   "suchbegriffe": [
+    "EPO",
+    "Erythropoetin",
+    "Darbepoetin"
+   ]
+  },
+  {
+   "id": "allg-dialysevorbereitung",
+   "name": "Vorbereitung auf Nierenersatztherapie (Aufklärung, Shuntanlage, Transplantationslistung)",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Shunt",
+    "Transplantation",
+    "Dialysevorbereitung"
+   ]
+  },
+  {
+   "id": "med-bicarb-po",
+   "name": "Natriumhydrogencarbonat oral",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Bicarbonat",
+    "Azidose"
+   ]
+  },
+  {
+   "id": "med-tolvaptan",
+   "name": "Tolvaptan",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Vaptan",
+    "V2-Antagonist"
+   ]
+  },
+  {
+   "id": "med-coenzym",
+   "name": "Mitochondriale Kofaktoren (Coenzym Q10, Riboflavin, Carnitin)",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Q10",
+    "Mito-Cocktail"
+   ]
+  },
+  {
+   "id": "med-valproat",
+   "name": "Valproat",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o./i.v.",
+   "suchbegriffe": [
+    "Valproinsäure",
+    "Antiepileptikum"
+   ]
+  },
+  {
+   "id": "allg-stressdosis",
+   "name": "Schulung zur Stressdosis und Notfallset",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Stressdosis",
+    "Krisenprophylaxe",
+    "Notfallspritze"
+   ]
+  },
+  {
+   "id": "allg-sturzpr",
+   "name": "Sturzprävention und Muskeltraining",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Sturz",
+    "Kraft",
+    "Balance"
+   ]
+  },
+  {
+   "id": "allg-diabetes-fuesse",
+   "name": "Fußuntersuchung und Fußschulung",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Fußpflege",
+    "diabetischer Fuß"
+   ]
+  },
+  {
+   "id": "allg-schwangerschaftsplanung",
+   "name": "Präkonzeptionelle Beratung und Optimierung der Stoffwechseleinstellung",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Kinderwunsch",
+    "Präkonzeption"
+   ]
   }
  ]
 }

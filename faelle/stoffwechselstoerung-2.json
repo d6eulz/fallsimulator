@@ -1,0 +1,201 @@
+{
+  "schema": 1,
+  "id": "stoffwechselstoerung-2",
+  "kurztitel": "Kleinkind mit Magen-Darm-Infekt plötzlich nicht mehr erweckbar",
+  "krankheitsname": "Stoffwechselkrise bei MCAD-Mangel (hypoketotische Hypoglykämie)",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Pädiatrie",
+    "Stoffwechselmedizin",
+    "Notfallmedizin"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 2,
+    "geschlecht": "w",
+    "gewicht_kg": 12,
+    "setting": "Kinder-Notaufnahme",
+    "vorstellung": "Ein zweijähriges Mädchen hat seit gestern Brechdurchfall und isst nichts. Heute Morgen war es kaum zu wecken und hat einmal gekrampft. Die Familie ist vor einem Jahr aus einem Land ohne Neugeborenenscreening eingereist.",
+    "leitsymptome": [
+      "Bewusstseinsstörung",
+      "Erbrechen",
+      "Krampfanfall"
+    ],
+    "vitalwerte": {
+      "RR": "88/50 mmHg",
+      "HF": "148/min",
+      "AF": "30/min",
+      "SpO2": "98 %",
+      "Temp": "37,6 °C",
+      "GCS": "9"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Seit 18 Stunden nüchtern, mehrfach erbrochen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Ein Bruder der Mutter ist als Kleinkind plötzlich verstorben („plötzlicher Kindstod“).",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Kein Neugeborenenscreening.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Somnolent, keine Seitenzeichen, kein Meningismus.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Leber 3 cm unter dem Rippenbogen.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Exsikkiert.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 28,
+      "bewertung": "obligat",
+      "begruendung": "Hypoglykämie."
+    },
+    {
+      "katalog_id": "lab-ketone",
+      "wert": 0.3,
+      "bewertung": "obligat",
+      "begruendung": "Inadäquat niedrige Ketone bei Hypoglykämie weisen auf Fettsäureoxidationsstörung hin."
+    },
+    {
+      "katalog_id": "lab-ammoniak",
+      "wert": 88,
+      "bewertung": "sinnvoll",
+      "begruendung": "Leicht erhöht möglich."
+    },
+    {
+      "katalog_id": "lab-stoffwechsel",
+      "befund": "Octanoylcarnitin (C8) deutlich erhöht.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Acylcarnitinprofil aus der Krisenprobe sichert die Diagnose (Probe vor Glukosegabe asservieren)."
+    },
+    {
+      "katalog_id": "lab-leber",
+      "werte": {
+        "p-alt": 140,
+        "p-ast": 180,
+        "p-ggt": 30,
+        "p-bili": 0.6
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Leberbeteiligung."
+    },
+    {
+      "katalog_id": "lab-bga-venoes",
+      "werte": {
+        "p-ph": 7.3,
+        "p-pco2v": 34,
+        "p-hco3": 17,
+        "p-be": -8,
+        "p-laktat": 2.6,
+        "p-k": 4.2
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Azidose."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Ketotische Hypoglykämie",
+      "spricht_dagegen": "Ketone niedrig statt hoch."
+    },
+    {
+      "name": "Hyperinsulinismus",
+      "spricht_dagegen": "Alter, Auslöser Fasten, Acylcarnitine."
+    },
+    {
+      "name": "Meningitis",
+      "spricht_dagegen": "Kein Meningismus, metabolische Erklärung."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-glukose10-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "2 ml/kg Glukose 10 % als Bolus, dann 8–10 mg/kg/min",
+      "begruendung": "Sofort Glukosebolus und danach hohe Glukosezufuhr, um die Lipolyse zu stoppen."
+    },
+    {
+      "katalog_id": "allg-notfallplan",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Notfallausweis: bei Infekt früh Glukose, Fastenzeiten vermeiden."
+    },
+    {
+      "katalog_id": "allg-humangenetik",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Geschwister testen; autosomal-rezessiv."
+    },
+    {
+      "katalog_id": "allg-intensiv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Überwachung bis zur Stabilisierung."
+    },
+    {
+      "katalog_id": "med-glukose5-iv",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Zu geringe Glukosezufuhr stoppt die Katabolie nicht."
+    },
+    {
+      "katalog_id": "med-valproat",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Valproat verschlechtert Fettsäureoxidationsstörungen."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Krisenprobe",
+      "warum": "Blut und Urin vor Therapiebeginn asservieren, die Diagnose hängt davon ab."
+    },
+    {
+      "hinweis": "Plötzlicher Kindstod",
+      "warum": "Unerkannter MCAD-Mangel kann tödlich verlaufen; deshalb im Screening."
+    }
+  ],
+  "musterloesung": "Ein ungescreentes Kleinkind entwickelt bei Gastroenteritis und Fasten eine Bewusstseinsstörung mit Krampfanfall, Hypoglykämie 28 mg/dl ohne adäquate Ketose und Hepatomegalie; ein Onkel starb plötzlich im Kleinkindalter. Acylcarnitine mit C8-Erhöhung sichern einen MCAD-Mangel. Therapie: hohe Glukosezufuhr, Notfallausweis mit Fastenvermeidung, Familientestung; kein Valproat.",
+  "merksatz": "Hypoglykämie ohne Ketone: Fettsäureoxidationsstörung – Krisenprobe sichern, dann viel Glukose.",
+  "quellen": [
+    {
+      "titel": "Kinder-Richtlinie, Anlage: Erweitertes Neugeborenen-Screening",
+      "herausgeber": "Gemeinsamer Bundesausschuss",
+      "url": "https://www.g-ba.de/richtlinien/15/"
+    }
+  ],
+  "stand": "2026-12"
+}

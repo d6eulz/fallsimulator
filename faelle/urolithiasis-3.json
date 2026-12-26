@@ -1,0 +1,211 @@
+{
+  "schema": 1,
+  "id": "urolithiasis-3",
+  "kurztitel": "Nierenkolik mit Fieber und Schüttelfrost",
+  "krankheitsname": "Obstruktive Pyelonephritis mit Urosepsis bei Harnleiterstein",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Urologie",
+    "Notfallmedizin",
+    "Intensivmedizin"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 58,
+    "geschlecht": "w",
+    "gewicht_kg": 70,
+    "setting": "Notaufnahme",
+    "vorstellung": "Eine 58-jährige Frau hat seit zwei Tagen linksseitige Flankenschmerzen, seit heute Fieber bis 39,6 °C mit Schüttelfrost. Sie ist verwirrt und der Blutdruck ist niedrig.",
+    "leitsymptome": [
+      "Flankenschmerz",
+      "Fieber",
+      "Verwirrtheit"
+    ],
+    "vitalwerte": {
+      "RR": "84/48 mmHg",
+      "HF": "124/min",
+      "AF": "26/min",
+      "SpO2": "94 %",
+      "Temp": "39,6 °C",
+      "GCS": "14"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Kolikartige Schmerzen links seit zwei Tagen, wenig Urin.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Typ-2-Diabetes.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Metformin, Empagliflozin.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Klopfschmerz linkes Nierenlager.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Kaltschweißig, marmoriert, verwirrt.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-blutkultur",
+      "befund": "E. coli.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Vor Antibiose."
+    },
+    {
+      "katalog_id": "lab-urinkultur",
+      "befund": "E. coli über 10⁵/ml.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Erregernachweis."
+    },
+    {
+      "katalog_id": "bild-sono-abdomen",
+      "befund": "Harnstauung links Grad III.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Harnstauung."
+    },
+    {
+      "katalog_id": "bild-ct-steinprotokoll",
+      "befund": "8-mm-Stein im proximalen Harnleiter links.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Lokalisation des Hindernisses."
+    },
+    {
+      "katalog_id": "lab-bga-venoes",
+      "werte": {
+        "p-ph": 7.3,
+        "p-pco2v": 36,
+        "p-hco3": 17,
+        "p-be": -8,
+        "p-laktat": 4.6,
+        "p-k": 4.8
+      },
+      "bewertung": "obligat",
+      "begruendung": "Laktat als Sepsismarker."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 2.1,
+        "p-harnstoff": 78
+      },
+      "bewertung": "obligat",
+      "begruendung": "Akutes Nierenversagen."
+    },
+    {
+      "katalog_id": "lab-pct",
+      "wert": 12.4,
+      "bewertung": "sinnvoll",
+      "begruendung": "Bakterielle Sepsis."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Pyelonephritis ohne Obstruktion",
+      "spricht_dagegen": "Harnstauung mit Stein."
+    },
+    {
+      "name": "Cholangiosepsis",
+      "spricht_dagegen": "Linksseitiger Flankenschmerz, Harnstauung."
+    },
+    {
+      "name": "Euglykämische Ketoazidose unter SGLT2-Hemmer",
+      "spricht_dagegen": "Azidose durch Laktat erklärt; Ketone trotzdem prüfen."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-harnableitung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Infizierte Harnstauung: sofortige Entlastung durch Harnleiterschiene oder Nephrostomie."
+    },
+    {
+      "katalog_id": "med-piptazo-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kalkulierte Antibiose innerhalb einer Stunde."
+    },
+    {
+      "katalog_id": "med-balanciert-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Volumentherapie im septischen Schock."
+    },
+    {
+      "katalog_id": "med-noradrenalin-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei persistierender Hypotonie."
+    },
+    {
+      "katalog_id": "allg-intensiv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Septischer Schock."
+    },
+    {
+      "katalog_id": "ein-urs",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Steinentfernung im akuten Infekt verschlimmert die Sepsis; definitive Sanierung nach Ausheilung."
+    },
+    {
+      "katalog_id": "med-sglt2",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "SGLT2-Hemmer und Metformin in der akuten Sepsis pausieren."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Urologischer Notfall",
+      "warum": "Infizierte Harnstauung: Entlasten, nicht Stein entfernen."
+    },
+    {
+      "hinweis": "Diabetesmedikation",
+      "warum": "Metformin und SGLT2-Hemmer bei Sepsis und Nierenversagen pausieren."
+    }
+  ],
+  "musterloesung": "Eine Diabetikerin hat eine linksseitige Harnstauung Grad III durch einen 8-mm-Harnleiterstein mit Fieber, Hypotonie, Laktaterhöhung und akutem Nierenversagen: obstruktive Pyelonephritis mit Urosepsis. Therapie: Blutkulturen, sofortige Antibiose, Volumen und Vasopressor, notfallmäßige Entlastung mit Harnleiterschiene oder Nephrostomie, Pausieren von Metformin und SGLT2-Hemmer; Steinsanierung erst nach Ausheilung.",
+  "merksatz": "Stein plus Fieber: nicht zertrümmern, sondern sofort entlasten.",
+  "quellen": [
+    {
+      "titel": "S2k-Leitlinie Diagnostik, Therapie und Metaphylaxe der Urolithiasis (AWMF 043-025)",
+      "herausgeber": "DGU",
+      "jahr": 2019,
+      "url": "https://register.awmf.org/de/leitlinien/detail/043-025"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -1,0 +1,180 @@
+{
+  "schema": 1,
+  "id": "diabetes-typ-1-2",
+  "kurztitel": "Typ-1-Diabetikerin wird nachts im Bett gefunden, nicht ansprechbar",
+  "krankheitsname": "Schwere Hypoglykämie bei Typ-1-Diabetes",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Diabetologie",
+    "Notfallmedizin"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 29,
+    "geschlecht": "w",
+    "gewicht_kg": 60,
+    "setting": "Notaufnahme",
+    "vorstellung": "Eine 29-jährige Frau mit Typ-1-Diabetes wird vom Partner um 3 Uhr nachts schweißgebadet und nicht ansprechbar im Bett gefunden. Am Abend war sie auf einer Feier und hat Wein getrunken.",
+    "leitsymptome": [
+      "Bewusstlosigkeit",
+      "Schwitzen"
+    ],
+    "vitalwerte": {
+      "RR": "138/82 mmHg",
+      "HF": "104/min",
+      "AF": "16/min",
+      "SpO2": "98 %",
+      "Temp": "36,2 °C",
+      "GCS": "8"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Fremdanamnese: Abends Insulin wie gewohnt gespritzt, kaum gegessen, mehrere Gläser Wein, viel getanzt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Insulin glargin 20 IE abends, Insulin aspart nach Kohlenhydraten.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Seit einem Jahr spürt sie Unterzuckerungen schlechter.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "GCS 8, keine Seitenzeichen, Pupillen isokor.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Kaltschweißig, Einstichstellen am Bauch.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 28,
+      "bewertung": "obligat",
+      "begruendung": "Bei jedem Bewusstseinsgestörten sofort messen."
+    },
+    {
+      "katalog_id": "lab-ethanol",
+      "befund": "0,9 Promille.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Alkohol hemmt die Glukoneogenese."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 139,
+        "p-k": 3.6,
+        "p-cl": 103
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Hypokaliämie nach Glukosegabe."
+    },
+    {
+      "katalog_id": "bild-ct-schaedel",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei raschem Erwachen nach Glukose nicht nötig."
+    },
+    {
+      "katalog_id": "lab-hba1c",
+      "wert": 5.9,
+      "bewertung": "sinnvoll",
+      "begruendung": "Hinweis auf sehr straffe Einstellung."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Alkoholintoxikation",
+      "spricht_dagegen": "Glukose 28 mg/dl, Besserung auf Glukose."
+    },
+    {
+      "name": "Ketoazidotisches Koma",
+      "spricht_dagegen": "Hypoglykämie statt Hyperglykämie."
+    },
+    {
+      "name": "Krampfanfall",
+      "spricht_dagegen": "Hypoglykämie als Ursache, Besserung durch Glukose."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-glukose40-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": "Glukose",
+      "dosierung": "20–40 ml Glukose 40 %, danach Glukoseinfusion",
+      "begruendung": "Sofort i.v. Glukose bei Bewusstlosigkeit."
+    },
+    {
+      "katalog_id": "med-glucagon-im",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Glukose",
+      "dosierung": "1 mg i.m. bzw. 3 mg nasal",
+      "begruendung": "Ohne venösen Zugang (auch nasal); unter Alkohol weniger wirksam."
+    },
+    {
+      "katalog_id": "med-glukose5-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Anschlussinfusion, da Basalinsulin weiter wirkt."
+    },
+    {
+      "katalog_id": "allg-diabetesschulung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hypoglykämie-Wahrnehmungstraining, Alkohol und Sport, Basalinsulin anpassen; Glukagon-Notfallset für Partner."
+    },
+    {
+      "katalog_id": "allg-cgm",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "CGM mit Alarm bei Hypoglykämie-Wahrnehmungsstörung."
+    },
+    {
+      "katalog_id": "med-insulin-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Insulin ist bei Hypoglykämie kontraindiziert."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Alkohol",
+      "warum": "Hemmt die Glukoneogenese; Hypoglykämien treten oft verzögert nachts auf."
+    },
+    {
+      "hinweis": "Wahrnehmungsstörung",
+      "warum": "Häufige Hypoglykämien senken die Warnsymptome; Zielwerte anheben."
+    }
+  ],
+  "musterloesung": "Eine Typ-1-Diabetikerin ist nach Alkohol, Tanzen und wenig Essen nachts bewusstlos mit Glukose 28 mg/dl: schwere Hypoglykämie mit gestörter Hypoglykämiewahrnehmung bei straffer Einstellung. Therapie: sofort Glukose i.v. mit Anschlussinfusion (Glucagon ohne Zugang), danach Schulung, Anpassung der Therapieziele, CGM mit Alarm und Glucagon-Notfallset.",
+  "merksatz": "Bewusstlos und Diabetes: zuerst Glukose messen und geben – Alkohol verstärkt nächtliche Hypoglykämien.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Therapie des Typ-1-Diabetes (AWMF 057-013)",
+      "herausgeber": "DDG",
+      "jahr": 2023,
+      "url": "https://register.awmf.org/de/leitlinien/detail/057-013"
+    }
+  ],
+  "stand": "2026-12"
+}

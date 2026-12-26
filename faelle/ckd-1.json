@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "id": "ckd-1",
+  "kurztitel": "Nierenwert beim Diabetiker leicht erhöht",
+  "krankheitsname": "Chronische Nierenkrankheit G3a A2 bei Diabetes und Hypertonie",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Allgemeinmedizin",
+    "Nephrologie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 63,
+    "geschlecht": "w",
+    "gewicht_kg": 86,
+    "setting": "Hausarztpraxis",
+    "vorstellung": "Bei einer 63-jährigen Diabetikerin mit Hypertonie liegt die eGFR zum zweiten Mal im Abstand von vier Monaten bei 52 ml/min. Sie hat keine Beschwerden.",
+    "leitsymptome": [
+      "eingeschränkte eGFR"
+    ],
+    "vitalwerte": {
+      "RR": "148/88 mmHg",
+      "HF": "74/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Metformin 2 × 1000 mg, Amlodipin, Ibuprofen bei Rückenschmerzen häufig.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Typ-2-Diabetes seit 12 Jahren, Hypertonie.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Nichtraucherin."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Keine Ödeme.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-egfr",
+      "wert": 52,
+      "bewertung": "obligat",
+      "begruendung": "G-Stadium (über drei Monate bestätigt)."
+    },
+    {
+      "katalog_id": "lab-uacr",
+      "wert": 110,
+      "bewertung": "obligat",
+      "begruendung": "A-Stadium; Albuminurie bestimmt mit der eGFR das Risiko."
+    },
+    {
+      "katalog_id": "lab-urinstatus",
+      "befund": "Kein Blut, keine Zylinder.",
+      "bewertung": "obligat",
+      "begruendung": "Hämaturie oder Zylinder als Hinweis auf andere Nierenerkrankung."
+    },
+    {
+      "katalog_id": "bild-sono-nieren",
+      "befund": "Beide Nieren normal groß, Parenchym leicht verschmälert.",
+      "bewertung": "obligat",
+      "begruendung": "Nierengröße, Zysten, Obstruktion."
+    },
+    {
+      "katalog_id": "lab-hba1c",
+      "wert": 7.6,
+      "bewertung": "sinnvoll",
+      "begruendung": "Einstellung."
+    },
+    {
+      "katalog_id": "hist-nierenbiopsie",
+      "befund": "Nicht indiziert.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei typischer diabetischer Nephropathie ohne Hämaturie nicht nötig."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Glomerulonephritis",
+      "spricht_dagegen": "Kein aktives Sediment."
+    },
+    {
+      "name": "Akutes Nierenversagen",
+      "spricht_dagegen": "Stabil über Monate."
+    },
+    {
+      "name": "Analgetikanephropathie",
+      "spricht_dagegen": "NSAR-Gebrauch trägt bei; Hauptursache Diabetes und Hypertonie."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-ras-blocker",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Albuminurie RAS-Blockade bis zur maximal verträglichen Dosis."
+    },
+    {
+      "katalog_id": "med-sglt2",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "SGLT2-Hemmer verlangsamen die Progression bei CKD mit Diabetes."
+    },
+    {
+      "katalog_id": "allg-nephrotox-stopp",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "NSAR meiden, Metformin bei eGFR 45–59 maximal 2 g, unter 45 reduzieren."
+    },
+    {
+      "katalog_id": "med-statin",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kardiovaskuläres Risiko."
+    },
+    {
+      "katalog_id": "allg-laborkontrollen",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "eGFR, UACR und Kalium regelmäßig."
+    },
+    {
+      "katalog_id": "allg-dialysevorbereitung",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Erst bei fortgeschrittener CKD."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Stadieneinteilung",
+      "warum": "CKD nach Ursache, G-Stadium (eGFR) und A-Stadium (Albuminurie)."
+    },
+    {
+      "hinweis": "Kardiovaskuläres Risiko",
+      "warum": "Patienten mit CKD sterben häufiger an Herz-Kreislauf-Erkrankungen als an Nierenversagen."
+    }
+  ],
+  "musterloesung": "Eine Diabetikerin mit Hypertonie hat über drei Monate eine eGFR von 52 ml/min und eine Albuminurie von 110 mg/g ohne aktives Sediment: chronische Nierenkrankheit G3a A2, diabetisch-hypertensiv. Therapie: RAS-Blocker, SGLT2-Hemmer, NSAR meiden, Metformin anpassen, Statin und Verlaufskontrollen.",
+  "merksatz": "CKD immer mit eGFR und Albuminurie einteilen – RAS-Blocker und SGLT2-Hemmer bremsen die Progression.",
+  "quellen": [
+    {
+      "titel": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. Kidney Int 2024;105(4S):S117–S314",
+      "herausgeber": "KDIGO",
+      "jahr": 2024,
+      "url": "https://doi.org/10.1016/j.kint.2023.10.018"
+    }
+  ],
+  "stand": "2026-12"
+}

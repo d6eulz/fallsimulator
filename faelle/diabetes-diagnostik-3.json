@@ -1,0 +1,192 @@
+{
+  "schema": 1,
+  "id": "diabetes-diagnostik-3",
+  "kurztitel": "Blutzucker hoch, aber HbA1c normal – wer hat recht?",
+  "krankheitsname": "Diabetes mellitus mit falsch niedrigem HbA1c bei Hämolyse (Leberzirrhose mit Hypersplenismus)",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Innere",
+    "Diabetologie",
+    "Hepatologie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 61,
+    "geschlecht": "m",
+    "gewicht_kg": 78,
+    "setting": "Internistische Ambulanz",
+    "vorstellung": "Ein 61-jähriger Mann mit Leberzirrhose hat zweimal Nüchternglukosewerte über 140 mg/dl. Das HbA1c liegt bei 5,2 %. Er fragt, ob er Diabetes hat.",
+    "leitsymptome": [
+      "erhöhte Nüchternglukose",
+      "Müdigkeit"
+    ],
+    "vitalwerte": {
+      "RR": "118/72 mmHg",
+      "HF": "82/min",
+      "AF": "14/min",
+      "SpO2": "97 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Alkoholische Leberzirrhose Child A, seit zwei Jahren abstinent, Splenomegalie.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Vermehrter Durst seit Wochen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Propranolol, Spironolacton."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Splenomegalie, kein Aszites.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Leichter Sklerenikterus.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 148,
+      "bewertung": "obligat",
+      "begruendung": "Zwei Nüchternwerte ab 126 mg/dl sichern die Diagnose, unabhängig vom HbA1c."
+    },
+    {
+      "katalog_id": "lab-hba1c",
+      "wert": 5.2,
+      "bewertung": "sinnvoll",
+      "begruendung": "Bei verkürzter Erythrozytenlebensdauer falsch niedrig."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 11.2,
+        "p-mcv": 102,
+        "p-leuko": 3.4,
+        "p-thrombo": 72
+      },
+      "bewertung": "obligat",
+      "begruendung": "Hämolyse, Hypersplenismus."
+    },
+    {
+      "katalog_id": "lab-ldh",
+      "wert": 320,
+      "bewertung": "sinnvoll",
+      "begruendung": "Hämolysezeichen."
+    },
+    {
+      "katalog_id": "lab-leber",
+      "werte": {
+        "p-alt": 32,
+        "p-ast": 48,
+        "p-ggt": 64,
+        "p-bili": 2.1
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Bilirubin bei Hämolyse."
+    },
+    {
+      "katalog_id": "lab-ogtt",
+      "werte": {
+        "p-ogtt0": 148,
+        "p-ogtt60": 260,
+        "p-ogtt120": 238
+      },
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei zweimal eindeutig erhöhter Nüchternglukose nicht nötig."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Messfehler",
+      "spricht_dagegen": "Zwei konkordante Nüchternwerte."
+    },
+    {
+      "name": "Stresshyperglykämie",
+      "spricht_dagegen": "Keine akute Erkrankung, Werte wiederholt erhöht."
+    },
+    {
+      "name": "Normoglykämie (laut HbA1c)",
+      "spricht_dagegen": "HbA1c bei Hämolyse nicht verwertbar."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-diabetesschulung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Diagnose erklären, Selbstkontrolle."
+    },
+    {
+      "katalog_id": "allg-cgm",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei unzuverlässigem HbA1c Glukoseprofile oder CGM zur Verlaufskontrolle (alternativ Fructosamin)."
+    },
+    {
+      "katalog_id": "med-insulin-sc",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hepatogener Diabetes bei Zirrhose wird bei Bedarf bevorzugt mit Insulin behandelt."
+    },
+    {
+      "katalog_id": "med-metformin-po",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei kompensierter Zirrhose möglich, bei Dekompensation wegen Laktatazidose meiden."
+    },
+    {
+      "katalog_id": "med-sulfonylharnstoff",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hohes Hypoglykämierisiko bei Leberfunktionsstörung."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "HbA1c-Störfaktoren",
+      "warum": "Falsch niedrig bei Hämolyse, Blutverlust, Transfusion, Schwangerschaft, EPO-Therapie; falsch hoch bei Eisenmangel und Niereninsuffizienz."
+    },
+    {
+      "hinweis": "Glukose ist der Referenzwert",
+      "warum": "Bei Diskrepanz entscheiden Glukosemessungen."
+    }
+  ],
+  "musterloesung": "Ein Zirrhosepatient hat zweimal Nüchternglukose über 140 mg/dl, aber ein HbA1c von 5,2 %. Hämolyse mit Makrozytose, LDH- und Bilirubinerhöhung und Hypersplenismus verkürzt die Erythrozytenlebensdauer und senkt das HbA1c falsch. Diagnose: Diabetes mellitus (hepatogen), gesichert über die Glukosewerte. Vorgehen: Schulung, Verlaufskontrolle über Glukoseprofile bzw. CGM, Insulin bei Bedarf; keine Sulfonylharnstoffe.",
+  "merksatz": "HbA1c widerspricht der Glukose? Störfaktoren prüfen – zwei erhöhte Nüchternwerte sichern den Diabetes.",
+  "quellen": [
+    {
+      "titel": "Praxisempfehlung Definition, Klassifikation, Diagnostik und Differenzialdiagnostik des Diabetes mellitus",
+      "herausgeber": "DDG",
+      "url": "https://www.ddg.info/behandlung/leitlinien"
+    },
+    {
+      "titel": "American Diabetes Association. 2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2025. Diabetes Care 2025;48(Suppl 1):S27–S49",
+      "herausgeber": "ADA",
+      "jahr": 2025,
+      "url": "https://doi.org/10.2337/dc25-S002"
+    }
+  ],
+  "stand": "2026-12"
+}

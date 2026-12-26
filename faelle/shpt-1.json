@@ -1,0 +1,174 @@
+{
+  "schema": 1,
+  "id": "shpt-1",
+  "kurztitel": "Ältere Dame mit Knochenschmerzen, die kaum aus dem Haus kommt",
+  "krankheitsname": "Sekundärer Hyperparathyreoidismus bei Vitamin-D-Mangel mit Osteomalazie",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Geriatrie",
+    "Endokrinologie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 84,
+    "geschlecht": "w",
+    "gewicht_kg": 52,
+    "setting": "Hausbesuch",
+    "vorstellung": "Eine 84-jährige Frau verlässt seit zwei Jahren kaum die Wohnung. Sie hat diffuse Knochenschmerzen, kommt schwer vom Stuhl hoch und ist zweimal gestürzt.",
+    "leitsymptome": [
+      "Knochenschmerzen",
+      "proximale Muskelschwäche",
+      "Stürze"
+    ],
+    "vitalwerte": {
+      "RR": "138/78 mmHg",
+      "HF": "76/min",
+      "AF": "14/min",
+      "SpO2": "97 %",
+      "Temp": "36,4 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Kaum Sonnenlicht, isst wenig Milchprodukte und Fisch.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine Vitamin-D-Präparate, kein Antiepileptikum.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Keine Nierenerkrankung, keine Darmerkrankung.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Proximale Muskelschwäche, Watschelgang, Druckschmerz an Rippen und Schienbeinen.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-knochen",
+      "werte": {
+        "p-phosphat": 0.72,
+        "p-ap": 210,
+        "p-25ohd": 6
+      },
+      "bewertung": "obligat",
+      "begruendung": "Vitamin-D-Mangel mit erniedrigtem Phosphat und erhöhter AP."
+    },
+    {
+      "katalog_id": "lab-calcium",
+      "wert": 2.12,
+      "bewertung": "obligat",
+      "begruendung": "Niedrig-normal beim sekundären HPT."
+    },
+    {
+      "katalog_id": "lab-pth",
+      "wert": 164,
+      "bewertung": "obligat",
+      "begruendung": "Reaktiv erhöht."
+    },
+    {
+      "katalog_id": "lab-egfr",
+      "wert": 68,
+      "bewertung": "obligat",
+      "begruendung": "Renale Ursache ausschließen."
+    },
+    {
+      "katalog_id": "bild-roe-extremitaet",
+      "befund": "Looser-Umbauzone am Schambeinast.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Looser-Umbauzonen."
+    },
+    {
+      "katalog_id": "lab-pthrp",
+      "wert": 0.3,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Keine Hyperkalzämie."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Primärer Hyperparathyreoidismus",
+      "spricht_dagegen": "Calcium niedrig-normal statt erhöht, Vitamin D stark erniedrigt."
+    },
+    {
+      "name": "Osteoporose allein",
+      "spricht_dagegen": "AP erhöht, Looser-Zonen, Muskelschwäche."
+    },
+    {
+      "name": "Knochenmetastasen",
+      "spricht_dagegen": "Keine Tumoranamnese, laborchemisch Osteomalazie."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-vitamin-d",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "z. B. 20 000 IE wöchentlich, dann Erhaltung 1000–2000 IE täglich",
+      "begruendung": "Cholecalciferol-Aufsättigung und Calciumzufuhr von 1000 mg täglich (Ernährung bevorzugt)."
+    },
+    {
+      "katalog_id": "allg-sturzpr",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Sturzprävention und Krafttraining."
+    },
+    {
+      "katalog_id": "allg-laborkontrollen",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Calcium, PTH und 25-OH-D nach 3 Monaten."
+    },
+    {
+      "katalog_id": "med-calcitriol",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei normaler Nierenfunktion reicht natives Vitamin D."
+    },
+    {
+      "katalog_id": "ein-ptx",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Sekundärer HPT bei Vitamin-D-Mangel bildet sich nach Substitution zurück."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Vor Bisphosphonaten",
+      "warum": "Vitamin-D-Mangel ausgleichen, sonst Hypokalzämiegefahr."
+    },
+    {
+      "hinweis": "Risikogruppen",
+      "warum": "Heimbewohner, wenig Sonne, dunkle Haut, Malabsorption."
+    }
+  ],
+  "musterloesung": "Eine immobile 84-Jährige hat Knochenschmerzen, proximale Muskelschwäche, Stürze, niedrig-normales Calcium, erniedrigtes Phosphat, erhöhte AP, PTH 164 pg/ml und 25-OH-D 6 ng/ml mit Looser-Zone: sekundärer Hyperparathyreoidismus bei Vitamin-D-Mangel mit Osteomalazie. Therapie: Cholecalciferol-Aufsättigung, Calcium über die Ernährung, Sturzprävention und Laborkontrollen; keine Operation.",
+  "merksatz": "Hohes PTH mit niedrigem Calcium: erst Vitamin D und Niere prüfen – meist ist es sekundär.",
+  "quellen": [
+    {
+      "titel": "DVO-Leitlinie Prophylaxe, Diagnostik und Therapie der Osteoporose (AWMF 183-001)",
+      "herausgeber": "DVO",
+      "jahr": 2023,
+      "url": "https://register.awmf.org/de/leitlinien/detail/183-001"
+    }
+  ],
+  "stand": "2026-12"
+}

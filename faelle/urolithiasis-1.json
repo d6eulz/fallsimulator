@@ -1,0 +1,187 @@
+{
+  "schema": 1,
+  "id": "urolithiasis-1",
+  "kurztitel": "Wellenartige Flankenschmerzen, die nicht auszuhalten sind",
+  "krankheitsname": "Unkomplizierte Harnleiterkolik durch distalen Harnleiterstein (5 mm)",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Urologie",
+    "Notfallmedizin"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 36,
+    "geschlecht": "m",
+    "gewicht_kg": 84,
+    "setting": "Notaufnahme",
+    "vorstellung": "Ein 36-jähriger Mann hat seit drei Stunden heftige, wellenartige Schmerzen in der rechten Flanke, die in die Leiste ziehen. Er läuft unruhig hin und her und hat erbrochen.",
+    "leitsymptome": [
+      "Flankenschmerz",
+      "Übelkeit",
+      "Unruhe"
+    ],
+    "vitalwerte": {
+      "RR": "148/88 mmHg",
+      "HF": "96/min",
+      "AF": "18/min",
+      "SpO2": "98 %",
+      "Temp": "36,8 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Kein Fieber, Wasserlassen häufig mit Brennen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Trinkt wenig, arbeitet auf dem Bau, viel Fleisch.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Keine Nierenerkrankung, keine Einzelniere.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Klopfschmerz rechtes Nierenlager, Abdomen weich, kein Peritonismus.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Unruhig, schweißig.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-urinstatus",
+      "befund": "Erythrozyten +++, keine Leukozyten, Nitrit negativ.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Mikrohämaturie, Infektzeichen."
+    },
+    {
+      "katalog_id": "bild-sono-abdomen",
+      "befund": "Harnstauung rechts Grad I.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Harnstauung, Steinnachweis, Ausschluss anderer Ursachen."
+    },
+    {
+      "katalog_id": "bild-ct-steinprotokoll",
+      "befund": "5-mm-Konkrement im prävesikalen Harnleiter rechts.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Goldstandard für Größe und Lage."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 1.0,
+        "p-harnstoff": 32
+      },
+      "bewertung": "obligat",
+      "begruendung": "Nierenfunktion."
+    },
+    {
+      "katalog_id": "lab-crp",
+      "wert": 4,
+      "bewertung": "sinnvoll",
+      "begruendung": "Infekt ausschließen."
+    },
+    {
+      "katalog_id": "lab-harnsaeure",
+      "wert": 6.2,
+      "bewertung": "sinnvoll",
+      "begruendung": "Harnsäuresteine."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Appendizitis",
+      "spricht_dagegen": "Kolikartiger Schmerz, Hämaturie, kein Peritonismus."
+    },
+    {
+      "name": "Pyelonephritis",
+      "spricht_dagegen": "Kein Fieber, keine Leukozyturie."
+    },
+    {
+      "name": "Rupturiertes Bauchaortenaneurysma",
+      "spricht_dagegen": "Junger Patient, Stein nachgewiesen; bei Älteren immer bedenken."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-metamizol-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": "Analgesie",
+      "dosierung": "1 g i.v.",
+      "begruendung": "Analgesie der Wahl ist ein NSAR oder Metamizol."
+    },
+    {
+      "katalog_id": "med-ibuprofen-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Analgesie",
+      "dosierung": null,
+      "begruendung": "NSAR bei normaler Nierenfunktion gleichwertig."
+    },
+    {
+      "katalog_id": "med-tamsulosin",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": "0,4 mg täglich",
+      "begruendung": "Medikamentöse Expulsionstherapie bei distalen Steinen über 5 mm erhöht die Abgangsrate."
+    },
+    {
+      "katalog_id": "allg-ambulant",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kleine Steine ohne Infekt gehen meist spontan ab; ambulante Kontrolle und Steinsieb."
+    },
+    {
+      "katalog_id": "ein-urs",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei 5 mm ohne Komplikationen zunächst konservativ."
+    },
+    {
+      "katalog_id": "med-morphin-iv",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Opioide nur bei unzureichender Wirkung."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Fieber plus Stauung",
+      "warum": "Infizierte Harnstauung ist ein Notfall und muss sofort entlastet werden."
+    },
+    {
+      "hinweis": "Metaphylaxe",
+      "warum": "Trinkmenge 2,5–3 l täglich, Steinanalyse."
+    }
+  ],
+  "musterloesung": "Ein junger Mann mit wenig Trinkmenge hat eine rechtsseitige Kolik mit Hämaturie, leichter Harnstauung und einem 5-mm-Stein im prävesikalen Harnleiter, ohne Infekt bei normaler Nierenfunktion. Therapie: Analgesie mit Metamizol oder NSAR, Tamsulosin zur Expulsion, ambulante Kontrolle mit Steinanalyse und Trinkberatung.",
+  "merksatz": "Kleiner Harnleiterstein ohne Infekt: Schmerz behandeln, Tamsulosin geben, abwarten.",
+  "quellen": [
+    {
+      "titel": "S2k-Leitlinie Diagnostik, Therapie und Metaphylaxe der Urolithiasis (AWMF 043-025)",
+      "herausgeber": "DGU",
+      "jahr": 2019,
+      "url": "https://register.awmf.org/de/leitlinien/detail/043-025"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "id": "phpt-1",
+  "kurztitel": "Calcium beim Check-up leicht erhöht",
+  "krankheitsname": "Asymptomatischer primärer Hyperparathyreoidismus",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Endokrinologie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 64,
+    "geschlecht": "w",
+    "gewicht_kg": 66,
+    "setting": "Endokrinologische Ambulanz",
+    "vorstellung": "Bei einer 64-jährigen Frau ist das Calcium beim Check-up mit 2,72 mmol/l leicht erhöht. Sie hat keine Beschwerden.",
+    "leitsymptome": [
+      "Hyperkalzämie"
+    ],
+    "vitalwerte": {
+      "RR": "134/82 mmHg",
+      "HF": "72/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Keine Nierensteine, keine Frakturen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine Thiazide, kein Lithium, keine Vitamin-D-Präparate.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Keine Hyperkalzämie in der Familie.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Unauffällig.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-calcium",
+      "wert": 2.72,
+      "bewertung": "obligat",
+      "begruendung": "Wiederholt und albuminkorrigiert."
+    },
+    {
+      "katalog_id": "lab-pth",
+      "wert": 98,
+      "bewertung": "obligat",
+      "begruendung": "Erhöhtes oder inadäquat normales PTH bei Hyperkalzämie beweist den pHPT."
+    },
+    {
+      "katalog_id": "lab-knochen",
+      "werte": {
+        "p-phosphat": 0.78,
+        "p-ap": 102,
+        "p-25ohd": 32
+      },
+      "bewertung": "obligat",
+      "begruendung": "Phosphat oft erniedrigt, Vitamin D vor Bewertung des PTH."
+    },
+    {
+      "katalog_id": "lab-sammelurin",
+      "befund": "Calcium 7,2 mmol/24 h, Calcium-Kreatinin-Clearance-Quotient über 0,02.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Calciumausscheidung: Abgrenzung zur familiären hypokalziurischen Hyperkalzämie und Steinrisiko."
+    },
+    {
+      "katalog_id": "lab-egfr",
+      "wert": 78,
+      "bewertung": "obligat",
+      "begruendung": "Operationskriterium eGFR unter 60."
+    },
+    {
+      "katalog_id": "bild-dxa",
+      "befund": "T-Score LWS −1,6, Radius −1,8.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Osteoporose ist Operationskriterium (inkl. Radius)."
+    },
+    {
+      "katalog_id": "bild-sono-nieren",
+      "befund": "Kein Konkrement.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Stumme Nephrolithiasis oder Nephrokalzinose."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Familiäre hypokalziurische Hyperkalzämie",
+      "spricht_dagegen": "Calcium-Kreatinin-Clearance-Quotient über 0,02."
+    },
+    {
+      "name": "Tumorhyperkalzämie",
+      "spricht_dagegen": "PTH erhöht statt supprimiert."
+    },
+    {
+      "name": "Thiazid-induzierte Hyperkalzämie",
+      "spricht_dagegen": "Keine Thiazide."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-nachsorge",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ohne Operationskriterien ist Überwachung vertretbar: jährlich Calcium und eGFR, DXA alle 1–2 Jahre."
+    },
+    {
+      "katalog_id": "ein-ptx",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Die Operation ist die einzige Heilung und kann auch ohne Kriterien angeboten werden."
+    },
+    {
+      "katalog_id": "allg-ernaehrungsberatung",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ausreichend trinken, normale Calciumzufuhr, Vitamin D im Normbereich halten."
+    },
+    {
+      "katalog_id": "med-thiazid",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Thiazide erhöhen das Calcium."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "OP-Kriterien",
+      "warum": "Calcium über 0,25 mmol/l über der Norm, Osteoporose oder Wirbelfraktur, eGFR unter 60, Nephrolithiasis bzw. Hyperkalziurie, Alter unter 50."
+    },
+    {
+      "hinweis": "FHH ausschließen",
+      "warum": "Bei FHH ist eine Operation nutzlos."
+    }
+  ],
+  "musterloesung": "Eine beschwerdefreie 64-Jährige hat ein leicht erhöhtes Calcium, ein erhöhtes PTH und ein niedriges Phosphat: primärer Hyperparathyreoidismus. FHH ist durch die Calciumausscheidung ausgeschlossen, Operationskriterien (Calcium nur 0,12 über der Norm, keine Osteoporose, eGFR 78, keine Steine, Alter über 50) liegen nicht vor. Vorgehen: Überwachung oder auf Wunsch Parathyreoidektomie; keine Thiazide.",
+  "merksatz": "Asymptomatischer pHPT: OP-Kriterien prüfen, FHH ausschließen, sonst überwachen.",
+  "quellen": [
+    {
+      "titel": "Bilezikian JP et al. Evaluation and management of primary hyperparathyroidism: summary statement and guidelines from the Fifth International Workshop. J Bone Miner Res 2022;37:2293–2314",
+      "jahr": 2022,
+      "url": "https://doi.org/10.1002/jbmr.4677"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -1,0 +1,212 @@
+{
+  "schema": 1,
+  "id": "anv-3",
+  "kurztitel": "Septischer Patient ohne Urin, Kalium 7,1 und Wasser in der Lunge",
+  "krankheitsname": "Oligoanurisches akutes Nierenversagen (akute Tubulusnekrose) mit Dialyseindikation",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Intensivmedizin",
+    "Nephrologie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 68,
+    "geschlecht": "w",
+    "gewicht_kg": 74,
+    "setting": "Intensivstation",
+    "vorstellung": "Eine 68-jährige Frau liegt seit drei Tagen wegen einer Pneumosepsis auf der Intensivstation. Seit 24 Stunden hat sie unter 100 ml Urin ausgeschieden, ist zunehmend luftnötig, und das Kalium ist auf 7,1 mmol/l gestiegen.",
+    "leitsymptome": [
+      "Anurie",
+      "Dyspnoe",
+      "Hyperkaliämie"
+    ],
+    "vitalwerte": {
+      "RR": "108/62 mmHg",
+      "HF": "58/min",
+      "AF": "28/min",
+      "SpO2": "89 %",
+      "Temp": "37,9 °C",
+      "GCS": "14"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Septischer Schock unter Noradrenalin, mehrere Liter Volumen, Vancomycin und Kontrastmittel-CT vor zwei Tagen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Hypertonie, Kreatinin vorher normal.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Feuchte Rasselgeräusche beidseits.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Ausgeprägte Ödeme.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-herz",
+      "befund": "Bradykard, rhythmisch.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-ekg",
+      "befund": "Spitze T-Wellen, verbreiterte QRS-Komplexe, Bradykardie.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Hyperkaliämie mit EKG-Veränderungen ist ein Notfall."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 132,
+        "p-k": 7.1,
+        "p-cl": 100
+      },
+      "bewertung": "obligat",
+      "begruendung": "Hyperkaliämie."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 5.2,
+        "p-harnstoff": 220
+      },
+      "bewertung": "obligat",
+      "begruendung": "Nierenversagen KDIGO 3."
+    },
+    {
+      "katalog_id": "lab-bga-arteriell",
+      "werte": {
+        "p-ph": 7.14,
+        "p-pco2a": 34,
+        "p-po2a": 58,
+        "p-hco3": 11,
+        "p-be": -16,
+        "p-sao2": 89,
+        "p-laktat": 2.4
+      },
+      "bewertung": "obligat",
+      "begruendung": "Azidose und Oxygenierung."
+    },
+    {
+      "katalog_id": "lab-urinstatus",
+      "befund": "Schmutzig-braune granulierte Zylinder.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Granulierte Zylinder sprechen für Tubulusnekrose."
+    },
+    {
+      "katalog_id": "bild-sono-abdomen",
+      "befund": "Keine Harnstauung, Blase leer.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Obstruktion ausschließen."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Prärenales Nierenversagen",
+      "spricht_dagegen": "Persistiert trotz Volumen, granulierte Zylinder."
+    },
+    {
+      "name": "Postrenale Obstruktion",
+      "spricht_dagegen": "Keine Harnstauung, Blase leer."
+    },
+    {
+      "name": "Rapid-progressive Glomerulonephritis",
+      "spricht_dagegen": "Keine Erythrozytenzylinder, septischer Kontext."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-calcium-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "10 ml Calciumglukonat 10 % über 5–10 min",
+      "begruendung": "Membranstabilisierung sofort bei EKG-Veränderungen."
+    },
+    {
+      "katalog_id": "med-insulin-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "10 IE Normalinsulin mit 25 g Glukose",
+      "begruendung": "Kaliumverschiebung nach intrazellulär mit Glukose."
+    },
+    {
+      "katalog_id": "med-salbutamol-inh",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Zusätzliche Kaliumverschiebung."
+    },
+    {
+      "katalog_id": "ein-dialyse",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Therapierefraktäre Hyperkaliämie, Azidose, Überwässerung mit Lungenödem und Anurie: Nierenersatztherapie."
+    },
+    {
+      "katalog_id": "allg-nephrotox-stopp",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Vancomycin-Spiegel steuern, nephrotoxische Medikamente meiden."
+    },
+    {
+      "katalog_id": "med-furosemid-iv",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Anurie wirkungslos; verzögert die Dialyse nicht."
+    },
+    {
+      "katalog_id": "med-kcl-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kaliumzufuhr bei Hyperkaliämie."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Dialyseindikationen (AEIOU)",
+      "warum": "Azidose, Elektrolyte (Kalium), Intoxikation, Overload, Urämie."
+    },
+    {
+      "hinweis": "Calcium senkt kein Kalium",
+      "warum": "Es schützt nur das Herz; Verschiebung und Elimination sind nötig."
+    }
+  ],
+  "musterloesung": "Eine Sepsispatientin entwickelt nach Schock, Kontrastmittel und Vancomycin ein anurisches Nierenversagen KDIGO 3 mit granulierten Zylindern, Kalium 7,1 mmol/l mit EKG-Veränderungen, schwerer metabolischer Azidose und Lungenödem: akute Tubulusnekrose mit Dialyseindikation. Therapie: Calciumglukonat, Insulin-Glukose, Salbutamol und sofortige Nierenersatztherapie.",
+  "merksatz": "ANV mit Hyperkaliämie, Azidose und Lungenödem: Herz schützen, Kalium verschieben – und dialysieren.",
+  "quellen": [
+    {
+      "titel": "KDIGO Clinical Practice Guideline for Acute Kidney Injury. Kidney Int Suppl 2012;2:1–138",
+      "herausgeber": "KDIGO",
+      "jahr": 2012,
+      "url": "https://doi.org/10.1038/kisup.2012.1"
+    },
+    {
+      "titel": "Lott C et al. European Resuscitation Council Guidelines 2021: Cardiac arrest in special circumstances. Resuscitation 2021;161:152–219",
+      "herausgeber": "ERC",
+      "jahr": 2021,
+      "url": "https://doi.org/10.1016/j.resuscitation.2021.02.011"
+    }
+  ],
+  "stand": "2026-12"
+}

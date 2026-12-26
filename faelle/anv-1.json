@@ -1,0 +1,205 @@
+{
+  "schema": 1,
+  "id": "anv-1",
+  "kurztitel": "Nach Brechdurchfall schwach und kaum Urin",
+  "krankheitsname": "Prärenales akutes Nierenversagen bei Gastroenteritis unter RAS-Blocker, Diuretikum und NSAR",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Innere",
+    "Nephrologie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 76,
+    "geschlecht": "m",
+    "gewicht_kg": 72,
+    "setting": "Notaufnahme",
+    "vorstellung": "Ein 76-jähriger Mann hat seit drei Tagen Brechdurchfall, trinkt wenig und hat Ibuprofen gegen Bauchschmerzen genommen. Er ist schwach und hat seit gestern kaum Urin gelassen.",
+    "leitsymptome": [
+      "Oligurie",
+      "Schwäche",
+      "Durchfall"
+    ],
+    "vitalwerte": {
+      "RR": "96/58 mmHg",
+      "HF": "104/min",
+      "AF": "18/min",
+      "SpO2": "97 %",
+      "Temp": "37,4 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Ramipril 10 mg, Torasemid 10 mg, Metformin 1000 mg, seit 3 Tagen Ibuprofen 3 × 400 mg.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Kreatinin vor einem Monat 1,1 mg/dl.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Hypertonie, Herzinsuffizienz, Typ-2-Diabetes."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Stehende Hautfalten, trockene Zunge.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Keine Rasselgeräusche, keine Ödeme.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 3.2,
+        "p-harnstoff": 128
+      },
+      "bewertung": "obligat",
+      "begruendung": "KDIGO-Stadium über Kreatinin und Urinmenge."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 134,
+        "p-k": 5.8,
+        "p-cl": 100
+      },
+      "bewertung": "obligat",
+      "begruendung": "Hyperkaliämie."
+    },
+    {
+      "katalog_id": "lab-urin-elyte",
+      "werte": {
+        "p-urin-na": 12,
+        "p-urin-k": 48,
+        "p-urin-cl": 14
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Niedriges Urin-Natrium spricht für prärenal (unter Diuretika eingeschränkt verwertbar)."
+    },
+    {
+      "katalog_id": "lab-urinstatus",
+      "befund": "Unauffällig, keine Erythrozytenzylinder.",
+      "bewertung": "obligat",
+      "begruendung": "Sediment unauffällig bei prärenal."
+    },
+    {
+      "katalog_id": "bild-sono-abdomen",
+      "befund": "Keine Harnstauung, Nieren normal groß.",
+      "bewertung": "obligat",
+      "begruendung": "Harnstau ausschließen."
+    },
+    {
+      "katalog_id": "lab-bga-venoes",
+      "werte": {
+        "p-ph": 7.32,
+        "p-pco2v": 38,
+        "p-hco3": 19,
+        "p-be": -6,
+        "p-laktat": 2.0,
+        "p-k": 5.8
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Azidose, Laktat unter Metformin."
+    },
+    {
+      "katalog_id": "bild-ct-abdomen",
+      "befund": "Nicht indiziert.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Kontrastmittel bei ANV vermeiden."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Postrenales Nierenversagen",
+      "spricht_dagegen": "Keine Harnstauung."
+    },
+    {
+      "name": "Akute Tubulusnekrose",
+      "spricht_dagegen": "Unauffälliges Sediment ohne Epithelzylinder, niedriges Urin-Natrium."
+    },
+    {
+      "name": "Glomerulonephritis",
+      "spricht_dagegen": "Keine Hämaturie, keine Proteinurie."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-balanciert-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Volumenersatz bei Hypovolämie."
+    },
+    {
+      "katalog_id": "allg-nephrotox-stopp",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ibuprofen, Ramipril, Torasemid und Metformin pausieren („Sick-day-Regeln“)."
+    },
+    {
+      "katalog_id": "allg-bilanz",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Urinausscheidung und Gewicht bilanzieren."
+    },
+    {
+      "katalog_id": "allg-laborkontrollen",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kreatinin und Kalium täglich."
+    },
+    {
+      "katalog_id": "ein-dialyse",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Keine Dialyseindikation."
+    },
+    {
+      "katalog_id": "med-furosemid-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Diuretika verschlechtern das prärenale Nierenversagen bei Hypovolämie."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Triple Whammy",
+      "warum": "RAS-Blocker, Diuretikum und NSAR zusammen sind eine typische Ursache des ANV."
+    },
+    {
+      "hinweis": "Sick-day-Regeln",
+      "warum": "Bei Durchfall oder Fieber RAS-Blocker, Diuretika, Metformin, SGLT2-Hemmer und NSAR pausieren."
+    }
+  ],
+  "musterloesung": "Ein älterer Patient unter Ramipril, Torasemid und Metformin nimmt bei Gastroenteritis Ibuprofen und entwickelt Hypovolämie, Oligurie, Kreatininanstieg auf das Dreifache und Hyperkaliämie bei unauffälligem Sediment und ohne Harnstau: prärenales akutes Nierenversagen. Therapie: Volumen, Absetzen aller nephrotoxischen und nierenwirksamen Medikamente, Bilanz und Laborkontrollen; keine Diuretika.",
+  "merksatz": "ANV: prä-, intra- oder postrenal? Bei Exsikkose unter RAS-Blocker, Diuretikum und NSAR – Volumen geben, Medikamente pausieren.",
+  "quellen": [
+    {
+      "titel": "KDIGO Clinical Practice Guideline for Acute Kidney Injury. Kidney Int Suppl 2012;2:1–138",
+      "herausgeber": "KDIGO",
+      "jahr": 2012,
+      "url": "https://doi.org/10.1038/kisup.2012.1"
+    }
+  ],
+  "stand": "2026-12"
+}

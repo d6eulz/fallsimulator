@@ -1,0 +1,187 @@
+{
+  "schema": 1,
+  "id": "adipositas-3",
+  "kurztitel": "Zwei Jahre nach Magenbypass müde, blass und Kribbeln in den Füßen",
+  "krankheitsname": "Mangelzustände nach Roux-en-Y-Magenbypass (Vitamin-B12- und Eisenmangel)",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Innere",
+    "Ernährungsmedizin",
+    "Neurologie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 39,
+    "geschlecht": "w",
+    "gewicht_kg": 74,
+    "setting": "Hausarztpraxis",
+    "vorstellung": "Eine 39-jährige Frau hat vor zwei Jahren einen Magenbypass erhalten und 52 kg abgenommen. Seit Monaten ist sie müde, blass, kurzatmig beim Treppensteigen und hat Kribbeln und Taubheit in beiden Füßen.",
+    "leitsymptome": [
+      "Müdigkeit",
+      "Blässe",
+      "Parästhesien"
+    ],
+    "vitalwerte": {
+      "RR": "108/66 mmHg",
+      "HF": "96/min",
+      "AF": "16/min",
+      "SpO2": "98 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Vitaminpräparate seit einem Jahr nicht mehr genommen, weil es ihr gut ging.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Starke Regelblutungen, Haarausfall, nach süßen Speisen Schwindel und Herzrasen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Nach der Operation Diabetes in Remission."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Strumpfförmige Hypästhesie, vermindertes Vibrationsempfinden an den Füßen, ASR abgeschwächt.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Blass, Mundwinkelrhagaden, glatte rote Zunge.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 8.9,
+        "p-mcv": 88,
+        "p-leuko": 4.2,
+        "p-thrombo": 180
+      },
+      "bewertung": "obligat",
+      "begruendung": "Anämie und ihre Form."
+    },
+    {
+      "katalog_id": "lab-b12-folat",
+      "werte": {
+        "p-b12": 110,
+        "p-folat": 5.0
+      },
+      "bewertung": "obligat",
+      "begruendung": "Vitamin-B12-Mangel durch fehlenden Intrinsic Factor und Säure."
+    },
+    {
+      "katalog_id": "lab-ferritin",
+      "wert": 6,
+      "bewertung": "obligat",
+      "begruendung": "Eisenmangel durch Umgehung des Duodenums und Blutungen."
+    },
+    {
+      "katalog_id": "lab-knochen",
+      "werte": {
+        "p-phosphat": 0.9,
+        "p-ap": 142,
+        "p-25ohd": 11
+      },
+      "bewertung": "obligat",
+      "begruendung": "Vitamin-D-Mangel und sekundärer Hyperparathyreoidismus."
+    },
+    {
+      "katalog_id": "lab-pth",
+      "wert": 98,
+      "bewertung": "sinnvoll",
+      "begruendung": "Sekundärer Hyperparathyreoidismus."
+    },
+    {
+      "katalog_id": "endo-koloskopie",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei junger Frau mit erklärtem Eisenmangel (Malabsorption, Hypermenorrhö) nicht primär."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Chronische Blutung aus dem Gastrointestinaltrakt",
+      "spricht_dagegen": "Malabsorption und Hypermenorrhö erklären den Eisenmangel."
+    },
+    {
+      "name": "Diabetische Polyneuropathie",
+      "spricht_dagegen": "Diabetes in Remission, B12-Mangel nachgewiesen."
+    },
+    {
+      "name": "Hypothyreose",
+      "spricht_dagegen": "Mangelzustände erklären die Symptome; TSH ergänzen."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-supplement-bariatrie",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "B12 1000 µg i.m. anfangs häufig, dann monatlich",
+      "begruendung": "Vitamin B12 parenteral sowie lebenslange Multivitamin-, Calcium- und Vitamin-D-Substitution."
+    },
+    {
+      "katalog_id": "med-eisen-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Orales Eisen wird nach Bypass schlecht resorbiert."
+    },
+    {
+      "katalog_id": "allg-ernaehrungsberatung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Dumping-Syndrom: kleine Mahlzeiten, wenig schnelle Kohlenhydrate."
+    },
+    {
+      "katalog_id": "allg-nachsorge",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Regelmäßige Labor- und Ernährungsnachsorge im Adipositaszentrum."
+    },
+    {
+      "katalog_id": "med-ek",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kreislaufstabil, Substitution ausreichend."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Lebenslange Supplementierung",
+      "warum": "Auch bei Wohlbefinden; neurologische B12-Schäden können irreversibel werden."
+    },
+    {
+      "hinweis": "Gemischte Anämie",
+      "warum": "B12- und Eisenmangel zusammen können ein normales MCV ergeben."
+    }
+  ],
+  "musterloesung": "Zwei Jahre nach Magenbypass ohne Supplementierung hat eine Patientin Anämie, Polyneuropathie, Glossitis und Dumping-Beschwerden. Labor: Vitamin-B12-, Eisen- und Vitamin-D-Mangel mit sekundärem Hyperparathyreoidismus; das normale MCV erklärt sich durch die gemischte Anämie. Therapie: B12 parenteral, Eisen i.v., lebenslange Mikronährstoffsubstitution, Ernährungsberatung zum Dumping und strukturierte Nachsorge.",
+  "merksatz": "Nach Magenbypass ist die Supplementierung lebenslang – sonst Anämie, Neuropathie und Osteomalazie.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Chirurgie der Adipositas und metabolischer Erkrankungen (AWMF 088-001)",
+      "herausgeber": "DGAV",
+      "jahr": 2018,
+      "url": "https://register.awmf.org/de/leitlinien/detail/088-001"
+    }
+  ],
+  "stand": "2026-12"
+}

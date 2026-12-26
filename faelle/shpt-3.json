@@ -1,0 +1,179 @@
+{
+  "schema": 1,
+  "id": "shpt-3",
+  "kurztitel": "Dialysepatient mit Knochenschmerzen und unstillbarem Juckreiz",
+  "krankheitsname": "Refraktärer sekundärer Hyperparathyreoidismus bei Dialyse mit Hyperkalzämie",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Nephrologie",
+    "Endokrine Chirurgie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 52,
+    "geschlecht": "w",
+    "gewicht_kg": 64,
+    "setting": "Dialysezentrum",
+    "vorstellung": "Eine 52-jährige Frau ist seit 8 Jahren an der Dialyse. Sie hat starke Knochenschmerzen, quälenden Juckreiz und Schmerzen in den Gelenken. Trotz Cinacalcet steigt das PTH weiter.",
+    "leitsymptome": [
+      "Knochenschmerzen",
+      "Pruritus"
+    ],
+    "vitalwerte": {
+      "RR": "152/88 mmHg",
+      "HF": "78/min",
+      "AF": "14/min",
+      "SpO2": "97 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Cinacalcet 90 mg, Sevelamer, Calcitriol, Erythropoetin.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Seit Monaten zunehmend, nimmt Medikamente regelmäßig.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Dialyse wegen IgA-Nephropathie, auf der Transplantationsliste."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Periartikuläre Verkalkungen an den Fingern tastbar.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Kratzspuren, keine Nekrosen.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-pth",
+      "wert": 1450,
+      "bewertung": "obligat",
+      "begruendung": "Massiv erhöht."
+    },
+    {
+      "katalog_id": "lab-calcium",
+      "wert": 2.72,
+      "bewertung": "obligat",
+      "begruendung": "Hyperkalzämie spricht für autonome Hyperplasie."
+    },
+    {
+      "katalog_id": "lab-knochen",
+      "werte": {
+        "p-phosphat": 2.3,
+        "p-ap": 380,
+        "p-25ohd": 32
+      },
+      "bewertung": "obligat",
+      "begruendung": "Hyperphosphatämie und hohe AP."
+    },
+    {
+      "katalog_id": "bild-sono-hals",
+      "befund": "Vier vergrößerte Nebenschilddrüsen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Hyperplastische Nebenschilddrüsen."
+    },
+    {
+      "katalog_id": "bild-nsd-lokalisation",
+      "befund": "Vier Drüsen, keine Ektopie.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Ektopes Gewebe vor Operation."
+    },
+    {
+      "katalog_id": "bild-roe-extremitaet",
+      "befund": "Subperiostale Resorptionen an den Mittelphalangen.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Knochenumbau."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Primärer Hyperparathyreoidismus",
+      "spricht_dagegen": "Langjährige Dialyse, Vier-Drüsen-Hyperplasie."
+    },
+    {
+      "name": "Calciphylaxie",
+      "spricht_dagegen": "Keine schmerzhaften Hautnekrosen; trotzdem gefährdet."
+    },
+    {
+      "name": "Aluminiumosteopathie",
+      "spricht_dagegen": "Hohes PTH und AP sprechen für High-Turnover."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-ptx",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Refraktärer sHPT trotz maximaler medikamentöser Therapie: subtotale oder totale Parathyreoidektomie mit Autotransplantation."
+    },
+    {
+      "katalog_id": "med-calcitriol",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Hyperkalzämie und Hyperphosphatämie verstärkt Calcitriol die Verkalkungen; pausieren."
+    },
+    {
+      "katalog_id": "med-phosphatbinder",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Calciumfreie Phosphatbinder fortführen, Dialyse optimieren."
+    },
+    {
+      "katalog_id": "med-cinacalcet",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bis zur Operation fortführen."
+    },
+    {
+      "katalog_id": "med-calcium-iv",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Erst postoperativ beim Hungry-Bone-Syndrom."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Hungry Bone",
+      "warum": "Nach Parathyreoidektomie massiver Calciumbedarf."
+    },
+    {
+      "hinweis": "Tertiärer HPT",
+      "warum": "Autonome Nebenschilddrüsen mit Hyperkalzämie, auch nach Transplantation."
+    }
+  ],
+  "musterloesung": "Eine langjährige Dialysepatientin hat trotz Cinacalcet und Phosphatbinder ein PTH von 1450 pg/ml, Hyperkalzämie, Hyperphosphatämie, Knochen- und Gelenkschmerzen, Pruritus und Weichteilverkalkungen; alle vier Nebenschilddrüsen sind vergrößert. Diagnose: refraktärer sekundärer bzw. beginnend tertiärer Hyperparathyreoidismus. Therapie: Parathyreoidektomie, Calcitriol pausieren, calciumfreie Phosphatbinder und postoperatives Calcium-Management.",
+  "merksatz": "Refraktärer sHPT an der Dialyse mit Hyperkalzämie: Parathyreoidektomie statt mehr Calcitriol.",
+  "quellen": [
+    {
+      "titel": "KDIGO 2017 Clinical Practice Guideline Update for the Diagnosis, Evaluation, Prevention, and Treatment of CKD-MBD. Kidney Int Suppl 2017;7:1–59",
+      "herausgeber": "KDIGO",
+      "jahr": 2017,
+      "url": "https://doi.org/10.1016/j.kisu.2017.04.001"
+    }
+  ],
+  "stand": "2026-12"
+}

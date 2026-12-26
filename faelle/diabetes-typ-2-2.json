@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "id": "diabetes-typ-2-2",
+  "kurztitel": "Typ-2-Diabetiker nach Herzinfarkt mit HbA1c 8,3 %",
+  "krankheitsname": "Typ-2-Diabetes mit kardiovaskulärer Erkrankung und Nephropathie",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Diabetologie",
+    "Kardiologie",
+    "Nephrologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 64,
+    "geschlecht": "m",
+    "gewicht_kg": 92,
+    "setting": "Diabetologische Schwerpunktpraxis",
+    "vorstellung": "Ein 64-jähriger Mann mit Typ-2-Diabetes seit zehn Jahren hatte vor sechs Monaten einen Herzinfarkt. Er nimmt Metformin, das HbA1c liegt bei 8,3 %. Die Kardiologen haben eine leicht eingeschränkte Pumpfunktion gesehen.",
+    "leitsymptome": [
+      "schlecht eingestellter Diabetes",
+      "KHK"
+    ],
+    "vitalwerte": {
+      "RR": "138/84 mmHg",
+      "HF": "72/min",
+      "AF": "16/min",
+      "SpO2": "97 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Metformin 2 × 1000 mg, ASS, Atorvastatin 80 mg, Bisoprolol, Ramipril.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Herzinfarkt mit Stent vor 6 Monaten, Ejektionsfraktion 45 %.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Keine Hypoglykämien, leichte Belastungsdyspnoe."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Vibrationsempfinden an den Füßen vermindert, Fußpulse tastbar, keine Ulzera.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-herz",
+      "befund": "Rhythmisch, keine Stauungszeichen."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-hba1c",
+      "wert": 8.3,
+      "bewertung": "obligat",
+      "begruendung": "Einstellung."
+    },
+    {
+      "katalog_id": "lab-egfr",
+      "wert": 52,
+      "bewertung": "obligat",
+      "begruendung": "Grundlage der Medikamentenwahl."
+    },
+    {
+      "katalog_id": "lab-uacr",
+      "wert": 180,
+      "bewertung": "obligat",
+      "begruendung": "Albuminurie zeigt diabetische Nephropathie."
+    },
+    {
+      "katalog_id": "lab-lipide",
+      "werte": {
+        "p-chol": 148,
+        "p-ldl": 72,
+        "p-hdl": 40,
+        "p-tg": 180
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "LDL-Ziel unter 55 mg/dl bei KHK."
+    },
+    {
+      "katalog_id": "lab-ntprobnp",
+      "wert": 420,
+      "bewertung": "sinnvoll",
+      "begruendung": "Herzinsuffizienz."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 139,
+        "p-k": 4.8,
+        "p-cl": 103
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Kalium unter RAS-Blocker."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Nicht-diabetische Nierenerkrankung",
+      "spricht_dagegen": "Albuminurie bei langjährigem Diabetes mit Retinopathie-freier Netzhaut möglich; Sediment unauffällig."
+    },
+    {
+      "name": "Renovaskuläre Erkrankung",
+      "spricht_dagegen": "Keine Blutdruckkrise, keine asymmetrischen Nieren."
+    },
+    {
+      "name": "Herzinsuffizienz anderer Ursache",
+      "spricht_dagegen": "Zustand nach Infarkt erklärt die Funktion."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-sglt2",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei kardiovaskulärer Erkrankung, Herzinsuffizienz und Nephropathie mit organprotektivem Nutzen unabhängig vom HbA1c."
+    },
+    {
+      "katalog_id": "med-glp1",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "GLP-1-RA senken kardiovaskuläre Ereignisse und Gewicht."
+    },
+    {
+      "katalog_id": "med-metformin-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei eGFR 52 weiter, Dosis maximal 2 g täglich, ab unter 45 reduzieren."
+    },
+    {
+      "katalog_id": "med-ras-blocker",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Albuminurie: RAS-Blockade fortführen."
+    },
+    {
+      "katalog_id": "allg-diabetes-fuesse",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Polyneuropathie: Fußschulung und regelmäßige Kontrollen."
+    },
+    {
+      "katalog_id": "med-sulfonylharnstoff",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kein organprotektiver Nutzen, Hypoglykämien bei Niereninsuffizienz."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Organschutz vor HbA1c",
+      "warum": "Bei Herz- oder Nierenerkrankung SGLT2-Hemmer bzw. GLP-1-RA unabhängig vom HbA1c."
+    },
+    {
+      "hinweis": "SGLT2-Hemmer",
+      "warum": "Genitalinfektionen und euglykämische Ketoazidose (Pause vor Operationen, bei akuter Erkrankung)."
+    }
+  ],
+  "musterloesung": "Ein Typ-2-Diabetiker nach Herzinfarkt mit leicht reduzierter Ejektionsfraktion, eGFR 52 und Albuminurie hat unter Metformin ein HbA1c von 8,3 %. Therapie: SGLT2-Hemmer und GLP-1-RA wegen kardiorenaler Protektion, Metformin angepasst weiter, RAS-Blockade, Statin und Fußschulung; keine Sulfonylharnstoffe.",
+  "merksatz": "Typ-2-Diabetes mit Herz- oder Nierenerkrankung: SGLT2-Hemmer und GLP-1-RA zuerst.",
+  "quellen": [
+    {
+      "titel": "Nationale VersorgungsLeitlinie Typ-2-Diabetes, Version 3",
+      "herausgeber": "BÄK, KBV, AWMF",
+      "jahr": 2023,
+      "url": "https://register.awmf.org/de/leitlinien/detail/nvl-001"
+    }
+  ],
+  "stand": "2026-12"
+}

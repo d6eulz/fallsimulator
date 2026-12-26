@@ -1,0 +1,215 @@
+{
+  "schema": 1,
+  "id": "diabetes-typ-2-3",
+  "kurztitel": "Älterer Diabetiker nach Infekt verwirrt und völlig ausgetrocknet",
+  "krankheitsname": "Hyperglykämisches hyperosmolares Syndrom",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Innere",
+    "Notfallmedizin",
+    "Intensivmedizin"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 81,
+    "geschlecht": "w",
+    "gewicht_kg": 64,
+    "setting": "Notaufnahme",
+    "vorstellung": "Eine 81-jährige Pflegeheimbewohnerin mit Typ-2-Diabetes wird seit drei Tagen zunehmend schläfrig. Sie hatte einen Harnwegsinfekt, trinkt kaum und lässt viel Wasser.",
+    "leitsymptome": [
+      "Bewusstseinsstörung",
+      "Exsikkose"
+    ],
+    "vitalwerte": {
+      "RR": "96/54 mmHg",
+      "HF": "112/min",
+      "AF": "20/min",
+      "SpO2": "96 %",
+      "Temp": "37,8 °C",
+      "GCS": "11"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Fremdanamnese Heim: seit einer Woche Brennen beim Wasserlassen, trinkt kaum noch.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Metformin 2 × 500 mg, Hydrochlorothiazid.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Leichte Demenz."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Stehende Hautfalten, trockene Zunge.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Somnolent, keine Seitenzeichen.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Normale Atmung ohne Azetongeruch.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 980,
+      "bewertung": "obligat",
+      "begruendung": "Extreme Hyperglykämie."
+    },
+    {
+      "katalog_id": "lab-osmolalitaet",
+      "wert": 362,
+      "bewertung": "obligat",
+      "begruendung": "Effektive Osmolalität über 320 mosmol/kg."
+    },
+    {
+      "katalog_id": "lab-bga-venoes",
+      "werte": {
+        "p-ph": 7.34,
+        "p-pco2v": 42,
+        "p-hco3": 21,
+        "p-be": -3,
+        "p-laktat": 2.4,
+        "p-k": 4.9
+      },
+      "bewertung": "obligat",
+      "begruendung": "Keine relevante Azidose."
+    },
+    {
+      "katalog_id": "lab-ketone",
+      "wert": 0.6,
+      "bewertung": "obligat",
+      "begruendung": "Keine relevante Ketonämie."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 148,
+        "p-k": 4.9,
+        "p-cl": 110
+      },
+      "bewertung": "obligat",
+      "begruendung": "Natrium korrigieren."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 2.4,
+        "p-harnstoff": 122
+      },
+      "bewertung": "obligat",
+      "begruendung": "Prärenales Nierenversagen."
+    },
+    {
+      "katalog_id": "lab-urinkultur",
+      "befund": "E. coli.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Auslöser."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Diabetische Ketoazidose",
+      "spricht_dagegen": "Keine relevante Azidose oder Ketonämie."
+    },
+    {
+      "name": "Schlaganfall",
+      "spricht_dagegen": "Keine Seitenzeichen, metabolische Erklärung."
+    },
+    {
+      "name": "Urosepsis",
+      "spricht_dagegen": "Auslöser, aber Hyperosmolarität erklärt die Bewusstseinsstörung."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-nacl-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "1 l in der ersten Stunde, dann nach Bilanz",
+      "begruendung": "Volumenersatz ist die wichtigste Maßnahme; langsame Senkung der Osmolalität."
+    },
+    {
+      "katalog_id": "med-insulin-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": "0,05 IE/kg/h",
+      "begruendung": "Niedrig dosiert erst, wenn die Glukose unter Volumengabe nicht mehr fällt."
+    },
+    {
+      "katalog_id": "med-kcl-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kalium nach Werten."
+    },
+    {
+      "katalog_id": "med-ceftriaxon-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Auslöser behandeln."
+    },
+    {
+      "katalog_id": "med-enoxaparin-proph-sc",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hohes Thromboserisiko durch Hyperosmolarität."
+    },
+    {
+      "katalog_id": "med-metformin-po",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Akutes Nierenversagen: Metformin pausieren (Laktatazidose)."
+    },
+    {
+      "katalog_id": "med-thiazid",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Diuretika verstärken die Dehydratation."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Zu schnelle Korrektur",
+      "warum": "Osmolalität höchstens 3–8 mosmol/kg pro Stunde senken."
+    },
+    {
+      "hinweis": "Höhere Letalität als DKA",
+      "warum": "Ältere Patienten, Komorbidität, Thrombosen."
+    }
+  ],
+  "musterloesung": "Eine 81-jährige Typ-2-Diabetikerin mit Harnwegsinfekt, geringer Trinkmenge und Thiazid ist somnolent und exsikkiert mit Glukose 980 mg/dl, Osmolalität 362 mosmol/kg ohne relevante Azidose oder Ketose: hyperglykämisches hyperosmolares Syndrom. Therapie: vorsichtiger Volumenersatz, niedrig dosiertes Insulin erst bei stagnierender Glukose, Kalium, Antibiose, Thromboseprophylaxe, Metformin und Thiazid absetzen.",
+  "merksatz": "HHS: Volumen zuerst, Osmolalität langsam senken – Insulin niedrig und spät.",
+  "quellen": [
+    {
+      "titel": "Nationale VersorgungsLeitlinie Typ-2-Diabetes, Version 3",
+      "herausgeber": "BÄK, KBV, AWMF",
+      "jahr": 2023,
+      "url": "https://register.awmf.org/de/leitlinien/detail/nvl-001"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -1,0 +1,195 @@
+{
+  "schema": 1,
+  "id": "stoffwechselstoerung-3",
+  "kurztitel": "Neugeborenes mit Ahornsirupgeruch, trinkt nicht und krampft",
+  "krankheitsname": "Ahornsirupkrankheit mit neonataler Stoffwechselkrise",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Neonatologie",
+    "Stoffwechselmedizin",
+    "Intensivmedizin"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 0,
+    "geschlecht": "m",
+    "gewicht_kg": 3.2,
+    "setting": "Neonatologische Intensivstation",
+    "vorstellung": "Ein reifer Junge war die ersten zwei Tage unauffällig. Am vierten Tag trinkt er nicht mehr, ist lethargisch, hat Fahrradfahrbewegungen und der Urin riecht süßlich nach Ahornsirup. Das Screeningergebnis ist noch nicht da.",
+    "leitsymptome": [
+      "Trinkschwäche",
+      "Lethargie",
+      "auffälliger Geruch"
+    ],
+    "vitalwerte": {
+      "RR": "62/36 mmHg",
+      "HF": "118/min",
+      "AF": "28/min",
+      "SpO2": "96 %",
+      "Temp": "36,7 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Unauffällige Geburt, Verschlechterung seit Tag 3.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Eltern sind Cousin und Cousine.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Lethargisch, wechselnd Hypertonie und Opisthotonus, Fahrradfahrbewegungen, Fontanelle gespannt.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Süßlicher Geruch von Urin und Haut.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-stoffwechsel",
+      "befund": "Leucin stark erhöht (2100 µmol/l), Alloisoleucin nachweisbar.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Leucin, Isoleucin, Valin und Alloisoleucin im Plasma."
+    },
+    {
+      "katalog_id": "lab-ketone",
+      "wert": 3.6,
+      "bewertung": "sinnvoll",
+      "begruendung": "Ketose."
+    },
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 48,
+      "bewertung": "obligat",
+      "begruendung": "Hypoglykämie."
+    },
+    {
+      "katalog_id": "lab-ammoniak",
+      "wert": 72,
+      "bewertung": "obligat",
+      "begruendung": "Harnstoffzyklusdefekt abgrenzen."
+    },
+    {
+      "katalog_id": "lab-bga-venoes",
+      "werte": {
+        "p-ph": 7.32,
+        "p-pco2v": 36,
+        "p-hco3": 18,
+        "p-be": -7,
+        "p-laktat": 2.2,
+        "p-k": 4.6
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Azidose."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 134,
+        "p-k": 4.6,
+        "p-cl": 100
+      },
+      "bewertung": "obligat",
+      "begruendung": "Hyponatriämie verstärkt das Hirnödem."
+    },
+    {
+      "katalog_id": "lab-blutkultur",
+      "befund": "Steril.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Sepsis als häufigste Differenzialdiagnose ausschließen."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Neonatale Sepsis",
+      "spricht_dagegen": "Geruch, Ketose, typische Neurologie; Kultur steril."
+    },
+    {
+      "name": "Harnstoffzyklusdefekt",
+      "spricht_dagegen": "Ammoniak nur leicht erhöht."
+    },
+    {
+      "name": "Hypoxisch-ischämische Enzephalopathie",
+      "spricht_dagegen": "Unauffällige Geburt, freies Intervall."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-eiweissstopp",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Sofortiger Stopp der Eiweißzufuhr (24–48 Stunden)."
+    },
+    {
+      "katalog_id": "med-glukose10-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hochkalorische Glukose (ggf. mit Insulin und Lipiden) zur Anabolie."
+    },
+    {
+      "katalog_id": "ein-dialyse",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei sehr hohem Leucin und Enzephalopathie extrakorporale Entgiftung (Hämodialyse)."
+    },
+    {
+      "katalog_id": "allg-notfallplan",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Danach leucinarme Spezialdiät und Notfallplan."
+    },
+    {
+      "katalog_id": "allg-intensiv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hirnödem überwachen, Natrium hochnormal halten."
+    },
+    {
+      "katalog_id": "med-nacl3",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nur bei Hirnödemzeichen gezielt."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Freies Intervall",
+      "warum": "Intoxikationstyp-Stoffwechselstörungen beginnen nach Tagen, wenn Eiweißzufuhr einsetzt."
+    },
+    {
+      "hinweis": "Nicht auf das Screening warten",
+      "warum": "Klinischer Verdacht reicht für die Notfalltherapie."
+    }
+  ],
+  "musterloesung": "Ein Neugeborenes blutsverwandter Eltern entwickelt nach freiem Intervall Trinkschwäche, Lethargie, Opisthotonus, Fahrradfahrbewegungen und Ahornsirupgeruch. Leucin stark erhöht mit Alloisoleucin: Ahornsirupkrankheit mit Stoffwechselkrise. Therapie: Eiweißstopp, hochkalorische Glukose, extrakorporale Entgiftung bei sehr hohem Leucin, Hirnödemüberwachung, danach leucinarme Diät.",
+  "merksatz": "Neugeborenes nach freiem Intervall krank mit süßem Geruch: Ahornsirupkrankheit – Eiweiß stoppen, Anabolie, Dialyse.",
+  "quellen": [
+    {
+      "titel": "Kinder-Richtlinie, Anlage: Erweitertes Neugeborenen-Screening",
+      "herausgeber": "Gemeinsamer Bundesausschuss",
+      "url": "https://www.g-ba.de/richtlinien/15/"
+    }
+  ],
+  "stand": "2026-12"
+}

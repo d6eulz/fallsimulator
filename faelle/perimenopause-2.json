@@ -1,0 +1,185 @@
+{
+  "schema": 1,
+  "id": "perimenopause-2",
+  "kurztitel": "Mit 51 seit drei Monaten Dauerblutungen",
+  "krankheitsname": "Perimenopausale Blutungsstörung mit Endometriumhyperplasie ohne Atypien",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Gynäkologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 51,
+    "geschlecht": "w",
+    "gewicht_kg": 92,
+    "setting": "Gynäkologische Praxis",
+    "vorstellung": "Eine 51-jährige übergewichtige Frau hatte zuletzt monatelang keine Periode und blutet jetzt seit drei Monaten fast ununterbrochen, teils stark.",
+    "leitsymptome": [
+      "Dauerblutung",
+      "Müdigkeit"
+    ],
+    "vitalwerte": {
+      "RR": "142/88 mmHg",
+      "HF": "88/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Vorher 8 Monate Amenorrhö, keine Hormoneinnahme.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Adipositas, Typ-2-Diabetes.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Keine gynäkologischen Krebserkrankungen."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Adipös, kein Tumor tastbar.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Blass.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-sono-tv",
+      "befund": "Endometrium 18 mm, inhomogen, kein Polyp sicher abgrenzbar.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Endometriumdicke und Struktur."
+    },
+    {
+      "katalog_id": "endo-hysteroskopie",
+      "befund": "Diffus verdicktes Endometrium.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Mit gezielter Biopsie bzw. Abrasio zur histologischen Sicherung."
+    },
+    {
+      "katalog_id": "hist-abrasio",
+      "befund": "Endometriumhyperplasie ohne Atypien.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Ausschluss von Atypien und Karzinom."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 9.8,
+        "p-mcv": 76,
+        "p-leuko": 7.2,
+        "p-thrombo": 320
+      },
+      "bewertung": "obligat",
+      "begruendung": "Blutungsanämie."
+    },
+    {
+      "katalog_id": "lab-ferritin",
+      "wert": 8,
+      "bewertung": "sinnvoll",
+      "begruendung": "Eisenspeicher."
+    },
+    {
+      "katalog_id": "lab-schwangerschaftstest",
+      "befund": "Negativ.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausschluss."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Endometriumkarzinom",
+      "spricht_dagegen": "Histologie ohne Atypien oder Karzinom."
+    },
+    {
+      "name": "Endometriumpolyp",
+      "spricht_dagegen": "Hysteroskopisch diffuse Verdickung."
+    },
+    {
+      "name": "Uterus myomatosus",
+      "spricht_dagegen": "Sonographisch keine Myome."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-lng-iup",
+      "bewertung": "obligat",
+      "alternativgruppe": "Gestagen",
+      "dosierung": null,
+      "begruendung": "Hyperplasie ohne Atypien: Levonorgestrel-IUP ist Mittel der Wahl, Histologiekontrolle nach 6 Monaten."
+    },
+    {
+      "katalog_id": "med-gestagen",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Gestagen",
+      "dosierung": null,
+      "begruendung": "Kontinuierliches orales Gestagen als Alternative."
+    },
+    {
+      "katalog_id": "med-eisen-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Eisenmangelanämie."
+    },
+    {
+      "katalog_id": "allg-lebensstil",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Gewichtsreduktion senkt das östrogenbedingte Risiko."
+    },
+    {
+      "katalog_id": "ein-hysterektomie",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Hyperplasie ohne Atypien nicht primär."
+    },
+    {
+      "katalog_id": "med-hormonersatz",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Östrogen ohne ausreichenden Gestagenschutz fördert die Hyperplasie."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Risikofaktoren",
+      "warum": "Adipositas, Anovulation und Diabetes erhöhen über unopponiertes Östrogen das Endometriumrisiko."
+    },
+    {
+      "hinweis": "Atypien",
+      "warum": "Atypische Hyperplasie ist eine Präkanzerose: Hysterektomie empfohlen."
+    }
+  ],
+  "musterloesung": "Eine adipöse 51-jährige Diabetikerin hat nach längerer Amenorrhö eine Dauerblutung mit Eisenmangelanämie. Sonographisch verdicktes Endometrium, histologisch Hyperplasie ohne Atypien. Therapie: Levonorgestrel-IUP (alternativ orales Gestagen), Histologiekontrolle, Eisensubstitution und Gewichtsreduktion; kein Östrogen allein.",
+  "merksatz": "Perimenopausale Dauerblutung: Histologie – Hyperplasie ohne Atypien mit Gestagen (LNG-IUP) behandeln.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Peri- und Postmenopause – Diagnostik und Interventionen (AWMF 015-062)",
+      "herausgeber": "DGGG",
+      "jahr": 2020,
+      "url": "https://register.awmf.org/de/leitlinien/detail/015-062"
+    }
+  ],
+  "stand": "2026-12"
+}

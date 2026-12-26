@@ -1,0 +1,202 @@
+{
+  "schema": 1,
+  "id": "adipositas-2",
+  "kurztitel": "Seit Jahren alle Diäten probiert, BMI 43 und Diabetes",
+  "krankheitsname": "Adipositas Grad III mit Typ-2-Diabetes und Indikation zur metabolischen Chirurgie",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Endokrinologie",
+    "Viszeralchirurgie",
+    "Ernährungsmedizin"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 42,
+    "geschlecht": "w",
+    "gewicht_kg": 118,
+    "setting": "Adipositaszentrum",
+    "vorstellung": "Eine 42-jährige Frau mit 118 kg bei 165 cm hat in den letzten zehn Jahren zahlreiche Diäten gemacht und dabei immer wieder zugenommen. Sie hat einen Typ-2-Diabetes, Bluthochdruck und Knieschmerzen.",
+    "leitsymptome": [
+      "Adipositas",
+      "Diabetes",
+      "Knieschmerzen"
+    ],
+    "vitalwerte": {
+      "RR": "152/94 mmHg",
+      "HF": "82/min",
+      "AF": "16/min",
+      "SpO2": "96 %",
+      "Temp": "36,7 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Hat ein sechsmonatiges ärztlich begleitetes multimodales Programm absolviert, 4 kg Gewichtsabnahme, danach wieder zugenommen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Metformin 2 × 1000 mg, Ramipril 5 mg.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Kein Alkohol, kein Nikotin, keine Essattacken mit Kontrollverlust.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Schnarchen mit Tagesmüdigkeit."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "BMI 43,3 kg/m², Bauchumfang 124 cm.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Gonarthrose beidseits.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-hba1c",
+      "wert": 8.4,
+      "bewertung": "obligat",
+      "begruendung": "Diabeteseinstellung."
+    },
+    {
+      "katalog_id": "lab-lipide",
+      "werte": {
+        "p-chol": 224,
+        "p-ldl": 142,
+        "p-hdl": 38,
+        "p-tg": 260
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Kardiovaskuläres Risiko."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 1.9,
+      "bewertung": "obligat",
+      "begruendung": "Sekundäre Ursachen."
+    },
+    {
+      "katalog_id": "dia-polysomnographie",
+      "befund": "Obstruktive Schlafapnoe, AHI 28/h.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Schlafapnoe vor einer Operation erkennen."
+    },
+    {
+      "katalog_id": "endo-gastroskopie",
+      "befund": "Kleine Hiatushernie, H. pylori negativ.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Präoperativ: Reflux, Helicobacter, Hiatushernie."
+    },
+    {
+      "katalog_id": "lab-knochen",
+      "werte": {
+        "p-phosphat": 1.0,
+        "p-ap": 88,
+        "p-25ohd": 14
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Mangelzustände vor der Operation."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Cushing-Syndrom",
+      "spricht_dagegen": "Keine Plethora, keine Striae rubrae, keine proximale Myopathie; bei Verdacht Dexamethason-Hemmtest."
+    },
+    {
+      "name": "Binge-Eating-Störung",
+      "spricht_dagegen": "Keine Essattacken mit Kontrollverlust."
+    },
+    {
+      "name": "Hypothyreose",
+      "spricht_dagegen": "TSH normal."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-bariatrisch",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "BMI ab 40 nach erfolgloser konservativer Therapie bzw. BMI ab 35 mit Komorbiditäten: Indikation zur bariatrischen bzw. metabolischen Operation."
+    },
+    {
+      "katalog_id": "med-glp1",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "GLP-1-Agonisten senken Gewicht und HbA1c, zur Überbrückung oder als Alternative."
+    },
+    {
+      "katalog_id": "allg-cgm",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei oral behandeltem Typ-2-Diabetes nicht nötig."
+    },
+    {
+      "katalog_id": "med-supplement-bariatrie",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nach der Operation lebenslange Substitution und Nachsorge."
+    },
+    {
+      "katalog_id": "allg-lebensstil",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Begleitend vor und nach der Operation."
+    },
+    {
+      "katalog_id": "med-sulfonylharnstoff",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Fördert Gewichtszunahme und Hypoglykämien."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Lebenslange Nachsorge",
+      "warum": "Mangelzustände (B12, Eisen, Vitamin D, Calcium) und Dumping sind häufig."
+    },
+    {
+      "hinweis": "Psychische Abklärung",
+      "warum": "Vor der Operation Essstörungen und Suchterkrankungen ausschließen."
+    }
+  ],
+  "musterloesung": "Eine 42-Jährige mit BMI 43, Typ-2-Diabetes, Hypertonie, Gonarthrose und Schlafapnoe hat trotz eines ärztlich begleiteten multimodalen Programms nicht dauerhaft abgenommen. Endokrine Ursachen sind ausgeschlossen. Therapie: bariatrische bzw. metabolische Operation mit präoperativer Abklärung (Gastroskopie, Schlafapnoe, Mangelzustände), lebenslanger Supplementierung und Nachsorge; GLP-1-Agonist als Option.",
+  "merksatz": "BMI ab 40 oder ab 35 mit Komorbidität nach erfolgloser konservativer Therapie: bariatrische Chirurgie prüfen.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Chirurgie der Adipositas und metabolischer Erkrankungen (AWMF 088-001)",
+      "herausgeber": "DGAV",
+      "jahr": 2018,
+      "url": "https://register.awmf.org/de/leitlinien/detail/088-001"
+    },
+    {
+      "titel": "S3-Leitlinie Prävention und Therapie der Adipositas (AWMF 050-001)",
+      "herausgeber": "DAG, DDG, DGE, DGEM",
+      "url": "https://register.awmf.org/de/leitlinien/detail/050-001"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "id": "perimenopause-1",
+  "kurztitel": "Unregelmäßige Blutungen und Hitzewallungen mit 49",
+  "krankheitsname": "Perimenopausale Zyklusunregelmäßigkeiten mit vasomotorischen Beschwerden",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Gynäkologie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 49,
+    "geschlecht": "w",
+    "gewicht_kg": 68,
+    "setting": "Gynäkologische Praxis",
+    "vorstellung": "Eine 49-jährige Frau hat seit einem Jahr unregelmäßige Zyklen zwischen 21 und 60 Tagen. Nachts wacht sie schweißgebadet auf und hat tagsüber Hitzewallungen, die sie im Beruf stören.",
+    "leitsymptome": [
+      "Zyklusunregelmäßigkeit",
+      "Hitzewallungen",
+      "Schlafstörung"
+    ],
+    "vitalwerte": {
+      "RR": "128/80 mmHg",
+      "HF": "74/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Letzte Periode vor sechs Wochen, Blutungen normal stark, keine Zwischen- oder Kontaktblutungen. Krebsvorsorge aktuell unauffällig.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Keine Thrombosen, kein Brustkrebs, keine Migräne mit Aura.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Nichtraucherin."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Unauffällig.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-schwangerschaftstest",
+      "befund": "Negativ.",
+      "bewertung": "obligat",
+      "begruendung": "Bei Zyklusstörung in der Perimenopause Schwangerschaft ausschließen."
+    },
+    {
+      "katalog_id": "bild-sono-tv",
+      "befund": "Endometrium 6 mm, Ovarien unauffällig.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Endometrium und Ovarien beurteilen."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 1.8,
+      "bewertung": "sinnvoll",
+      "begruendung": "Schilddrüsenfunktion bei Hitzewallungen und Zyklusstörung."
+    },
+    {
+      "katalog_id": "lab-gonadotropine",
+      "werte": {
+        "p-fsh": 28,
+        "p-lh": 18,
+        "p-e2": 90
+      },
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei Frauen über 45 mit typischen Beschwerden ist eine Hormonbestimmung für die Diagnose nicht nötig und schwankt stark."
+    },
+    {
+      "katalog_id": "hist-abrasio",
+      "befund": "Nicht indiziert.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne Blutungsstörung oder verdickte Schleimhaut nicht indiziert."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Hyperthyreose",
+      "spricht_dagegen": "TSH normal."
+    },
+    {
+      "name": "Schwangerschaft",
+      "spricht_dagegen": "Test negativ."
+    },
+    {
+      "name": "Endometriumpathologie",
+      "spricht_dagegen": "Normale Blutungsstärke, keine Zwischenblutungen, Endometrium unauffällig."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-hormonersatz",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Wirksamste Therapie vasomotorischer Beschwerden; mit Gestagen bei vorhandenem Uterus, transdermal mit geringerem Thromboserisiko, niedrigste wirksame Dosis."
+    },
+    {
+      "katalog_id": "allg-lebensstil",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Gewichtsnormalisierung, Bewegung, Schlafhygiene."
+    },
+    {
+      "katalog_id": "allg-kontrazeption",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "In der Perimenopause besteht noch Konzeptionsfähigkeit; Verhütung bis ein Jahr nach der letzten Blutung (über 50 Jahre)."
+    },
+    {
+      "katalog_id": "allg-psychotherapie",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kognitive Verhaltenstherapie lindert Beschwerden als Alternative."
+    },
+    {
+      "katalog_id": "med-kok",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Nichtraucherin ohne Risiken möglich, aber nicht erste Wahl in diesem Alter."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Individuelle Risikoabwägung",
+      "warum": "Hormonersatz bei Beginn vor 60 Jahren bzw. innerhalb von 10 Jahren nach der Menopause mit günstigem Nutzen-Risiko-Verhältnis."
+    },
+    {
+      "hinweis": "Blutungsstörungen ernst nehmen",
+      "warum": "Starke, verlängerte oder postmenopausale Blutungen abklären."
+    }
+  ],
+  "musterloesung": "Eine 49-Jährige hat seit einem Jahr unregelmäßige Zyklen, Hitzewallungen und Nachtschweiß ohne Blutungsanomalie; Schwangerschaftstest und TSH sind normal. Diagnose: perimenopausale Zyklusveränderungen mit vasomotorischen Beschwerden. Therapie: Hormonersatz mit Östrogen plus Gestagen in niedrigster wirksamer Dosis, Lebensstil, Verhütungsberatung; keine routinemäßige Hormonbestimmung.",
+  "merksatz": "Perimenopause ist eine klinische Diagnose: über 45 keine FSH-Bestimmung nötig, Verhütung nicht vergessen.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Peri- und Postmenopause – Diagnostik und Interventionen (AWMF 015-062)",
+      "herausgeber": "DGGG",
+      "jahr": 2020,
+      "url": "https://register.awmf.org/de/leitlinien/detail/015-062"
+    }
+  ],
+  "stand": "2026-12"
+}

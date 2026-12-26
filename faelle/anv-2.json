@@ -1,0 +1,185 @@
+{
+  "schema": 1,
+  "id": "anv-2",
+  "kurztitel": "Älterer Mann kann kein Wasser lassen, der Unterbauch ist prall",
+  "krankheitsname": "Postrenales akutes Nierenversagen bei Harnverhalt durch Prostatahyperplasie",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Urologie",
+    "Nephrologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 79,
+    "geschlecht": "m",
+    "gewicht_kg": 78,
+    "setting": "Notaufnahme",
+    "vorstellung": "Ein 79-jähriger Mann hat seit zwei Tagen kaum Wasser lassen können, nur tröpfchenweise. Der Unterbauch schmerzt und ist gespannt. Er ist verwirrt und übel.",
+    "leitsymptome": [
+      "Harnverhalt",
+      "Unterbauchschmerz",
+      "Verwirrtheit"
+    ],
+    "vitalwerte": {
+      "RR": "162/92 mmHg",
+      "HF": "92/min",
+      "AF": "18/min",
+      "SpO2": "97 %",
+      "Temp": "36,9 °C",
+      "GCS": "14"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Seit Jahren schwacher Strahl und nächtliches Wasserlassen; vor drei Tagen Erkältungsmittel mit Antihistaminikum eingenommen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Kein Alphablocker.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Benigne Prostatahyperplasie."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Prall gefüllte Blase bis zum Nabel tastbar, Druckschmerz suprapubisch.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Leicht desorientiert, keine Seitenzeichen.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-sono-abdomen",
+      "befund": "Blasenvolumen 1400 ml, Harnstauung beidseits Grad II.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Restharn und Harnstauung."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 4.1,
+        "p-harnstoff": 156
+      },
+      "bewertung": "obligat",
+      "begruendung": "Nierenfunktion."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 136,
+        "p-k": 5.6,
+        "p-cl": 102
+      },
+      "bewertung": "obligat",
+      "begruendung": "Hyperkaliämie."
+    },
+    {
+      "katalog_id": "lab-urinstatus",
+      "befund": "Leukozyten +, Nitrit negativ.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Infektion."
+    },
+    {
+      "katalog_id": "dia-ekg",
+      "befund": "Sinusrhythmus, spitze T-Wellen fraglich.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Hyperkaliämiezeichen."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Prärenales Nierenversagen",
+      "spricht_dagegen": "Sonographisch volle Blase und Harnstau."
+    },
+    {
+      "name": "Akute Tubulusnekrose",
+      "spricht_dagegen": "Mechanische Obstruktion als Ursache."
+    },
+    {
+      "name": "Neurogene Blase",
+      "spricht_dagegen": "Anamnese einer Prostatahyperplasie und Anticholinergikum als Auslöser."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-blasenkatheter",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Sofortige Entlastung per transurethralem oder suprapubischem Katheter."
+    },
+    {
+      "katalog_id": "allg-bilanz",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Postobstruktive Polyurie: stündliche Bilanz und Elektrolytkontrollen."
+    },
+    {
+      "katalog_id": "med-balanciert-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ausgleich bei postobstruktiver Polyurie nach Bilanz."
+    },
+    {
+      "katalog_id": "med-tamsulosin",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Vor Auslassversuch."
+    },
+    {
+      "katalog_id": "ein-dialyse",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nach Entlastung meist rasche Erholung."
+    },
+    {
+      "katalog_id": "med-furosemid-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Diuretika lösen kein mechanisches Abflusshindernis."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Anticholinergika",
+      "warum": "Antihistaminika, Trizyklika und Spasmolytika können bei Prostatahyperplasie einen Harnverhalt auslösen."
+    },
+    {
+      "hinweis": "Postobstruktive Diurese",
+      "warum": "Nach Entlastung kann massiver Flüssigkeits- und Elektrolytverlust auftreten."
+    }
+  ],
+  "musterloesung": "Ein Mann mit Prostatahyperplasie hat nach Antihistaminikum einen Harnverhalt mit 1400 ml Blasenvolumen, beidseitiger Harnstauung, Kreatinin 4,1 mg/dl und Hyperkaliämie: postrenales akutes Nierenversagen. Therapie: sofortige Blasenentlastung, Bilanz bei postobstruktiver Polyurie, Tamsulosin vor Auslassversuch; keine Diuretika.",
+  "merksatz": "Postrenales ANV: Ultraschall zeigt es, der Katheter behebt es – danach auf die Polyurie achten.",
+  "quellen": [
+    {
+      "titel": "KDIGO Clinical Practice Guideline for Acute Kidney Injury. Kidney Int Suppl 2012;2:1–138",
+      "herausgeber": "KDIGO",
+      "jahr": 2012,
+      "url": "https://doi.org/10.1038/kisup.2012.1"
+    }
+  ],
+  "stand": "2026-12"
+}

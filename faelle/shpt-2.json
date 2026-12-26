@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "id": "shpt-2",
+  "kurztitel": "Nierenkranker Patient mit hohem Phosphat und hohem PTH",
+  "krankheitsname": "Sekundärer Hyperparathyreoidismus bei chronischer Niereninsuffizienz G4 (CKD-MBD)",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Nephrologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 66,
+    "geschlecht": "m",
+    "gewicht_kg": 80,
+    "setting": "Nephrologische Ambulanz",
+    "vorstellung": "Ein 66-jähriger Mann mit diabetischer Nephropathie kommt zur Kontrolle. Die Laborwerte zeigen ein hohes Phosphat und ein deutlich erhöhtes Parathormon. Er klagt über Juckreiz.",
+    "leitsymptome": [
+      "Juckreiz",
+      "Müdigkeit"
+    ],
+    "vitalwerte": {
+      "RR": "148/86 mmHg",
+      "HF": "72/min",
+      "AF": "14/min",
+      "SpO2": "97 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Ramipril, Insulin, Atorvastatin.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Isst viel Wurst, Schmelzkäse und Cola.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Typ-2-Diabetes seit 20 Jahren."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Kratzspuren.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-egfr",
+      "wert": 22,
+      "bewertung": "obligat",
+      "begruendung": "Stadium der Niereninsuffizienz."
+    },
+    {
+      "katalog_id": "lab-knochen",
+      "werte": {
+        "p-phosphat": 1.9,
+        "p-ap": 148,
+        "p-25ohd": 14
+      },
+      "bewertung": "obligat",
+      "begruendung": "Hyperphosphatämie und Vitamin-D-Mangel."
+    },
+    {
+      "katalog_id": "lab-calcium",
+      "wert": 2.18,
+      "bewertung": "obligat",
+      "begruendung": "Calcium."
+    },
+    {
+      "katalog_id": "lab-pth",
+      "wert": 380,
+      "bewertung": "obligat",
+      "begruendung": "PTH-Verlauf ist wichtiger als ein Einzelwert."
+    },
+    {
+      "katalog_id": "bild-roe-thorax",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Keine Indikation."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 10.8,
+        "p-mcv": 88,
+        "p-leuko": 6.8,
+        "p-thrombo": 210
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Renale Anämie."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Primärer Hyperparathyreoidismus",
+      "spricht_dagegen": "Calcium niedrig-normal, Phosphat hoch, CKD."
+    },
+    {
+      "name": "Tertiärer Hyperparathyreoidismus",
+      "spricht_dagegen": "Keine Hyperkalzämie."
+    },
+    {
+      "name": "Isolierter Vitamin-D-Mangel",
+      "spricht_dagegen": "Hyperphosphatämie bei CKD G4."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-ernaehrungsberatung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Phosphatarme Ernährung (Phosphatzusätze in Wurst, Schmelzkäse, Cola meiden)."
+    },
+    {
+      "katalog_id": "med-phosphatbinder",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Zu den Mahlzeiten, calciumfrei bevorzugt",
+      "begruendung": "Persistierende Hyperphosphatämie."
+    },
+    {
+      "katalog_id": "med-vitamin-d",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Natives Vitamin D bei Mangel ausgleichen."
+    },
+    {
+      "katalog_id": "med-calcitriol",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei nicht-dialysepflichtiger CKD nur bei schwerem, progredientem HPT."
+    },
+    {
+      "katalog_id": "allg-dialysevorbereitung",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "eGFR 22: Aufklärung über Nierenersatzverfahren."
+    },
+    {
+      "katalog_id": "ein-ptx",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Konservative Therapie zuerst."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Calciumbelastung",
+      "warum": "Calciumhaltige Phosphatbinder können Gefäßverkalkungen fördern."
+    },
+    {
+      "hinweis": "CKD-MBD",
+      "warum": "Störung von Calcium, Phosphat, PTH, Vitamin D, Knochen und Gefäßen."
+    }
+  ],
+  "musterloesung": "Ein Diabetiker mit CKD G4 hat Hyperphosphatämie, Vitamin-D-Mangel, niedrig-normales Calcium und PTH 380 pg/ml: sekundärer Hyperparathyreoidismus im Rahmen der CKD-MBD. Therapie: phosphatarme Ernährung, Phosphatbinder, natives Vitamin D, Vorbereitung auf ein Nierenersatzverfahren; Calcitriol nur bei schwerem Verlauf, keine Operation.",
+  "merksatz": "CKD-MBD: Phosphat senken, Vitamin D auffüllen, PTH im Verlauf beurteilen.",
+  "quellen": [
+    {
+      "titel": "KDIGO 2017 Clinical Practice Guideline Update for the Diagnosis, Evaluation, Prevention, and Treatment of CKD-MBD. Kidney Int Suppl 2017;7:1–59",
+      "herausgeber": "KDIGO",
+      "jahr": 2017,
+      "url": "https://doi.org/10.1016/j.kisu.2017.04.001"
+    }
+  ],
+  "stand": "2026-12"
+}

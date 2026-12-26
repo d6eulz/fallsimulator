@@ -1,0 +1,211 @@
+{
+  "schema": 1,
+  "id": "ckd-2",
+  "kurztitel": "Nierenkranker Patient müde, blass und mit niedrigem Bicarbonat",
+  "krankheitsname": "Chronische Nierenkrankheit G4 mit renaler Anämie, metabolischer Azidose und Hyperkaliämie",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Nephrologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 71,
+    "geschlecht": "m",
+    "gewicht_kg": 76,
+    "setting": "Nephrologische Ambulanz",
+    "vorstellung": "Ein 71-jähriger Mann mit hypertensiver Nephropathie ist zunehmend müde und belastungsdyspnoisch. Die eGFR ist auf 21 ml/min gefallen.",
+    "leitsymptome": [
+      "Müdigkeit",
+      "Belastungsdyspnoe"
+    ],
+    "vitalwerte": {
+      "RR": "154/88 mmHg",
+      "HF": "78/min",
+      "AF": "16/min",
+      "SpO2": "97 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Ramipril, Amlodipin, Torasemid.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Isst viele Bananen und Trockenobst, nimmt Kaliumsalz als Salzersatz.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Kein Blutverlust, keine Teerstühle.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Blass.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Leichte Knöchelödeme.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 9.2,
+        "p-mcv": 88,
+        "p-leuko": 6.4,
+        "p-thrombo": 220
+      },
+      "bewertung": "obligat",
+      "begruendung": "Normozytäre Anämie."
+    },
+    {
+      "katalog_id": "lab-ferritin",
+      "wert": 60,
+      "bewertung": "obligat",
+      "begruendung": "Eisenmangel vor ESA-Therapie ausgleichen."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 138,
+        "p-k": 6.0,
+        "p-cl": 110
+      },
+      "bewertung": "obligat",
+      "begruendung": "Hyperkaliämie."
+    },
+    {
+      "katalog_id": "lab-bga-venoes",
+      "werte": {
+        "p-ph": 7.3,
+        "p-pco2v": 36,
+        "p-hco3": 17,
+        "p-be": -8,
+        "p-laktat": 1.1,
+        "p-k": 6.0
+      },
+      "bewertung": "obligat",
+      "begruendung": "Metabolische Azidose."
+    },
+    {
+      "katalog_id": "lab-egfr",
+      "wert": 21,
+      "bewertung": "obligat",
+      "begruendung": "Stadium."
+    },
+    {
+      "katalog_id": "lab-knochen",
+      "werte": {
+        "p-phosphat": 1.7,
+        "p-ap": 120,
+        "p-25ohd": 18
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "CKD-MBD."
+    },
+    {
+      "katalog_id": "endo-koloskopie",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne Hinweis auf Blutung und bei normozytärer Anämie nicht primär."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Gastrointestinale Blutung",
+      "spricht_dagegen": "Keine Blutungszeichen, normozytär."
+    },
+    {
+      "name": "Myelodysplasie",
+      "spricht_dagegen": "Isolierte Anämie bei CKD G4 erklärt."
+    },
+    {
+      "name": "Hypoaldosteronismus",
+      "spricht_dagegen": "Hyperkaliämie durch CKD, RAS-Blocker und Kaliumzufuhr."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-ernaehrungsberatung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kaliumreiche Lebensmittel und Kaliumsalz meiden."
+    },
+    {
+      "katalog_id": "med-bicarb-po",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bicarbonat unter 18–22 mmol/l ausgleichen."
+    },
+    {
+      "katalog_id": "med-eisen-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Eisen vor bzw. mit ESA."
+    },
+    {
+      "katalog_id": "med-esa",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Hb unter 10 g/dl nach Eisenausgleich, Ziel nicht über 11,5 g/dl."
+    },
+    {
+      "katalog_id": "allg-dialysevorbereitung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Aufklärung über Verfahren, rechtzeitige Shuntanlage, Transplantation prüfen."
+    },
+    {
+      "katalog_id": "med-kcl-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kaliumzufuhr bei Hyperkaliämie."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "ESA-Ziel",
+      "warum": "Zu hohe Hb-Ziele erhöhen Schlaganfall- und Thromboserisiko."
+    },
+    {
+      "hinweis": "Venen schonen",
+      "warum": "Bei fortgeschrittener CKD Unterarmvenen für den Shunt schonen."
+    }
+  ],
+  "musterloesung": "Ein Patient mit CKD G4 hat eine normozytäre renale Anämie mit relativem Eisenmangel, metabolische Azidose und Hyperkaliämie durch Ernährung, Kaliumsalz und RAS-Blocker. Therapie: Kaliumrestriktion, orales Bicarbonat, Eisen und gegebenenfalls ESA, Phosphatmanagement und rechtzeitige Dialysevorbereitung mit Venenschutz.",
+  "merksatz": "CKD G4: Anämie, Azidose, Kalium, Knochen – und rechtzeitig die Dialyse planen.",
+  "quellen": [
+    {
+      "titel": "KDIGO 2024 Clinical Practice Guideline for the Evaluation and Management of Chronic Kidney Disease. Kidney Int 2024;105(4S):S117–S314",
+      "herausgeber": "KDIGO",
+      "jahr": 2024,
+      "url": "https://doi.org/10.1016/j.kint.2023.10.018"
+    },
+    {
+      "titel": "KDIGO 2017 Clinical Practice Guideline Update for the Diagnosis, Evaluation, Prevention, and Treatment of CKD-MBD. Kidney Int Suppl 2017;7:1–59",
+      "herausgeber": "KDIGO",
+      "jahr": 2017,
+      "url": "https://doi.org/10.1016/j.kisu.2017.04.001"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "id": "harnstoffzyklusdefekt-3",
+  "kurztitel": "Neugeborenes atmet schnell, trinkt nicht und wird komatös",
+  "krankheitsname": "Neonatale hyperammonämische Krise bei Harnstoffzyklusdefekt",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Neonatologie",
+    "Stoffwechselmedizin",
+    "Intensivmedizin"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 0,
+    "geschlecht": "m",
+    "gewicht_kg": 3.3,
+    "setting": "Neonatologische Intensivstation",
+    "vorstellung": "Ein reifer Junge war am ersten Tag unauffällig. Am dritten Tag trinkt er nicht mehr, atmet schnell und ist kaum noch erweckbar. Unter Verdacht auf Sepsis laufen Antibiotika, ohne Besserung.",
+    "leitsymptome": [
+      "Trinkschwäche",
+      "Tachypnoe",
+      "Koma"
+    ],
+    "vitalwerte": {
+      "RR": "60/34 mmHg",
+      "HF": "132/min",
+      "AF": "72/min",
+      "SpO2": "98 %",
+      "Temp": "36,8 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Unauffällige Schwangerschaft und Geburt, voll gestillt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Ein Bruder ist in der ersten Lebenswoche an „Sepsis“ verstorben.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Komatös, Hypotonie, Krampfanfälle.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Tachypnoe ohne Infiltrat.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-ammoniak",
+      "wert": 1180,
+      "bewertung": "obligat",
+      "begruendung": "Bei jedem kranken Neugeborenen mit unklarer Enzephalopathie."
+    },
+    {
+      "katalog_id": "lab-bga-venoes",
+      "werte": {
+        "p-ph": 7.54,
+        "p-pco2v": 24,
+        "p-hco3": 20,
+        "p-be": -1,
+        "p-laktat": 1.8,
+        "p-k": 4.2
+      },
+      "bewertung": "obligat",
+      "begruendung": "Respiratorische Alkalose ist typisch für Harnstoffzyklusdefekte."
+    },
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 72,
+      "bewertung": "obligat",
+      "begruendung": "Glukose."
+    },
+    {
+      "katalog_id": "lab-stoffwechsel",
+      "befund": "Citrullin nicht nachweisbar, Orotsäure massiv erhöht: OTC-Mangel.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Aminosäuren, Orotsäure: Typ des Defekts."
+    },
+    {
+      "katalog_id": "lab-blutkultur",
+      "befund": "Steril.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Sepsis ausschließen."
+    },
+    {
+      "katalog_id": "dia-lumbalpunktion",
+      "befund": "Nicht durchgeführt.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei Hyperammonämie mit Hirnödem riskant und nicht zielführend."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Neonatale Sepsis",
+      "spricht_dagegen": "Blutkultur steril, respiratorische Alkalose, extremes Ammoniak."
+    },
+    {
+      "name": "Organoazidurie",
+      "spricht_dagegen": "Keine metabolische Azidose."
+    },
+    {
+      "name": "Transiente Hyperammonämie des Neugeborenen",
+      "spricht_dagegen": "Reifes Kind, Orotsäure massiv erhöht."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-dialyse",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ammoniak über 500 µmol/l: sofortige Hämodialyse bzw. Hämodiafiltration, schnellste Entgiftung."
+    },
+    {
+      "katalog_id": "med-scavenger",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Natriumbenzoat, Natriumphenylbutyrat und Arginin i.v. parallel."
+    },
+    {
+      "katalog_id": "allg-eiweissstopp",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Eiweißstopp für höchstens 24–48 Stunden."
+    },
+    {
+      "katalog_id": "med-glukose10-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hohe Glukose- und Lipidzufuhr gegen Katabolie."
+    },
+    {
+      "katalog_id": "ein-intubation",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Koma mit Krampfanfällen."
+    },
+    {
+      "katalog_id": "allg-humangenetik",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "X-chromosomal: Mutter als Überträgerin prüfen."
+    },
+    {
+      "katalog_id": "med-valproat",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Gegen Krampfanfälle bei Hyperammonämie kontraindiziert."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Ammoniak bei jedem kranken Neugeborenen",
+      "warum": "Sepsis-ähnliches Bild ohne Erreger: Ammoniak messen."
+    },
+    {
+      "hinweis": "Zeit ist Hirn",
+      "warum": "Dauer und Höhe der Hyperammonämie bestimmen die neurologische Prognose."
+    }
+  ],
+  "musterloesung": "Ein Neugeborenes wird nach freiem Intervall komatös mit Tachypnoe, respiratorischer Alkalose und Ammoniak 1180 µmol/l; ein Bruder starb früh an vermuteter Sepsis. Fehlendes Citrullin und massive Orotsäure sprechen für einen OTC-Mangel. Therapie: sofortige Hämodialyse, Ammoniak-Entgifter und Arginin, Eiweißstopp mit hochkalorischer Glukose, Intubation und Krampfbehandlung ohne Valproat.",
+  "merksatz": "Krankes Neugeborenes mit respiratorischer Alkalose: Ammoniak messen – über 500 µmol/l sofort dialysieren.",
+  "quellen": [
+    {
+      "titel": "Häberle J et al. Suggested guidelines for the diagnosis and management of urea cycle disorders: first revision. J Inherit Metab Dis 2019;42:1192–1230",
+      "jahr": 2019,
+      "url": "https://doi.org/10.1002/jimd.12100"
+    }
+  ],
+  "stand": "2026-12"
+}

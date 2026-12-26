@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "id": "stoffwechselstoerung-1",
+  "kurztitel": "Anruf aus dem Screeninglabor: Phenylalanin stark erhöht",
+  "krankheitsname": "Phenylketonurie im Neugeborenenscreening",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Pädiatrie",
+    "Stoffwechselmedizin"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 0,
+    "geschlecht": "m",
+    "gewicht_kg": 3.5,
+    "setting": "Stoffwechselambulanz",
+    "vorstellung": "Ein 6 Tage alter, gesund wirkender Junge wird einbestellt, weil im erweiterten Neugeborenenscreening das Phenylalanin deutlich erhöht war. Er wird voll gestillt.",
+    "leitsymptome": [
+      "auffälliges Neugeborenenscreening"
+    ],
+    "vitalwerte": {
+      "RR": "66/38 mmHg",
+      "HF": "140/min",
+      "AF": "44/min",
+      "SpO2": "99 %",
+      "Temp": "36,9 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Trinkt gut, kein Erbrechen, gedeiht.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Eltern nicht blutsverwandt, gesund."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Unauffälliges Neugeborenes.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Kein Ekzem, kein auffälliger Geruch.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-nbs",
+      "befund": "Phenylalanin erhöht, Phe/Tyr-Quotient erhöht.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Screeningbefund."
+    },
+    {
+      "katalog_id": "lab-phe",
+      "wert": 1280,
+      "bewertung": "obligat",
+      "begruendung": "Konfirmation im Plasma."
+    },
+    {
+      "katalog_id": "lab-stoffwechsel",
+      "befund": "Pterine und DHPR normal.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Pterindiagnostik bzw. DHPR-Aktivität zum Ausschluss eines BH4-Mangels."
+    },
+    {
+      "katalog_id": "gen-gezielt",
+      "befund": "Zwei pathogene PAH-Varianten.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "PAH-Genanalyse für Prognose und BH4-Ansprechen."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Kein Nutzen beim asymptomatischen Neugeborenen."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "BH4-Mangel",
+      "spricht_dagegen": "Pterine und DHPR normal."
+    },
+    {
+      "name": "Milde Hyperphenylalaninämie",
+      "spricht_dagegen": "Phe über 600 µmol/l."
+    },
+    {
+      "name": "Transiente Hyperphenylalaninämie",
+      "spricht_dagegen": "Bestätigung im Plasma, Genbefund."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-diaet-pku",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Sofort phenylalaninarme Ernährung mit Aminosäuremischung; Stillen in abgestimmter Menge möglich; lebenslange Therapie."
+    },
+    {
+      "katalog_id": "allg-laborkontrollen",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Engmaschige Phe-Kontrollen (Zielbereich 120–360 µmol/l im Kindesalter)."
+    },
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Elternschulung im Stoffwechselzentrum."
+    },
+    {
+      "katalog_id": "allg-humangenetik",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Autosomal-rezessiv: 25 % Wiederholungsrisiko."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Jeder Tag mit hohem Phe schädigt das Gehirn."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Maternale PKU",
+      "warum": "Frauen mit PKU müssen vor und in der Schwangerschaft streng eingestellt sein."
+    },
+    {
+      "hinweis": "Aspartam",
+      "warum": "Enthält Phenylalanin."
+    }
+  ],
+  "musterloesung": "Bei einem gesunden Neugeborenen ist im Screening das Phenylalanin erhöht, im Plasma 1280 µmol/l; BH4-Mangel ist ausgeschlossen, zwei PAH-Varianten bestätigen eine klassische Phenylketonurie. Therapie: sofortige phenylalaninarme Diät mit Aminosäuremischung, engmaschige Phe-Kontrollen und Elternschulung; lebenslange Behandlung.",
+  "merksatz": "Auffälliges Neugeborenenscreening heißt sofort handeln: Konfirmation und bei PKU sofort Diät.",
+  "quellen": [
+    {
+      "titel": "van Wegberg AMJ et al. The complete European guidelines on phenylketonuria: diagnosis and treatment. Orphanet J Rare Dis 2017;12:162",
+      "jahr": 2017,
+      "url": "https://doi.org/10.1186/s13023-017-0685-2"
+    },
+    {
+      "titel": "Kinder-Richtlinie, Anlage: Erweitertes Neugeborenen-Screening",
+      "herausgeber": "Gemeinsamer Bundesausschuss",
+      "url": "https://www.g-ba.de/richtlinien/15/"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "id": "diabetes-typ-1-1",
+  "kurztitel": "Ständig durstig, nachts auf der Toilette und abgenommen",
+  "krankheitsname": "Manifestation eines Typ-1-Diabetes ohne Ketoazidose",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Diabetologie",
+    "Innere"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 22,
+    "geschlecht": "m",
+    "gewicht_kg": 64,
+    "setting": "Hausarztpraxis",
+    "vorstellung": "Ein 22-jähriger Student hat seit drei Wochen starken Durst, trinkt 5 l täglich, muss nachts mehrmals zur Toilette und hat 6 kg abgenommen. Er fühlt sich schlapp.",
+    "leitsymptome": [
+      "Polydipsie",
+      "Polyurie",
+      "Gewichtsverlust"
+    ],
+    "vitalwerte": {
+      "RR": "122/76 mmHg",
+      "HF": "84/min",
+      "AF": "16/min",
+      "SpO2": "99 %",
+      "Temp": "36,7 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Kein Erbrechen, keine Bauchschmerzen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Schwester mit Hashimoto-Thyreoiditis.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Gesund, normalgewichtig."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Schlank, BMI 20, gering exsikkiert.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Normale Atmung, kein Azetongeruch.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 386,
+      "bewertung": "obligat",
+      "begruendung": "Gelegenheitsglukose über 200 mg/dl mit klassischen Symptomen sichert den Diabetes."
+    },
+    {
+      "katalog_id": "lab-hba1c",
+      "wert": 11.2,
+      "bewertung": "obligat",
+      "begruendung": "Dauer der Hyperglykämie."
+    },
+    {
+      "katalog_id": "lab-ketone",
+      "wert": 0.8,
+      "bewertung": "obligat",
+      "begruendung": "Ketoazidose ausschließen."
+    },
+    {
+      "katalog_id": "lab-bga-venoes",
+      "werte": {
+        "p-ph": 7.37,
+        "p-pco2v": 44,
+        "p-hco3": 24,
+        "p-be": -1,
+        "p-laktat": 1.2,
+        "p-k": 4.4
+      },
+      "bewertung": "obligat",
+      "begruendung": "Azidose ausschließen."
+    },
+    {
+      "katalog_id": "lab-autoak-diabetes",
+      "befund": "GAD-Antikörper und IA-2-Antikörper positiv.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Autoantikörper sichern den Typ 1."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 2.0,
+      "bewertung": "sinnvoll",
+      "begruendung": "Assoziierte Autoimmunerkrankungen (auch Zöliakie)."
+    },
+    {
+      "katalog_id": "lab-ogtt",
+      "werte": {
+        "p-ogtt0": 280,
+        "p-ogtt60": 420,
+        "p-ogtt120": 450
+      },
+      "bewertung": "kontraindiziert",
+      "begruendung": "Bei eindeutiger Hyperglykämie mit Symptomen überflüssig und gefährlich."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Typ-2-Diabetes",
+      "spricht_dagegen": "Junger, schlanker Patient mit Gewichtsverlust und Autoantikörpern."
+    },
+    {
+      "name": "MODY",
+      "spricht_dagegen": "Positive Autoantikörper, keine Mehrgenerationen-Familienanamnese."
+    },
+    {
+      "name": "Diabetes insipidus",
+      "spricht_dagegen": "Hyperglykämie und Glukosurie erklären die Polyurie."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-insulin-sc",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Intensivierte Insulintherapie (Basis-Bolus) von Beginn an."
+    },
+    {
+      "katalog_id": "allg-diabetesschulung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Strukturierte Schulung (Kohlenhydrate, Hypoglykämie, Krankheitstage)."
+    },
+    {
+      "katalog_id": "allg-cgm",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "CGM verbessert Einstellung und reduziert Hypoglykämien."
+    },
+    {
+      "katalog_id": "med-metformin-po",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Typ-1-Diabetes ist absoluter Insulinmangel; orale Antidiabetika ersetzen Insulin nicht."
+    },
+    {
+      "katalog_id": "allg-intensiv",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Keine Ketoazidose, ambulante oder kurzstationäre Einstellung möglich."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Honeymoon-Phase",
+      "warum": "Insulinbedarf kann vorübergehend sinken; Therapie nicht beenden."
+    },
+    {
+      "hinweis": "Assoziierte Autoimmunerkrankungen",
+      "warum": "Schilddrüse und Zöliakie regelmäßig prüfen."
+    }
+  ],
+  "musterloesung": "Ein schlanker 22-Jähriger hat seit Wochen Polyurie, Polydipsie und Gewichtsverlust, Glukose 386 mg/dl, HbA1c 11,2 %, Autoantikörper positiv, keine Ketoazidose: Manifestation eines Typ-1-Diabetes. Therapie: intensivierte Insulintherapie, strukturierte Schulung und CGM; kein oGTT, keine oralen Antidiabetika.",
+  "merksatz": "Typ 1: absoluter Insulinmangel – von Anfang an Basis-Bolus und Schulung.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Therapie des Typ-1-Diabetes (AWMF 057-013)",
+      "herausgeber": "DDG",
+      "jahr": 2023,
+      "url": "https://register.awmf.org/de/leitlinien/detail/057-013"
+    }
+  ],
+  "stand": "2026-12"
+}

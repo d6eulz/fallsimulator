@@ -1,0 +1,200 @@
+{
+  "schema": 1,
+  "id": "harnstoffzyklusdefekt-2",
+  "kurztitel": "Junge Mutter nach der Geburt verwirrt und erbricht",
+  "krankheitsname": "Spät manifestierender Ornithintranscarbamylase-Mangel (heterozygote Frau) postpartal",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Innere",
+    "Stoffwechselmedizin",
+    "Neurologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 28,
+    "geschlecht": "w",
+    "gewicht_kg": 64,
+    "setting": "Notaufnahme",
+    "vorstellung": "Eine 28-jährige Frau ist fünf Tage nach der Geburt ihres ersten Kindes verwirrt, erbricht und ist zunehmend schläfrig. Sie meidet seit der Kindheit Fleisch, weil ihr davon schlecht wird.",
+    "leitsymptome": [
+      "Verwirrtheit",
+      "Erbrechen",
+      "Somnolenz"
+    ],
+    "vitalwerte": {
+      "RR": "124/76 mmHg",
+      "HF": "96/min",
+      "AF": "24/min",
+      "SpO2": "98 %",
+      "Temp": "36,8 °C",
+      "GCS": "12"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Postpartal, Stillen, wenig gegessen, seit gestern verwirrt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Ein Bruder der Mutter ist als Neugeborenes verstorben.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Kein Alkohol, keine Drogen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Somnolent, Asterixis, keine fokalen Ausfälle.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Postpartaler Uterus, Leber nicht vergrößert."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-ammoniak",
+      "wert": 320,
+      "bewertung": "obligat",
+      "begruendung": "Bei jeder unklaren Enzephalopathie."
+    },
+    {
+      "katalog_id": "lab-leber",
+      "werte": {
+        "p-alt": 42,
+        "p-ast": 36,
+        "p-ggt": 22,
+        "p-bili": 0.6
+      },
+      "bewertung": "obligat",
+      "begruendung": "Leberversagen als Ursache der Hyperammonämie ausschließen."
+    },
+    {
+      "katalog_id": "lab-bga-venoes",
+      "werte": {
+        "p-ph": 7.5,
+        "p-pco2v": 30,
+        "p-hco3": 23,
+        "p-be": 0,
+        "p-laktat": 1.4,
+        "p-k": 3.8
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Respiratorische Alkalose ist typisch."
+    },
+    {
+      "katalog_id": "lab-stoffwechsel",
+      "befund": "Glutamin hoch, Citrullin niedrig, Orotsäure stark erhöht.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Glutamin erhöht, Citrullin niedrig, Orotsäure im Urin erhöht sprechen für OTC-Mangel."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Diffuses Hirnödem gering.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Sinusvenenthrombose und Eklampsie (PRES) ausschließen."
+    },
+    {
+      "katalog_id": "gen-gezielt",
+      "befund": "Heterozygote pathogene OTC-Variante.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "OTC-Genanalyse."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Postpartale Psychose",
+      "spricht_dagegen": "Hyperammonämie, Asterixis."
+    },
+    {
+      "name": "Eklampsie bzw. HELLP",
+      "spricht_dagegen": "Normaler Blutdruck und Leberwerte."
+    },
+    {
+      "name": "Akutes Leberversagen",
+      "spricht_dagegen": "Leberwerte normal."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-eiweissstopp",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Eiweißzufuhr stoppen."
+    },
+    {
+      "katalog_id": "med-glukose10-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hohe Glukosezufuhr zur Anabolie (postpartale Katabolie ist der Auslöser)."
+    },
+    {
+      "katalog_id": "med-scavenger",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Natriumbenzoat bzw. Natriumphenylbutyrat und Arginin i.v."
+    },
+    {
+      "katalog_id": "ein-dialyse",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Ammoniak über 250–300 µmol/l mit Enzephalopathie und fehlendem Ansprechen rasch Hämodialyse."
+    },
+    {
+      "katalog_id": "allg-intensiv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hirnödem droht."
+    },
+    {
+      "katalog_id": "med-valproat",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Valproat kann bei Harnstoffzyklusdefekten tödliche Hyperammonämien auslösen."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Ammoniak bei unklarer Enzephalopathie",
+      "warum": "Auch bei Erwachsenen messen; X-chromosomal heterozygote Frauen können spät erkranken."
+    },
+    {
+      "hinweis": "Proteinaversion",
+      "warum": "Abneigung gegen Fleisch seit der Kindheit ist ein Hinweis."
+    }
+  ],
+  "musterloesung": "Eine Wöchnerin mit lebenslanger Proteinaversion und einem früh verstorbenen Onkel entwickelt postpartal eine Enzephalopathie mit Ammoniak 320 µmol/l, respiratorischer Alkalose, normalen Leberwerten und erhöhter Orotsäure: spät manifestierender OTC-Mangel bei heterozygoter Frau. Therapie: Eiweißstopp, Glukose, Ammoniak-Entgifter und Arginin, bei Bedarf Hämodialyse, Intensivüberwachung; kein Valproat.",
+  "merksatz": "Unklare Enzephalopathie mit normalen Leberwerten: Ammoniak messen – an den Harnstoffzyklus denken.",
+  "quellen": [
+    {
+      "titel": "Häberle J et al. Suggested guidelines for the diagnosis and management of urea cycle disorders: first revision. J Inherit Metab Dis 2019;42:1192–1230",
+      "jahr": 2019,
+      "url": "https://doi.org/10.1002/jimd.12100"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -1,0 +1,159 @@
+{
+  "schema": 1,
+  "id": "diabetes-diagnostik-2",
+  "kurztitel": "Schwangere in der 26. Woche beim Zuckertest",
+  "krankheitsname": "Gestationsdiabetes",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Gynäkologie",
+    "Diabetologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 33,
+    "geschlecht": "w",
+    "gewicht_kg": 82,
+    "setting": "Gynäkologische Praxis",
+    "vorstellung": "Eine 33-jährige Schwangere in der 26. Woche hatte im 50-g-Suchtest einen Wert von 152 mg/dl. Sie fühlt sich wohl.",
+    "leitsymptome": [
+      "auffälliger Suchtest"
+    ],
+    "vitalwerte": {
+      "RR": "122/76 mmHg",
+      "HF": "82/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,7 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Erste Schwangerschaft, BMI vor der Schwangerschaft 29.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Mutter Typ-2-Diabetes.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Folsäure, Jod."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Fundusstand zeitgerecht, Fetus sonographisch an der 80. Perzentile.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-ogtt",
+      "werte": {
+        "p-ogtt0": 94,
+        "p-ogtt60": 186,
+        "p-ogtt120": 148
+      },
+      "bewertung": "obligat",
+      "begruendung": "Diagnostischer 75-g-oGTT: ein Wert ab nüchtern 92, nach 1 h 180 oder nach 2 h 153 mg/dl genügt."
+    },
+    {
+      "katalog_id": "lab-hba1c",
+      "wert": 5.4,
+      "bewertung": "ueberfluessig",
+      "begruendung": "HbA1c ist zur Diagnose des Gestationsdiabetes ungeeignet."
+    },
+    {
+      "katalog_id": "lab-urinstatus",
+      "befund": "Glukose +, sonst unauffällig.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Glukosurie und Harnwegsinfekt."
+    },
+    {
+      "katalog_id": "bild-sono-tv",
+      "befund": "Abdomenumfang 80. Perzentile, Fruchtwasser normal.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Fetales Wachstum und Fruchtwasser."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Präexistenter Typ-2-Diabetes",
+      "spricht_dagegen": "Nüchternwert unter 126 mg/dl; in der Frühschwangerschaft unauffällig."
+    },
+    {
+      "name": "Normale Glukosetoleranz",
+      "spricht_dagegen": "Zwei Werte über den Grenzwerten."
+    },
+    {
+      "name": "Typ-1-Diabetes",
+      "spricht_dagegen": "Keine Symptome, keine Ketose."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-ernaehrungsberatung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ernährungstherapie und Bewegung sind die Basis."
+    },
+    {
+      "katalog_id": "allg-diabetesschulung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Blutzuckerselbstkontrolle (nüchtern unter 95, 1 h postprandial unter 140 mg/dl)."
+    },
+    {
+      "katalog_id": "med-insulin-sc",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Wenn Zielwerte nach 1–2 Wochen nicht erreicht werden oder Fetus überproportional wächst."
+    },
+    {
+      "katalog_id": "allg-nachsorge",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "75-g-oGTT 6–12 Wochen nach der Geburt und danach regelmäßig, hohes Typ-2-Risiko."
+    },
+    {
+      "katalog_id": "med-sulfonylharnstoff",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Plazentagängig, nicht zugelassen in der Schwangerschaft."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Folgen für das Kind",
+      "warum": "Makrosomie, Schulterdystokie, neonatale Hypoglykämie."
+    },
+    {
+      "hinweis": "Langfristig",
+      "warum": "Etwa die Hälfte entwickelt innerhalb von 10 Jahren einen Typ-2-Diabetes."
+    }
+  ],
+  "musterloesung": "Eine Schwangere mit auffälligem 50-g-Suchtest hat im 75-g-oGTT Werte von 94 mg/dl nüchtern und 186 mg/dl nach einer Stunde: Gestationsdiabetes (ein Wert über dem Grenzwert genügt). Therapie: Ernährung, Bewegung, Blutzuckerselbstkontrolle, Insulin bei Zielverfehlung, oGTT 6–12 Wochen postpartal; HbA1c ist ungeeignet.",
+  "merksatz": "Gestationsdiabetes: oGTT mit 92/180/153 – ein Wert reicht, HbA1c hilft nicht.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Gestationsdiabetes mellitus (GDM), Diagnostik, Therapie und Nachsorge (AWMF 057-008)",
+      "herausgeber": "DDG, DGGG",
+      "jahr": 2018,
+      "url": "https://register.awmf.org/de/leitlinien/detail/057-008"
+    }
+  ],
+  "stand": "2026-12"
+}

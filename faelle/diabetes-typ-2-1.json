@@ -1,0 +1,197 @@
+{
+  "schema": 1,
+  "id": "diabetes-typ-2-1",
+  "kurztitel": "Zufällig erhöhter Blutzucker beim Check-up",
+  "krankheitsname": "Neu diagnostizierter Typ-2-Diabetes",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Allgemeinmedizin",
+    "Diabetologie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 56,
+    "geschlecht": "m",
+    "gewicht_kg": 98,
+    "setting": "Hausarztpraxis",
+    "vorstellung": "Bei einem 56-jährigen Mann fällt beim Check-up ein HbA1c von 7,4 % auf. Er hat keine Beschwerden. Er ist übergewichtig und hat einen Bluthochdruck.",
+    "leitsymptome": [
+      "keine Beschwerden",
+      "erhöhtes HbA1c"
+    ],
+    "vitalwerte": {
+      "RR": "146/92 mmHg",
+      "HF": "78/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Bürotätigkeit, wenig Bewegung, raucht 10 Zigaretten täglich.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Mutter Typ-2-Diabetes.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Amlodipin 5 mg."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "BMI 32, Bauchumfang 112 cm.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Fußpulse tastbar, Monofilament- und Stimmgabeltest normal.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-hba1c",
+      "wert": 7.4,
+      "bewertung": "obligat",
+      "begruendung": "Zweiter Wert oder Nüchternglukose zur Bestätigung."
+    },
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 142,
+      "bewertung": "obligat",
+      "begruendung": "Nüchternglukose über 126 mg/dl bestätigt."
+    },
+    {
+      "katalog_id": "lab-egfr",
+      "wert": 82,
+      "bewertung": "obligat",
+      "begruendung": "Nierenfunktion vor Medikamentenwahl."
+    },
+    {
+      "katalog_id": "lab-uacr",
+      "wert": 18,
+      "bewertung": "obligat",
+      "begruendung": "Albuminurie als Nephropathiezeichen."
+    },
+    {
+      "katalog_id": "lab-lipide",
+      "werte": {
+        "p-chol": 228,
+        "p-ldl": 148,
+        "p-hdl": 38,
+        "p-tg": 220
+      },
+      "bewertung": "obligat",
+      "begruendung": "Kardiovaskuläres Risiko."
+    },
+    {
+      "katalog_id": "dia-augenkonsil",
+      "befund": "Keine Retinopathie.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Netzhautuntersuchung bei Diagnose."
+    },
+    {
+      "katalog_id": "lab-autoak-diabetes",
+      "befund": "Negativ.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Klinisch eindeutiger Typ 2."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Typ-1-Diabetes (LADA)",
+      "spricht_dagegen": "Übergewicht, langsamer Verlauf, Familienanamnese."
+    },
+    {
+      "name": "Sekundärer Diabetes durch Kortison",
+      "spricht_dagegen": "Keine Steroidtherapie."
+    },
+    {
+      "name": "Prädiabetes",
+      "spricht_dagegen": "Zwei Werte im diabetischen Bereich."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-lebensstil",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Basistherapie: Schulung, Ernährung, Bewegung, Gewichtsreduktion."
+    },
+    {
+      "katalog_id": "med-metformin-po",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "500 mg, langsam steigern",
+      "begruendung": "Erstlinie medikamentös, wenn Lebensstil nicht reicht bzw. gleich mit Start."
+    },
+    {
+      "katalog_id": "allg-rauchstopp",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kardiovaskuläres Risiko."
+    },
+    {
+      "katalog_id": "med-statin",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "LDL senken bei erhöhtem kardiovaskulärem Risiko."
+    },
+    {
+      "katalog_id": "med-ras-blocker",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Blutdruckziel unter 140/80 mmHg."
+    },
+    {
+      "katalog_id": "med-insulin-sc",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei HbA1c 7,4 % nicht erforderlich."
+    },
+    {
+      "katalog_id": "med-sulfonylharnstoff",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Keine Erstlinie; Hypoglykämie- und Gewichtsrisiko."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Individuelle HbA1c-Ziele",
+      "warum": "Meist 6,5–7,5 %, abhängig von Alter, Komorbidität und Patientenwunsch."
+    },
+    {
+      "hinweis": "Jährliche Kontrollen",
+      "warum": "Augen, Füße, Niere (eGFR und Albuminurie)."
+    }
+  ],
+  "musterloesung": "Ein übergewichtiger Hypertoniker mit Familienanamnese hat ein HbA1c von 7,4 % und eine Nüchternglukose von 142 mg/dl: Typ-2-Diabetes. Nierenfunktion, Albuminurie und Augen unauffällig, LDL erhöht. Therapie: Schulung und Lebensstil, Metformin, Rauchstopp, Statin und Blutdruckeinstellung mit RAS-Blocker.",
+  "merksatz": "Typ-2-Diabetes: Lebensstil plus Metformin – und das kardiovaskuläre Risiko gleich mitbehandeln.",
+  "quellen": [
+    {
+      "titel": "Nationale VersorgungsLeitlinie Typ-2-Diabetes, Version 3",
+      "herausgeber": "BÄK, KBV, AWMF",
+      "jahr": 2023,
+      "url": "https://register.awmf.org/de/leitlinien/detail/nvl-001"
+    }
+  ],
+  "stand": "2026-12"
+}

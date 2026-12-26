@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "id": "urolithiasis-2",
+  "kurztitel": "Wiederholte Nierensteine, jetzt der dritte in zwei Jahren",
+  "krankheitsname": "Rezidivierende Calciumoxalat-Urolithiasis mit Hyperkalziurie und Hypozitraturie",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Urologie",
+    "Nephrologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 47,
+    "geschlecht": "w",
+    "gewicht_kg": 76,
+    "setting": "Urologische Ambulanz",
+    "vorstellung": "Eine 47-jährige Frau hatte in zwei Jahren drei Harnsteine, zwei davon wurden entfernt. Sie möchte wissen, was sie tun kann, damit keine neuen Steine kommen.",
+    "leitsymptome": [
+      "rezidivierende Nierensteine"
+    ],
+    "vitalwerte": {
+      "RR": "132/82 mmHg",
+      "HF": "72/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Trinkt etwa 1 l täglich, salzreich, viel Spinat und Nüsse, wenig Milchprodukte.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Keine Darmerkrankung, keine Gicht.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine Calcium- oder Vitamin-D-Präparate."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Unauffällig.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-steinanalyse",
+      "befund": "Calciumoxalat-Monohydrat.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Grundlage jeder gezielten Metaphylaxe."
+    },
+    {
+      "katalog_id": "lab-sammelurin",
+      "befund": "Calcium 8,2 mmol/24 h (erhöht), Citrat 1,2 mmol/24 h (erniedrigt), Oxalat grenzwertig, Volumen 1,1 l.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Bei Rezidiv: Hochrisiko-Steinbildnerin, lithogene Faktoren bestimmen."
+    },
+    {
+      "katalog_id": "lab-calcium",
+      "wert": 2.38,
+      "bewertung": "obligat",
+      "begruendung": "Hyperkalzämie (Hyperparathyreoidismus) ausschließen."
+    },
+    {
+      "katalog_id": "lab-pth",
+      "wert": 42,
+      "bewertung": "sinnvoll",
+      "begruendung": "Primären Hyperparathyreoidismus ausschließen."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 0.8,
+        "p-harnstoff": 28
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Nierenfunktion."
+    },
+    {
+      "katalog_id": "bild-ct-steinprotokoll",
+      "befund": "Kleiner Kelchstein links 3 mm.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne Beschwerden keine erneute CT; Sonographie reicht."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Primärer Hyperparathyreoidismus",
+      "spricht_dagegen": "Normales Calcium und PTH."
+    },
+    {
+      "name": "Enterale Hyperoxalurie",
+      "spricht_dagegen": "Keine Darmerkrankung, Oxalat nur grenzwertig."
+    },
+    {
+      "name": "Distale renale tubuläre Azidose",
+      "spricht_dagegen": "Normale Elektrolyte; bei Hypozitraturie mit Calciumphosphatsteinen bedenken."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-ernaehrungsberatung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Trinkmenge 2,5–3 l täglich, kochsalzarm, normale Calciumzufuhr (nicht reduzieren), oxalatreiche Lebensmittel begrenzen."
+    },
+    {
+      "katalog_id": "med-citrat",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Alkalicitrat gleicht Hypozitraturie aus und hemmt Calciumoxalatbildung."
+    },
+    {
+      "katalog_id": "med-thiazid",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei persistierender Hyperkalziurie senken Thiazide die Calciumausscheidung."
+    },
+    {
+      "katalog_id": "allg-nachsorge",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kontrolle von Sammelurin und Sonographie."
+    },
+    {
+      "katalog_id": "allg-eiweissstopp",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kein Eiweißstopp, nur Vermeidung übermäßiger tierischer Proteine."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Calcium nicht reduzieren",
+      "warum": "Calciumarme Kost erhöht die Oxalatresorption und das Steinrisiko."
+    },
+    {
+      "hinweis": "Hochrisiko-Steinbildner",
+      "warum": "Rezidive, junge Patienten und bestimmte Steinarten brauchen erweiterte Diagnostik."
+    }
+  ],
+  "musterloesung": "Eine Frau mit drei Calciumoxalatsteinen in zwei Jahren hat im Sammelurin eine Hyperkalziurie und Hypozitraturie bei zu geringer Trinkmenge; Calcium und PTH sind normal. Metaphylaxe: Trinkmenge 2,5–3 l, kochsalzarme Ernährung mit normaler Calciumzufuhr, Alkalicitrat, bei persistierender Hyperkalziurie Thiazid.",
+  "merksatz": "Rezidivierende Calciumoxalatsteine: viel trinken, wenig Salz, normal Calcium – und Citrat ersetzen.",
+  "quellen": [
+    {
+      "titel": "S2k-Leitlinie Diagnostik, Therapie und Metaphylaxe der Urolithiasis (AWMF 043-025)",
+      "herausgeber": "DGU",
+      "jahr": 2019,
+      "url": "https://register.awmf.org/de/leitlinien/detail/043-025"
+    }
+  ],
+  "stand": "2026-12"
+}

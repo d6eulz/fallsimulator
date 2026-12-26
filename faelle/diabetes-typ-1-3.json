@@ -1,0 +1,215 @@
+{
+  "schema": 1,
+  "id": "diabetes-typ-1-3",
+  "kurztitel": "Achtjährige erbricht, atmet tief und ist schläfrig",
+  "krankheitsname": "Diabetische Ketoazidose als Erstmanifestation bei einem Kind",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Pädiatrie",
+    "Kinderdiabetologie",
+    "Intensivmedizin"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 8,
+    "geschlecht": "w",
+    "gewicht_kg": 24,
+    "setting": "Kinder-Notaufnahme",
+    "vorstellung": "Ein 8-jähriges Mädchen erbricht seit gestern, hat Bauchschmerzen und ist heute schläfrig. Die Eltern berichten, dass es seit Wochen viel trinkt und wieder ins Bett nässt.",
+    "leitsymptome": [
+      "Erbrechen",
+      "Bauchschmerzen",
+      "vertiefte Atmung"
+    ],
+    "vitalwerte": {
+      "RR": "102/60 mmHg",
+      "HF": "128/min",
+      "AF": "32/min",
+      "SpO2": "99 %",
+      "Temp": "36,8 °C",
+      "GCS": "13"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Seit drei Wochen Durst und Bettnässen, 2 kg Gewichtsverlust.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Gesund."
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Keine Diabetiker."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Kussmaul-Atmung, Azetongeruch.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Trockene Schleimhäute, Rekapillarisierung 3 s.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Somnolent, Pupillen isokor, keine Kopfschmerzen bisher.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 512,
+      "bewertung": "obligat",
+      "begruendung": "Hyperglykämie."
+    },
+    {
+      "katalog_id": "lab-bga-venoes",
+      "werte": {
+        "p-ph": 7.04,
+        "p-pco2v": 18,
+        "p-hco3": 4.5,
+        "p-be": -26,
+        "p-laktat": 1.8,
+        "p-k": 5.6
+      },
+      "bewertung": "obligat",
+      "begruendung": "Schweregrad der Ketoazidose (schwer bei pH unter 7,1 oder HCO3 unter 5)."
+    },
+    {
+      "katalog_id": "lab-ketone",
+      "wert": 6.8,
+      "bewertung": "obligat",
+      "begruendung": "Ketonämie."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 132,
+        "p-k": 5.6,
+        "p-cl": 98
+      },
+      "bewertung": "obligat",
+      "begruendung": "Natrium korrigieren, Kalium trotz normalem Wert vermindert im Körper."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 0.9,
+        "p-harnstoff": 48
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Prärenales Nierenversagen."
+    },
+    {
+      "katalog_id": "bild-ct-schaedel",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Hirnödem ist eine klinische Diagnose; Therapie darf nicht verzögert werden."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Gastroenteritis",
+      "spricht_dagegen": "Hyperglykämie, Ketonämie, Kussmaul-Atmung."
+    },
+    {
+      "name": "Appendizitis",
+      "spricht_dagegen": "Bauchschmerzen bessern sich mit Therapie der Ketoazidose."
+    },
+    {
+      "name": "Intoxikation",
+      "spricht_dagegen": "Anamnese und Befund passen zu Ketoazidose."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-nacl-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": "Volumen",
+      "dosierung": "10–20 ml/kg isotone Lösung über 20–30 min",
+      "begruendung": "Volumenbolus mit isotoner Lösung, danach Defizitausgleich über 24–48 Stunden."
+    },
+    {
+      "katalog_id": "med-balanciert-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Volumen",
+      "dosierung": null,
+      "begruendung": "Balancierte Lösungen sind gleichwertig."
+    },
+    {
+      "katalog_id": "med-insulin-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "0,05–0,1 IE/kg/h",
+      "begruendung": "Insulin kontinuierlich erst 1 Stunde nach Beginn der Volumentherapie, ohne Bolus."
+    },
+    {
+      "katalog_id": "med-kcl-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kalium ersetzen, sobald Kalium unter 5,5 mmol/l fällt bzw. ab Insulinbeginn bei Diurese."
+    },
+    {
+      "katalog_id": "allg-intensiv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Stündliche Kontrollen von Neurologie, Glukose, Elektrolyten."
+    },
+    {
+      "katalog_id": "med-nacl3",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Zeichen eines Hirnödems (Kopfschmerz, Bradykardie, Bewusstseinsverschlechterung) Osmotherapie (oder Mannitol)."
+    },
+    {
+      "katalog_id": "med-bicarb-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bicarbonat erhöht bei Kindern das Hirnödemrisiko."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Hirnödem",
+      "warum": "Gefürchtetste Komplikation bei Kindern; zu schnelle Flüssigkeits- und Osmolalitätsänderungen vermeiden."
+    },
+    {
+      "hinweis": "Kein Insulinbolus",
+      "warum": "Langsame Senkung der Glukose um 50–100 mg/dl pro Stunde."
+    }
+  ],
+  "musterloesung": "Ein 8-jähriges Mädchen mit Polyurie und Polydipsie hat Erbrechen, Kussmaul-Atmung und Somnolenz bei Glukose 512 mg/dl, pH 7,04, Bicarbonat 4,5 mmol/l und Ketonämie: schwere diabetische Ketoazidose als Erstmanifestation eines Typ-1-Diabetes. Therapie: isotone Volumengabe, Insulin i.v. ohne Bolus nach einer Stunde, Kaliumersatz, Intensivüberwachung mit Hirnödem-Wachsamkeit; kein Bicarbonat.",
+  "merksatz": "Ketoazidose beim Kind: Volumen zuerst, Insulin ohne Bolus, Kalium – und auf das Hirnödem achten.",
+  "quellen": [
+    {
+      "titel": "Glaser N et al. ISPAD Clinical Practice Consensus Guidelines 2022: Diabetic ketoacidosis and hyperglycemic hyperosmolar state. Pediatr Diabetes 2022;23:835–856",
+      "herausgeber": "ISPAD",
+      "jahr": 2022,
+      "url": "https://doi.org/10.1111/pedi.13406"
+    },
+    {
+      "titel": "S3-Leitlinie Diagnostik, Therapie und Verlaufskontrolle des Diabetes mellitus im Kindes- und Jugendalter (AWMF 057-016)",
+      "herausgeber": "DDG",
+      "jahr": 2023,
+      "url": "https://register.awmf.org/de/leitlinien/detail/057-016"
+    }
+  ],
+  "stand": "2026-12"
+}

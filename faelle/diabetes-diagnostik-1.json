@@ -1,0 +1,178 @@
+{
+  "schema": 1,
+  "id": "diabetes-diagnostik-1",
+  "kurztitel": "Nüchternzucker grenzwertig, ist das schon Diabetes?",
+  "krankheitsname": "Prädiabetes mit gestörter Glukosetoleranz",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Allgemeinmedizin",
+    "Diabetologie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 52,
+    "geschlecht": "w",
+    "gewicht_kg": 84,
+    "setting": "Hausarztpraxis",
+    "vorstellung": "Bei einer 52-jährigen Frau lag die Nüchternglukose beim Check-up bei 112 mg/dl. Sie fragt, ob sie Diabetes hat.",
+    "leitsymptome": [
+      "grenzwertige Nüchternglukose"
+    ],
+    "vitalwerte": {
+      "RR": "134/84 mmHg",
+      "HF": "74/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Vater und Bruder mit Typ-2-Diabetes.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "In der zweiten Schwangerschaft Gestationsdiabetes.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Keine Polyurie, kein Durst, kein Gewichtsverlust.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "BMI 30, Bauchumfang 98 cm.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-hba1c",
+      "wert": 6.1,
+      "bewertung": "obligat",
+      "begruendung": "HbA1c 5,7–6,4 % entspricht erhöhtem Risiko; unter 6,5 % kein Diabetes."
+    },
+    {
+      "katalog_id": "lab-ogtt",
+      "werte": {
+        "p-ogtt0": 112,
+        "p-ogtt60": 196,
+        "p-ogtt120": 172
+      },
+      "bewertung": "obligat",
+      "begruendung": "Bei grenzwertigen Befunden klärt der oGTT: 2-h-Wert 140–199 mg/dl ist eine gestörte Glukosetoleranz, ab 200 mg/dl Diabetes."
+    },
+    {
+      "katalog_id": "lab-lipide",
+      "werte": {
+        "p-chol": 214,
+        "p-ldl": 132,
+        "p-hdl": 44,
+        "p-tg": 190
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Kardiovaskuläres Risiko."
+    },
+    {
+      "katalog_id": "lab-autoak-diabetes",
+      "befund": "Negativ.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Kein Hinweis auf Autoimmundiabetes."
+    },
+    {
+      "katalog_id": "lab-insulin",
+      "werte": {
+        "p-insulin": 22,
+        "p-cpeptid": 3.4
+      },
+      "bewertung": "ueberfluessig",
+      "begruendung": "Insulin und C-Peptid haben in der Diagnostik des Typ-2-Diabetes keinen Stellenwert."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Manifester Typ-2-Diabetes",
+      "spricht_dagegen": "Nüchternglukose unter 126, 2-h-Wert unter 200 mg/dl, HbA1c unter 6,5 %."
+    },
+    {
+      "name": "Normale Glukosetoleranz",
+      "spricht_dagegen": "2-h-Wert 172 mg/dl und gestörte Nüchternglukose."
+    },
+    {
+      "name": "Typ-1-Diabetes (LADA)",
+      "spricht_dagegen": "Kein Insulinmangel, Familienanamnese Typ 2."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-lebensstil",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Lebensstilintervention senkt das Diabetesrisiko um etwa die Hälfte."
+    },
+    {
+      "katalog_id": "allg-ausdauertraining",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Mindestens 150 Minuten Bewegung pro Woche."
+    },
+    {
+      "katalog_id": "allg-laborkontrollen",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Jährliche Kontrolle von HbA1c bzw. Glukose."
+    },
+    {
+      "katalog_id": "med-metformin-po",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kann bei sehr hohem Risiko erwogen werden, ist aber nicht Standard."
+    },
+    {
+      "katalog_id": "med-insulin-sc",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kein Diabetes, keine Indikation."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Diagnosekriterien Diabetes",
+      "warum": "HbA1c ab 6,5 %, Nüchternglukose ab 126 mg/dl, oGTT-2-h-Wert ab 200 mg/dl oder Gelegenheitsglukose ab 200 mg/dl mit Symptomen."
+    },
+    {
+      "hinweis": "Bestätigung",
+      "warum": "Ohne Symptome bzw. eindeutige Hyperglykämie wird ein Wert wiederholt oder durch einen zweiten Test bestätigt."
+    }
+  ],
+  "musterloesung": "Eine Frau mit familiärer Belastung, früherem Gestationsdiabetes und Adipositas hat eine Nüchternglukose von 112 mg/dl, ein HbA1c von 6,1 % und im oGTT einen 2-h-Wert von 172 mg/dl: Prädiabetes mit gestörter Nüchternglukose und gestörter Glukosetoleranz, kein Diabetes. Vorgehen: Lebensstilintervention und jährliche Kontrollen.",
+  "merksatz": "Diabetes ab HbA1c 6,5 %, nüchtern 126 oder 2 h 200 mg/dl – darunter Prädiabetes mit Lebensstil behandeln.",
+  "quellen": [
+    {
+      "titel": "Praxisempfehlung Definition, Klassifikation, Diagnostik und Differenzialdiagnostik des Diabetes mellitus",
+      "herausgeber": "DDG",
+      "url": "https://www.ddg.info/behandlung/leitlinien"
+    },
+    {
+      "titel": "American Diabetes Association. 2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2025. Diabetes Care 2025;48(Suppl 1):S27–S49",
+      "herausgeber": "ADA",
+      "jahr": 2025,
+      "url": "https://doi.org/10.2337/dc25-S002"
+    }
+  ],
+  "stand": "2026-12"
+}

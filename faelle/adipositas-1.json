@@ -1,0 +1,198 @@
+{
+  "schema": 1,
+  "id": "adipositas-1",
+  "kurztitel": "Zwölfjähriger wird in der Schule gehänselt, weil er so dick ist",
+  "krankheitsname": "Adipositas im Kindesalter",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Pädiatrie",
+    "Ernährungsmedizin"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 12,
+    "geschlecht": "m",
+    "gewicht_kg": 72,
+    "setting": "Kinderarztpraxis",
+    "vorstellung": "Ein 12-jähriger Junge kommt mit seiner Mutter zur J1-Vorsorge. Er wiegt 72 kg bei 152 cm, wird in der Schule gehänselt und spielt nach der Schule mehrere Stunden am Computer.",
+    "leitsymptome": [
+      "Übergewicht",
+      "Bewegungsmangel"
+    ],
+    "vitalwerte": {
+      "RR": "128/78 mmHg",
+      "HF": "84/min",
+      "AF": "16/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Täglich Softdrinks, Fast Food am Wochenende, kein Sportverein, Eltern beide übergewichtig.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Kein Schnarchen, keine Gelenkschmerzen, gute Schulleistungen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Vater Typ-2-Diabetes.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "BMI 31,2 kg/m² (über der 99,5. Perzentile), normale Körpergröße (50. Perzentile), Pubertät Tanner 2.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Acanthosis nigricans im Nacken, Striae.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 96,
+      "bewertung": "obligat",
+      "begruendung": "Glukosestoffwechsel; bei Risikofaktoren oGTT."
+    },
+    {
+      "katalog_id": "lab-ogtt",
+      "werte": {
+        "p-ogtt0": 96,
+        "p-ogtt60": 168,
+        "p-ogtt120": 132
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Acanthosis und Familienanamnese: Glukosetoleranz prüfen."
+    },
+    {
+      "katalog_id": "lab-lipide",
+      "werte": {
+        "p-chol": 198,
+        "p-ldl": 124,
+        "p-hdl": 38,
+        "p-tg": 168
+      },
+      "bewertung": "obligat",
+      "begruendung": "Begleitende Dyslipidämie."
+    },
+    {
+      "katalog_id": "lab-leber",
+      "werte": {
+        "p-alt": 54,
+        "p-ast": 38,
+        "p-ggt": 32,
+        "p-bili": 0.6
+      },
+      "bewertung": "obligat",
+      "begruendung": "Fettlebererkrankung."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 2.4,
+      "bewertung": "sinnvoll",
+      "begruendung": "Hypothyreose als seltene Ursache."
+    },
+    {
+      "katalog_id": "lab-cortisol",
+      "werte": {
+        "p-cortisol": 12,
+        "p-acth": 22
+      },
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei normalem Längenwachstum ist ein Cushing-Syndrom unwahrscheinlich."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Endokrine Ursache (Hypothyreose, Cushing)",
+      "spricht_dagegen": "Normale Körpergröße und normales TSH; endokrine Adipositas geht meist mit Kleinwuchs einher."
+    },
+    {
+      "name": "Monogene Adipositas",
+      "spricht_dagegen": "Kein Beginn im Säuglingsalter, keine Hyperphagie oder Entwicklungsstörung."
+    },
+    {
+      "name": "Prader-Willi-Syndrom",
+      "spricht_dagegen": "Normale Entwicklung und Körpergröße."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-lebensstil",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Multimodales, familienbasiertes Programm aus Ernährung, Bewegung und Verhaltenstherapie."
+    },
+    {
+      "katalog_id": "allg-ausdauertraining",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Mehr Bewegung, weniger Bildschirmzeit."
+    },
+    {
+      "katalog_id": "allg-ernaehrungsberatung",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Zuckergetränke ersetzen."
+    },
+    {
+      "katalog_id": "allg-psychotherapie",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hänseleien und Selbstwert ansprechen."
+    },
+    {
+      "katalog_id": "ein-bariatrisch",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei einem 12-Jährigen ohne ausgeschöpfte konservative Therapie keine Indikation."
+    },
+    {
+      "katalog_id": "med-metformin-po",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ohne Diabetes keine Routinetherapie."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Perzentilen statt BMI-Grenzwerte",
+      "warum": "Bei Kindern wird Adipositas über BMI-Perzentilen definiert (über 97. Perzentile)."
+    },
+    {
+      "hinweis": "Stigmatisierung",
+      "warum": "Wertschätzende Sprache erhöht die Motivation."
+    }
+  ],
+  "musterloesung": "Ein 12-Jähriger mit BMI über der 99,5. Perzentile, normaler Körpergröße, Acanthosis nigricans, gestörter Glukosetoleranz, Dyslipidämie und erhöhter ALT hat eine primäre Adipositas mit Folgeerkrankungen. Endokrine Ursachen sind bei normalem Wachstum unwahrscheinlich. Therapie: familienbasiertes multimodales Programm mit Ernährung, Bewegung und Verhaltenstherapie.",
+  "merksatz": "Dickes Kind mit normalem Längenwachstum: meist keine endokrine Ursache – multimodal und mit der Familie behandeln.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Therapie und Prävention der Adipositas im Kindes- und Jugendalter (AWMF 050-002)",
+      "herausgeber": "AGA",
+      "jahr": 2019,
+      "url": "https://register.awmf.org/de/leitlinien/detail/050-002"
+    }
+  ],
+  "stand": "2026-12"
+}

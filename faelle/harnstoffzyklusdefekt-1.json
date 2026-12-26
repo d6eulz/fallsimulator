@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "id": "harnstoffzyklusdefekt-1",
+  "kurztitel": "Kind mit bekannter Stoffwechselerkrankung hat Magen-Darm-Grippe",
+  "krankheitsname": "Drohende Stoffwechselentgleisung bei Citrullinämie Typ 1 (Notfallplan)",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Pädiatrie",
+    "Stoffwechselmedizin"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 6,
+    "geschlecht": "m",
+    "gewicht_kg": 21,
+    "setting": "Kinder-Notaufnahme",
+    "vorstellung": "Ein 6-jähriger Junge mit bekannter Citrullinämie kommt mit Notfallausweis, weil er seit heute Morgen dreimal erbrochen hat und nichts bei sich behält. Er ist müde, aber wach.",
+    "leitsymptome": [
+      "Erbrechen",
+      "Müdigkeit"
+    ],
+    "vitalwerte": {
+      "RR": "98/60 mmHg",
+      "HF": "112/min",
+      "AF": "22/min",
+      "SpO2": "99 %",
+      "Temp": "38,2 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Eiweißarme Diät, Natriumphenylbutyrat, Arginin, Citrullin.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Bruder hat ebenfalls Gastroenteritis. Notfallplan: eiweißfreie Glukosepolymerlösung, diese wurde erbrochen.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Wach, orientiert, keine Ataxie.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Weich, rege Darmgeräusche."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-ammoniak",
+      "wert": 88,
+      "bewertung": "obligat",
+      "begruendung": "Sofort bei jedem Kind mit Harnstoffzyklusdefekt und Infekt; Probe gekühlt und rasch messen."
+    },
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 82,
+      "bewertung": "obligat",
+      "begruendung": "Hypoglykämie."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 136,
+        "p-k": 4.0,
+        "p-cl": 101
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Dehydratation."
+    },
+    {
+      "katalog_id": "lab-stoffwechsel",
+      "befund": "Citrullin stark erhöht, Glutamin erhöht.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Aminosäuren im Verlauf (Glutamin als Frühmarker)."
+    },
+    {
+      "katalog_id": "bild-ct-schaedel",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei wachem Kind ohne Neurologie nicht nötig."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Einfache Gastroenteritis",
+      "spricht_dagegen": "Bei Harnstoffzyklusdefekt kann jede Katabolie entgleisen; Ammoniak erhöht."
+    },
+    {
+      "name": "Hyperammonämische Krise",
+      "spricht_dagegen": "Noch wach und orientiert, Ammoniak unter 100 µmol/l."
+    },
+    {
+      "name": "Valproat-induzierte Hyperammonämie",
+      "spricht_dagegen": "Kein Valproat."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-glukose10-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Wenn orale Notfallnahrung nicht toleriert wird: sofort i.v. Glukose zur Anabolie."
+    },
+    {
+      "katalog_id": "allg-eiweissstopp",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Eiweißzufuhr für höchstens 24–48 Stunden stoppen, dann wieder aufbauen."
+    },
+    {
+      "katalog_id": "med-scavenger",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Orale Medikation i.v. fortführen, wenn erbrochen."
+    },
+    {
+      "katalog_id": "med-ondansetron-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Antiemese, damit orale Therapie wieder möglich wird."
+    },
+    {
+      "katalog_id": "allg-normalstation",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Stationäre Überwachung mit Ammoniakkontrollen."
+    },
+    {
+      "katalog_id": "allg-ambulant",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ohne gesicherte Energiezufuhr droht eine Krise."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Notfallplan befolgen",
+      "warum": "Kinder mit Harnstoffzyklusdefekt bei Infekt früh aufnehmen."
+    },
+    {
+      "hinweis": "Eiweißstopp nur kurz",
+      "warum": "Längere Eiweißkarenz fördert den Muskelabbau und damit Ammoniak."
+    }
+  ],
+  "musterloesung": "Ein Junge mit bekannter Citrullinämie Typ 1 erbricht bei Gastroenteritis die orale Notfallnahrung. Ammoniak ist mit 88 µmol/l leicht erhöht, neurologisch ist er unauffällig. Therapie: sofort Glukose 10 % i.v., kurzer Eiweißstopp, i.v. Fortführung der Ammoniak-Entgifter, Antiemese und stationäre Überwachung nach Notfallplan.",
+  "merksatz": "Harnstoffzyklusdefekt plus Infekt: früh Glukose i.v., kurz Eiweiß stoppen, Ammoniak messen.",
+  "quellen": [
+    {
+      "titel": "Häberle J et al. Suggested guidelines for the diagnosis and management of urea cycle disorders: first revision. J Inherit Metab Dis 2019;42:1192–1230",
+      "jahr": 2019,
+      "url": "https://doi.org/10.1002/jimd.12100"
+    }
+  ],
+  "stand": "2026-12"
+}
