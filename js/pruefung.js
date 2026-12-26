@@ -269,7 +269,6 @@
     gruppen.forEach((bew, name) => {
       if (bew.has("ueberfluessig") || bew.has("kontraindiziert"))
         F("therapie", "Alternativgruppe " + zitat(name) + " darf nur obligate oder sinnvolle Maßnahmen enthalten");
-      else if (bew.size > 1) W("therapie", "Alternativgruppe " + zitat(name) + " mischt obligat und sinnvoll; gewertet wird die höchste Stufe");
     });
     if (therapie.length && !therapie.some((e) => e && e.bewertung === "obligat")) W("therapie", "keine obligate Therapie angegeben");
 

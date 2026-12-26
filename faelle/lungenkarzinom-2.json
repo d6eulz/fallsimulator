@@ -1,0 +1,240 @@
+{
+  "schema": 1,
+  "id": "lungenkarzinom-2",
+  "kurztitel": "Etwas Blut im Taschentuch bei einem Raucher",
+  "krankheitsname": "Plattenepithelkarzinom der Lunge, Stadium IA3 (cT1c cN0 cM0)",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Pneumologie",
+    "Thoraxchirurgie",
+    "Onkologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 66,
+    "geschlecht": "m",
+    "gewicht_kg": 82,
+    "setting": "Hausarztpraxis",
+    "vorstellung": "Ein 66-jähriger Mann hat seit zwei Wochen beim morgendlichen Abhusten Blutfäden im Auswurf. Er hustet seit Jahren, das sei sein „Raucherhusten“.",
+    "leitsymptome": [
+      "Hämoptysen",
+      "chronischer Husten"
+    ],
+    "vitalwerte": {
+      "RR": "144/86 mmHg",
+      "HF": "78/min",
+      "AF": "16/min",
+      "SpO2": "95 %",
+      "Temp": "36,7 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Morgens weißlich-gelber Auswurf mit Blutfäden, keine größeren Blutmengen. Kein Fieber.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Raucht seit 45 Jahren eine Schachtel täglich (45 Packungsjahre). Früher Werftarbeiter.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "COPD GOLD 2, Hypertonie.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vegetativ",
+      "antwort": "Kein Gewichtsverlust, kein Nachtschweiß."
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Tiotropium/Olodaterol-Inhalation, Ramipril 5 mg."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Leicht verlängertes Exspirium, vereinzelt Giemen, kein lokaler Befund.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Keine Lymphknotenvergrößerung.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Keine Trommelschlägelfinger, keine Ödeme."
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Guter Allgemeinzustand, ECOG 0.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-ct-thorax",
+      "befund": "2,8 cm großer, spikulierter Rundherd im linken Oberlappen, keine vergrößerten Lymphknoten.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Erste Bildgebung bei Hämoptysen eines Rauchers; Röntgen allein reicht nicht."
+    },
+    {
+      "katalog_id": "endo-bronchoskopie",
+      "befund": "Segmentbronchus des linken Oberlappens eingeengt, Biopsie: Plattenepithelkarzinom.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Klärt die Blutungsquelle und sichert die Histologie."
+    },
+    {
+      "katalog_id": "bild-pet-ct",
+      "befund": "Stoffwechselaktiver Primärtumor, keine Lymphknoten- oder Fernmetastasen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Vor kurativer Therapie wird mit FDG-PET/CT nach Lymphknoten- und Fernmetastasen gesucht."
+    },
+    {
+      "katalog_id": "dia-spirometrie",
+      "befund": "FEV1 72 % des Solls, DLCO 68 %; nach berechneter Resektion ausreichend für eine Lobektomie.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Die Lungenfunktion mit Diffusionskapazität entscheidet über die Operabilität."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Keine Metastasen.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Im Stadium IA nicht zwingend; bei zentralen Tumoren oder Symptomen sinnvoll."
+    },
+    {
+      "katalog_id": "dia-ekg",
+      "befund": "Sinusrhythmus, keine Ischämiezeichen.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Präoperative kardiale Abklärung."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 15.8,
+        "p-leuko": 8.9,
+        "p-thrombo": 270
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Präoperativ."
+    },
+    {
+      "katalog_id": "lab-gerinnung",
+      "werte": {
+        "p-quick": 98,
+        "p-inr": 1.0,
+        "p-aptt": 29
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Präoperativ."
+    },
+    {
+      "katalog_id": "mol-tumor",
+      "befund": "Keine therapierelevanten Mutationen.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Im Stadium IA ohne Systemtherapie hat die Treibermutationsanalyse keine therapeutische Konsequenz; ab Stadium IB bis III vor adjuvanter Therapie dagegen relevant."
+    },
+    {
+      "katalog_id": "lab-cea",
+      "wert": 6.2,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Tumormarker werden nicht empfohlen."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Bronchiektasen",
+      "spricht_dagegen": "CT ohne erweiterte Bronchien, spikulierter Rundherd, Histologie maligne."
+    },
+    {
+      "name": "Tuberkulom",
+      "spricht_dagegen": "Keine Verkalkung, Histologie Plattenepithelkarzinom."
+    },
+    {
+      "name": "Akute Bronchitis",
+      "spricht_dagegen": "Persistenz über Wochen, Rundherd im CT."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-tumorboard",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Therapieentscheidung im Tumorboard."
+    },
+    {
+      "katalog_id": "ein-lobektomie",
+      "bewertung": "obligat",
+      "alternativgruppe": "Lokale Therapie",
+      "dosierung": "Videoassistiert (VATS) wenn möglich",
+      "begruendung": "Bei funktioneller Operabilität ist die anatomische Lobektomie mit systematischer Lymphknotendissektion der Standard im Stadium I."
+    },
+    {
+      "katalog_id": "ein-radiatio",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Lokale Therapie",
+      "dosierung": "z. B. 3 × 15 Gy",
+      "begruendung": "Stereotaktische Bestrahlung ist die Alternative für funktionell inoperable oder ablehnende Patienten."
+    },
+    {
+      "katalog_id": "allg-rauchstopp",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Ideal mehrere Wochen vor der Operation, mit medikamentöser Unterstützung",
+      "begruendung": "Rauchstopp senkt perioperative Komplikationen und verbessert die Prognose."
+    },
+    {
+      "katalog_id": "allg-nachsorge",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "CT-Nachsorge zur Erkennung von Rezidiven und Zweitkarzinomen."
+    },
+    {
+      "katalog_id": "med-chemo-platin",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Eine adjuvante Chemotherapie ist im Stadium IA nicht indiziert; sie wird ab Stadium II empfohlen."
+    },
+    {
+      "katalog_id": "med-chemo-immun-nsclc",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Palliative Systemtherapie anstelle einer kurativen Operation würde Heilungschancen vergeben."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Hämoptysen bei Rauchern",
+      "warum": "Immer CT und Bronchoskopie; nicht als Bronchitis abtun."
+    },
+    {
+      "hinweis": "Operabilität prüfen",
+      "warum": "FEV1 und DLCO, bei Grenzbefunden Spiroergometrie."
+    }
+  ],
+  "musterloesung": "Ein 66-jähriger Raucher mit COPD hat Blutfäden im Auswurf. CT und Bronchoskopie zeigen ein 2,8 cm großes Plattenepithelkarzinom im linken Oberlappen; das PET/CT ergibt keine Lymphknoten- oder Fernmetastasen (Stadium IA3). Die Lungenfunktion erlaubt eine Lobektomie mit systematischer Lymphknotendissektion; bei Inoperabilität wäre die stereotaktische Bestrahlung die Alternative. Eine adjuvante Chemotherapie ist im Stadium IA nicht indiziert. Rauchstopp ist Teil der Therapie.",
+  "merksatz": "Frühes NSCLC: PET/CT und Lungenfunktion vor kurativer Lobektomie; Stereotaxie, wenn nicht operabel.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Prävention, Diagnostik, Therapie und Nachsorge des Lungenkarzinoms (AWMF 020-007OL), Version 4.0",
+      "herausgeber": "Leitlinienprogramm Onkologie (DKG, Deutsche Krebshilfe, AWMF)",
+      "jahr": 2025,
+      "url": "https://register.awmf.org/de/leitlinien/detail/020-007OL"
+    }
+  ],
+  "stand": "2026-12"
+}

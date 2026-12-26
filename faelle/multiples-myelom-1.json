@@ -1,0 +1,323 @@
+{
+  "schema": 1,
+  "id": "multiples-myelom-1",
+  "kurztitel": "Rückenschmerzen, Durst und Müdigkeit bei einem Rentner",
+  "krankheitsname": "Multiples Myelom IgG-Kappa mit Hyperkalzämie, Niereninsuffizienz, Anämie und Osteolysen (R-ISS II)",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Hämatologie",
+    "Onkologie",
+    "Nephrologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 69,
+    "geschlecht": "m",
+    "gewicht_kg": 78,
+    "setting": "Hausarztpraxis",
+    "vorstellung": "Ein 69-jähriger Mann klagt seit drei Monaten über Rückenschmerzen, die auch nachts nicht besser werden. Seit zwei Wochen habe er ständig Durst, sei verstopft und sehr müde.",
+    "leitsymptome": [
+      "Rückenschmerzen",
+      "Polydipsie",
+      "Abgeschlagenheit"
+    ],
+    "vitalwerte": {
+      "RR": "138/82 mmHg",
+      "HF": "88/min",
+      "AF": "16/min",
+      "SpO2": "97 %",
+      "Temp": "36,9 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Die Schmerzen sitzen in der Lendenwirbelsäule und im Becken, nehmen bei Belastung zu und sind nachts besonders lästig. Kein Unfall.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vegetativ",
+      "antwort": "Durst, viel Wasserlassen, Verstopfung, 4 kg Gewichtsverlust, häufig Infekte im letzten Winter.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Seit sechs Wochen Ibuprofen 600 mg 3 × täglich gegen die Rückenschmerzen, sonst nichts.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Keine bekannt. Bisher keine Nierenerkrankung."
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Rentner, früher Schreiner. Nichtraucher, kaum Alkohol."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-wirbelsaeule",
+      "befund": "Klopfschmerz über LWK 2 bis 4 und dem Becken, keine neurologischen Ausfälle.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Blass, leicht exsikkiert, verlangsamt.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Kraft, Sensibilität und Reflexe an den Beinen seitengleich regelrecht, kein Harnverhalt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Weich, keine Organvergrößerung."
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Keine Lymphknotenvergrößerung."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 9.4,
+        "p-mcv": 92,
+        "p-leuko": 5.1,
+        "p-thrombo": 165
+      },
+      "bewertung": "obligat",
+      "begruendung": "Normozytäre Anämie ist ein CRAB-Kriterium."
+    },
+    {
+      "katalog_id": "lab-calcium",
+      "wert": 2.95,
+      "bewertung": "obligat",
+      "begruendung": "Hyperkalzämie ist ein CRAB-Kriterium und erklärt Durst, Obstipation und Verlangsamung."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 2.3,
+        "p-harnstoff": 72
+      },
+      "bewertung": "obligat",
+      "begruendung": "Niereninsuffizienz durch Leichtketten-Zylinder, Hyperkalzämie und NSAR."
+    },
+    {
+      "katalog_id": "lab-elektrophorese",
+      "befund": "Schmalbasiger M-Gradient in der Gamma-Fraktion, 4,8 g/dl; übrige Fraktionen vermindert.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Erster Suchtest auf ein monoklonales Protein."
+    },
+    {
+      "katalog_id": "lab-immunfixation",
+      "befund": "Serum: monoklonales IgG-Kappa. Urin: freie Kappa-Leichtketten (Bence-Jones-Proteinurie).",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Typisiert das Paraprotein in Serum und Urin."
+    },
+    {
+      "katalog_id": "lab-leichtketten",
+      "werte": {
+        "p-kappa": 820,
+        "p-lambda": 9,
+        "p-klratio": 91
+      },
+      "bewertung": "obligat",
+      "begruendung": "Freie Leichtketten mit Quotient gehören zur Basisdiagnostik und dienen der Verlaufskontrolle."
+    },
+    {
+      "katalog_id": "hist-knochenmark",
+      "befund": "35 % monoklonale Plasmazellen (Kappa-restringiert). FISH: kein Hochrisiko-Befund.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Sichert die klonale Plasmazellvermehrung; Zytogenetik (FISH) bestimmt das Risiko."
+    },
+    {
+      "katalog_id": "bild-ldct-skelett",
+      "befund": "Multiple Osteolysen in Schädel, LWK 3 und Becken, keine Frakturen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Ganzkörper-Low-Dose-CT ist Standard zur Suche nach Osteolysen und ersetzt das konventionelle Röntgen."
+    },
+    {
+      "katalog_id": "lab-b2m",
+      "wert": 6.1,
+      "bewertung": "obligat",
+      "begruendung": "Beta-2-Mikroglobulin und Albumin ergeben das ISS-Stadium, zusammen mit LDH und Zytogenetik das R-ISS."
+    },
+    {
+      "katalog_id": "lab-eiweiss",
+      "werte": {
+        "p-eiweiss": 10.2,
+        "p-albumin": 3.2
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Hohes Gesamteiweiß bei niedrigem Albumin ist typisch."
+    },
+    {
+      "katalog_id": "lab-immunglobuline",
+      "werte": {
+        "p-igg": 52,
+        "p-iga": 0.3,
+        "p-igm": 0.2
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Zeigt die Suppression der übrigen Immunglobuline (Infektanfälligkeit)."
+    },
+    {
+      "katalog_id": "lab-ldh",
+      "wert": 230,
+      "bewertung": "sinnvoll",
+      "begruendung": "Prognosemarker im R-ISS."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 136,
+        "p-k": 4.6,
+        "p-cl": 101
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Begleitende Elektrolytstörungen bei Exsikkose."
+    },
+    {
+      "katalog_id": "bild-ct-staging",
+      "befund": "Osteolysen, sonst unauffällig.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ein CT mit jodhaltigem Kontrastmittel bringt keinen Zusatznutzen und belastet die bereits eingeschränkte Niere."
+    },
+    {
+      "katalog_id": "bild-skelettszinti",
+      "befund": "Keine eindeutigen Mehranreicherungen.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Osteolysen beim Myelom reichern in der Szintigraphie oft nicht an; die Methode ist ungeeignet."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Knochenmetastasen eines Prostatakarzinoms",
+      "spricht_dagegen": "Osteolytische statt osteoblastische Herde, M-Gradient und Plasmazellinfiltration im Knochenmark."
+    },
+    {
+      "name": "Primärer Hyperparathyreoidismus",
+      "spricht_dagegen": "Hyperkalzämie mit Paraprotein, Anämie und Osteolysen; PTH wäre supprimiert."
+    },
+    {
+      "name": "MGUS",
+      "spricht_dagegen": "Endorganschäden (CRAB) und über 10 % klonale Plasmazellen schließen ein MGUS aus."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-nacl-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "2–3 l/Tag nach Bilanz und Herzfunktion",
+      "begruendung": "Volumengabe ist die erste Maßnahme bei Hyperkalzämie und Leichtketten-Nephropathie."
+    },
+    {
+      "katalog_id": "med-myelom-induktion",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "z. B. Daratumumab, Bortezomib, Lenalidomid (nierenadaptiert), Dexamethason",
+      "begruendung": "Bei symptomatischem Myelom wird sofort behandelt; die Vierfachinduktion senkt rasch die Leichtkettenlast und schützt die Niere."
+    },
+    {
+      "katalog_id": "med-denosumab",
+      "bewertung": "obligat",
+      "alternativgruppe": "Knochenschutz",
+      "dosierung": "120 mg s.c. alle 4 Wochen, mit Calcium und Vitamin D nach Normalisierung des Calciums",
+      "begruendung": "Knochenschutztherapie bei Osteolysen und Hyperkalzämie; bei eingeschränkter Nierenfunktion ist Denosumab dem Bisphosphonat vorzuziehen."
+    },
+    {
+      "katalog_id": "med-zoledronat",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Knochenschutz",
+      "dosierung": "4 mg reduziert nach Clearance, alle 4 Wochen",
+      "begruendung": "Alternative mit Dosisanpassung an die Kreatinin-Clearance; bei Clearance unter 30 ml/min nicht empfohlen."
+    },
+    {
+      "katalog_id": "allg-zahnstatus",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Vor Bisphosphonat oder Denosumab Zahnsanierung, um Kieferosteonekrosen vorzubeugen."
+    },
+    {
+      "katalog_id": "ein-asct",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": "Melphalan 200 mg/m², bei Niereninsuffizienz reduziert",
+      "begruendung": "Bei fitten Patienten bis etwa 70 Jahre folgt der Induktion eine Hochdosistherapie mit autologer Stammzelltransplantation."
+    },
+    {
+      "katalog_id": "allg-tumorboard",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Abstimmung von Induktion, Transplantation und supportiver Therapie."
+    },
+    {
+      "katalog_id": "med-ibuprofen-po",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "NSAR verschlechtern die Nierenfunktion beim Myelom erheblich und müssen abgesetzt werden."
+    },
+    {
+      "katalog_id": "med-furosemid-iv",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Schleifendiuretika gehören nicht zur Routinetherapie der Hyperkalzämie und verschlimmern den Volumenmangel."
+    },
+    {
+      "katalog_id": "med-metamizol-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": "1 g bis 4 × täglich",
+      "begruendung": "Analgesie ohne Nierenschaden als Ersatz für das NSAR."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Keine NSAR beim Myelom",
+      "warum": "Leichtketten, Hyperkalzämie und NSAR addieren sich zum akuten Nierenversagen."
+    },
+    {
+      "hinweis": "Kieferosteonekrose",
+      "warum": "Unter Bisphosphonaten und Denosumab; vor Beginn zahnärztliche Kontrolle, invasive Zahnbehandlungen vermeiden."
+    },
+    {
+      "hinweis": "Infektanfälligkeit",
+      "warum": "Antikörpermangel und Therapie erhöhen das Infektrisiko; Impfungen und Prophylaxen prüfen."
+    }
+  ],
+  "musterloesung": "Rückenschmerzen, Hyperkalzämie, Niereninsuffizienz und normozytäre Anämie bei einem älteren Mann sind die klassischen CRAB-Kriterien. Elektrophorese und Immunfixation zeigen ein IgG-Kappa-Paraprotein mit Bence-Jones-Proteinurie, das Knochenmark 35 % klonale Plasmazellen, das Low-Dose-CT multiple Osteolysen. Therapie: Volumen, Absetzen des NSAR, sofortige Induktion mit einer Vierfachkombination, Knochenschutz (bei Niereninsuffizienz bevorzugt Denosumab) nach Zahnkontrolle und bei Eignung autologe Stammzelltransplantation.",
+  "merksatz": "CRAB = Calcium hoch, Renal (Niere), Anämie, Bone (Osteolysen); ein Kriterium plus klonale Plasmazellen genügt für die Therapieindikation.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Diagnostik, Therapie und Nachsorge für Patienten mit monoklonaler Gammopathie unklarer Signifikanz (MGUS) oder Multiplem Myelom (AWMF 018-035OL), Version 1.0",
+      "herausgeber": "Leitlinienprogramm Onkologie (DKG, Deutsche Krebshilfe, AWMF)",
+      "jahr": 2022,
+      "url": "https://www.leitlinienprogramm-onkologie.de/leitlinien/multiples-myelom/"
+    },
+    {
+      "titel": "Onkopedia-Leitlinie Multiples Myelom",
+      "herausgeber": "DGHO",
+      "url": "https://www.onkopedia.com/de/onkopedia/guidelines/multiples-myelom"
+    }
+  ],
+  "stand": "2026-12"
+}

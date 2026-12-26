@@ -1,0 +1,237 @@
+{
+  "schema": 1,
+  "id": "lymphom-2",
+  "kurztitel": "Rasch wachsende Schwellung in der Leiste und Fieber",
+  "krankheitsname": "Diffuses großzelliges B-Zell-Lymphom, Stadium IIIB, IPI hoch-intermediär",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Hämatologie",
+    "Onkologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 68,
+    "geschlecht": "m",
+    "gewicht_kg": 82,
+    "setting": "Hämatologische Ambulanz",
+    "vorstellung": "Ein 68-jähriger Mann bemerkt seit vier Wochen eine rasch größer werdende, harte Schwellung in der rechten Leiste. Dazu Fieber am Abend und starkes Schwitzen in der Nacht.",
+    "leitsymptome": [
+      "rasch wachsende Lymphknoten",
+      "Fieber",
+      "Nachtschweiß"
+    ],
+    "vitalwerte": {
+      "RR": "128/76 mmHg",
+      "HF": "96/min",
+      "AF": "18/min",
+      "SpO2": "96 %",
+      "Temp": "38,4 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vegetativ",
+      "antwort": "Abends Fieber bis 38,6 °C, nächtliches Schwitzen, 7 kg Gewichtsverlust in zwei Monaten.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Leistenschwellung in vier Wochen auf Faustgröße gewachsen, leichtes Druckgefühl.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Vor Jahren Hepatitis B in der Vorgeschichte (Auskunft unsicher), Typ-2-Diabetes.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Metformin."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Rechts inguinal 6 cm großes, derbes Lymphknotenkonglomerat, links axillär 2 cm Lymphknoten.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Milz 2 cm unter dem Rippenbogen tastbar.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Zervikal unauffällig."
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Leicht reduzierter Allgemeinzustand, ECOG 1.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "hist-lk-exstirpation",
+      "befund": "Diffuses großzelliges B-Zell-Lymphom (CD20 positiv), Ki-67 80 %, keine MYC/BCL2-Translokation.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Histologie mit Immunhistochemie und Molekulardiagnostik."
+    },
+    {
+      "katalog_id": "bild-pet-ct",
+      "befund": "Lymphknotenbefall inguinal, iliakal, retroperitoneal und axillär beidseits des Zwerchfells, Milzbefall.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Staging und Ausgangsbefund für die Ansprechkontrolle."
+    },
+    {
+      "katalog_id": "lab-ldh",
+      "wert": 480,
+      "bewertung": "obligat",
+      "begruendung": "LDH ist Teil des Internationalen Prognostischen Index."
+    },
+    {
+      "katalog_id": "lab-hepatitis",
+      "befund": "HBsAg negativ, Anti-HBc positiv, HBV-DNA nicht nachweisbar (ausgeheilte Hepatitis B).",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Vor Rituximab muss eine Hepatitis-B-Infektion ausgeschlossen werden, weil sie reaktivieren und fulminant verlaufen kann."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 11.8,
+        "p-leuko": 7.4,
+        "p-thrombo": 210
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausgangswerte."
+    },
+    {
+      "katalog_id": "lab-harnsaeure",
+      "wert": 8.1,
+      "bewertung": "sinnvoll",
+      "begruendung": "Hohe Tumorlast: Risiko eines Tumorlysesyndroms."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 1.1,
+        "p-harnstoff": 40
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausgangswert."
+    },
+    {
+      "katalog_id": "dia-echo",
+      "befund": "LVEF 58 %.",
+      "bewertung": "obligat",
+      "begruendung": "Vor Anthrazyklin."
+    },
+    {
+      "katalog_id": "lab-hiv",
+      "befund": "Negativ.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Bei Lymphomen HIV-Status bestimmen."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Hodgkin-Lymphom",
+      "spricht_dagegen": "CD20-positive große B-Zellen statt Reed-Sternberg-Zellen, höheres Alter."
+    },
+    {
+      "name": "Metastasen eines soliden Tumors",
+      "spricht_dagegen": "Lymphatische Marker positiv."
+    },
+    {
+      "name": "Follikuläres Lymphom",
+      "spricht_dagegen": "Diffuses Wachstum großer Zellen, Ki-67 80 %, rasches Wachstum."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-tumorboard",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Therapieplanung."
+    },
+    {
+      "katalog_id": "med-r-chop",
+      "bewertung": "obligat",
+      "alternativgruppe": "Erstlinien-Immunchemotherapie",
+      "dosierung": "6 Zyklen alle 3 Wochen",
+      "begruendung": "Standard der Erstlinie; bei höherem Risiko ist Polatuzumab-Vedotin plus R-CHP eine Alternative."
+    },
+    {
+      "katalog_id": "med-allopurinol",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": "300 mg täglich ab Beginn",
+      "begruendung": "Prophylaxe des Tumorlysesyndroms bei hoher Tumorlast, dazu ausreichend Flüssigkeit."
+    },
+    {
+      "katalog_id": "allg-laborkontrollen",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Anti-HBc-Positivität HBV-DNA-Kontrollen oder antivirale Prophylaxe (z. B. Entecavir) unter Rituximab."
+    },
+    {
+      "katalog_id": "ein-port",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Venöser Zugang."
+    },
+    {
+      "katalog_id": "ein-radiatio",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei PET-positiven Resten oder Bulk nach Chemotherapie."
+    },
+    {
+      "katalog_id": "med-prednisolon-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": "100 mg täglich für 5–7 Tage",
+      "begruendung": "Vorphase mit Prednison bei älteren Patienten mit hoher Tumorlast senkt Toxizität des ersten Zyklus."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Aggressives Lymphom, potenziell heilbar, darf nicht abgewartet werden."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Hepatitis-B-Reaktivierung unter Rituximab",
+      "warum": "Vor jeder Anti-CD20-Therapie HBV-Serologie; bei Anti-HBc-Positivität Prophylaxe oder engmaschige DNA-Kontrollen."
+    },
+    {
+      "hinweis": "Tumorlysesyndrom",
+      "warum": "Hohe Tumorlast, erhöhte Harnsäure und LDH: Hydrierung und Harnsäuresenkung."
+    }
+  ],
+  "musterloesung": "Ein 68-Jähriger mit rasch wachsendem Leistenkonglomerat, B-Symptomen und Splenomegalie hat ein diffuses großzelliges B-Zell-Lymphom. Das PET/CT zeigt Befall beiderseits des Zwerchfells mit Milz (Stadium IIIB). Alter über 60, Stadium III und erhöhte LDH ergeben einen IPI von 3 (hoch-intermediär). Vor Rituximab zeigt die Serologie eine ausgeheilte Hepatitis B, daher antivirale Prophylaxe oder DNA-Monitoring. Therapie: Vorphase mit Prednison, sechs Zyklen R-CHOP (alternativ Pola-R-CHP), Tumorlyseprophylaxe, Echokardiographie vor Anthrazyklin.",
+  "merksatz": "Vor jedem Rituximab: Hepatitis-B-Serologie.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Diagnostik, Therapie und Nachsorge für erwachsene Patient*innen mit einem diffusen großzelligen B-Zell-Lymphom und verwandten Entitäten (AWMF 018-038OL), Version 1.0",
+      "herausgeber": "Leitlinienprogramm Onkologie (DKG, Deutsche Krebshilfe, AWMF)",
+      "jahr": 2022,
+      "url": "https://register.awmf.org/de/leitlinien/detail/018-038OL"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -1,0 +1,198 @@
+{
+  "schema": 1,
+  "id": "acanthosis-nigricans-maligna-3",
+  "kurztitel": "Die dunklen Hautstellen kommen zurück",
+  "krankheitsname": "Wiederauftreten einer Acanthosis nigricans maligna als Zeichen eines Rezidivs des Magenkarzinoms",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Dermatologie",
+    "Onkologie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 57,
+    "geschlecht": "w",
+    "gewicht_kg": 60,
+    "setting": "Onkologische Nachsorge",
+    "vorstellung": "Eine 57-jährige Frau kommt zur Nachsorge. Vor zwei Jahren wurde ihr wegen Magenkrebs der Magen entfernt. Damals hatte sie dunkle, samtige Haut in den Achseln, die nach der Operation verschwunden war. Seit einigen Wochen kommt sie zurück.",
+    "leitsymptome": [
+      "erneute Hyperpigmentierung",
+      "Völlegefühl"
+    ],
+    "vitalwerte": {
+      "RR": "122/76 mmHg",
+      "HF": "86/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,8 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-voroperationen",
+      "antwort": "Vor zwei Jahren Gastrektomie mit perioperativer Chemotherapie wegen eines Siegelringzellkarzinoms; damals Acanthosis nigricans, die sich danach zurückbildete.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Seit sechs Wochen wieder dunkle, raue Haut in den Achseln, Völlegefühl und Bauchumfang etwas größer.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vegetativ",
+      "antwort": "3 kg Gewichtsverlust trotz Zusatznahrung.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Postmenopausal."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Erneute samtige Hyperpigmentierung axillär und nuchal.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Geringer Aszites, keine Resistenz.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Kein Virchow-Lymphknoten."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-ct-staging",
+      "befund": "Peritoneale Knötchen, geringer Aszites, beidseits vergrößerte Ovarien (Verdacht auf Krukenberg-Metastasen).",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Rezidivsuche."
+    },
+    {
+      "katalog_id": "dia-aszitespunktion",
+      "befund": "Siegelringzellen in der Zytologie.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Sicherung der Peritonealkarzinose."
+    },
+    {
+      "katalog_id": "lab-ca199",
+      "wert": 210,
+      "bewertung": "sinnvoll",
+      "begruendung": "Bei Magenkarzinom als Verlaufsmarker nutzbar, wenn er initial erhöht war."
+    },
+    {
+      "katalog_id": "mol-tumor",
+      "befund": "HER2 negativ, Claudin 18.2 positiv, PD-L1 CPS 2.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Vor palliativer Therapie HER2, PD-L1, MSI und Claudin 18.2."
+    },
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 88,
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausschluss einer Insulinresistenz."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Postoperativer Diabetes mit Insulinresistenz",
+      "spricht_dagegen": "Normaler Blutzucker, Peritonealkarzinose nachgewiesen."
+    },
+    {
+      "name": "Medikamentöse Ursache",
+      "spricht_dagegen": "Keine neuen Medikamente."
+    },
+    {
+      "name": "Primäres Ovarialkarzinom",
+      "spricht_dagegen": "Siegelringzellen und bekanntes Magenkarzinom sprechen für Krukenberg-Metastasen."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-tumorboard",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Palliatives Konzept."
+    },
+    {
+      "katalog_id": "med-chemo-platin",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Palliative Chemotherapie mit Platin/Fluoropyrimidin, bei Claudin-18.2-Positivität mit Zolbetuximab, bei PD-L1-Expression mit Checkpoint-Inhibitor."
+    },
+    {
+      "katalog_id": "allg-palliativ",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Frühe palliativmedizinische Begleitung."
+    },
+    {
+      "katalog_id": "ein-parazentese",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei symptomatischem Aszites."
+    },
+    {
+      "katalog_id": "med-hydrocortison-topisch",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ohne Wirkung."
+    },
+    {
+      "katalog_id": "ein-gastrektomie",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Magen bereits entfernt; im Rezidiv keine Indikation zur Resektion."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Paraneoplasie als Verlaufsmarker",
+      "warum": "Das Wiederauftreten nach Rückbildung ist ein Hinweis auf ein Rezidiv."
+    },
+    {
+      "hinweis": "Krukenberg-Tumoren",
+      "warum": "Ovarialmetastasen eines Siegelringzellkarzinoms."
+    }
+  ],
+  "musterloesung": "Bei einer Frau mit Gastrektomie wegen eines Siegelringzellkarzinoms tritt die damals rückläufige Acanthosis nigricans wieder auf. CT und Aszitespunktion zeigen ein peritoneales Rezidiv mit Krukenberg-Metastasen. Die Paraneoplasie folgt dem Tumorverlauf. Therapie ist palliativ systemisch nach molekularem Profil, begleitet von Palliativmedizin.",
+  "merksatz": "Acanthosis nigricans maligna verläuft parallel zum Tumor: Rückbildung nach Therapie, Wiederkehr beim Rezidiv.",
+  "quellen": [
+    {
+      "titel": "Paraneoplasien der Haut. Internist 2018;59:134–144",
+      "herausgeber": "Springer",
+      "jahr": 2018,
+      "url": "https://doi.org/10.1007/s00108-017-0372-3"
+    },
+    {
+      "titel": "Böhm M et al. Acanthosis nigricans, Papillomatosis mucosae und „tripe palms“ bei einem Patienten mit metastasiertem Magenkarzinom. Dtsch Med Wochenschr 2006;131:1209–1213",
+      "herausgeber": "Thieme",
+      "jahr": 2006,
+      "url": "https://doi.org/10.1055/s-2006-941753"
+    },
+    {
+      "titel": "S3-Leitlinie Diagnostik und Therapie der Adenokarzinome des Magens und ösophagogastralen Übergangs (AWMF 032-009OL), Version 3.1",
+      "herausgeber": "Leitlinienprogramm Onkologie (DKG, Deutsche Krebshilfe, AWMF)",
+      "jahr": 2025,
+      "url": "https://register.awmf.org/de/leitlinien/detail/032-009OL"
+    }
+  ],
+  "stand": "2026-12"
+}

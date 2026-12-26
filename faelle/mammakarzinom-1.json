@@ -1,0 +1,249 @@
+{
+  "schema": 1,
+  "id": "mammakarzinom-1",
+  "kurztitel": "Einladung zur Abklärung nach dem Mammographie-Screening",
+  "krankheitsname": "Invasives Mammakarzinom (NST) links, cT1c cN0, HR-positiv, HER2-negativ, G1",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Gynäkologie",
+    "Onkologie",
+    "Radiologie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 62,
+    "geschlecht": "w",
+    "gewicht_kg": 74,
+    "setting": "Brustzentrum",
+    "vorstellung": "Eine 62-jährige Frau wurde nach der Screening-Mammographie zur Abklärung eingeladen. Sie selbst hat nichts getastet und fühlt sich gesund.",
+    "leitsymptome": [
+      "Auffälliger Screeningbefund"
+    ],
+    "vitalwerte": {
+      "RR": "128/80 mmHg",
+      "HF": "72/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,5 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Keine Beschwerden, keine Sekretion aus der Brustwarze, nichts getastet.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Menopause mit 52. Nie Hormonersatztherapie. Zwei Kinder, erste Geburt mit 28, jeweils gestillt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Keine Brust- oder Eierstockkrebsfälle in der Familie.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Hypothyreose, sonst gesund."
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "L-Thyroxin 50 µg."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Guter Allgemeinzustand."
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Brusthaut beidseits unauffällig, keine Einziehung, keine Rötung.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Axilläre und supraklavikuläre Lymphknoten beidseits nicht tastbar.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Unauffällig."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-mammographie",
+      "befund": "Links oben außen 1,3 cm großer, spikulierter Herdbefund (BI-RADS 5).",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Die Mammographie ist die Basis der Abklärung; Zusatzaufnahmen klären den Screeningbefund."
+    },
+    {
+      "katalog_id": "bild-sono-mamma",
+      "befund": "Echoarmer, unscharf begrenzter Herd 1,2 cm mit dorsaler Schallauslöschung; axilläre Lymphknoten unauffällig.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Ergänzt die Mammographie und untersucht die Axilla."
+    },
+    {
+      "katalog_id": "hist-stanzbiopsie",
+      "befund": "Invasives Karzinom ohne speziellen Typ (NST), G1, Östrogenrezeptor 90 %, Progesteronrezeptor 60 %, HER2 negativ (Score 0), Ki-67 8 %.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Vor jeder Therapie wird der Befund minimalinvasiv histologisch gesichert; Rezeptorstatus und Ki-67 bestimmen die Systemtherapie."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 13.5,
+        "p-leuko": 6.0,
+        "p-thrombo": 250
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Präoperativ."
+    },
+    {
+      "katalog_id": "bild-ct-staging",
+      "befund": "Keine Metastasen.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei kleinem Tumor ohne klinischen Lymphknotenbefall und niedrigem Risiko ist ein Ganzkörperstaging nicht empfohlen."
+    },
+    {
+      "katalog_id": "bild-skelettszinti",
+      "befund": "Keine Metastasen.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Siehe CT: kein Staging bei niedrigem Risiko."
+    },
+    {
+      "katalog_id": "lab-ca125",
+      "wert": 10,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Tumormarker haben in der Primärdiagnostik keinen Stellenwert."
+    },
+    {
+      "katalog_id": "bild-mrt-mamma",
+      "befund": "Unifokaler Befund links.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ein präoperatives MRT ist nur in besonderen Situationen indiziert, etwa bei lobulärem Karzinom oder Diskrepanz der Befunde."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Fibroadenom",
+      "spricht_dagegen": "Spikulierter Herd mit Schallschatten, Histologie invasiv."
+    },
+    {
+      "name": "Radiäre Narbe",
+      "spricht_dagegen": "Histologie zeigt invasives Karzinom, keine benigne sklerosierende Läsion."
+    },
+    {
+      "name": "Fettgewebsnekrose",
+      "spricht_dagegen": "Kein Trauma, keine Operation, Histologie maligne."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-tumorboard",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Therapieplanung prä- und postoperativ im Tumorboard des Brustzentrums."
+    },
+    {
+      "katalog_id": "ein-bet",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Tumorfreier Resektionsrand („no ink on tumor“)",
+      "begruendung": "Brusterhaltung mit anschließender Bestrahlung ist bei kleinem, unifokalem Tumor gleichwertig zur Mastektomie."
+    },
+    {
+      "katalog_id": "ein-sentinel",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei klinisch unauffälliger Axilla wird der Lymphknotenstatus über die Wächterlymphknotenbiopsie bestimmt."
+    },
+    {
+      "katalog_id": "ein-radiatio",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "z. B. hypofraktioniert 40 Gy in 15 Fraktionen",
+      "begruendung": "Nach brusterhaltender Operation senkt die Bestrahlung das Lokalrezidivrisiko deutlich."
+    },
+    {
+      "katalog_id": "med-aromatasehemmer",
+      "bewertung": "obligat",
+      "alternativgruppe": "Endokrine Therapie",
+      "dosierung": "Letrozol 2,5 mg täglich für mindestens 5 Jahre",
+      "begruendung": "Endokrine Therapie bei Hormonrezeptor-Positivität; postmenopausal bevorzugt Aromatasehemmer."
+    },
+    {
+      "katalog_id": "med-tamoxifen",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Endokrine Therapie",
+      "dosierung": "20 mg täglich",
+      "begruendung": "Alternative bei Unverträglichkeit des Aromatasehemmers."
+    },
+    {
+      "katalog_id": "allg-nachsorge",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Klinische Nachsorge und jährliche Mammographie."
+    },
+    {
+      "katalog_id": "ein-mastektomie",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei kleinem unifokalem Tumor besteht keine Indikation zur Mastektomie."
+    },
+    {
+      "katalog_id": "med-chemo-mamma",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Luminal-A-artigem Tumor (G1, niedriges Ki-67, N0) ist der Nutzen einer Chemotherapie gering."
+    },
+    {
+      "katalog_id": "med-trastuzumab",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ohne HER2-Überexpression wirkt Trastuzumab nicht, birgt aber Kardiotoxizität."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Knochengesundheit unter Aromatasehemmer",
+      "warum": "Aromatasehemmer senken die Knochendichte; vor Beginn und im Verlauf Osteoporoserisiko prüfen."
+    },
+    {
+      "hinweis": "Histologie vor Therapie",
+      "warum": "Jede suspekte Läsion wird vor der Operation stanzbioptisch gesichert."
+    }
+  ],
+  "musterloesung": "Bei einer 62-Jährigen zeigt die Screening-Mammographie einen spikulierten 1,3-cm-Herd (BI-RADS 5). Sonographie und Stanzbiopsie ergeben ein invasives NST-Karzinom G1, hormonrezeptorpositiv, HER2-negativ mit niedrigem Ki-67, ohne Lymphknotenverdacht. Ein Ganzkörperstaging ist bei diesem niedrigen Risiko nicht nötig. Therapie: brusterhaltende Operation mit Wächterlymphknotenbiopsie, Bestrahlung der Brust und endokrine Therapie mit einem Aromatasehemmer über mindestens fünf Jahre.",
+  "merksatz": "Rezeptorstatus und HER2 entscheiden die Systemtherapie: HR-positiv heißt endokrin, HER2-positiv heißt Anti-HER2.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Früherkennung, Diagnostik, Therapie und Nachsorge des Mammakarzinoms (AWMF 032-045OL), Version 5.1",
+      "herausgeber": "Leitlinienprogramm Onkologie (DKG, Deutsche Krebshilfe, AWMF)",
+      "jahr": 2026,
+      "url": "https://register.awmf.org/de/leitlinien/detail/032-045OL"
+    },
+    {
+      "titel": "AGO-Empfehlungen Diagnostik und Therapie früher und fortgeschrittener Mammakarzinome, Version 2025",
+      "herausgeber": "AGO Kommission Mamma",
+      "jahr": 2025,
+      "url": "https://www.ago-online.de/leitlinien-empfehlungen/leitlinien-empfehlungen/kommission-mamma"
+    }
+  ],
+  "stand": "2026-12"
+}

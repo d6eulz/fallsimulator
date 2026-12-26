@@ -1,0 +1,225 @@
+{
+  "schema": 1,
+  "id": "lynch-syndrom-1",
+  "kurztitel": "Darmkrebs mit 38 und eine auffällige Familie",
+  "krankheitsname": "Lynch-Syndrom (pathogene MLH1-Variante) mit Kolonkarzinom des Colon ascendens",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Gastroenterologie",
+    "Humangenetik",
+    "Onkologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 38,
+    "geschlecht": "m",
+    "gewicht_kg": 80,
+    "setting": "Viszeralchirurgische Klinik",
+    "vorstellung": "Bei einem 38-jährigen Mann wurde wegen Blutarmut und Bauchschmerzen eine Darmspiegelung gemacht. Dabei fand sich ein Tumor im aufsteigenden Dickdarm. Er fragt, warum er schon so jung Darmkrebs habe.",
+    "leitsymptome": [
+      "Anämie",
+      "rechtsseitige Bauchschmerzen"
+    ],
+    "vitalwerte": {
+      "RR": "126/80 mmHg",
+      "HF": "82/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,7 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Vater mit 45 Jahren Darmkrebs, Tante väterlicherseits mit 49 Jahren Gebärmutterkrebs, Großvater väterlicherseits Magenkrebs.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Seit Monaten müde, ziehende Schmerzen rechts im Bauch."
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Keine. Keine chronisch-entzündliche Darmerkrankung.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine."
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Ingenieur, zwei Kinder (8 und 11 Jahre).",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Weich, leichter Druckschmerz im rechten Mittelbauch, keine Resistenz.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Blass, sonst gut.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Keine Talgdrüsentumoren, keine Café-au-lait-Flecken."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "mol-msi",
+      "befund": "Verlust von MLH1 und PMS2 (dMMR), hochgradig mikrosatelliteninstabil; BRAF-Wildtyp, keine MLH1-Promotormethylierung.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Jedes kolorektale Karzinom wird auf MMR-Defizienz untersucht; bei Verlust von MLH1 zusätzlich BRAF oder MLH1-Promotormethylierung, um sporadische Fälle abzugrenzen."
+    },
+    {
+      "katalog_id": "gen-keimbahn",
+      "befund": "Pathogene Keimbahnvariante im MLH1-Gen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Bei dMMR ohne Hinweis auf sporadische Genese und erfüllten Amsterdam-Kriterien Keimbahntestung nach Beratung."
+    },
+    {
+      "katalog_id": "bild-ct-staging",
+      "befund": "Tumor im Colon ascendens mit zwei vergrößerten regionären Lymphknoten, keine Fernmetastasen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Präoperatives Staging."
+    },
+    {
+      "katalog_id": "lab-cea",
+      "wert": 3.2,
+      "bewertung": "obligat",
+      "begruendung": "Präoperativer Ausgangswert."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 10.6,
+        "p-mcv": 76,
+        "p-leuko": 6.8,
+        "p-thrombo": 390
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Anämie."
+    },
+    {
+      "katalog_id": "endo-gastroskopie",
+      "befund": "Unauffällig, kein H. pylori.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Lynch-Patienten haben ein erhöhtes Magen- und Dünndarmkarzinomrisiko; ÖGD mit H.-pylori-Diagnostik."
+    },
+    {
+      "katalog_id": "lab-ca199",
+      "wert": 15,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Kein Stellenwert."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Sporadisches MSI-Karzinom",
+      "spricht_dagegen": "Keine MLH1-Promotormethylierung, BRAF-Wildtyp, Keimbahnvariante nachgewiesen, junges Alter, Familiengeschichte."
+    },
+    {
+      "name": "Familiäre adenomatöse Polyposis",
+      "spricht_dagegen": "Keine Polyposis in der Koloskopie."
+    },
+    {
+      "name": "Familiäres kolorektales Karzinom Typ X",
+      "spricht_dagegen": "Dieses Syndrom ist mikrosatellitenstabil; hier dMMR mit MLH1-Variante."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-tumorboard",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Planung von Operation und Folgetherapie."
+    },
+    {
+      "katalog_id": "ein-kolonresektion",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Hemikolektomie rechts oder subtotale Kolektomie nach Abwägung",
+      "begruendung": "Onkologische Resektion; bei jungen Lynch-Patienten kann eine erweiterte Kolektomie wegen des hohen metachronen Risikos diskutiert werden."
+    },
+    {
+      "katalog_id": "allg-humangenetik",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Beratung zu Vererbung, Risiken und Folgen für Angehörige."
+    },
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Erstgradige Verwandte (Geschwister, Kinder ab 18) können sich prädiktiv testen lassen; Träger brauchen ab 25 Jahren Koloskopien."
+    },
+    {
+      "katalog_id": "allg-frueherkennung",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": "Koloskopie alle 1–2 Jahre",
+      "begruendung": "Lebenslang engmaschige Koloskopien und Vorsorge für weitere Lynch-Tumoren."
+    },
+    {
+      "katalog_id": "med-chemo-fluoropyrimidin",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Stadium III adjuvant oxaliplatinhaltig; 5-FU allein ist bei dMMR-Tumoren im Stadium II wirkungslos."
+    },
+    {
+      "katalog_id": "med-anti-pd1",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "dMMR-Tumoren sprechen sehr gut auf Checkpoint-Inhibitoren an; im metastasierten Stadium Erstlinie, perioperativ in Studien und Zentren."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ein Kolonkarzinom muss operiert werden."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Junges Alter bei Darmkrebs",
+      "warum": "Unter 50 Jahren immer an ein erbliches Syndrom denken und gezielt die Familie erfragen."
+    },
+    {
+      "hinweis": "Kinder nicht vor dem 18. Lebensjahr testen",
+      "warum": "Prädiktive Tests bei Minderjährigen nur, wenn sich daraus vor dem 18. Lebensjahr Konsequenzen ergeben; beim Lynch-Syndrom beginnt die Vorsorge mit 25."
+    }
+  ],
+  "musterloesung": "Ein 38-Jähriger hat ein Kolonkarzinom rechts. Vater mit Darmkrebs mit 45, Tante mit Endometriumkarzinom mit 49 und Großvater mit Magenkarzinom erfüllen die Amsterdam-II-Kriterien. Die Immunhistochemie zeigt MLH1/PMS2-Verlust ohne Promotormethylierung, die Keimbahntestung eine MLH1-Variante: Lynch-Syndrom. Neben der onkologischen Resektion und ggf. adjuvanter Therapie gehören genetische Beratung, Kaskadentestung der Angehörigen und lebenslange Koloskopien alle 1–2 Jahre dazu.",
+  "merksatz": "Darmkrebs unter 50 plus Endometrium- oder weitere Lynch-Tumoren in der Familie: MMR-Testung des Tumors, dann Keimbahndiagnostik.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Kolorektales Karzinom (AWMF 021-007OL), Kapitel Risikogruppen",
+      "herausgeber": "Leitlinienprogramm Onkologie (DKG, Deutsche Krebshilfe, AWMF)",
+      "url": "https://www.leitlinienprogramm-onkologie.de/leitlinien/kolorektales-karzinom/"
+    },
+    {
+      "titel": "Hüneburg R et al. Current recommendations for surveillance, risk reduction and therapy in Lynch syndrome patients. Z Gastroenterol 2019;57:1309–1320",
+      "herausgeber": "Thieme",
+      "jahr": 2019,
+      "url": "https://doi.org/10.1055/a-1008-9827"
+    }
+  ],
+  "stand": "2026-12"
+}

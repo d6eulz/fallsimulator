@@ -1,0 +1,244 @@
+{
+  "schema": 1,
+  "id": "lymphom-1",
+  "kurztitel": "Ein schmerzloser Knoten am Hals und nächtliches Schwitzen",
+  "krankheitsname": "Klassisches Hodgkin-Lymphom, Stadium IIB mit großem Mediastinaltumor",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Hämatologie",
+    "Onkologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 24,
+    "geschlecht": "w",
+    "gewicht_kg": 58,
+    "setting": "Hausarztpraxis",
+    "vorstellung": "Eine 24-jährige Studentin bemerkt seit sechs Wochen einen schmerzlosen Knoten links am Hals. Sie schwitzt nachts so stark, dass sie die Bettwäsche wechseln muss, und hat abgenommen.",
+    "leitsymptome": [
+      "schmerzlose Halslymphknoten",
+      "Nachtschweiß",
+      "Gewichtsverlust"
+    ],
+    "vitalwerte": {
+      "RR": "112/70 mmHg",
+      "HF": "92/min",
+      "AF": "18/min",
+      "SpO2": "97 %",
+      "Temp": "38,2 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vegetativ",
+      "antwort": "Nachtschweiß, abends Fieber bis 38,5 °C, 6 kg Gewichtsverlust (über 10 %) in drei Monaten. Juckreiz am ganzen Körper.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Seit kurzem trockener Reizhusten. Kein Halsweh, kein Zahnproblem.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Regelmäßiger Zyklus, kein Kind, möchte später Kinder.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Gesund. Mit 16 Pfeiffersches Drüsenfieber."
+    },
+    {
+      "katalog_id": "an-reise",
+      "antwort": "Keine Auslandsreisen, keine Tierkontakte."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Links zervikal und supraklavikulär mehrere gummiartige, indolente Lymphknoten bis 3 cm, miteinander verbacken.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Vesikuläres Atemgeräusch, keine Rasselgeräusche."
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Keine Hepatosplenomegalie.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Kratzspuren an Armen und Beinen.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Axillär und inguinal keine vergrößerten Lymphknoten.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "hist-lk-exstirpation",
+      "befund": "Klassisches Hodgkin-Lymphom, nodulär-sklerosierender Typ (CD30 und CD15 positive Hodgkin- und Reed-Sternberg-Zellen).",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Die Diagnose wird an einem vollständig entfernten Lymphknoten gestellt; Feinnadelpunktion reicht nicht."
+    },
+    {
+      "katalog_id": "bild-pet-ct",
+      "befund": "Stoffwechselaktive Lymphknoten links zervikal, supraklavikulär und mediastinal; Mediastinaltumor größer als ein Drittel des Thoraxdurchmessers; unterhalb des Zwerchfells kein Befall.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "PET/CT ist Standard für das Staging und die spätere Ansprechbeurteilung."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 11.4,
+        "p-leuko": 13.2,
+        "p-thrombo": 420
+      },
+      "bewertung": "obligat",
+      "begruendung": "Ausgangswerte; Leukozytose, Lymphopenie und Anämie sind Risikofaktoren."
+    },
+    {
+      "katalog_id": "lab-ldh",
+      "wert": 290,
+      "bewertung": "sinnvoll",
+      "begruendung": "Prognosemarker."
+    },
+    {
+      "katalog_id": "lab-crp",
+      "wert": 48,
+      "bewertung": "sinnvoll",
+      "begruendung": "Entzündungsaktivität."
+    },
+    {
+      "katalog_id": "lab-schwangerschaftstest",
+      "befund": "Negativ.",
+      "bewertung": "obligat",
+      "begruendung": "Vor Bildgebung und Chemotherapie."
+    },
+    {
+      "katalog_id": "dia-echo",
+      "befund": "LVEF 64 %.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Vor anthrazyklinhaltiger Therapie und Mediastinalbestrahlung."
+    },
+    {
+      "katalog_id": "dia-spirometrie",
+      "befund": "Normale Lungenfunktion.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Vor bleomycinhaltiger Therapie Lungenfunktion inklusive Diffusion."
+    },
+    {
+      "katalog_id": "lab-hepatitis",
+      "befund": "Negativ.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Vor Immun-/Chemotherapie Infektionsserologie."
+    },
+    {
+      "katalog_id": "hist-knochenmark",
+      "befund": "Kein Befall.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei PET/CT-Staging ist eine Knochenmarkbiopsie beim Hodgkin-Lymphom nicht mehr nötig."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Infektiöse Mononukleose",
+      "spricht_dagegen": "Monate anhaltend, keine Pharyngitis, Histologie mit Reed-Sternberg-Zellen."
+    },
+    {
+      "name": "Tuberkulöse Lymphadenitis",
+      "spricht_dagegen": "Keine Granulome mit Verkäsung, CD30/CD15-positive Zellen."
+    },
+    {
+      "name": "Non-Hodgkin-Lymphom",
+      "spricht_dagegen": "Histologisch Hodgkin- und Reed-Sternberg-Zellen in reaktivem Umfeld."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-tumorboard",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Therapieplanung nach Risikofaktoren."
+    },
+    {
+      "katalog_id": "med-abvd",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "PET-gesteuert 4–6 Zyklen",
+      "begruendung": "Mit großem Mediastinaltumor und B-Symptomen wird das Stadium IIB wie ein fortgeschrittenes Stadium behandelt (eskalierte Polychemotherapie wie BrECADD)."
+    },
+    {
+      "katalog_id": "ein-radiatio",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bestrahlung PET-positiver Restbefunde nach Chemotherapie."
+    },
+    {
+      "katalog_id": "allg-psychoonkologie",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Junge Patientin mit großer Belastung."
+    },
+    {
+      "katalog_id": "allg-nachsorge",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Langzeitnachsorge auf Spätfolgen (Zweitmalignome, Herz, Schilddrüse, Fertilität)."
+    },
+    {
+      "katalog_id": "med-r-chop",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "R-CHOP ist ein Schema für B-Zell-Non-Hodgkin-Lymphome, nicht für das klassische Hodgkin-Lymphom."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Das Hodgkin-Lymphom ist meist heilbar und muss zügig behandelt werden."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Fertilitätserhalt",
+      "warum": "Vor eskalierter Chemotherapie über fertilitätserhaltende Maßnahmen beraten."
+    },
+    {
+      "hinweis": "Exstirpation statt Punktion",
+      "warum": "Für die Lymphomdiagnose ist die Architektur des ganzen Lymphknotens nötig."
+    },
+    {
+      "hinweis": "Spätfolgen",
+      "warum": "Nach Mediastinalbestrahlung erhöhtes Brustkrebs- und Herzrisiko; strukturierte Nachsorge."
+    }
+  ],
+  "musterloesung": "Eine 24-Jährige hat verbackene schmerzlose Halslymphknoten, B-Symptome und Juckreiz. Die Lymphknotenexstirpation zeigt ein nodulär-sklerosierendes Hodgkin-Lymphom, das PET/CT Befall zervikal, supraklavikulär und mediastinal mit großem Mediastinaltumor, ohne Befall unterhalb des Zwerchfells: Stadium IIB mit Risikofaktor. Therapie: PET-gesteuerte eskalierte Polychemotherapie, ggf. Bestrahlung von Resttumoren, vorher Fertilitätsberatung und Echokardiographie/Lungenfunktion.",
+  "merksatz": "Lymphomverdacht: Lymphknoten ganz entfernen, Staging mit PET/CT, Therapie nach Stadium und Risikofaktoren.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Diagnostik, Therapie und Nachsorge des Hodgkin Lymphoms bei erwachsenen Patienten (AWMF 018-029OL), Version 3.2",
+      "herausgeber": "Leitlinienprogramm Onkologie (DKG, Deutsche Krebshilfe, AWMF)",
+      "jahr": 2022,
+      "url": "https://register.awmf.org/de/leitlinien/detail/018-029OL"
+    }
+  ],
+  "stand": "2026-12"
+}

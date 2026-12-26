@@ -1,0 +1,287 @@
+{
+  "schema": 1,
+  "id": "kolorektales-karzinom-3",
+  "kurztitel": "Seit vier Tagen kein Stuhlgang, der Bauch wird immer dicker",
+  "krankheitsname": "Mechanischer Dickdarmileus bei stenosierendem Sigmakarzinom",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Viszeralchirurgie",
+    "Gastroenterologie",
+    "Notfallmedizin"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 76,
+    "geschlecht": "w",
+    "gewicht_kg": 63,
+    "setting": "Notaufnahme",
+    "vorstellung": "Eine 76-jährige Frau kommt mit zunehmend geblähtem Bauch. Seit vier Tagen kein Stuhlgang und keine Winde, seit heute Erbrechen. Schon seit Wochen habe sie Verstopfung im Wechsel mit Durchfall gehabt.",
+    "leitsymptome": [
+      "Stuhl- und Windverhalt",
+      "Erbrechen",
+      "aufgetriebenes Abdomen"
+    ],
+    "vitalwerte": {
+      "RR": "108/64 mmHg",
+      "HF": "104/min",
+      "AF": "20/min",
+      "SpO2": "96 %",
+      "Temp": "37,3 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Kolikartige Bauchschmerzen, zunehmend. Erbrechen erst galliger Mageninhalt, zuletzt übelriechend.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vegetativ",
+      "antwort": "Seit einigen Monaten Gewichtsverlust, wie viel weiß sie nicht. Wenig getrunken in den letzten Tagen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-voroperationen",
+      "antwort": "Keine Bauchoperationen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Ramipril 5 mg, Torasemid 10 mg, Simvastatin 20 mg."
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Herzinsuffizienz mit erhaltener Pumpfunktion, Hypertonie."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Massiv aufgetrieben, tympanitischer Klopfschall, diffuser Druckschmerz ohne Abwehrspannung. Hochgestellte, klingende Darmgeräusche. Rektale Untersuchung: leere Ampulle, kein Tumor tastbar. Bruchpforten frei.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Reduzierter Allgemeinzustand, trockene Schleimhäute.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-herz",
+      "befund": "Tachykard, rhythmisch, keine Geräusche."
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Basal etwas abgeschwächtes Atemgeräusch, keine Rasselgeräusche."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-ct-abdomen",
+      "befund": "Stenosierender, 5 cm langer Wandtumor im Colon sigmoideum, prästenotisch dilatiertes Kolon, Zäkum 11 cm weit, keine freie Luft, zwei kleine Lebermetastasen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Das CT zeigt Ort und Ursache der Obstruktion, freie Luft und eine drohende Zäkumperforation."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 133,
+        "p-k": 3.1,
+        "p-cl": 92
+      },
+      "bewertung": "obligat",
+      "begruendung": "Erbrechen und Diuretika verursachen Elektrolytstörungen, die korrigiert werden müssen."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 1.6,
+        "p-harnstoff": 78
+      },
+      "bewertung": "obligat",
+      "begruendung": "Prärenales Nierenversagen durch Volumenmangel."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 10.8,
+        "p-leuko": 13.5,
+        "p-thrombo": 380
+      },
+      "bewertung": "obligat",
+      "begruendung": "Anämie und Entzündungszeichen vor Notfalloperation."
+    },
+    {
+      "katalog_id": "lab-bga-venoes",
+      "werte": {
+        "p-ph": 7.46,
+        "p-hco3": 29,
+        "p-laktat": 1.8
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Säure-Basen-Status und Laktat bei Verdacht auf Ischämie oder Volumenmangel."
+    },
+    {
+      "katalog_id": "lab-crp",
+      "wert": 42,
+      "bewertung": "sinnvoll",
+      "begruendung": "Entzündungsparameter."
+    },
+    {
+      "katalog_id": "lab-gerinnung",
+      "werte": {
+        "p-quick": 92,
+        "p-inr": 1.05,
+        "p-aptt": 30
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Präoperative Gerinnung."
+    },
+    {
+      "katalog_id": "bild-roe-thorax",
+      "befund": "Kein Infiltrat, keine freie Luft, Herz grenzwertig groß.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Präoperativ bei älterer Patientin; zeigt auch freie Luft unter dem Zwerchfell."
+    },
+    {
+      "katalog_id": "lab-cea",
+      "wert": 14.2,
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausgangswert bei Tumorverdacht, ohne Einfluss auf das Notfallvorgehen."
+    },
+    {
+      "katalog_id": "endo-koloskopie",
+      "befund": "Untersuchung bei Stenose abgebrochen.",
+      "bewertung": "kontraindiziert",
+      "begruendung": "Eine komplette Koloskopie mit Darmvorbereitung ist beim mechanischen Ileus gefährlich; Insufflation erhöht das Perforationsrisiko. Höchstens eine vorsichtige Sigmoidoskopie ohne orale Lavage zur Biopsie oder Stenteinlage."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Sigmadivertikulitis mit Stenose",
+      "spricht_dagegen": "Kein Fieber, lange Anamnese mit Stuhlunregelmäßigkeiten und Gewichtsverlust, CT mit Wandtumor und Lebermetastasen."
+    },
+    {
+      "name": "Sigmavolvulus",
+      "spricht_dagegen": "CT zeigt keine Torsion („Kaffeebohnenzeichen“ fehlt), sondern einen stenosierenden Wandtumor."
+    },
+    {
+      "name": "Pseudoobstruktion (Ogilvie-Syndrom)",
+      "spricht_dagegen": "Klar abgrenzbares mechanisches Hindernis im CT."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-nahrungskarenz",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Beim Ileus wird nichts oral zugeführt."
+    },
+    {
+      "katalog_id": "ein-magensonde",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Entlastung bei Erbrechen senkt das Aspirationsrisiko."
+    },
+    {
+      "katalog_id": "med-balanciert-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": "Volumenersatz",
+      "dosierung": "Nach Bilanz und Herzinsuffizienz angepasst, z. B. initial 1000 ml",
+      "begruendung": "Volumenmangel ausgleichen, kaliumhaltige Lösung bzw. Kaliumsubstitution."
+    },
+    {
+      "katalog_id": "med-nacl-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Volumenersatz",
+      "dosierung": null,
+      "begruendung": "Alternativ zur balancierten Lösung."
+    },
+    {
+      "katalog_id": "med-kcl-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": "Langsam, maximal 10–20 mmol/h über periphere Vene",
+      "begruendung": "Hypokaliämie verstärkt die Darmparalyse und erhöht das Arrhythmierisiko."
+    },
+    {
+      "katalog_id": "ein-hartmann",
+      "bewertung": "obligat",
+      "alternativgruppe": "Entlastung",
+      "dosierung": "Notfalleingriff am selben Tag",
+      "begruendung": "Bei mechanischem Dickdarmileus mit Zäkumdilatation über 10 cm ist eine zeitnahe Entlastung nötig; die Resektion mit endständigem Stoma ist bei geschwächter Patientin sicher."
+    },
+    {
+      "katalog_id": "ein-kolonstent",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Entlastung",
+      "dosierung": null,
+      "begruendung": "Ein Stent kann in erfahrenen Zentren als Überbrückung bis zur elektiven Operation oder palliativ eingesetzt werden."
+    },
+    {
+      "katalog_id": "allg-tumorboard",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nach der Notfallversorgung wird die Therapie der Lebermetastasen interdisziplinär geplant."
+    },
+    {
+      "katalog_id": "med-darmlavage",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Orale Abführmittel beim mechanischen Ileus verschlimmern Erbrechen und Distension und können eine Perforation auslösen."
+    },
+    {
+      "katalog_id": "med-metoclopramid-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Prokinetika sind bei mechanischer Obstruktion kontraindiziert."
+    },
+    {
+      "katalog_id": "med-furosemid-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Diuretika verstärken den Volumenmangel; die Dauerdiuretika werden pausiert."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Zäkumdurchmesser über 10–12 cm",
+      "warum": "Drohende Perforation; nicht abwarten."
+    },
+    {
+      "hinweis": "Keine orale Darmvorbereitung beim Ileus",
+      "warum": "Lavage und Koloskopie mit Insufflation sind beim mechanischen Verschluss gefährlich."
+    },
+    {
+      "hinweis": "Diuretika und ACE-Hemmer pausieren",
+      "warum": "Bei Exsikkose und Nierenfunktionsverschlechterung."
+    }
+  ],
+  "musterloesung": "Eine 76-Jährige mit wochenlangem Wechsel von Verstopfung und Durchfall entwickelt einen mechanischen Dickdarmileus. Das CT zeigt ein stenosierendes Sigmakarzinom mit 11 cm weitem Zäkum und zwei Lebermetastasen. Nach Nahrungskarenz, Magensonde, Volumen- und Kaliumausgleich erfolgt die notfallmäßige Entlastung, bei dieser Patientin als Diskontinuitätsresektion nach Hartmann; ein Stent als Überbrückung ist eine Alternative. Abführmittel, Prokinetika und eine Koloskopie mit Darmvorbereitung sind kontraindiziert. Die Lebermetastasen werden danach im Tumorboard besprochen.",
+  "merksatz": "Beim mechanischen Dickdarmileus: CT, Magensonde, Volumen, zeitnahe Entlastung – niemals abführen.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Kolorektales Karzinom (AWMF 021-007OL)",
+      "herausgeber": "Leitlinienprogramm Onkologie (DKG, Deutsche Krebshilfe, AWMF)",
+      "url": "https://www.leitlinienprogramm-onkologie.de/leitlinien/kolorektales-karzinom/"
+    },
+    {
+      "titel": "Ebert MP et al. Clinical practice guideline: Colorectal cancer – diagnosis, treatment, prevention, and long-term follow-up care. Dtsch Arztebl Int 2025;122:729–34",
+      "herausgeber": "Deutsches Ärzteblatt",
+      "jahr": 2025,
+      "url": "https://doi.org/10.3238/arztebl.m2025.0196"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -17,8 +17,8 @@ const roh = {
   module: json("module.json"),
 };
 const kat = P.indexKataloge(roh);
-const dka = json("faelle/demo-ketoazidose.json");
-const le = json("faelle/demo-lungenembolie.json");
+const dka = json("tests/beispiele/demo-ketoazidose.json");
+const le = json("tests/beispiele/demo-lungenembolie.json");
 
 const ideal = (fall) => {
   const ids = (liste, f) => liste.filter(f).map((e) => e.katalog_id);
@@ -33,7 +33,7 @@ const ideal = (fall) => {
 
 test("Kataloge sind fehlerfrei", () => assert.deepEqual(P.pruefeKataloge(roh), []));
 test("Demofälle sind gültig", () => {
-  for (const [f, d] of [[dka, "faelle/demo-ketoazidose.json"], [le, "faelle/demo-lungenembolie.json"]]) {
+  for (const [f, d] of [[dka, "tests/beispiele/demo-ketoazidose.json"], [le, "tests/beispiele/demo-lungenembolie.json"]]) {
     const r = P.pruefeFall(f, d, kat);
     assert.deepEqual(r.fehler, [], JSON.stringify(r.fehler));
   }

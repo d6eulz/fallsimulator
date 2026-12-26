@@ -1,0 +1,256 @@
+{
+  "schema": 1,
+  "id": "kolorektales-karzinom-2",
+  "kurztitel": "Blut am Stuhl und ständiger Stuhldrang",
+  "krankheitsname": "Rektumkarzinom im mittleren Drittel, cT3 cN1 M0",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Gastroenterologie",
+    "Viszeralchirurgie",
+    "Onkologie",
+    "Strahlentherapie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 58,
+    "geschlecht": "m",
+    "gewicht_kg": 92,
+    "setting": "Gastroenterologische Praxis",
+    "vorstellung": "Ein 58-jähriger Mann bemerkt seit drei Monaten hellrotes Blut am Stuhl. Er dachte an Hämorrhoiden. Inzwischen müsse er mehrmals täglich zur Toilette, oft komme nur wenig, und er habe das Gefühl, der Darm sei nie ganz leer.",
+    "leitsymptome": [
+      "peranaler Blutabgang",
+      "Tenesmen",
+      "veränderte Stuhlgewohnheiten"
+    ],
+    "vitalwerte": {
+      "RR": "142/88 mmHg",
+      "HF": "78/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Bleistiftdünne Stühle im Wechsel mit Durchfall. Blut ist dem Stuhl aufgelagert und teils beigemischt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vegetativ",
+      "antwort": "3 kg Gewichtsverlust in drei Monaten.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Keine Krebserkrankungen bekannt."
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Adipositas, Hypertonie. Bisher keine Darmspiegelung."
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Amlodipin 5 mg."
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Lkw-Fahrer, raucht 15 Zigaretten täglich, trinkt am Wochenende Bier."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Adipöses, weiches Abdomen ohne Resistenzen. Digital-rektale Untersuchung: in etwa 7 cm Höhe tastbarer, derber, an der Hinterwand fixierter Tumorunterrand, Blut am Fingerling.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Guter Allgemeinzustand."
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Keine vergrößerten Lymphknoten."
+    },
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Leistenlymphknoten nicht vergrößert.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "endo-koloskopie",
+      "befund": "Semizirkulärer, ulzerierter Tumor 7–11 cm ab ano (mittleres Rektumdrittel), Biopsie: Adenokarzinom. Übriges Kolon unauffällig.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Komplette Koloskopie mit Biopsie sichert die Diagnose und schließt synchrone Tumoren aus; die Höhe wird mit dem starren Rektoskop vermessen."
+    },
+    {
+      "katalog_id": "bild-mrt-becken",
+      "befund": "Tumor mit Infiltration des mesorektalen Fettgewebes (cT3c), drei suspekte mesorektale Lymphknoten (cN1), Abstand zur mesorektalen Faszie 3 mm, keine extramurale Veneninvasion.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Das MRT ist die Referenz für das lokale Staging: Tiefe der Wandinfiltration, Lymphknoten und Abstand zur mesorektalen Faszie bestimmen die neoadjuvante Therapie."
+    },
+    {
+      "katalog_id": "bild-ct-staging",
+      "befund": "Keine Leber- oder Lungenmetastasen.",
+      "bewertung": "obligat",
+      "begruendung": "Thorax und Abdomen werden auf Fernmetastasen untersucht."
+    },
+    {
+      "katalog_id": "lab-cea",
+      "wert": 4.1,
+      "bewertung": "obligat",
+      "begruendung": "Prognose- und Verlaufsparameter."
+    },
+    {
+      "katalog_id": "mol-msi",
+      "befund": "pMMR, mikrosatellitenstabil.",
+      "bewertung": "sinnvoll",
+      "begruendung": "MMR-Testung bei jedem kolorektalen Karzinom; bei dMMR kommt eine Immuntherapie in Frage."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 13.4,
+        "p-leuko": 7.8,
+        "p-thrombo": 290
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausgangswerte vor Therapie."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 1.0,
+        "p-harnstoff": 32
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Vor Kontrastmittel und Chemotherapie."
+    },
+    {
+      "katalog_id": "bild-sono-abdomen",
+      "befund": "Leber ohne fokale Läsionen.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Ergänzend zur Leberbeurteilung; ersetzt das CT nicht."
+    },
+    {
+      "katalog_id": "bild-pet-ct",
+      "befund": "Stoffwechselaktiver Rektumtumor, sonst unauffällig.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "PET/CT ist kein Standard im Primärstaging."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Hämorrhoidalleiden",
+      "spricht_dagegen": "Tastbarer, fixierter Tumor, Tenesmen und Gewichtsverlust; Histologie Adenokarzinom."
+    },
+    {
+      "name": "Colitis ulcerosa (Proktitis)",
+      "spricht_dagegen": "Umschriebener Tumor statt kontinuierlicher Entzündung, Biopsie maligne."
+    },
+    {
+      "name": "Analkarzinom",
+      "spricht_dagegen": "Lage 7–11 cm ab ano im Rektum, Histologie Adenokarzinom statt Plattenepithelkarzinom."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-tumorboard",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Die Wahl der neoadjuvanten Strategie erfolgt interdisziplinär auf Basis des MRT."
+    },
+    {
+      "katalog_id": "ein-radiochemo",
+      "bewertung": "obligat",
+      "alternativgruppe": "Neoadjuvante Therapie",
+      "dosierung": "z. B. 50,4 Gy mit 5-FU/Capecitabin oder Kurzzeitbestrahlung 5 × 5 Gy plus Chemotherapie",
+      "begruendung": "Im mittleren Drittel mit cT3 cN+ wird vor der Operation behandelt; heute oft als totale neoadjuvante Therapie aus Radio(chemo)therapie und Chemotherapie."
+    },
+    {
+      "katalog_id": "med-chemo-fluoropyrimidin",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Neoadjuvante Therapie",
+      "dosierung": "z. B. FOLFOX oder CAPOX",
+      "begruendung": "Als Teil der totalen neoadjuvanten Therapie verbessert die Chemotherapie die Kontrolle von Mikrometastasen."
+    },
+    {
+      "katalog_id": "ein-rektumresektion",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Meist mit vorübergehendem protektivem Ileostoma",
+      "begruendung": "Die tiefe anteriore Rektumresektion mit totaler mesorektaler Exzision ist der Standard der lokalen Therapie; bei klinischer Komplettremission kann in Zentren ein organerhaltendes Vorgehen mit engmaschiger Kontrolle erwogen werden."
+    },
+    {
+      "katalog_id": "allg-rauchstopp",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Rauchstopp senkt Wundheilungs- und Anastomosenkomplikationen."
+    },
+    {
+      "katalog_id": "allg-nachsorge",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Strukturierte Nachsorge mit CEA, Bildgebung und Endoskopie."
+    },
+    {
+      "katalog_id": "ein-polypektomie",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Eine endoskopische Abtragung eines cT3-Karzinoms ist onkologisch unzureichend."
+    },
+    {
+      "katalog_id": "ein-kolonresektion",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Eine Kolonresektion entfernt den Tumor im Rektum nicht; der Standard ist die TME."
+    },
+    {
+      "katalog_id": "med-anti-pd1",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei pMMR-Tumor ohne Nutzen; bei dMMR wäre eine Immuntherapie dagegen hochwirksam."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Blut am Stuhl nicht vorschnell Hämorrhoiden zuschreiben",
+      "warum": "Ab dem mittleren Lebensalter oder bei Stuhlveränderungen ist eine Koloskopie nötig."
+    },
+    {
+      "hinweis": "Höhe des Tumors entscheidet",
+      "warum": "Karzinome im oberen Rektumdrittel werden wie Kolonkarzinome behandelt; im mittleren und unteren Drittel ist das MRT-Staging für die neoadjuvante Therapie maßgeblich."
+    }
+  ],
+  "musterloesung": "Ein 58-Jähriger mit Blutauflagerungen, Tenesmen und Bleistiftstühlen hat ein Adenokarzinom im mittleren Rektumdrittel. MRT-Becken zeigt cT3 cN1 mit knappem Abstand zur mesorektalen Faszie, das CT keine Fernmetastasen. Das Tumorboard empfiehlt eine neoadjuvante Radio(chemo)therapie, heute häufig als totale neoadjuvante Therapie, gefolgt von der tiefen anterioren Rektumresektion mit TME. Eine Strahlentherapie ist anders als beim Kolonkarzinom fester Bestandteil.",
+  "merksatz": "Rektumkarzinom im mittleren und unteren Drittel: MRT-Staging, dann bei cT3/4 oder cN+ neoadjuvant, danach TME.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Kolorektales Karzinom (AWMF 021-007OL)",
+      "herausgeber": "Leitlinienprogramm Onkologie (DKG, Deutsche Krebshilfe, AWMF)",
+      "url": "https://www.leitlinienprogramm-onkologie.de/leitlinien/kolorektales-karzinom/"
+    },
+    {
+      "titel": "Ebert MP et al. Clinical practice guideline: Colorectal cancer – diagnosis, treatment, prevention, and long-term follow-up care. Dtsch Arztebl Int 2025;122:729–34",
+      "herausgeber": "Deutsches Ärzteblatt",
+      "jahr": 2025,
+      "url": "https://doi.org/10.3238/arztebl.m2025.0196"
+    }
+  ],
+  "stand": "2026-12"
+}

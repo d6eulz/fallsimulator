@@ -1,0 +1,224 @@
+{
+  "schema": 1,
+  "id": "magenkarzinom-3",
+  "kurztitel": "Bauch voller Wasser und ein harter Knoten über dem Schlüsselbein",
+  "krankheitsname": "Metastasiertes HER2-positives Adenokarzinom des Magens mit Peritonealkarzinose",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Gastroenterologie",
+    "Onkologie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 58,
+    "geschlecht": "m",
+    "gewicht_kg": 66,
+    "setting": "Notaufnahme",
+    "vorstellung": "Ein 58-jähriger Mann kommt wegen eines seit Wochen zunehmend dicken Bauches. Er bekommt schlechter Luft, isst kaum noch und hat einen harten Knoten über dem linken Schlüsselbein bemerkt.",
+    "leitsymptome": [
+      "Aszites",
+      "Gewichtsverlust",
+      "supraklavikulärer Lymphknoten"
+    ],
+    "vitalwerte": {
+      "RR": "118/72 mmHg",
+      "HF": "98/min",
+      "AF": "20/min",
+      "SpO2": "95 %",
+      "Temp": "37,0 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Bauchumfang in drei Wochen deutlich gewachsen, Druck auf die Lunge, früh satt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vegetativ",
+      "antwort": "12 kg Gewichtsverlust in vier Monaten, schwarzer Stuhl vor einigen Wochen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Keine Lebererkrankung, Alkohol nur gelegentlich.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Ausgeprägter Aszites mit Flankendämpfung, Leber nicht sicher tastbar.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Links supraklavikulär 2 cm derber, unverschieblicher Lymphknoten (Virchow-Drüse).",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Kachexie, ECOG 1.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Kein Ikterus, keine Spider naevi.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "endo-oegd-biopsie",
+      "befund": "Ausgedehnter ulzerierter Tumor im Korpus, Adenokarzinom vom intestinalen Typ.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Histologie des Primärtumors."
+    },
+    {
+      "katalog_id": "mol-tumor",
+      "befund": "HER2 3+, PD-L1 CPS 5, pMMR, Claudin 18.2 negativ.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Vor palliativer Systemtherapie werden HER2, PD-L1 (CPS), MSI und Claudin 18.2 bestimmt."
+    },
+    {
+      "katalog_id": "dia-aszitespunktion",
+      "befund": "Exsudat, Zytologie: Adenokarzinomzellen. SAAG unter 1,1 g/dl.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Klärt die Ursache des Aszites; maligne Zellen beweisen die Peritonealkarzinose."
+    },
+    {
+      "katalog_id": "bild-ct-staging",
+      "befund": "Peritonealkarzinose mit Aszites, supraklavikuläre und retroperitoneale Lymphknoten.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Ausmaß der Metastasierung."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 9.6,
+        "p-mcv": 74,
+        "p-leuko": 8.2,
+        "p-thrombo": 410
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Blutungsanämie."
+    },
+    {
+      "katalog_id": "dia-echo",
+      "befund": "LVEF 60 %.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Vor Trastuzumab Herzfunktion."
+    },
+    {
+      "katalog_id": "lab-eiweiss",
+      "werte": {
+        "p-eiweiss": 5.9,
+        "p-albumin": 2.8
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Ernährungszustand."
+    },
+    {
+      "katalog_id": "dia-staging-lap",
+      "befund": "Peritonealkarzinose.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Peritonealkarzinose ist bereits zytologisch gesichert."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Leberzirrhose mit Aszites",
+      "spricht_dagegen": "Exsudat mit malignen Zellen, SAAG unter 1,1, keine Leberzeichen."
+    },
+    {
+      "name": "Ovarialkarzinom",
+      "spricht_dagegen": "Männlicher Patient, Primärtumor im Magen."
+    },
+    {
+      "name": "Tuberkulöse Peritonitis",
+      "spricht_dagegen": "Maligne Zytologie."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-tumorboard",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Palliatives Therapiekonzept."
+    },
+    {
+      "katalog_id": "med-chemo-trastuzumab-magen",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "z. B. Capecitabin/Oxaliplatin plus Trastuzumab alle 3 Wochen",
+      "begruendung": "Bei HER2-positivem metastasiertem Magenkarzinom verlängert Trastuzumab zusätzlich zur Platin/Fluoropyrimidin-Chemotherapie das Überleben; bei PD-L1 CPS ≥ 1 wird Pembrolizumab ergänzt."
+    },
+    {
+      "katalog_id": "ein-parazentese",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": "Mit Albuminsubstitution bei großen Mengen",
+      "begruendung": "Entlastung bei Dyspnoe durch Aszites."
+    },
+    {
+      "katalog_id": "allg-palliativ",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Frühe Palliativmedizin bei nicht heilbarer Erkrankung."
+    },
+    {
+      "katalog_id": "allg-ernaehrungsberatung",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kachexie: Ernährungstherapie."
+    },
+    {
+      "katalog_id": "ein-gastrektomie",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Im metastasierten Stadium ist die Gastrektomie ohne Nutzen und mit hoher Morbidität verbunden."
+    },
+    {
+      "katalog_id": "med-chemo-flot",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "FLOT ist das perioperative Schema; palliativ werden Zweifachkombinationen mit zielgerichteter Therapie eingesetzt."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Virchow-Drüse",
+      "warum": "Ein tastbarer Lymphknoten links supraklavikulär weist auf ein metastasiertes abdominelles Karzinom hin."
+    },
+    {
+      "hinweis": "Kardiotoxizität von Trastuzumab",
+      "warum": "LVEF vor und während der Therapie kontrollieren."
+    }
+  ],
+  "musterloesung": "Ein 58-Jähriger mit Aszites, Kachexie und Virchow-Drüse hat ein metastasiertes Adenokarzinom des Magens mit zytologisch gesicherter Peritonealkarzinose. Die molekulare Testung ergibt HER2 3+ und PD-L1 CPS 5. Therapie: palliative Chemotherapie mit Platin und Fluoropyrimidin plus Trastuzumab (und Pembrolizumab), Entlastungspunktion, frühe Palliativmedizin und Ernährungstherapie. Eine Gastrektomie ist nicht indiziert.",
+  "merksatz": "Metastasiertes Magenkarzinom: vor der Systemtherapie HER2, PD-L1, MSI und Claudin 18.2 bestimmen.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Diagnostik und Therapie der Adenokarzinome des Magens und ösophagogastralen Übergangs (AWMF 032-009OL), Version 3.1",
+      "herausgeber": "Leitlinienprogramm Onkologie (DKG, Deutsche Krebshilfe, AWMF)",
+      "jahr": 2025,
+      "url": "https://register.awmf.org/de/leitlinien/detail/032-009OL"
+    }
+  ],
+  "stand": "2026-12"
+}

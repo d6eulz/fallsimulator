@@ -1,0 +1,242 @@
+{
+  "schema": 1,
+  "id": "brca-3",
+  "kurztitel": "Ein Mann tastet einen Knoten hinter der Brustwarze",
+  "krankheitsname": "Mammakarzinom beim Mann, HR-positiv, mit BRCA2-Keimbahnvariante",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Gynäkologie",
+    "Onkologie",
+    "Humangenetik"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 61,
+    "geschlecht": "m",
+    "gewicht_kg": 90,
+    "setting": "Brustzentrum",
+    "vorstellung": "Ein 61-jähriger Mann hat vor einem Monat einen harten Knoten direkt hinter der linken Brustwarze bemerkt. Die Brustwarze sei etwas eingezogen.",
+    "leitsymptome": [
+      "Knoten retroareolär",
+      "Mamilleneinziehung"
+    ],
+    "vitalwerte": {
+      "RR": "138/84 mmHg",
+      "HF": "74/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Schmerzloser Knoten, keine Sekretion. Keine beidseitige Brustvergrößerung.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Seine Schwester hatte mit 44 Jahren Brustkrebs, die Mutter mit 58 Bauchspeicheldrüsenkrebs.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine Hormone, keine Spironolacton-Einnahme, keine Finasterid-Einnahme.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Hypertonie, Adipositas."
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Lkw-Disponent, kein Alkoholmissbrauch."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Links retroareolär 2 cm großer, derber, unverschieblicher Knoten mit Einziehung der Mamille. Rechts unauffällig.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Axillär beidseits keine tastbaren Lymphknoten.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Unauffällig, keine Hinweise auf Leberzirrhose."
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Adipös, keine Hodenatrophie."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-mammographie",
+      "befund": "Exzentrischer, spikulierter Herd retroareolär links, keine Gynäkomastie.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Beim Mann wie bei der Frau Basis der Abklärung."
+    },
+    {
+      "katalog_id": "bild-sono-mamma",
+      "befund": "Echoarmer Herd 1,9 cm, Axilla unauffällig.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Herd und Axilla."
+    },
+    {
+      "katalog_id": "hist-stanzbiopsie",
+      "befund": "Invasives NST-Karzinom G2, ER 95 %, PR 70 %, HER2 negativ.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Histologische Sicherung mit Rezeptorstatus."
+    },
+    {
+      "katalog_id": "gen-keimbahn",
+      "befund": "Pathogene Variante im BRCA2-Gen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Jeder Mann mit Brustkrebs erfüllt die Kriterien für eine Keimbahntestung; BRCA2 ist die häufigste Ursache."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 14.9,
+        "p-leuko": 7.0,
+        "p-thrombo": 230
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Präoperativ."
+    },
+    {
+      "katalog_id": "bild-ct-staging",
+      "befund": "Keine Metastasen.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei kleinem Tumor ohne Lymphknotenbefall kein Ganzkörperstaging nötig."
+    },
+    {
+      "katalog_id": "lab-leber",
+      "werte": {
+        "p-alt": 28,
+        "p-ast": 26,
+        "p-ggt": 40,
+        "p-bili": 0.7
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausschluss einer Lebererkrankung als Ursache einer Gynäkomastie und Ausgangswert."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Gynäkomastie",
+      "spricht_dagegen": "Einseitiger, exzentrischer, derber Knoten mit Mamilleneinziehung und spikulierter Struktur statt symmetrischem, weichem Drüsenkörper."
+    },
+    {
+      "name": "Lipom",
+      "spricht_dagegen": "Derb, unverschieblich, Mammographie spikuliert."
+    },
+    {
+      "name": "Metastase eines anderen Tumors",
+      "spricht_dagegen": "Primärer Herd mit Rezeptorexpression und NST-Histologie."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-tumorboard",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Interdisziplinäre Therapieplanung."
+    },
+    {
+      "katalog_id": "ein-mastektomie",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Wegen des geringen Drüsenvolumens und der retroareolären Lage meist Mastektomie."
+    },
+    {
+      "katalog_id": "ein-sentinel",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Klinisch unauffällige Axilla: Wächterlymphknotenbiopsie."
+    },
+    {
+      "katalog_id": "med-tamoxifen",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "20 mg täglich für 5 Jahre, ggf. länger",
+      "begruendung": "Tamoxifen ist beim hormonrezeptorpositiven Mammakarzinom des Mannes die endokrine Standardtherapie."
+    },
+    {
+      "katalog_id": "allg-humangenetik",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Beratung zur Bedeutung für ihn (Prostata-, Pankreaskarzinom) und die Familie."
+    },
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kinder und Geschwister haben ein 50-%-Risiko; Töchter benötigen ggf. ein intensiviertes Früherkennungsprogramm."
+    },
+    {
+      "katalog_id": "allg-frueherkennung",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Für männliche BRCA2-Träger wird eine Prostatakarzinom-Früherkennung ab 40 Jahren empfohlen."
+    },
+    {
+      "katalog_id": "med-aromatasehemmer",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ein Aromatasehemmer allein senkt beim Mann das Östrogen nur unzureichend, weil die Hoden weiter Testosteron als Substrat liefern; nur mit GnRH-Analogon eine Option."
+    },
+    {
+      "katalog_id": "ein-bet",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Brusterhaltung ist beim Mann wegen der Lage meist nicht sinnvoll."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Brustknoten beim Mann ernst nehmen",
+      "warum": "Einseitig, derb, exzentrisch oder mit Mamilleneinziehung: biopsieren, nicht als Gynäkomastie abtun."
+    },
+    {
+      "hinweis": "Männer tragen BRCA weiter",
+      "warum": "Eine BRCA2-Variante beim Mann betrifft Töchter und Schwestern ebenso wie Söhne."
+    }
+  ],
+  "musterloesung": "Ein 61-Jähriger mit einseitigem, derbem retroareolärem Knoten und Mamilleneinziehung hat ein hormonrezeptorpositives Mammakarzinom. Die Familiengeschichte (Schwester mit Brustkrebs mit 44, Mutter mit Pankreaskarzinom) und das Geschlecht begründen die Keimbahntestung, die eine BRCA2-Variante zeigt. Therapie: Mastektomie mit Wächterlymphknotenbiopsie und Tamoxifen über mindestens fünf Jahre. Genetische Beratung für ihn und die Familie, Prostata-Früherkennung ab 40.",
+  "merksatz": "Jeder Mann mit Brustkrebs bekommt eine BRCA-Testung, und Tamoxifen ist seine endokrine Standardtherapie.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Früherkennung, Diagnostik, Therapie und Nachsorge des Mammakarzinoms (AWMF 032-045OL), Version 5.1",
+      "herausgeber": "Leitlinienprogramm Onkologie (DKG, Deutsche Krebshilfe, AWMF)",
+      "jahr": 2026,
+      "url": "https://register.awmf.org/de/leitlinien/detail/032-045OL"
+    },
+    {
+      "titel": "Deutsches Konsortium Familiärer Brust- und Eierstockkrebs: Einschlusskriterien und intensiviertes Früherkennungsprogramm",
+      "herausgeber": "Deutsches Konsortium Familiärer Brust- und Eierstockkrebs",
+      "url": "https://www.konsortium-familiaerer-brustkrebs.de"
+    }
+  ],
+  "stand": "2026-12"
+}

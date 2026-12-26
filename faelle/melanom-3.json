@@ -1,0 +1,279 @@
+{
+  "schema": 1,
+  "id": "melanom-3",
+  "kurztitel": "Müdigkeit, Gewichtsverlust und Druck im rechten Oberbauch",
+  "krankheitsname": "Metastasiertes malignes Melanom, Stadium IV (Leber- und Lungenmetastasen), BRAF-Wildtyp",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Dermatologie",
+    "Onkologie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 63,
+    "geschlecht": "m",
+    "gewicht_kg": 74,
+    "setting": "Hausarztpraxis",
+    "vorstellung": "Ein 63-jähriger Mann klagt seit sechs Wochen über zunehmende Müdigkeit, Appetitlosigkeit und ein Druckgefühl unter dem rechten Rippenbogen. Er habe 6 kg abgenommen.",
+    "leitsymptome": [
+      "Gewichtsverlust",
+      "Oberbauchdruck rechts",
+      "Abgeschlagenheit"
+    ],
+    "vitalwerte": {
+      "RR": "128/80 mmHg",
+      "HF": "88/min",
+      "AF": "16/min",
+      "SpO2": "96 %",
+      "Temp": "37,4 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Die Beschwerden haben schleichend begonnen. Kein Erbrechen, Stuhlgang normal, kein Gelbwerden."
+    },
+    {
+      "katalog_id": "an-voroperationen",
+      "antwort": "Vor drei Jahren ein „schwarzes Muttermal“ an der Schulter entfernt, Tumordicke 3,5 mm. Nachsorge nach einem Jahr abgebrochen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vegetativ",
+      "antwort": "6 kg Gewichtsverlust in sechs Wochen, gelegentlich Nachtschweiß.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Typ-2-Diabetes, tablettenbehandelt. Keine Autoimmunerkrankung bekannt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Metformin 1000 mg 2 × täglich."
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Rentner, früher Landwirt. Ehemaliger Raucher, 20 Packungsjahre. Lebt mit Ehefrau."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Leber 4 cm unter dem Rippenbogen tastbar, höckerig, leicht druckschmerzhaft. Keine Aszites.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Reizlose Narbe an der linken Schulter. Zwei subkutane, bläuliche Knötchen von 8 mm am Rücken.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Linke axilläre und supraklavikuläre Lymphknoten unauffällig."
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Vesikuläres Atemgeräusch beidseits, keine Rasselgeräusche."
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Wach, orientiert, keine fokalen Ausfälle.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Reduzierter Allgemeinzustand, ECOG 1.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-ct-staging",
+      "befund": "Multiple hypodense Lebermetastasen bis 5 cm, drei Lungenrundherde bis 1,5 cm, subkutane Metastasen am Rücken.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Bei Verdacht auf Fernmetastasierung ist die Schnittbildgebung die Basis für Stadium und Therapieplanung."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Keine zerebralen Metastasen.",
+      "bewertung": "obligat",
+      "begruendung": "Hirnmetastasen sind beim Stadium IV häufig und beeinflussen Therapiewahl und Prognose."
+    },
+    {
+      "katalog_id": "hist-ct-biopsie",
+      "befund": "Metastase eines malignen Melanoms.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Histologische Sicherung einer Metastase und Material für die Mutationsanalyse; bei subkutanen Knoten oft einfach durch Exzision."
+    },
+    {
+      "katalog_id": "mol-tumor",
+      "befund": "BRAF-Wildtyp, NRAS-Q61R-Mutation.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Der BRAF-Status entscheidet zwischen zielgerichteter Therapie und Immuntherapie."
+    },
+    {
+      "katalog_id": "lab-ldh",
+      "wert": 520,
+      "bewertung": "obligat",
+      "begruendung": "LDH ist der wichtigste Prognosemarker im Stadium IV und geht in die AJCC-Einteilung ein."
+    },
+    {
+      "katalog_id": "lab-s100",
+      "wert": 1.8,
+      "bewertung": "sinnvoll",
+      "begruendung": "Verlaufsmarker unter Therapie."
+    },
+    {
+      "katalog_id": "lab-leber",
+      "werte": {
+        "p-alt": 68,
+        "p-ast": 85,
+        "p-ggt": 210,
+        "p-bili": 1.1
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Bei Lebermetastasen und vor hepatotoxischer Immuntherapie."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 11.9,
+        "p-leuko": 8.1,
+        "p-thrombo": 310
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausgangswerte vor Systemtherapie."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 2.2,
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausgangswert vor Checkpoint-Inhibitoren."
+    },
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 148,
+      "bewertung": "sinnvoll",
+      "begruendung": "Bei Diabetes und geplanter Immuntherapie (Risiko eines insulinpflichtigen Diabetes, Steroidgabe bei Nebenwirkungen)."
+    },
+    {
+      "katalog_id": "bild-skelettszinti",
+      "befund": "Kein Hinweis auf Knochenmetastasen.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Kein Stellenwert beim Melanom-Staging."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Hepatozelluläres Karzinom",
+      "spricht_dagegen": "Keine Leberzirrhose, multiple Herde in Leber und Lunge, Histologie melanozytär."
+    },
+    {
+      "name": "Lebermetastasen eines kolorektalen Karzinoms",
+      "spricht_dagegen": "Histologie mit SOX10 und Melan-A positiv, subkutane bläuliche Knoten passen zum Melanom."
+    },
+    {
+      "name": "Lungenkarzinom mit Lebermetastasen",
+      "spricht_dagegen": "Lungenherde klein und multipel, Histologie melanozytär statt epithelial."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-tumorboard",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Therapieentscheidung im Stadium IV immer interdisziplinär."
+    },
+    {
+      "katalog_id": "med-nivo-ipi",
+      "bewertung": "obligat",
+      "alternativgruppe": "Erstlinien-Immuntherapie",
+      "dosierung": "Nivolumab 1 mg/kg plus Ipilimumab 3 mg/kg alle 3 Wochen für 4 Gaben, danach Nivolumab-Erhaltung",
+      "begruendung": "Bei gutem Allgemeinzustand ist die Kombination aus Nivolumab und Ipilimumab die wirksamste Erstlinientherapie, gerade bei hoher Tumorlast und erhöhtem LDH."
+    },
+    {
+      "katalog_id": "med-anti-pd1",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Erstlinien-Immuntherapie",
+      "dosierung": "z. B. Nivolumab 480 mg alle 4 Wochen",
+      "begruendung": "Anti-PD-1-Monotherapie ist eine Alternative mit weniger Nebenwirkungen, etwa bei eingeschränktem Allgemeinzustand."
+    },
+    {
+      "katalog_id": "allg-palliativ",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Frühe palliativmedizinische Mitbetreuung verbessert Lebensqualität und Symptomkontrolle bei nicht heilbarer Erkrankung."
+    },
+    {
+      "katalog_id": "allg-psychoonkologie",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Psychoonkologische Unterstützung für Patient und Angehörige anbieten."
+    },
+    {
+      "katalog_id": "med-metamizol-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": "1 g bis 4 × täglich",
+      "begruendung": "Analgesie bei Leberkapselschmerz nach WHO-Stufenschema."
+    },
+    {
+      "katalog_id": "med-braf-mek",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "BRAF-Inhibitoren wirken nur bei BRAF-V600-Mutation; bei BRAF-Wildtyp sind sie unwirksam und können den MAPK-Signalweg paradox aktivieren."
+    },
+    {
+      "katalog_id": "med-chemo-platin",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Chemotherapie ist beim Melanom allenfalls eine späte Option nach Versagen der Immuntherapie."
+    },
+    {
+      "katalog_id": "ein-lad",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Eine Lymphknotendissektion ohne Lymphknotenbefall und bei Fernmetastasen ist nicht sinnvoll."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Immunvermittelte Nebenwirkungen unter Kombinationstherapie",
+      "warum": "Unter Nivolumab plus Ipilimumab treten schwere Nebenwirkungen bei mehr als der Hälfte auf, vor allem Kolitis, Hepatitis und Hypophysitis; Behandlung mit hochdosierten Steroiden."
+    },
+    {
+      "hinweis": "BRAF-Status vor zielgerichteter Therapie",
+      "warum": "BRAF- und MEK-Hemmer nur bei nachgewiesener BRAF-V600-Mutation einsetzen."
+    },
+    {
+      "hinweis": "Nachsorge nicht abbrechen",
+      "warum": "Ab Tumordicke über 2 mm ist das Rezidivrisiko hoch; frühe Erkennung von Metastasen verbessert die Behandelbarkeit."
+    }
+  ],
+  "musterloesung": "Drei Jahre nach einem 3,5 mm dicken Melanom bestehen Leber-, Lungen- und subkutane Metastasen mit stark erhöhtem LDH (Stadium IV, M1c). Nach histologischer Sicherung, BRAF-Testung (Wildtyp) und Ausschluss von Hirnmetastasen empfiehlt das Tumorboard bei gutem Allgemeinzustand Nivolumab plus Ipilimumab, alternativ eine Anti-PD-1-Monotherapie. BRAF-/MEK-Hemmer sind bei Wildtyp nicht wirksam. Dazu frühe palliativmedizinische und psychoonkologische Begleitung und engmaschige Überwachung auf immunvermittelte Nebenwirkungen.",
+  "merksatz": "Im Stadium IV entscheidet der BRAF-Status: Wildtyp heißt Immuntherapie, V600-Mutation erlaubt zusätzlich die zielgerichtete Therapie.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Diagnostik, Therapie und Nachsorge des Melanoms (AWMF 032-024OL), Version 3.3",
+      "herausgeber": "Leitlinienprogramm Onkologie (DKG, Deutsche Krebshilfe, AWMF)",
+      "jahr": 2020,
+      "url": "https://register.awmf.org/de/leitlinien/detail/032-024OL"
+    }
+  ],
+  "stand": "2026-12"
+}

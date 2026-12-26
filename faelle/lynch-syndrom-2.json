@@ -1,0 +1,187 @@
+{
+  "schema": 1,
+  "id": "lynch-syndrom-2",
+  "kurztitel": "Der Bruder hat einen Gendefekt – was heißt das für mich?",
+  "krankheitsname": "Lynch-Syndrom: gesunde Anlageträgerin einer MSH2-Variante",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Humangenetik",
+    "Gastroenterologie",
+    "Gynäkologie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 27,
+    "geschlecht": "w",
+    "gewicht_kg": 58,
+    "setting": "Humangenetische Sprechstunde",
+    "vorstellung": "Eine 27-jährige Frau kommt in die humangenetische Sprechstunde. Bei ihrem Bruder wurde nach Darmkrebs mit 34 Jahren eine Veränderung im MSH2-Gen festgestellt. Sie ist gesund und möchte wissen, was das für sie bedeutet.",
+    "leitsymptome": [
+      "keine Beschwerden"
+    ],
+    "vitalwerte": {
+      "RR": "110/70 mmHg",
+      "HF": "66/min",
+      "AF": "13/min",
+      "SpO2": "99 %",
+      "Temp": "36,4 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Bruder mit 34 Jahren Darmkrebs, MSH2-Variante nachgewiesen. Mutter mit 46 Jahren Gebärmutterkrebs.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Regelmäßiger Zyklus, kein Kind, Kinderwunsch in den nächsten Jahren.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Keine Beschwerden, keine Blutungsstörungen, normaler Stuhlgang."
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Gesund."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Unauffällig."
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Gesunde junge Frau."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "gen-keimbahn",
+      "befund": "Familiäre pathogene MSH2-Variante nachgewiesen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Nach Beratung gezielte prädiktive Testung auf die familiäre MSH2-Variante."
+    },
+    {
+      "katalog_id": "endo-koloskopie",
+      "befund": "Ein 4 mm großes tubuläres Adenom im Colon transversum, in toto abgetragen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Für Anlageträger beginnen Koloskopien ab 25 Jahren; Adenome entarten beim Lynch-Syndrom schneller."
+    },
+    {
+      "katalog_id": "endo-gastroskopie",
+      "befund": "Unauffällig.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Bei MSH2 erhöhtes Magenkarzinomrisiko; Ausgangs-ÖGD mit H.-pylori-Test."
+    },
+    {
+      "katalog_id": "lab-hpylori",
+      "befund": "Kein Nachweis.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Eine H.-pylori-Infektion wird bei Lynch-Trägern eradiziert."
+    },
+    {
+      "katalog_id": "lab-ifobt",
+      "befund": "Negativ.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ein Stuhltest ersetzt bei Hochrisikopersonen nicht die Koloskopie."
+    },
+    {
+      "katalog_id": "lab-cea",
+      "wert": 1.0,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Kein Früherkennungsmarker."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Nicht-Trägerin",
+      "spricht_dagegen": "Gezielte Testung positiv."
+    },
+    {
+      "name": "Familiäre adenomatöse Polyposis",
+      "spricht_dagegen": "MSH2- statt APC-Variante, nur ein Adenom."
+    },
+    {
+      "name": "Sporadische Häufung",
+      "spricht_dagegen": "Gesicherte familiäre Keimbahnvariante."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-humangenetik",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Beratung vor und nach prädiktiver Testung (Gendiagnostikgesetz)."
+    },
+    {
+      "katalog_id": "allg-frueherkennung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Koloskopie alle 1–2 Jahre ab 25; gynäkologische Untersuchung mit Endometriumbiopsie ab 35; ÖGD ab 35 alle 1–3 Jahre",
+      "begruendung": "Lebenslanges Vorsorgeprogramm."
+    },
+    {
+      "katalog_id": "ein-polypektomie",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Adenome werden komplett abgetragen."
+    },
+    {
+      "katalog_id": "ein-hysterektomie",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": "Nach Abschluss der Familienplanung",
+      "begruendung": "Nach abgeschlossener Familienplanung (etwa ab 40 Jahren) senkt die prophylaktische Hysterektomie mit Adnexektomie das Endometrium- und Ovarialkarzinomrisiko."
+    },
+    {
+      "katalog_id": "ein-proktokolektomie",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Eine prophylaktische Kolektomie ist beim Lynch-Syndrom ohne Karzinom nicht indiziert; die Koloskopie-Überwachung ist wirksam."
+    },
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Weitere Geschwister und später eigene Kinder über das Risiko informieren."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Kinderwunsch berücksichtigen",
+      "warum": "Prophylaktische gynäkologische Operationen erst nach Abschluss der Familienplanung."
+    },
+    {
+      "hinweis": "Intervall einhalten",
+      "warum": "Intervallkarzinome treten bei zu langen Abständen auf; Koloskopie in hoher Qualität mit Chromoendoskopie in Zentren."
+    }
+  ],
+  "musterloesung": "Eine gesunde 27-Jährige aus einer Lynch-Familie (Bruder mit MSH2-Variante, Mutter mit Endometriumkarzinom) erhält nach Beratung die prädiktive Testung und trägt die familiäre Variante. Sie beginnt die Koloskopie-Überwachung alle 1–2 Jahre; ein kleines Adenom wird abgetragen. Ab 35 kommen gynäkologische Vorsorge mit Endometriumbiopsie und ÖGD hinzu; nach der Familienplanung wird eine prophylaktische Hysterektomie mit Adnexektomie empfohlen. Eine prophylaktische Kolektomie ist nicht indiziert.",
+  "merksatz": "Lynch-Anlageträger: Koloskopie ab 25 alle 1–2 Jahre, Frauen zusätzlich Endometrium-Vorsorge und Hysterektomie nach der Familienplanung.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Kolorektales Karzinom (AWMF 021-007OL), Kapitel Risikogruppen",
+      "herausgeber": "Leitlinienprogramm Onkologie (DKG, Deutsche Krebshilfe, AWMF)",
+      "url": "https://www.leitlinienprogramm-onkologie.de/leitlinien/kolorektales-karzinom/"
+    },
+    {
+      "titel": "Hüneburg R et al. Current recommendations for surveillance, risk reduction and therapy in Lynch syndrome patients. Z Gastroenterol 2019;57:1309–1320",
+      "herausgeber": "Thieme",
+      "jahr": 2019,
+      "url": "https://doi.org/10.1055/a-1008-9827"
+    }
+  ],
+  "stand": "2026-12"
+}

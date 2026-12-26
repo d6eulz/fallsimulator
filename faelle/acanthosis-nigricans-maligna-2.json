@@ -1,0 +1,197 @@
+{
+  "schema": 1,
+  "id": "acanthosis-nigricans-maligna-2",
+  "kurztitel": "Gefurchte Handflächen und dunkle Achseln bei einem Raucher",
+  "krankheitsname": "Acanthosis nigricans maligna mit „tripe palms“ bei Adenokarzinom der Lunge",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Dermatologie",
+    "Pneumologie",
+    "Onkologie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 64,
+    "geschlecht": "m",
+    "gewicht_kg": 72,
+    "setting": "Hautklinik",
+    "vorstellung": "Ein 64-jähriger Mann wird wegen auffälliger Handflächen überwiesen: Die Haut sei samtig verdickt und wie gefurcht. Seit einigen Wochen sind auch die Achseln dunkel und rau.",
+    "leitsymptome": [
+      "tripe palms",
+      "Hyperpigmentierung axillär"
+    ],
+    "vitalwerte": {
+      "RR": "136/82 mmHg",
+      "HF": "84/min",
+      "AF": "16/min",
+      "SpO2": "95 %",
+      "Temp": "36,8 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Seit zwei Monaten zunehmend, leichter Juckreiz.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Raucht seit 45 Jahren, 50 Packungsjahre.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vegetativ",
+      "antwort": "Husten seit drei Monaten, 5 kg Gewichtsverlust.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Kein Diabetes, normalgewichtig.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Samtig verdickte, stark gefurchte Handflächen (tripe palms), braun-schwarze papillomatöse Verdickung axillär.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Rechts apikal abgeschwächtes Atemgeräusch.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Kein supraklavikulärer Lymphknoten."
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Normalgewichtig.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 92,
+      "bewertung": "obligat",
+      "begruendung": "Abgrenzung zur Insulinresistenz."
+    },
+    {
+      "katalog_id": "bild-ct-staging",
+      "befund": "3,5 cm Rundherd im rechten Oberlappen mit mediastinalen Lymphknoten.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Tumorsuche; bei tripe palms und Rauchern sind Lunge und Magen die wichtigsten Quellen."
+    },
+    {
+      "katalog_id": "endo-bronchoskopie",
+      "befund": "Adenokarzinom der Lunge.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Histologische Sicherung."
+    },
+    {
+      "katalog_id": "endo-oegd-biopsie",
+      "befund": "Unauffällig.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausschluss eines zweiten Primarius im Magen."
+    },
+    {
+      "katalog_id": "mol-tumor",
+      "befund": "KRAS G12C, PD-L1 TPS 30 %.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Grundlage für die Therapie des NSCLC."
+    },
+    {
+      "katalog_id": "lab-hba1c",
+      "wert": 5.4,
+      "bewertung": "sinnvoll",
+      "begruendung": "Abgrenzung der benignen Form."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Acanthosis nigricans bei Adipositas",
+      "spricht_dagegen": "Normalgewicht, normale Blutzuckerwerte."
+    },
+    {
+      "name": "Palmoplantare Keratodermie",
+      "spricht_dagegen": "Gleichzeitige Acanthosis nigricans und rasches Auftreten."
+    },
+    {
+      "name": "Hyperpigmentierung durch Morbus Addison",
+      "spricht_dagegen": "Papillomatöse Verdickung, keine Hypotonie."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-tumorsuche",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Gezielte Tumorsuche."
+    },
+    {
+      "katalog_id": "allg-tumorboard",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Therapieplanung für das Lungenkarzinom."
+    },
+    {
+      "katalog_id": "allg-rauchstopp",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Rauchstopp."
+    },
+    {
+      "katalog_id": "med-hydrocortison-topisch",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ohne Wirkung auf die Paraneoplasie."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Tripe palms",
+      "warum": "Allein oft mit Lungenkarzinom, zusammen mit Acanthosis nigricans häufiger mit Magenkarzinom verbunden."
+    },
+    {
+      "hinweis": "Hautbefund kann Tumor vorausgehen",
+      "warum": "Bei negativer Primärsuche Kontrollen in kurzen Abständen."
+    }
+  ],
+  "musterloesung": "Ein normalgewichtiger 64-jähriger Raucher entwickelt rasch tripe palms und eine Acanthosis nigricans der Achseln. Die Tumorsuche findet ein Adenokarzinom der Lunge. Die Hautveränderung ist eine Paraneoplasie, die Therapie richtet sich nach dem Tumor.",
+  "merksatz": "Tripe palms und Acanthosis nigricans bei Rauchern: an Lunge und Magen denken.",
+  "quellen": [
+    {
+      "titel": "Paraneoplasien der Haut. Internist 2018;59:134–144",
+      "herausgeber": "Springer",
+      "jahr": 2018,
+      "url": "https://doi.org/10.1007/s00108-017-0372-3"
+    },
+    {
+      "titel": "Böhm M et al. Acanthosis nigricans, Papillomatosis mucosae und „tripe palms“ bei einem Patienten mit metastasiertem Magenkarzinom. Dtsch Med Wochenschr 2006;131:1209–1213",
+      "herausgeber": "Thieme",
+      "jahr": 2006,
+      "url": "https://doi.org/10.1055/s-2006-941753"
+    },
+    {
+      "titel": "S3-Leitlinie Prävention, Diagnostik, Therapie und Nachsorge des Lungenkarzinoms (AWMF 020-007OL), Version 4.0",
+      "herausgeber": "Leitlinienprogramm Onkologie (DKG, Deutsche Krebshilfe, AWMF)",
+      "jahr": 2025,
+      "url": "https://register.awmf.org/de/leitlinien/detail/020-007OL"
+    }
+  ],
+  "stand": "2026-12"
+}

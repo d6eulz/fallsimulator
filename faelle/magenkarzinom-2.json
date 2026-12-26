@@ -1,0 +1,193 @@
+{
+  "schema": 1,
+  "id": "magenkarzinom-2",
+  "kurztitel": "Sodbrennen und Oberbauchbeschwerden bei einer Frau mit Helicobacter",
+  "krankheitsname": "Magenfrühkarzinom (mukosales Adenokarzinom, T1a) bei Helicobacter-pylori-Gastritis",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Gastroenterologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 59,
+    "geschlecht": "w",
+    "gewicht_kg": 70,
+    "setting": "Gastroenterologische Praxis",
+    "vorstellung": "Eine 59-jährige Frau hat seit zwei Monaten Oberbauchbeschwerden und Völlegefühl. Sie hat nicht abgenommen. Die Hausärztin hat eine Gastroskopie veranlasst.",
+    "leitsymptome": [
+      "Oberbauchbeschwerden",
+      "Völlegefühl"
+    ],
+    "vitalwerte": {
+      "RR": "128/80 mmHg",
+      "HF": "72/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Brennen und Druck im Oberbauch, kein Erbrechen, kein Blut, kein Gewichtsverlust.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Mutter hatte Magenkrebs mit 72.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Gelegentlich Ibuprofen gegen Rückenschmerzen."
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Keine."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Leichter epigastrischer Druckschmerz.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Guter Allgemeinzustand."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "endo-oegd-biopsie",
+      "befund": "Im Antrum 1,5 cm großes, leicht erhabenes Areal (Typ 0-IIa) ohne Ulzeration; Biopsie: gut differenziertes Adenokarzinom. Chronisch-aktive Gastritis mit intestinaler Metaplasie.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Gezielte Biopsien aus suspekten Arealen und Gastritisstaging."
+    },
+    {
+      "katalog_id": "bild-endosono",
+      "befund": "Begrenzung auf die Mukosa, keine Lymphknoten.",
+      "bewertung": "obligat",
+      "begruendung": "Klärt, ob der Tumor auf die Mukosa begrenzt ist und damit endoskopisch reseziert werden kann."
+    },
+    {
+      "katalog_id": "lab-hpylori",
+      "befund": "Helicobacter pylori positiv.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "H. pylori ist der wichtigste Risikofaktor und wird eradiziert."
+    },
+    {
+      "katalog_id": "bild-ct-staging",
+      "befund": "Keine Metastasen.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausschluss von Metastasen; beim Frühkarzinom selten positiv, aber empfohlen."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 13.4,
+        "p-leuko": 6.5,
+        "p-thrombo": 260
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausgangswert."
+    },
+    {
+      "katalog_id": "dia-staging-lap",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Beim mukosalen Frühkarzinom besteht kein Risiko einer Peritonealkarzinose, das eine Laparoskopie rechtfertigt."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Hyperplastischer Polyp",
+      "spricht_dagegen": "Histologie Adenokarzinom."
+    },
+    {
+      "name": "Adenom mit niedriggradiger Dysplasie",
+      "spricht_dagegen": "Histologisch invasives Karzinom in der Mukosa."
+    },
+    {
+      "name": "Peptisches Ulkus",
+      "spricht_dagegen": "Keine Ulzeration, erhabene Läsion mit Karzinom."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-esd",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Submukosadissektion (ESD) en bloc",
+      "begruendung": "Mukosale, gut differenzierte Karzinome ohne Ulzeration erfüllen die Kriterien für die endoskopische Resektion en bloc mit kurativem Anspruch."
+    },
+    {
+      "katalog_id": "med-hp-eradikation",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Bismut-Quadrupeltherapie für 10 Tage, Erfolgskontrolle frühestens 4 Wochen danach",
+      "begruendung": "Eradikation senkt das Risiko metachroner Magenkarzinome."
+    },
+    {
+      "katalog_id": "allg-nachsorge",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Nach 3 und 12 Monaten, danach jährlich",
+      "begruendung": "Endoskopische Kontrollen nach ESD wegen metachroner Läsionen."
+    },
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "H.-pylori-Testung erstgradiger Angehöriger."
+    },
+    {
+      "katalog_id": "ein-gastrektomie",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Erfüllt die Läsion die ESD-Kriterien, ist eine Gastrektomie eine Übertherapie mit erheblicher Morbidität; erst bei Nicht-Kurativität nach ESD."
+    },
+    {
+      "katalog_id": "med-chemo-flot",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Eine perioperative Chemotherapie ist beim Frühkarzinom nicht indiziert."
+    },
+    {
+      "katalog_id": "med-ibuprofen-po",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "NSAR möglichst meiden; Schmerztherapie umstellen."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Nicht-kurative Resektion",
+      "warum": "Bei Submukosainfiltration über 500 µm, Lymphgefäßinvasion, schlechter Differenzierung oder R1 nach ESD muss chirurgisch nachreseziert werden."
+    },
+    {
+      "hinweis": "Eradikationskontrolle",
+      "warum": "Frühestens 4 Wochen nach Antibiotika und 2 Wochen nach PPI mit Atemtest oder Stuhlantigen."
+    }
+  ],
+  "musterloesung": "Bei einer 59-Jährigen mit Dyspepsie und H.-pylori-Gastritis findet die Gastroskopie ein 1,5 cm großes, gut differenziertes, nicht ulzeriertes Adenokarzinom, endosonographisch auf die Mukosa begrenzt. Damit erfüllt es die Kriterien für eine kurative endoskopische Submukosadissektion en bloc. Dazu Eradikation von H. pylori und engmaschige endoskopische Nachsorge. Gastrektomie und Chemotherapie sind nicht nötig.",
+  "merksatz": "Mukosales, gut differenziertes, nicht ulzeriertes Magenfrühkarzinom: endoskopisch resezieren und H. pylori eradizieren.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Diagnostik und Therapie der Adenokarzinome des Magens und ösophagogastralen Übergangs (AWMF 032-009OL), Version 3.1",
+      "herausgeber": "Leitlinienprogramm Onkologie (DKG, Deutsche Krebshilfe, AWMF)",
+      "jahr": 2025,
+      "url": "https://register.awmf.org/de/leitlinien/detail/032-009OL"
+    }
+  ],
+  "stand": "2026-12"
+}

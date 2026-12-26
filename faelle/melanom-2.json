@@ -1,0 +1,267 @@
+{
+  "schema": 1,
+  "id": "melanom-2",
+  "kurztitel": "Tastbarer Knoten in der Leiste zwei Jahre nach einer Hautoperation",
+  "krankheitsname": "Malignes Melanom mit regionärer Lymphknotenmetastase, Stadium IIIC, BRAF-V600E-mutiert",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Dermatologie",
+    "Onkologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 46,
+    "geschlecht": "w",
+    "gewicht_kg": 64,
+    "setting": "Hautklinik, Ambulanz",
+    "vorstellung": "Eine 46-jährige Frau bemerkt seit drei Wochen einen schmerzlosen, harten Knoten in der rechten Leiste. Vor zwei Jahren wurde ihr am rechten Unterschenkel „ein Leberfleck mit Nachschnitt“ entfernt, zur Nachsorge ist sie seit einem Jahr nicht mehr gegangen.",
+    "leitsymptome": [
+      "schmerzlose Leistenschwellung"
+    ],
+    "vitalwerte": {
+      "RR": "118/74 mmHg",
+      "HF": "76/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Der Knoten wächst langsam, tut nicht weh. Keine Wunde am Bein, kein Fieber.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-voroperationen",
+      "antwort": "Vor zwei Jahren Melanom am rechten Unterschenkel, Tumordicke 2,1 mm mit Ulzeration, Nachexzision mit 2 cm. Den Wächterlymphknoten habe sie damals abgelehnt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vegetativ",
+      "antwort": "Etwas müder als sonst, kein Gewichtsverlust, kein Nachtschweiß."
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine."
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Grundschullehrerin, zwei Kinder. Raucht nicht."
+    },
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Regelmäßiger Zyklus, verhütet mit Spirale. Keine Schwangerschaft geplant.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Rechte Leiste: 2,5 cm großer, derber, schlecht verschieblicher, nicht druckschmerzhafter Lymphknoten. Narbe am rechten Unterschenkel reizlos, keine Satellitenmetastasen. Linke Leiste unauffällig.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Keine neuen suspekten Pigmentläsionen, keine In-transit-Knoten zwischen Narbe und Leiste.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Weich, keine tastbare Hepatomegalie."
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Orientierend unauffällig, keine Kopfschmerzen, keine fokalen Ausfälle."
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Guter Allgemeinzustand, ECOG 0."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-sono-lk",
+      "befund": "Rechts inguinal 2,4 cm großer, runder, echoarmer Lymphknoten ohne Fetthilus, zwei weitere suspekte Knoten von 1 cm.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Erster Schritt bei tastbarem Lymphknoten: Größe, Struktur und Zahl der befallenen Knoten."
+    },
+    {
+      "katalog_id": "hist-ct-biopsie",
+      "befund": "Metastase eines malignen Melanoms (S100, Melan-A, SOX10 positiv).",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Eine Metastase wird vor der Therapie histologisch gesichert; dabei wird Material für die Mutationsanalyse gewonnen. Bei inguinalen Knoten meist sonographisch gesteuert."
+    },
+    {
+      "katalog_id": "mol-tumor",
+      "befund": "BRAF-V600E-Mutation nachgewiesen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Ab Stadium III wird der BRAF-Status bestimmt, weil er die Wahl der adjuvanten oder palliativen Therapie mitbestimmt."
+    },
+    {
+      "katalog_id": "bild-ct-staging",
+      "befund": "Inguinale Lymphknotenmetastasen rechts, keine Fernmetastasen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Ab Stadium III gehört eine Schnittbildgebung von Hals, Thorax, Abdomen und Becken zum Staging, um Fernmetastasen auszuschließen."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Keine zerebralen Metastasen.",
+      "bewertung": "obligat",
+      "begruendung": "Hirnmetastasen sind beim Melanom häufig und ändern das Vorgehen; das MRT ist sensitiver als das CT."
+    },
+    {
+      "katalog_id": "lab-s100",
+      "wert": 0.14,
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausgangswert für die Verlaufskontrolle."
+    },
+    {
+      "katalog_id": "lab-ldh",
+      "wert": 210,
+      "bewertung": "sinnvoll",
+      "begruendung": "Prognosemarker; normales LDH spricht gegen eine hohe Tumorlast."
+    },
+    {
+      "katalog_id": "lab-leber",
+      "werte": {
+        "p-alt": 22,
+        "p-ast": 25,
+        "p-ggt": 30,
+        "p-bili": 0.6
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausgangswerte vor einer Systemtherapie, die hepatotoxisch sein kann."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 1.9,
+      "bewertung": "sinnvoll",
+      "begruendung": "Vor einer Immuntherapie wird die Schilddrüsenfunktion bestimmt, da Thyreoiditiden häufige Nebenwirkungen sind."
+    },
+    {
+      "katalog_id": "lab-schwangerschaftstest",
+      "befund": "Negativ.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Vor Bildgebung mit Kontrastmittel und vor Systemtherapie bei Frauen im gebärfähigen Alter."
+    },
+    {
+      "katalog_id": "bild-skelettszinti",
+      "befund": "Kein Hinweis auf ossäre Metastasen.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Die Skelettszintigraphie hat beim Melanom-Staging keinen Stellenwert; Knochenmetastasen erfasst die Schnittbildgebung."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Reaktive Lymphadenitis",
+      "spricht_dagegen": "Kein Infektfokus am Bein, derber, schlecht verschieblicher, hilusloser Knoten; Histologie zeigt Melanomzellen."
+    },
+    {
+      "name": "Malignes Lymphom",
+      "spricht_dagegen": "Histologie mit melanozytären Markern (SOX10, Melan-A) positiv, keine lymphatischen Marker."
+    },
+    {
+      "name": "Leistenhernie",
+      "spricht_dagegen": "Keine Größenänderung beim Pressen, sonographisch solider Lymphknoten statt Bruchsack."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-tumorboard",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ab Stadium III wird das Vorgehen interdisziplinär festgelegt."
+    },
+    {
+      "katalog_id": "ein-lad",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Inguinale Dissektion rechts",
+      "begruendung": "Bei klinisch oder sonographisch nachgewiesener Lymphknotenmetastase ist die therapeutische Lymphknotendissektion der betroffenen Region indiziert; neoadjuvante Immuntherapie vor der Operation wird zunehmend in Studien und Zentren eingesetzt."
+    },
+    {
+      "katalog_id": "med-anti-pd1",
+      "bewertung": "obligat",
+      "alternativgruppe": "Adjuvante Systemtherapie",
+      "dosierung": "z. B. Nivolumab 480 mg alle 4 Wochen oder Pembrolizumab 400 mg alle 6 Wochen über 12 Monate",
+      "begruendung": "Nach Resektion im Stadium III senkt eine adjuvante Systemtherapie das Rückfallrisiko. Anti-PD-1 ist unabhängig vom BRAF-Status möglich."
+    },
+    {
+      "katalog_id": "med-braf-mek",
+      "bewertung": "obligat",
+      "alternativgruppe": "Adjuvante Systemtherapie",
+      "dosierung": "Dabrafenib 150 mg 2 × täglich plus Trametinib 2 mg 1 × täglich über 12 Monate",
+      "begruendung": "Bei BRAF-V600-Mutation ist alternativ Dabrafenib plus Trametinib adjuvant zugelassen und gleichwertig."
+    },
+    {
+      "katalog_id": "allg-psychoonkologie",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Die Belastung durch das Rezidiv ist hoch; psychoonkologische Unterstützung soll angeboten werden."
+    },
+    {
+      "katalog_id": "allg-nachsorge",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": "Die ersten 3 Jahre alle 3 Monate",
+      "begruendung": "Im Stadium III intensive Nachsorge mit Bildgebung und Lymphknotensonographie."
+    },
+    {
+      "katalog_id": "ein-radiatio",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Eine adjuvante Bestrahlung des Lymphabflussgebiets verbessert das Überleben nicht und ist bei moderner Systemtherapie nur Einzelfällen vorbehalten."
+    },
+    {
+      "katalog_id": "med-chemo-platin",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Konventionelle Chemotherapie hat beim Melanom adjuvant keinen Nutzen."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Eine gesicherte Lymphknotenmetastase unbehandelt zu lassen, verschlechtert die Prognose."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Immunvermittelte Nebenwirkungen",
+      "warum": "Unter Anti-PD-1 können Kolitis, Hepatitis, Pneumonitis, Thyreoiditis und Hypophysitis auftreten; neuer Durchfall oder Luftnot muss sofort abgeklärt werden."
+    },
+    {
+      "hinweis": "Fieber unter BRAF/MEK-Hemmung",
+      "warum": "Pyrexie ist eine typische Nebenwirkung; sie erfordert Therapiepause und Abklärung einer Infektion."
+    },
+    {
+      "hinweis": "Verhütung",
+      "warum": "Während Systemtherapie ist eine sichere Verhütung nötig."
+    }
+  ],
+  "musterloesung": "Zwei Jahre nach einem ulzerierten Melanom von 2,1 mm tritt eine Lymphknotenmetastase in der regionären Leiste auf. Nach Sonographie und histologischer Sicherung mit BRAF-Testung zeigen CT und Schädel-MRT keine Fernmetastasen (Stadium IIIC). Das Tumorboard empfiehlt die inguinale Lymphknotendissektion und danach eine einjährige adjuvante Systemtherapie mit Anti-PD-1 oder, wegen der BRAF-V600E-Mutation, alternativ mit Dabrafenib plus Trametinib. Dazu intensive Nachsorge und psychoonkologische Unterstützung.",
+  "merksatz": "Ab Stadium III gehören BRAF-Status, Schnittbildgebung und Schädel-MRT zum Staging, und nach Resektion wird adjuvant systemisch behandelt.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Diagnostik, Therapie und Nachsorge des Melanoms (AWMF 032-024OL), Version 3.3",
+      "herausgeber": "Leitlinienprogramm Onkologie (DKG, Deutsche Krebshilfe, AWMF)",
+      "jahr": 2020,
+      "url": "https://register.awmf.org/de/leitlinien/detail/032-024OL"
+    }
+  ],
+  "stand": "2026-12"
+}

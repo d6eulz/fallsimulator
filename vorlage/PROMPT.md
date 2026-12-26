@@ -3,7 +3,7 @@
 So verwenden:
 
 1. Neuen Chat öffnen.
-2. Diese Dateien anhängen: `module.json`, `katalog/anamnese.json`, `katalog/untersuchung.json`, `katalog/diagnostik.json`, `katalog/therapie.json`, `vorlage/fall-vorlage.json`, `vorlage/fall.schema.json`, `vorlage/ANLEITUNG.md`. Als Muster zusätzlich `faelle/demo-lungenembolie.json`.
+2. Diese Dateien anhängen: `module.json`, `katalog/anamnese.json`, `katalog/untersuchung.json`, `katalog/diagnostik.json`, `katalog/therapie.json`, `vorlage/fall-vorlage.json`, `vorlage/fall.schema.json`, `vorlage/ANLEITUNG.md`. Als Muster zusätzlich einen vorhandenen Fall aus `faelle/`, zum Beispiel `faelle/kolorektales-karzinom-1.json`.
 3. Den Text zwischen den Linien einfügen und die beiden Platzhalter in eckigen Klammern ersetzen.
 4. Die erzeugte JSON-Datei unter dem genannten Dateinamen in `faelle/` ablegen. Vorgeschlagene Katalogergänzungen zuerst in die Kataloge übernehmen.
 

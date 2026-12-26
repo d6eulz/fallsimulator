@@ -1,0 +1,202 @@
+{
+  "schema": 1,
+  "id": "brca-1",
+  "kurztitel": "Eine gesunde Frau macht sich Sorgen wegen ihrer Familie",
+  "krankheitsname": "Familiärer Brust- und Eierstockkrebs: Trägerin einer pathogenen BRCA1-Variante",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Gynäkologie",
+    "Humangenetik"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 32,
+    "geschlecht": "w",
+    "gewicht_kg": 61,
+    "setting": "Gynäkologische Praxis",
+    "vorstellung": "Eine 32-jährige Frau kommt zur Vorsorge und fragt, ob sie selbst ein erhöhtes Krebsrisiko habe. Ihre Mutter ist an Brustkrebs erkrankt, die Tante an Eierstockkrebs.",
+    "leitsymptome": [
+      "keine Beschwerden",
+      "familiäre Krebsbelastung"
+    ],
+    "vitalwerte": {
+      "RR": "112/70 mmHg",
+      "HF": "68/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,5 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Mutter mit 41 Jahren Brustkrebs (triple-negativ). Schwester der Mutter mit 48 Jahren Eierstockkrebs, verstorben. Großmutter mütterlicherseits „Unterleibskrebs“.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Regelmäßiger Zyklus, ein Kind, Kinderwunsch für ein zweites in den nächsten Jahren. Pille seit 10 Jahren.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Keine Beschwerden, nichts in der Brust getastet."
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Gesund."
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Nichtraucherin, Lehrerin."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Brust beidseits ohne Tastbefund, keine Hautveränderungen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Axillär und supraklavikulär keine Lymphknoten."
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Unauffällig."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "gen-keimbahn",
+      "befund": "Pathogene Variante im BRCA1-Gen nachgewiesen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Die Familie erfüllt die Einschlusskriterien (Brust- und Eierstockkrebs in einer Linie); nach genetischer Beratung ist die Testung indiziert, idealerweise zuerst bei einer erkrankten Person, sonst bei der Ratsuchenden."
+    },
+    {
+      "katalog_id": "bild-mrt-mamma",
+      "befund": "Kein suspekter Befund (BI-RADS 1).",
+      "bewertung": "obligat",
+      "begruendung": "Für BRCA1-Trägerinnen ist das jährliche Brust-MRT ab 25 Jahren die sensitivste Früherkennungsmethode."
+    },
+    {
+      "katalog_id": "bild-sono-mamma",
+      "befund": "Unauffällig.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Teil des intensivierten Programms ergänzend zum MRT."
+    },
+    {
+      "katalog_id": "bild-mammographie",
+      "befund": "Dichtes Drüsengewebe, kein Herdbefund.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei 32-Jährigen mit dichtem Drüsengewebe wenig aussagekräftig; im intensivierten Programm erst ab 40 Jahren vorgesehen."
+    },
+    {
+      "katalog_id": "lab-ca125",
+      "wert": 14,
+      "bewertung": "ueberfluessig",
+      "begruendung": "CA 125 eignet sich nicht zur Früherkennung des Ovarialkarzinoms."
+    },
+    {
+      "katalog_id": "bild-sono-tv",
+      "befund": "Unauffällige Ovarien.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Die transvaginale Sonographie senkt bei BRCA-Trägerinnen die Sterblichkeit am Ovarialkarzinom nicht und ist keine Früherkennung im Sinne des Programms."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Sporadische familiäre Häufung ohne Keimbahnvariante",
+      "spricht_dagegen": "Nachweis einer pathogenen BRCA1-Variante."
+    },
+    {
+      "name": "Lynch-Syndrom",
+      "spricht_dagegen": "Keine kolorektalen Karzinome in der Familie, BRCA1-Variante erklärt Brust- und Ovarialkarzinom."
+    },
+    {
+      "name": "Li-Fraumeni-Syndrom",
+      "spricht_dagegen": "Keine Sarkome, Hirntumoren oder kindlichen Tumoren in der Familie, TP53 unauffällig im Panel."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-humangenetik",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Genetische Beratung vor und nach der Testung: Bedeutung des Ergebnisses, Optionen, Folgen für Angehörige, Recht auf Nichtwissen."
+    },
+    {
+      "katalog_id": "allg-frueherkennung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Ab 25 Jahren jährlich Brust-MRT plus Sonographie, ab 40 zusätzlich Mammographie",
+      "begruendung": "Intensiviertes Früherkennungsprogramm in einem spezialisierten Zentrum."
+    },
+    {
+      "katalog_id": "ein-rr-sob",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": "Nach Abschluss der Familienplanung",
+      "begruendung": "Risikoreduzierende Entfernung von Eileitern und Eierstöcken senkt Ovarialkarzinomrisiko und Sterblichkeit; bei BRCA1 empfohlen ab etwa 35–40 Jahren nach abgeschlossener Familienplanung."
+    },
+    {
+      "katalog_id": "ein-rr-mastektomie",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Die beidseitige risikoreduzierende Mastektomie senkt das Brustkrebsrisiko um über 90 % und ist eine gleichberechtigte Option zur intensivierten Früherkennung."
+    },
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Schwestern, Brüder und Kinder ab 18 Jahren haben ein Risiko von 50 %, die Variante geerbt zu haben."
+    },
+    {
+      "katalog_id": "ein-hysterektomie",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Für BRCA-Trägerinnen ist die Hysterektomie kein Standard; risikoreduzierend sind Eileiter und Eierstöcke."
+    },
+    {
+      "katalog_id": "med-tamoxifen",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Eine medikamentöse Prävention ist bei BRCA1-Trägerinnen nicht etabliert."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Ratsuchende entscheidet",
+      "warum": "Prophylaktische Operationen sind Angebote, keine Pflicht; Kinderwunsch und Lebensplanung gehören in die Beratung."
+    },
+    {
+      "hinweis": "Gendiagnostikgesetz",
+      "warum": "Vor prädiktiver Testung ist eine genetische Beratung durch qualifizierte Ärztinnen gesetzlich vorgeschrieben."
+    }
+  ],
+  "musterloesung": "Eine gesunde 32-Jährige hat eine Mutter mit Brustkrebs mit 41 Jahren und eine Tante mit Ovarialkarzinom. Die Familie erfüllt die Einschlusskriterien; nach genetischer Beratung wird eine pathogene BRCA1-Variante nachgewiesen. Sie wird in das intensivierte Früherkennungsprogramm aufgenommen (jährliches Brust-MRT und Sonographie, ab 40 Mammographie). Nach Abschluss der Familienplanung wird eine risikoreduzierende Salpingo-Oophorektomie empfohlen; eine prophylaktische Mastektomie ist eine Option. Angehörigen wird Beratung und Testung angeboten.",
+  "merksatz": "BRCA1/2: genetische Beratung, intensivierte Brustfrüherkennung mit MRT und risikoreduzierende Adnexentfernung nach der Familienplanung.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Früherkennung, Diagnostik, Therapie und Nachsorge des Mammakarzinoms (AWMF 032-045OL), Version 5.1",
+      "herausgeber": "Leitlinienprogramm Onkologie (DKG, Deutsche Krebshilfe, AWMF)",
+      "jahr": 2026,
+      "url": "https://register.awmf.org/de/leitlinien/detail/032-045OL"
+    },
+    {
+      "titel": "Deutsches Konsortium Familiärer Brust- und Eierstockkrebs: Einschlusskriterien und intensiviertes Früherkennungsprogramm",
+      "herausgeber": "Deutsches Konsortium Familiärer Brust- und Eierstockkrebs",
+      "url": "https://www.konsortium-familiaerer-brustkrebs.de"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -1,0 +1,270 @@
+{
+  "schema": 1,
+  "id": "mammakarzinom-2",
+  "kurztitel": "Ein harter Knoten in der Brust und in der Achsel",
+  "krankheitsname": "Mammakarzinom rechts, cT2 cN1 M0, HR-negativ, HER2-positiv",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Gynäkologie",
+    "Onkologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 41,
+    "geschlecht": "w",
+    "gewicht_kg": 62,
+    "setting": "Gynäkologische Praxis",
+    "vorstellung": "Eine 41-jährige Frau hat beim Duschen vor drei Wochen einen Knoten in der rechten Brust getastet. Inzwischen spürt sie auch etwas in der rechten Achsel.",
+    "leitsymptome": [
+      "Tastbefund Brust",
+      "axillärer Knoten"
+    ],
+    "vitalwerte": {
+      "RR": "118/72 mmHg",
+      "HF": "74/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Der Knoten ist schmerzlos und scheint zu wachsen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Regelmäßiger Zyklus, letzte Regel vor zwei Wochen. Ein Kind, möchte eventuell noch ein zweites. Verhütung mit Pille.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Keine Krebsfälle bekannt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Keine. Keine Herzerkrankung.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Orales Kontrazeptivum."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Rechte Brust oben außen 3 cm großer, derber, schlecht verschieblicher Knoten, Haut darüber unauffällig.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Rechts axillär zwei derbe, verschiebliche Lymphknoten bis 1,5 cm, supraklavikulär frei.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Guter Allgemeinzustand."
+    },
+    {
+      "katalog_id": "ku-herz",
+      "befund": "Rhythmisch, keine Geräusche.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-mammographie",
+      "befund": "Rechts 3 cm großer, unscharf begrenzter Herd mit Mikrokalk (BI-RADS 5).",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Basisdiagnostik; Ausdehnung und Mikrokalk."
+    },
+    {
+      "katalog_id": "bild-sono-mamma",
+      "befund": "Herd 2,9 cm rechts, zwei axilläre Lymphknoten mit verdickter Rinde und fehlendem Hilus.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Größe und Axilla; suspekte Lymphknoten werden mitbiopsiert."
+    },
+    {
+      "katalog_id": "hist-stanzbiopsie",
+      "befund": "Invasives NST-Karzinom G3, ER 0 %, PR 0 %, HER2 3+, Ki-67 45 %. Lymphknoten: Metastase.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Histologie, Rezeptoren und HER2 des Tumors und des Lymphknotens."
+    },
+    {
+      "katalog_id": "bild-ct-staging",
+      "befund": "Keine Fernmetastasen.",
+      "bewertung": "obligat",
+      "begruendung": "Bei klinischem Lymphknotenbefall und aggressiver Biologie ist ein Staging auf Fernmetastasen angezeigt."
+    },
+    {
+      "katalog_id": "dia-echo",
+      "befund": "LVEF 62 %, keine Wandbewegungsstörungen.",
+      "bewertung": "obligat",
+      "begruendung": "Vor anthrazyklin- und trastuzumabhaltiger Therapie wird die linksventrikuläre Funktion dokumentiert."
+    },
+    {
+      "katalog_id": "lab-schwangerschaftstest",
+      "befund": "Negativ.",
+      "bewertung": "obligat",
+      "begruendung": "Vor Staging und Chemotherapie bei prämenopausaler Patientin."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 13.1,
+        "p-leuko": 6.4,
+        "p-thrombo": 280
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausgangswerte vor Chemotherapie."
+    },
+    {
+      "katalog_id": "lab-leber",
+      "werte": {
+        "p-alt": 18,
+        "p-ast": 20,
+        "p-ggt": 22,
+        "p-bili": 0.4
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausgangswerte."
+    },
+    {
+      "katalog_id": "bild-skelettszinti",
+      "befund": "Keine Knochenmetastasen.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Ergänzend zum CT für das Knochenstaging bei höherem Risiko."
+    },
+    {
+      "katalog_id": "bild-mrt-mamma",
+      "befund": "Unifokaler Tumor 3,1 cm.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Hilft bei der Ausdehnungsbestimmung vor neoadjuvanter Therapie."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Fibroadenom",
+      "spricht_dagegen": "Derber, unverschieblicher Knoten mit suspekten Lymphknoten, Histologie maligne."
+    },
+    {
+      "name": "Mastitis mit reaktiven Lymphknoten",
+      "spricht_dagegen": "Keine Entzündungszeichen, nicht stillend, Histologie Karzinom."
+    },
+    {
+      "name": "Malignes Lymphom",
+      "spricht_dagegen": "Primärer Brusttumor mit Mikrokalk, Histologie epithelial."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-tumorboard",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Prätherapeutische Tumorkonferenz."
+    },
+    {
+      "katalog_id": "med-chemo-mamma",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Taxan- und ggf. anthrazyklinhaltig über etwa 6 Monate",
+      "begruendung": "HER2-positive Tumoren ab cT2 oder cN+ werden neoadjuvant systemisch behandelt; eine pathologische Komplettremission ist prognostisch günstig und steuert die Folgetherapie."
+    },
+    {
+      "katalog_id": "med-trastuzumab",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Trastuzumab und Pertuzumab alle 3 Wochen, insgesamt 1 Jahr Anti-HER2-Therapie",
+      "begruendung": "Doppelte HER2-Blockade mit Trastuzumab und Pertuzumab parallel zur Chemotherapie."
+    },
+    {
+      "katalog_id": "ein-port",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Sicherer venöser Zugang für die Chemotherapie."
+    },
+    {
+      "katalog_id": "ein-bet",
+      "bewertung": "obligat",
+      "alternativgruppe": "Operation nach neoadjuvanter Therapie",
+      "dosierung": "Etwa 3–6 Wochen nach Ende der Chemotherapie",
+      "begruendung": "Nach neoadjuvanter Therapie wird operiert; bei gutem Ansprechen ist meist Brusterhalt möglich."
+    },
+    {
+      "katalog_id": "ein-mastektomie",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Operation nach neoadjuvanter Therapie",
+      "dosierung": null,
+      "begruendung": "Wenn Brusterhalt nicht möglich ist oder gewünscht wird."
+    },
+    {
+      "katalog_id": "ein-radiatio",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei initialem Lymphknotenbefall folgt eine Bestrahlung von Brust bzw. Thoraxwand und Lymphabflusswegen."
+    },
+    {
+      "katalog_id": "allg-psychoonkologie",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Belastung durch Diagnose und Therapie."
+    },
+    {
+      "katalog_id": "med-tamoxifen",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei hormonrezeptornegativem Tumor ohne Wirkung, aber mit Thrombose- und Endometriumrisiko."
+    },
+    {
+      "katalog_id": "ein-sentinel",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Vor neoadjuvanter Therapie bei bioptisch gesichertem Lymphknotenbefall nicht sinnvoll; das axilläre Vorgehen wird nach der Systemtherapie festgelegt (z. B. Markierung des befallenen Knotens)."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Kardiotoxizität",
+      "warum": "Anthrazykline und Trastuzumab können die Herzfunktion verschlechtern; Echokardiographie vor und alle drei Monate unter Therapie."
+    },
+    {
+      "hinweis": "Fertilität und Verhütung",
+      "warum": "Vor Chemotherapie über fertilitätserhaltende Maßnahmen beraten; hormonelle Kontrazeption absetzen und nicht-hormonell verhüten."
+    }
+  ],
+  "musterloesung": "Eine 41-Jährige mit 3 cm großem Brusttumor und bioptisch gesichertem axillärem Lymphknotenbefall hat ein HR-negatives, HER2-positives Karzinom G3. Nach Staging ohne Fernmetastasen, Echokardiographie und Schwangerschaftsausschluss erhält sie neoadjuvant eine Chemotherapie mit doppelter HER2-Blockade, danach Operation (meist brusterhaltend) und Bestrahlung einschließlich Lymphabfluss. Die Anti-HER2-Therapie wird insgesamt ein Jahr gegeben, angepasst an das Ansprechen.",
+  "merksatz": "HER2-positiv ab cT2 oder cN+: erst Chemotherapie mit Trastuzumab und Pertuzumab, dann Operation.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Früherkennung, Diagnostik, Therapie und Nachsorge des Mammakarzinoms (AWMF 032-045OL), Version 5.1",
+      "herausgeber": "Leitlinienprogramm Onkologie (DKG, Deutsche Krebshilfe, AWMF)",
+      "jahr": 2026,
+      "url": "https://register.awmf.org/de/leitlinien/detail/032-045OL"
+    },
+    {
+      "titel": "AGO-Empfehlungen Diagnostik und Therapie früher und fortgeschrittener Mammakarzinome, Version 2025",
+      "herausgeber": "AGO Kommission Mamma",
+      "jahr": 2025,
+      "url": "https://www.ago-online.de/leitlinien-empfehlungen/leitlinien-empfehlungen/kommission-mamma"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -1,0 +1,287 @@
+{
+  "schema": 1,
+  "id": "kolorektales-karzinom-1",
+  "kurztitel": "Müdigkeit und Luftnot beim Treppensteigen",
+  "krankheitsname": "Kolonkarzinom im Colon ascendens, UICC-Stadium III",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Gastroenterologie",
+    "Viszeralchirurgie",
+    "Onkologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 67,
+    "geschlecht": "w",
+    "gewicht_kg": 70,
+    "setting": "Hausarztpraxis",
+    "vorstellung": "Eine 67-jährige Frau ist seit zwei Monaten zunehmend müde und bekommt beim Treppensteigen schlecht Luft. Ihre Tochter findet, sie sehe blass aus.",
+    "leitsymptome": [
+      "Müdigkeit",
+      "Belastungsdyspnoe",
+      "Blässe"
+    ],
+    "vitalwerte": {
+      "RR": "132/76 mmHg",
+      "HF": "96/min",
+      "AF": "16/min",
+      "SpO2": "98 %",
+      "Temp": "36,8 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Keine Brustschmerzen, keine Beinödeme. Der Stuhl sei vielleicht etwas dunkler, sonst unverändert. Kein sichtbares Blut.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vegetativ",
+      "antwort": "In drei Monaten 4 kg abgenommen, ohne es zu wollen. Appetit gering.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Der Bruder hatte mit 62 Darmkrebs.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Hypothyreose. Eine Vorsorgekoloskopie habe sie nie machen lassen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "L-Thyroxin 75 µg. Keine Schmerzmittel, keine Blutverdünner."
+    },
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Seit 15 Jahren postmenopausal, keine vaginalen Blutungen."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Blasse Haut und Schleimhäute, leicht reduzierter Allgemeinzustand.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Weich, im rechten Mittelbauch eine undeutliche, nicht druckschmerzhafte Resistenz. Darmgeräusche regelrecht.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-herz",
+      "befund": "Tachykard und rhythmisch, leises systolisches Strömungsgeräusch über dem Erb-Punkt.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Unauffällig."
+    },
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Keine Ödeme."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 8.9,
+        "p-mcv": 72,
+        "p-leuko": 7.2,
+        "p-thrombo": 420
+      },
+      "bewertung": "obligat",
+      "begruendung": "Bestätigt die Anämie und charakterisiert sie über das MCV."
+    },
+    {
+      "katalog_id": "lab-ferritin",
+      "wert": 6,
+      "bewertung": "obligat",
+      "begruendung": "Ein erniedrigtes Ferritin beweist den Eisenmangel; bei Frauen nach der Menopause ist ein Eisenmangel bis zum Beweis des Gegenteils gastrointestinal bedingt."
+    },
+    {
+      "katalog_id": "endo-koloskopie",
+      "befund": "Im Colon ascendens zirkulär wachsender, ulzerierter Tumor, Biopsie: mäßig differenziertes Adenokarzinom. Übriges Kolon bis auf zwei kleine Polypen unauffällig.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Die komplette Koloskopie mit Biopsie ist die Methode der Wahl zur Diagnose und zum Ausschluss synchroner Tumoren."
+    },
+    {
+      "katalog_id": "bild-ct-staging",
+      "befund": "Wandverdickung des Colon ascendens mit mehreren vergrößerten parakolischen Lymphknoten, keine Fernmetastasen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Präoperatives Staging von Thorax und Abdomen zum Nachweis von Leber- und Lungenmetastasen."
+    },
+    {
+      "katalog_id": "lab-cea",
+      "wert": 8.4,
+      "bewertung": "obligat",
+      "begruendung": "CEA wird präoperativ bestimmt; es ist prognostisch relevant und dient als Verlaufsparameter in der Nachsorge."
+    },
+    {
+      "katalog_id": "mol-msi",
+      "befund": "MMR-Proteine erhalten (pMMR), mikrosatellitenstabil.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Jedes kolorektale Karzinom soll auf Mismatch-Reparatur-Defizienz getestet werden; das hilft bei Lynch-Verdacht und Therapieplanung."
+    },
+    {
+      "katalog_id": "endo-gastroskopie",
+      "befund": "Unauffällige Schleimhaut, keine Blutungsquelle.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Bei Eisenmangelanämie wird meist zusätzlich der obere Gastrointestinaltrakt untersucht, um eine zweite Blutungsquelle auszuschließen."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 0.8,
+        "p-harnstoff": 30
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Vor Kontrastmittel und Operation."
+    },
+    {
+      "katalog_id": "lab-leber",
+      "werte": {
+        "p-alt": 18,
+        "p-ast": 21,
+        "p-ggt": 24,
+        "p-bili": 0.5
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausgangswerte; erhöhte Werte könnten auf Lebermetastasen hinweisen."
+    },
+    {
+      "katalog_id": "lab-ca199",
+      "wert": 20,
+      "bewertung": "ueberfluessig",
+      "begruendung": "CA 19-9 hat beim kolorektalen Karzinom keinen eigenständigen Stellenwert."
+    },
+    {
+      "katalog_id": "bild-pet-ct",
+      "befund": "Stoffwechselaktiver Tumor im Colon ascendens, keine Fernmetastasen.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "PET/CT gehört nicht zum Standard-Staging des Kolonkarzinoms."
+    },
+    {
+      "katalog_id": "bild-mrt-becken",
+      "befund": "Unauffälliges Rektum und kleines Becken.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Das Becken-MRT dient dem lokalen Staging beim Rektumkarzinom, nicht beim Kolonkarzinom."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Eisenmangel durch Ulkusblutung",
+      "spricht_dagegen": "Gastroskopie ohne Blutungsquelle, Tumor in der Koloskopie gesichert."
+    },
+    {
+      "name": "Angiodysplasien des Kolons",
+      "spricht_dagegen": "Biopsie zeigt ein Adenokarzinom, tastbare Resistenz und Gewichtsverlust."
+    },
+    {
+      "name": "Morbus Crohn",
+      "spricht_dagegen": "Kein Durchfall, keine Entzündungszeichen, Histologie maligne statt granulomatös."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-tumorboard",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Alle kolorektalen Karzinome werden prä- und postoperativ im Tumorboard besprochen."
+    },
+    {
+      "katalog_id": "ein-kolonresektion",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Hemikolektomie rechts mit kompletter mesokolischer Exzision, mindestens 12 Lymphknoten",
+      "begruendung": "Die onkologische Hemikolektomie rechts mit Entfernung des Lymphabflussgebiets ist die kurative Therapie."
+    },
+    {
+      "katalog_id": "med-chemo-fluoropyrimidin",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Niedrigrisiko (T1–3 N1): 3 Monate CAPOX; Hochrisiko: 6 Monate",
+      "begruendung": "Bei Lymphknotenbefall (Stadium III, histologisch pT3 pN1) senkt eine adjuvante oxaliplatinhaltige Chemotherapie das Rezidivrisiko."
+    },
+    {
+      "katalog_id": "med-eisen-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": "Eisencarboxymaltose 1000 mg als Kurzinfusion",
+      "begruendung": "Ausgleich des Eisenmangels vor der Operation verbessert die Hb-Ausgangslage und reduziert Transfusionen."
+    },
+    {
+      "katalog_id": "allg-nachsorge",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nachsorge mit CEA, Sonographie oder CT und Koloskopie nach einem Jahr."
+    },
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Erstgradige Verwandte haben ein erhöhtes Risiko und sollen früher zur Koloskopie gehen."
+    },
+    {
+      "katalog_id": "ein-radiochemo",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Eine Strahlentherapie ist beim Kolonkarzinom nicht indiziert und schädigt den Dünndarm; sie ist dem Rektumkarzinom vorbehalten."
+    },
+    {
+      "katalog_id": "ein-polypektomie",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ein zirkulärer, ulzerierter Tumor lässt sich nicht endoskopisch kurativ entfernen."
+    },
+    {
+      "katalog_id": "med-anti-pd1",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Checkpoint-Inhibitoren sind beim mikrosatellitenstabilen Kolonkarzinom nicht wirksam."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Eisenmangelanämie nach der Menopause",
+      "warum": "Immer an eine gastrointestinale Blutungsquelle denken und Kolon und Magen endoskopieren."
+    },
+    {
+      "hinweis": "Komplette Koloskopie",
+      "warum": "Synchrone Zweittumoren kommen in etwa 3–5 % vor; bei stenosierendem Tumor Koloskopie innerhalb von 6 Monaten nach der Operation nachholen."
+    }
+  ],
+  "musterloesung": "Eine 67-Jährige mit mikrozytärer Eisenmangelanämie, Gewichtsverlust und tastbarer Resistenz im rechten Mittelbauch hat ein Adenokarzinom des Colon ascendens. Nach CT-Staging ohne Fernmetastasen, CEA-Bestimmung und MMR-Testung erfolgt die onkologische Hemikolektomie rechts. Bei Lymphknotenbefall (Stadium III) folgt eine adjuvante oxaliplatinhaltige Chemotherapie. Rechtsseitige Kolonkarzinome bluten oft okkult und fallen durch eine Anämie auf.",
+  "merksatz": "Rechtsseitige Kolonkarzinome zeigen sich oft nur durch Eisenmangelanämie, linksseitige eher durch Stuhlveränderungen und Blut.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Kolorektales Karzinom (AWMF 021-007OL)",
+      "herausgeber": "Leitlinienprogramm Onkologie (DKG, Deutsche Krebshilfe, AWMF)",
+      "url": "https://www.leitlinienprogramm-onkologie.de/leitlinien/kolorektales-karzinom/"
+    },
+    {
+      "titel": "Ebert MP et al. Clinical practice guideline: Colorectal cancer – diagnosis, treatment, prevention, and long-term follow-up care. Dtsch Arztebl Int 2025;122:729–34",
+      "herausgeber": "Deutsches Ärzteblatt",
+      "jahr": 2025,
+      "url": "https://doi.org/10.3238/arztebl.m2025.0196"
+    }
+  ],
+  "stand": "2026-12"
+}

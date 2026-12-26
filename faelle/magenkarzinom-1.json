@@ -1,0 +1,244 @@
+{
+  "schema": 1,
+  "id": "magenkarzinom-1",
+  "kurztitel": "Druck im Oberbauch, früh satt und Gewicht verloren",
+  "krankheitsname": "Lokal fortgeschrittenes Adenokarzinom des Magens (cT3 cN1 M0)",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Gastroenterologie",
+    "Viszeralchirurgie",
+    "Onkologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 66,
+    "geschlecht": "m",
+    "gewicht_kg": 68,
+    "setting": "Hausarztpraxis",
+    "vorstellung": "Ein 66-jähriger Mann hat seit drei Monaten Druck im Oberbauch, ist schnell satt und hat 8 kg abgenommen. Ein Säureblocker habe nur kurz geholfen.",
+    "leitsymptome": [
+      "epigastrische Schmerzen",
+      "frühe Sättigung",
+      "Gewichtsverlust"
+    ],
+    "vitalwerte": {
+      "RR": "126/78 mmHg",
+      "HF": "84/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,7 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Druck im Oberbauch nach dem Essen, gelegentlich Übelkeit, kein Bluterbrechen, Stuhl teils dunkel.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vegetativ",
+      "antwort": "8 kg Gewichtsverlust in drei Monaten, Appetitlosigkeit.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Vor 15 Jahren „Magenschleimhautentzündung“, nicht weiter behandelt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Raucher, 30 Packungsjahre, isst gern Gepökeltes."
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Bruder mit 70 an Magenkrebs gestorben.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Druckschmerz epigastrisch, keine Resistenz, kein Aszites.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Supraklavikulär links kein Lymphknoten (Virchow).",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Kachektisch wirkend, blass.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "endo-oegd-biopsie",
+      "befund": "Ulzerierter Tumor an der kleinen Kurvatur im Antrum, Biopsie: Adenokarzinom vom intestinalen Typ nach Laurén.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Gastroskopie mit mehreren Biopsien sichert die Diagnose."
+    },
+    {
+      "katalog_id": "bild-ct-staging",
+      "befund": "Wandverdickung im Antrum mit perigastrischen Lymphknoten, keine Fernmetastasen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "CT von Thorax und Abdomen für Fernmetastasen und Lymphknoten."
+    },
+    {
+      "katalog_id": "bild-endosono",
+      "befund": "Infiltration bis in die Subserosa (uT3), zwei suspekte Lymphknoten (uN1).",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Bestimmt die Infiltrationstiefe (T-Stadium) und lokale Lymphknoten."
+    },
+    {
+      "katalog_id": "dia-staging-lap",
+      "befund": "Keine Peritonealkarzinose, Lavagezytologie negativ.",
+      "bewertung": "obligat",
+      "begruendung": "Bei cT3/cT4 soll vor Therapie eine Staging-Laparoskopie eine Peritonealkarzinose ausschließen, die das CT oft übersieht."
+    },
+    {
+      "katalog_id": "mol-msi",
+      "befund": "pMMR, mikrosatellitenstabil.",
+      "bewertung": "sinnvoll",
+      "begruendung": "MSI-Status beeinflusst Prognose und Therapieoptionen (Immuntherapie)."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 10.4,
+        "p-mcv": 75,
+        "p-leuko": 7.0,
+        "p-thrombo": 380
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Blutungsanämie."
+    },
+    {
+      "katalog_id": "lab-ferritin",
+      "wert": 11,
+      "bewertung": "sinnvoll",
+      "begruendung": "Eisenmangel."
+    },
+    {
+      "katalog_id": "lab-hpylori",
+      "befund": "Helicobacter pylori positiv.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Ursache und Konsequenz für Angehörige."
+    },
+    {
+      "katalog_id": "lab-cea",
+      "wert": 6.8,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Tumormarker sind für die Diagnose nicht empfohlen."
+    },
+    {
+      "katalog_id": "bild-pet-ct",
+      "befund": "Stoffwechselaktiver Tumor.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Kein Standard beim Magenkarzinom."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Peptisches Magenulkus",
+      "spricht_dagegen": "Biopsie maligne, Gewichtsverlust, keine Besserung unter PPI."
+    },
+    {
+      "name": "MALT-Lymphom",
+      "spricht_dagegen": "Histologie Adenokarzinom statt lymphatischer Infiltration."
+    },
+    {
+      "name": "Funktionelle Dyspepsie",
+      "spricht_dagegen": "Alarmsymptome mit Gewichtsverlust und Anämie, Tumor in der Endoskopie."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-tumorboard",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Prätherapeutisches Tumorboard."
+    },
+    {
+      "katalog_id": "med-chemo-flot",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "4 Zyklen vor und 4 nach der Operation",
+      "begruendung": "Lokal fortgeschrittene Tumoren (ab cT2 oder cN+) erhalten eine perioperative Chemotherapie mit FLOT."
+    },
+    {
+      "katalog_id": "ein-gastrektomie",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nach neoadjuvanter Therapie onkologische Resektion; bei distalen intestinalen Tumoren subtotal, sonst totale Gastrektomie, jeweils mit D2-Lymphadenektomie."
+    },
+    {
+      "katalog_id": "med-hp-eradikation",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Eradikation, auch zum Schutz eines Restmagens; Angehörigen ersten Grades H.-pylori-Testung anbieten."
+    },
+    {
+      "katalog_id": "med-eisen-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Eisenmangelanämie präoperativ ausgleichen."
+    },
+    {
+      "katalog_id": "allg-ernaehrungsberatung",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Mangelernährung erhöht Komplikationen; nach Gastrektomie lebenslang Vitamin B12."
+    },
+    {
+      "katalog_id": "ein-esd",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Endoskopische Resektion ist nur für mukosale Frühkarzinome geeignet, nicht für cT3."
+    },
+    {
+      "katalog_id": "med-pantoprazol-iv",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Säurehemmung behandelt nicht die Ursache."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Alarmsymptome bei Dyspepsie",
+      "warum": "Gewichtsverlust, Anämie, Dysphagie oder Erbrechen bei über 50-Jährigen: zeitnah Gastroskopie statt PPI-Versuch."
+    },
+    {
+      "hinweis": "Vitamin B12 nach Gastrektomie",
+      "warum": "Lebenslange parenterale Substitution."
+    }
+  ],
+  "musterloesung": "Ein 66-Jähriger mit epigastrischen Beschwerden, Gewichtsverlust und Eisenmangelanämie hat ein ulzeriertes Antrumkarzinom vom intestinalen Typ. CT, Endosonographie und Staging-Laparoskopie ergeben cT3 cN1 M0 ohne Peritonealkarzinose. Therapie: perioperative FLOT-Chemotherapie, Gastrektomie mit D2-Lymphadenektomie, H.-pylori-Eradikation, Ernährungsberatung und später Vitamin-B12-Substitution.",
+  "merksatz": "Magenkarzinom ab cT2 oder cN+: Staging-Laparoskopie, perioperativ FLOT, dann Gastrektomie mit D2-Lymphadenektomie.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Diagnostik und Therapie der Adenokarzinome des Magens und ösophagogastralen Übergangs (AWMF 032-009OL), Version 3.1",
+      "herausgeber": "Leitlinienprogramm Onkologie (DKG, Deutsche Krebshilfe, AWMF)",
+      "jahr": 2025,
+      "url": "https://register.awmf.org/de/leitlinien/detail/032-009OL"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -1,0 +1,217 @@
+{
+  "schema": 1,
+  "id": "acanthosis-nigricans-maligna-1",
+  "kurztitel": "Samtig-dunkle Haut in den Achseln und raue Handflächen",
+  "krankheitsname": "Acanthosis nigricans maligna als Paraneoplasie eines Magenkarzinoms",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Dermatologie",
+    "Gastroenterologie",
+    "Onkologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 61,
+    "geschlecht": "m",
+    "gewicht_kg": 70,
+    "setting": "Hautarztpraxis",
+    "vorstellung": "Ein 61-jähriger Mann bemerkt seit zwei Monaten eine rasch zunehmende Dunkelfärbung und Verdickung der Haut in den Achseln, am Nacken und in den Leisten. Die Handflächen seien rau und gefurcht, es juckt.",
+    "leitsymptome": [
+      "Hyperpigmentierung der Beugen",
+      "Juckreiz",
+      "raue Handflächen"
+    ],
+    "vitalwerte": {
+      "RR": "130/80 mmHg",
+      "HF": "80/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,7 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Hautveränderungen in wenigen Wochen entstanden und rasch ausgedehnt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vegetativ",
+      "antwort": "7 kg Gewichtsverlust, Appetitlosigkeit, Völlegefühl nach dem Essen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Kein Diabetes, kein Übergewicht, keine Hormonerkrankung bekannt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine, insbesondere keine Kortikosteroide, kein Nikotinsäurepräparat, keine Hormone.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Samtartige, braun-schwarze, papillomatöse Hautverdickung axillär, nuchal und inguinal, verstärkte Hautfelderung der Handflächen („tripe palms“), papillomatöse Wucherungen an Lippen und Mundschleimhaut.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Epigastrischer Druckschmerz.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Virchow-Lymphknoten nicht tastbar.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Schlank, BMI 22.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 96,
+      "bewertung": "obligat",
+      "begruendung": "Eine Insulinresistenz ist die häufigste Ursache der benignen Acanthosis nigricans und muss abgegrenzt werden."
+    },
+    {
+      "katalog_id": "lab-hba1c",
+      "wert": 5.3,
+      "bewertung": "sinnvoll",
+      "begruendung": "Langzeitzucker zur Abgrenzung der benignen Form."
+    },
+    {
+      "katalog_id": "endo-oegd-biopsie",
+      "befund": "Ulzerierter Tumor an der großen Kurvatur, Biopsie: Adenokarzinom.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Die Acanthosis nigricans maligna ist in über der Hälfte der Fälle mit einem Magenkarzinom verbunden."
+    },
+    {
+      "katalog_id": "bild-ct-staging",
+      "befund": "Magenwandverdickung mit perigastrischen Lymphknoten, keine Fernmetastasen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Staging des gefundenen Tumors und Suche nach weiteren Primärtumoren."
+    },
+    {
+      "katalog_id": "hist-exzisionsbiopsie",
+      "befund": "Papillomatose und Hyperkeratose, vereinbar mit Acanthosis nigricans.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Hautbiopsie bestätigt das Bild (Papillomatose, Hyperkeratose), unterscheidet aber nicht zwischen benigner und maligner Form."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 11.2,
+        "p-mcv": 78,
+        "p-leuko": 7.5,
+        "p-thrombo": 350
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Anämie."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 1.7,
+      "bewertung": "sinnvoll",
+      "begruendung": "Endokrinopathien gehören zur Differenzialdiagnose."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Acanthosis nigricans benigna bei Insulinresistenz",
+      "spricht_dagegen": "Normaler Blutzucker und HbA1c, schlank, rasche Ausbreitung mit Schleimhautbefall und tripe palms."
+    },
+    {
+      "name": "Medikamentös induzierte Acanthosis nigricans",
+      "spricht_dagegen": "Keine auslösenden Medikamente."
+    },
+    {
+      "name": "Morbus Addison",
+      "spricht_dagegen": "Hyperpigmentierung mit papillomatöser Verdickung statt diffuser Bräunung, keine Hypotonie oder Hyponatriämie."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-tumorsuche",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei rasch auftretender Acanthosis nigricans ohne Insulinresistenz gezielte Tumorsuche, beginnend mit dem Gastrointestinaltrakt."
+    },
+    {
+      "katalog_id": "allg-tumorboard",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Therapieplanung für das Magenkarzinom."
+    },
+    {
+      "katalog_id": "med-chemo-flot",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Perioperative Chemotherapie bei lokal fortgeschrittenem Befund."
+    },
+    {
+      "katalog_id": "ein-gastrektomie",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kurative Resektion; die Hautveränderungen bilden sich nach erfolgreicher Tumortherapie oft zurück."
+    },
+    {
+      "katalog_id": "med-hydrocortison-topisch",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Topische Steroide bessern die Paraneoplasie nicht; entscheidend ist die Tumortherapie."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Obligate Paraneoplasie",
+      "warum": "Acanthosis nigricans maligna ist fast immer mit einem Malignom verbunden; sie kann dem Tumor vorausgehen."
+    },
+    {
+      "hinweis": "Verlaufsmarker",
+      "warum": "Ein Wiederauftreten nach Therapie spricht für ein Rezidiv."
+    }
+  ],
+  "musterloesung": "Ein schlanker 61-Jähriger ohne Insulinresistenz entwickelt binnen Wochen eine ausgedehnte Acanthosis nigricans mit Schleimhautpapillomatose und tripe palms, dazu Gewichtsverlust. Diese obligate Paraneoplasie führt zur Gastroskopie, die ein Adenokarzinom des Magens zeigt. Therapie richtet sich nach dem Tumor; mit erfolgreicher Behandlung bildet sich die Haut meist zurück.",
+  "merksatz": "Plötzliche, ausgedehnte Acanthosis nigricans bei schlanken Erwachsenen mit Schleimhautbefall: Magenkarzinom suchen.",
+  "quellen": [
+    {
+      "titel": "Paraneoplasien der Haut. Internist 2018;59:134–144",
+      "herausgeber": "Springer",
+      "jahr": 2018,
+      "url": "https://doi.org/10.1007/s00108-017-0372-3"
+    },
+    {
+      "titel": "Böhm M et al. Acanthosis nigricans, Papillomatosis mucosae und „tripe palms“ bei einem Patienten mit metastasiertem Magenkarzinom. Dtsch Med Wochenschr 2006;131:1209–1213",
+      "herausgeber": "Thieme",
+      "jahr": 2006,
+      "url": "https://doi.org/10.1055/s-2006-941753"
+    },
+    {
+      "titel": "S3-Leitlinie Diagnostik und Therapie der Adenokarzinome des Magens und ösophagogastralen Übergangs (AWMF 032-009OL), Version 3.1",
+      "herausgeber": "Leitlinienprogramm Onkologie (DKG, Deutsche Krebshilfe, AWMF)",
+      "jahr": 2025,
+      "url": "https://register.awmf.org/de/leitlinien/detail/032-009OL"
+    }
+  ],
+  "stand": "2026-12"
+}

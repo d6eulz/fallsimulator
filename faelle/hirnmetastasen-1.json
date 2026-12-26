@@ -1,0 +1,238 @@
+{
+  "schema": 1,
+  "id": "hirnmetastasen-1",
+  "kurztitel": "Erster Krampfanfall bei bekannter Lungenerkrankung",
+  "krankheitsname": "Solitäre symptomatische Hirnmetastase eines nicht-kleinzelligen Lungenkarzinoms",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Neurologie",
+    "Neurochirurgie",
+    "Onkologie",
+    "Strahlentherapie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 61,
+    "geschlecht": "w",
+    "gewicht_kg": 64,
+    "setting": "Notaufnahme",
+    "vorstellung": "Eine 61-jährige Frau hatte zu Hause einen ersten generalisierten Krampfanfall. Seit einer Woche habe sie morgens Kopfschmerzen gehabt, und die linke Hand sei ungeschickt geworden. Vor einem Jahr wurde ein Lungenkarzinom behandelt.",
+    "leitsymptome": [
+      "erster Krampfanfall",
+      "Kopfschmerzen",
+      "Feinmotorikstörung links"
+    ],
+    "vitalwerte": {
+      "RR": "148/88 mmHg",
+      "HF": "88/min",
+      "AF": "16/min",
+      "SpO2": "97 %",
+      "Temp": "37,0 °C",
+      "GCS": "14"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Adenokarzinom der Lunge rechts, vor einem Jahr Lobektomie und adjuvante Chemotherapie. Die letzte CT-Kontrolle vor drei Monaten war unauffällig. Keine Treibermutation.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Morgendliche Kopfschmerzen seit einer Woche, heute Anfall mit Zungenbiss. Jetzt müde, linke Hand schwächer.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine regelmäßigen Medikamente, keine Antikoagulation.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Ehemalige Raucherin, fährt täglich Auto zur Arbeit.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Leicht verlangsamt, diskrete Feinmotorikstörung und Absinken der linken Hand im Armhalteversuch, Reflexe links lebhafter, keine Stauungspapille.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Lateraler Zungenbiss rechts.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Guter Allgemeinzustand vor dem Ereignis, ECOG 1.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Reizlose Thorakotomienarbe rechts, Atemgeräusch rechts leicht abgeschwächt."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Eine 2,8 cm große, ringförmig anreichernde Raumforderung rechts präzentral mit ausgeprägtem perifokalem Ödem, leichte Mittellinienverlagerung, keine weiteren Herde.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Das kontrastmittelgestützte MRT ist die Methode der Wahl; es zeigt Zahl, Größe und Lage der Metastasen."
+    },
+    {
+      "katalog_id": "bild-ct-staging",
+      "befund": "Keine extrakraniellen Metastasen, kein Lokalrezidiv.",
+      "bewertung": "obligat",
+      "begruendung": "Die extrakranielle Tumoraktivität beeinflusst die Therapieentscheidung."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 139,
+        "p-k": 4.1,
+        "p-cl": 101
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Metabolische Anfallsursachen ausschließen."
+    },
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 112,
+      "bewertung": "sinnvoll",
+      "begruendung": "Hypoglykämie ausschließen; vor Dexamethason Ausgangswert."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 13.2,
+        "p-leuko": 9.4,
+        "p-thrombo": 250
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausgangswerte."
+    },
+    {
+      "katalog_id": "bild-ct-schaedel",
+      "befund": "Hypodenses Areal rechts frontal mit Raumforderung.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Als Notfallbildgebung zum Blutungsausschluss vertretbar, ersetzt aber nicht das MRT."
+    },
+    {
+      "katalog_id": "dia-lumbalpunktion",
+      "befund": "Nicht durchgeführt.",
+      "bewertung": "kontraindiziert",
+      "begruendung": "Bei raumforderndem Prozess mit Ödem droht durch die Druckentlastung eine Einklemmung."
+    },
+    {
+      "katalog_id": "bild-pet-ct",
+      "befund": "Hirnläsion stoffwechselaktiv, sonst unauffällig.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Für die Hirnmetastase ungeeignet; das extrakranielle Staging ist mit CT erfolgt."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Glioblastom",
+      "spricht_dagegen": "Bekanntes Lungenkarzinom, solitäre gut begrenzte Läsion an der Mark-Rinden-Grenze; Histologie Adenokarzinom."
+    },
+    {
+      "name": "Hirnabszess",
+      "spricht_dagegen": "Kein Fieber, keine Infektquelle, Diffusionsbild ohne Restriktion im Zentrum."
+    },
+    {
+      "name": "Ischämischer Schlaganfall",
+      "spricht_dagegen": "Raumforderung mit Kontrastmittelanreicherung und Ödem statt Infarktareal."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-dexamethason",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "z. B. 4–8 mg täglich, nach Therapie ausschleichen",
+      "begruendung": "Symptomatisches perifokales Ödem: Dexamethason so niedrig und so kurz wie möglich."
+    },
+    {
+      "katalog_id": "med-levetiracetam",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "500 mg 2 × täglich, Steigerung nach Wirkung",
+      "begruendung": "Nach einem ersten Anfall bei struktureller Läsion ist eine Anfallsprophylaxe indiziert; Levetiracetam hat kaum Interaktionen mit Tumortherapien."
+    },
+    {
+      "katalog_id": "ein-kraniotomie",
+      "bewertung": "obligat",
+      "alternativgruppe": "Lokaltherapie",
+      "dosierung": "Gefolgt von stereotaktischer Bestrahlung der Resektionshöhle",
+      "begruendung": "Eine solitäre, große, symptomatische und gut zugängliche Metastase mit Raumforderung wird bevorzugt reseziert; danach Bestrahlung der Resektionshöhle."
+    },
+    {
+      "katalog_id": "ein-radiochirurgie",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Lokaltherapie",
+      "dosierung": null,
+      "begruendung": "Bei Inoperabilität oder kleiner Läsion ist die alleinige Radiochirurgie eine gleichwertige Alternative."
+    },
+    {
+      "katalog_id": "allg-tumorboard",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Neuroonkologisches Tumorboard."
+    },
+    {
+      "katalog_id": "ein-ganzhirn",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei einer einzelnen Metastase verschlechtert die Ganzhirnbestrahlung die Kognition ohne Überlebensvorteil."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Raumfordernde symptomatische Metastase mit Anfall erfordert Behandlung."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Fahrverbot",
+      "warum": "Nach einem Krampfanfall bei struktureller Hirnläsion darf zunächst kein Auto gefahren werden; die Patientin muss aufgeklärt werden."
+    },
+    {
+      "hinweis": "Steroide begrenzen",
+      "warum": "Langzeitsteroide verursachen Myopathie, Diabetes, Infektionen; Dosis so niedrig wie möglich."
+    },
+    {
+      "hinweis": "Keine Lumbalpunktion bei Raumforderung",
+      "warum": "Einklemmungsgefahr."
+    }
+  ],
+  "musterloesung": "Eine 61-Jährige mit operiertem Lungenadenokarzinom hat einen ersten Krampfanfall und eine diskrete linksseitige Feinmotorikstörung. Das MRT zeigt eine solitäre 2,8 cm große Metastase rechts präzentral mit Ödem, extrakraniell kein Tumor. Therapie: Dexamethason, Levetiracetam, Resektion und anschließende stereotaktische Bestrahlung der Resektionshöhle. Ganzhirnbestrahlung ist bei solitärer Metastase nicht sinnvoll; über das Fahrverbot wird aufgeklärt.",
+  "merksatz": "Wenige Hirnmetastasen werden lokal behandelt: groß und symptomatisch operieren, klein bestrahlen mit Stereotaxie – Ganzhirn nur noch im Ausnahmefall.",
+  "quellen": [
+    {
+      "titel": "Le Rhun E et al. EANO–ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up of patients with brain metastasis from solid tumours. Ann Oncol 2021;32:1332–1347",
+      "herausgeber": "EANO, ESMO",
+      "jahr": 2021,
+      "url": "https://doi.org/10.1016/j.annonc.2021.07.016"
+    },
+    {
+      "titel": "S3-Leitlinie Prävention, Diagnostik, Therapie und Nachsorge des Lungenkarzinoms (AWMF 020-007OL), Version 4.0",
+      "herausgeber": "Leitlinienprogramm Onkologie (DKG, Deutsche Krebshilfe, AWMF)",
+      "jahr": 2025,
+      "url": "https://register.awmf.org/de/leitlinien/detail/020-007OL"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -1,0 +1,208 @@
+{
+  "schema": 1,
+  "id": "hirnmetastasen-2",
+  "kurztitel": "Kleine Herde im Kopf beim Staging, ohne Beschwerden",
+  "krankheitsname": "Multiple asymptomatische Hirnmetastasen eines malignen Melanoms",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Dermatologie",
+    "Onkologie",
+    "Neurologie",
+    "Strahlentherapie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 52,
+    "geschlecht": "m",
+    "gewicht_kg": 84,
+    "setting": "Hauttumorzentrum",
+    "vorstellung": "Bei einem 52-jährigen Mann mit neu diagnostizierten Lungenmetastasen eines Melanoms zeigt das Staging-MRT vier kleine Herde im Gehirn. Er hat keinerlei neurologische Beschwerden.",
+    "leitsymptome": [
+      "keine neurologischen Symptome"
+    ],
+    "vitalwerte": {
+      "RR": "132/80 mmHg",
+      "HF": "70/min",
+      "AF": "14/min",
+      "SpO2": "97 %",
+      "Temp": "36,7 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Vor zwei Jahren Melanom am Rücken (3,2 mm), Stadium IIB. Jetzt drei Lungenrundherde, histologisch Melanommetastasen, BRAF-V600E-Mutation.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Keine Kopfschmerzen, keine Krampfanfälle, keine Seh- oder Sprachstörungen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine."
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Selbstständiger Handwerker, sehr aktiv."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Vollständig unauffälliger neurologischer Befund.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "ECOG 0.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Reizlose Narbe am Rücken, keine neuen Läsionen."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Vier Metastasen von 4 bis 11 mm, kaum Ödem, keine Einblutung.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Grundlage für die Therapiewahl."
+    },
+    {
+      "katalog_id": "lab-ldh",
+      "wert": 230,
+      "bewertung": "obligat",
+      "begruendung": "Prognosemarker."
+    },
+    {
+      "katalog_id": "lab-s100",
+      "wert": 0.4,
+      "bewertung": "sinnvoll",
+      "begruendung": "Verlaufsmarker."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 1.5,
+      "bewertung": "sinnvoll",
+      "begruendung": "Vor Immuntherapie."
+    },
+    {
+      "katalog_id": "lab-leber",
+      "werte": {
+        "p-alt": 24,
+        "p-ast": 22,
+        "p-ggt": 30,
+        "p-bili": 0.6
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Vor Systemtherapie."
+    },
+    {
+      "katalog_id": "dia-lumbalpunktion",
+      "befund": "Nicht durchgeführt.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne Hinweis auf Meningeosis nicht indiziert."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Kavernome",
+      "spricht_dagegen": "Kontrastmittelaufnehmende Herde bei bekanntem metastasiertem Melanom."
+    },
+    {
+      "name": "Ischämische Läsionen",
+      "spricht_dagegen": "Rundliche anreichernde Herde an der Mark-Rinden-Grenze."
+    },
+    {
+      "name": "Toxoplasmose",
+      "spricht_dagegen": "Kein Immundefekt, typischer Kontext einer Metastasierung."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-tumorboard",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Abstimmung von Systemtherapie und Bestrahlung."
+    },
+    {
+      "katalog_id": "med-nivo-ipi",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Nivolumab 1 mg/kg plus Ipilimumab 3 mg/kg alle 3 Wochen, 4 Gaben, dann Nivolumab-Erhaltung",
+      "begruendung": "Bei asymptomatischen Melanom-Hirnmetastasen erreicht Nivolumab plus Ipilimumab hohe intrakranielle Ansprechraten und ist Therapie der ersten Wahl."
+    },
+    {
+      "katalog_id": "ein-radiochirurgie",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ergänzende Radiochirurgie bei größeren Herden oder fehlendem Ansprechen."
+    },
+    {
+      "katalog_id": "med-braf-mek",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei BRAF-Mutation wirksame Alternative, besonders wenn rasches Ansprechen nötig ist; Ansprechen intrakraniell aber oft kürzer."
+    },
+    {
+      "katalog_id": "allg-laborkontrollen",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "MRT-Kontrollen alle 6–8 Wochen unter Systemtherapie."
+    },
+    {
+      "katalog_id": "med-dexamethason",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ohne Symptome oder relevantes Ödem keine Steroide; sie können die Wirksamkeit der Immuntherapie mindern."
+    },
+    {
+      "katalog_id": "med-levetiracetam",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Eine primäre Anfallsprophylaxe ohne Anfall wird nicht empfohlen."
+    },
+    {
+      "katalog_id": "ein-ganzhirn",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei wenigen Metastasen und wirksamer Systemtherapie nicht indiziert."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Steroide und Immuntherapie",
+      "warum": "Hohe Steroiddosen vermindern die Wirkung von Checkpoint-Inhibitoren; nur bei Symptomen geben."
+    },
+    {
+      "hinweis": "Immunvermittelte Nebenwirkungen",
+      "warum": "Kolitis, Hepatitis und Hypophysitis unter der Kombination."
+    }
+  ],
+  "musterloesung": "Bei einem neurologisch beschwerdefreien Mann mit BRAF-mutiertem metastasiertem Melanom zeigt das Staging-MRT vier kleine Hirnmetastasen ohne Ödem. Therapie der Wahl ist Nivolumab plus Ipilimumab, das auch intrakraniell gut wirkt; Radiochirurgie ergänzt bei Bedarf, BRAF/MEK-Hemmung ist eine Alternative. Steroide, Anfallsprophylaxe und Ganzhirnbestrahlung sind nicht angezeigt.",
+  "merksatz": "Asymptomatische Hirnmetastasen beim Melanom: zuerst systemische Kombinationsimmuntherapie, Steroide nur bei Symptomen.",
+  "quellen": [
+    {
+      "titel": "Le Rhun E et al. EANO–ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up of patients with brain metastasis from solid tumours. Ann Oncol 2021;32:1332–1347",
+      "herausgeber": "EANO, ESMO",
+      "jahr": 2021,
+      "url": "https://doi.org/10.1016/j.annonc.2021.07.016"
+    }
+  ],
+  "stand": "2026-12"
+}

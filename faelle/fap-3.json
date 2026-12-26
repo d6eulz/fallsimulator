@@ -1,0 +1,184 @@
+{
+  "schema": 1,
+  "id": "fap-3",
+  "kurztitel": "Ein 46-Jähriger mit ungewöhnlich vielen Darmpolypen",
+  "krankheitsname": "Attenuierte familiäre adenomatöse Polyposis (AFAP)",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Gastroenterologie",
+    "Humangenetik"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 46,
+    "geschlecht": "m",
+    "gewicht_kg": 85,
+    "setting": "Gastroenterologische Praxis",
+    "vorstellung": "Bei einem 46-jährigen Mann wurden bei der ersten Vorsorgekoloskopie „sehr viele Polypen“ gefunden. Er hat keine Beschwerden.",
+    "leitsymptome": [
+      "keine Beschwerden",
+      "zahlreiche Polypen"
+    ],
+    "vitalwerte": {
+      "RR": "134/82 mmHg",
+      "HF": "70/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Vater mit 58 Jahren an Darmkrebs gestorben. Eltern nicht blutsverwandt. Ein Bruder, nie untersucht.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Keine Beschwerden."
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Hypertonie."
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Zwei Kinder, 16 und 19 Jahre.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Unauffällig."
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Guter Allgemeinzustand."
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Keine Osteome."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "endo-koloskopie",
+      "befund": "38 Adenome von 3 bis 15 mm, betont im rechten Kolon, Rektum mit 3 kleinen Adenomen; Histologie tubulär, niedriggradige Dysplasie.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Zählung und Verteilung der Adenome; komplette Abtragung, soweit möglich."
+    },
+    {
+      "katalog_id": "gen-keimbahn",
+      "befund": "Pathogene APC-Variante im 5'-Bereich des Gens, passend zur attenuierten FAP.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Ab 20 kumulativen Adenomen wird eine Keimbahntestung (APC, MUTYH und weitere Polyposis-Gene) empfohlen."
+    },
+    {
+      "katalog_id": "endo-gastroskopie",
+      "befund": "Ein kleines Duodenaladenom (Spigelman I).",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Auch bei AFAP treten Duodenaladenome auf."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 14.7,
+        "p-leuko": 6.6,
+        "p-thrombo": 240
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausgangswert."
+    },
+    {
+      "katalog_id": "lab-cea",
+      "wert": 1.4,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Kein Früherkennungsmarker."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "MUTYH-assoziierte Polyposis",
+      "spricht_dagegen": "Autosomal-rezessiv; hier APC-Variante, Vater betroffen."
+    },
+    {
+      "name": "Klassische FAP",
+      "spricht_dagegen": "Unter 100 Adenome, späteres Auftreten, rechtsbetont."
+    },
+    {
+      "name": "Lynch-Syndrom",
+      "spricht_dagegen": "Lynch zeigt einzelne Adenome, nicht 38; APC-Variante."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-polypektomie",
+      "bewertung": "obligat",
+      "alternativgruppe": "Polyposis-Management",
+      "dosierung": "Koloskopie jährlich",
+      "begruendung": "Wenn die Adenome endoskopisch beherrschbar sind, Abtragung und engmaschige Kontrolle."
+    },
+    {
+      "katalog_id": "ein-proktokolektomie",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Polyposis-Management",
+      "dosierung": "Kolektomie mit ileorektaler Anastomose",
+      "begruendung": "Wenn die Adenomlast endoskopisch nicht mehr kontrollierbar ist, Kolektomie mit ileorektaler Anastomose bei wenig betroffenem Rektum."
+    },
+    {
+      "katalog_id": "allg-humangenetik",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Beratung zu Vererbung (autosomal-dominant)."
+    },
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bruder und beide Kinder (16 und 19) haben ein 50-%-Risiko; Testung anbieten, beim 16-Jährigen nach Beratung."
+    },
+    {
+      "katalog_id": "allg-frueherkennung",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": "ÖGD je nach Spigelman-Stadium",
+      "begruendung": "Duodenalüberwachung."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Unkontrollierte Polyposis führt zum Karzinom."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Polyposis ab 10–20 Adenomen",
+      "warum": "Kumulativ mehr als 10 Adenome sollten an ein Polyposis-Syndrom denken lassen; ab 20 genetisch abklären."
+    },
+    {
+      "hinweis": "MUTYH ist rezessiv",
+      "warum": "Bei MUTYH-Polyposis sind Geschwister, nicht die Kinder, am meisten gefährdet."
+    }
+  ],
+  "musterloesung": "Ein 46-Jähriger hat bei der ersten Koloskopie 38 rechtsbetonte Adenome, der Vater starb an Darmkrebs. Die Keimbahndiagnostik zeigt eine APC-Variante im 5'-Bereich: attenuierte FAP. Solange endoskopisch beherrschbar, werden die Adenome abgetragen und jährlich kontrolliert; sonst Kolektomie mit ileorektaler Anastomose. ÖGD-Überwachung des Duodenums und Kaskadentestung von Bruder und Kindern.",
+  "merksatz": "Ab 20 Adenomen an Polyposis denken: APC dominant, MUTYH rezessiv – beides genetisch abklären.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Kolorektales Karzinom (AWMF 021-007OL), Kapitel Risikogruppen",
+      "herausgeber": "Leitlinienprogramm Onkologie (DKG, Deutsche Krebshilfe, AWMF)",
+      "url": "https://www.leitlinienprogramm-onkologie.de/leitlinien/kolorektales-karzinom/"
+    }
+  ],
+  "stand": "2026-12"
+}

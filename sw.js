@@ -1,12 +1,12 @@
 /* Service Worker: App-Gerüst offline verfügbar, Fälle und Kataloge immer zuerst frisch aus dem Netz. */
-const VERSION = "fs-1.0.0";
+const VERSION = "fs-1.1.0";
 const SHELL = [
   "./",
   "index.html",
-  "css/style.css?v=1",
-  "js/pruefung.js?v=1",
-  "js/logik.js?v=1",
-  "js/app.js?v=1",
+  "css/style.css?v=2",
+  "js/pruefung.js?v=2",
+  "js/logik.js?v=2",
+  "js/app.js?v=2",
   "manifest.webmanifest",
   "icons/icon-192.png",
 ];

@@ -1,0 +1,241 @@
+{
+  "schema": 1,
+  "id": "multiples-myelom-2",
+  "kurztitel": "Auffälliges Eiweiß im Routinelabor",
+  "krankheitsname": "Monoklonale Gammopathie unklarer Signifikanz (MGUS), IgG-Lambda, niedriges Progressionsrisiko",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Hämatologie",
+    "Allgemeinmedizin"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 63,
+    "geschlecht": "w",
+    "gewicht_kg": 68,
+    "setting": "Hausarztpraxis",
+    "vorstellung": "Bei einer 63-jährigen Frau ist beim Gesundheits-Check-up eine erhöhte Blutsenkung aufgefallen. Sie fühlt sich gesund und möchte wissen, ob das etwas Schlimmes ist.",
+    "leitsymptome": [
+      "keine Beschwerden",
+      "erhöhte Blutsenkung"
+    ],
+    "vitalwerte": {
+      "RR": "126/78 mmHg",
+      "HF": "70/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Keine Beschwerden, keine Knochenschmerzen, keine häufigen Infekte.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vegetativ",
+      "antwort": "Kein Gewichtsverlust, kein Fieber, kein Nachtschweiß.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Hypercholesterinämie."
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Atorvastatin 20 mg."
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Keine Blutkrebserkrankungen bekannt."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Guter Allgemeinzustand."
+    },
+    {
+      "katalog_id": "ku-wirbelsaeule",
+      "befund": "Kein Klopfschmerz.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Keine Hepatosplenomegalie."
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Keine Lymphknotenvergrößerung."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-elektrophorese",
+      "befund": "Kleiner M-Gradient in der Gamma-Fraktion, 0,8 g/dl.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Klärt die Ursache der beschleunigten Senkung und zeigt ein mögliches M-Protein."
+    },
+    {
+      "katalog_id": "lab-immunfixation",
+      "befund": "Serum: monoklonales IgG-Lambda. Urin: keine Bence-Jones-Proteine.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Typisierung des monoklonalen Proteins."
+    },
+    {
+      "katalog_id": "lab-leichtketten",
+      "werte": {
+        "p-kappa": 14,
+        "p-lambda": 24,
+        "p-klratio": 0.58
+      },
+      "bewertung": "obligat",
+      "begruendung": "Ein normaler Kappa/Lambda-Quotient gehört zu den Kriterien für ein niedriges Progressionsrisiko."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 13.6,
+        "p-leuko": 6.2,
+        "p-thrombo": 240
+      },
+      "bewertung": "obligat",
+      "begruendung": "Ausschluss einer Anämie (CRAB)."
+    },
+    {
+      "katalog_id": "lab-calcium",
+      "wert": 2.38,
+      "bewertung": "obligat",
+      "begruendung": "Ausschluss einer Hyperkalzämie (CRAB)."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 0.8,
+        "p-harnstoff": 28
+      },
+      "bewertung": "obligat",
+      "begruendung": "Ausschluss einer Nierenschädigung (CRAB)."
+    },
+    {
+      "katalog_id": "lab-immunglobuline",
+      "werte": {
+        "p-igg": 17.5,
+        "p-iga": 1.9,
+        "p-igm": 0.9
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Quantitative Immunglobuline ergänzen die Risikoeinschätzung."
+    },
+    {
+      "katalog_id": "lab-eiweiss",
+      "werte": {
+        "p-eiweiss": 7.9,
+        "p-albumin": 4.3
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Gesamteiweiß und Albumin."
+    },
+    {
+      "katalog_id": "hist-knochenmark",
+      "befund": "6 % Plasmazellen.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei IgG-MGUS mit M-Protein unter 1,5 g/dl und normalem Leichtkettenquotienten ohne Symptome ist keine Knochenmarkpunktion nötig."
+    },
+    {
+      "katalog_id": "bild-ldct-skelett",
+      "befund": "Keine Osteolysen.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei Niedrigrisiko-MGUS ohne Knochenbeschwerden ist keine Skelettbildgebung erforderlich."
+    },
+    {
+      "katalog_id": "bild-pet-ct",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Kein Stellenwert beim MGUS."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Multiples Myelom",
+      "spricht_dagegen": "Keine CRAB-Kriterien, M-Protein unter 3 g/dl."
+    },
+    {
+      "name": "Smoldering Myelom",
+      "spricht_dagegen": "M-Protein unter 3 g/dl; ohne Knochenmarkpunktion und bei Niedrigrisikoprofil kein Anhalt für 10 % oder mehr Plasmazellen."
+    },
+    {
+      "name": "Reaktive polyklonale Hypergammaglobulinämie",
+      "spricht_dagegen": "Immunfixation zeigt ein monoklonales, nicht polyklonales Immunglobulin."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Erste Kontrolle nach 6 Monaten, danach bei Niedrigrisiko alle 2–3 Jahre bzw. bei Symptomen",
+      "begruendung": "MGUS wird nicht behandelt, sondern kontrolliert; das Progressionsrisiko liegt bei etwa 1 % pro Jahr."
+    },
+    {
+      "katalog_id": "allg-laborkontrollen",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kontrollen mit Elektrophorese, Leichtketten, Blutbild, Calcium und Kreatinin."
+    },
+    {
+      "katalog_id": "med-myelom-induktion",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Eine Myelomtherapie ist ohne myelomdefinierende Ereignisse nicht indiziert und bringt nur Nebenwirkungen."
+    },
+    {
+      "katalog_id": "med-zoledronat",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ohne Osteoporose oder Osteolysen besteht keine Indikation."
+    },
+    {
+      "katalog_id": "ein-asct",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hochdosistherapie ist beim MGUS nicht indiziert."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Warnzeichen erklären",
+      "warum": "Knochenschmerzen, Infektneigung, Müdigkeit, Durst oder Schäumen des Urins sollen zur vorzeitigen Kontrolle führen."
+    },
+    {
+      "hinweis": "Risikostratifizierung",
+      "warum": "Nicht-IgG-Typ, M-Protein über 1,5 g/dl und abnormaler Leichtkettenquotient erhöhen das Progressionsrisiko und ändern die Diagnostik."
+    }
+  ],
+  "musterloesung": "Eine asymptomatische 63-Jährige hat einen kleinen IgG-Lambda-M-Gradienten von 0,8 g/dl bei normalem Leichtkettenquotienten und ohne Anämie, Hyperkalzämie oder Nierenschädigung. Das entspricht einem MGUS mit niedrigem Risiko. Knochenmarkpunktion und Skelettbildgebung sind dann verzichtbar. Es wird nicht behandelt, sondern kontrolliert; die Patientin wird über Warnzeichen aufgeklärt.",
+  "merksatz": "MGUS: M-Protein unter 3 g/dl, unter 10 % Plasmazellen und keine Endorganschäden – kontrollieren, nicht behandeln.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Diagnostik, Therapie und Nachsorge für Patienten mit monoklonaler Gammopathie unklarer Signifikanz (MGUS) oder Multiplem Myelom (AWMF 018-035OL), Version 1.0",
+      "herausgeber": "Leitlinienprogramm Onkologie (DKG, Deutsche Krebshilfe, AWMF)",
+      "jahr": 2022,
+      "url": "https://www.leitlinienprogramm-onkologie.de/leitlinien/multiples-myelom/"
+    },
+    {
+      "titel": "Onkopedia-Leitlinie Multiples Myelom",
+      "herausgeber": "DGHO",
+      "url": "https://www.onkopedia.com/de/onkopedia/guidelines/multiples-myelom"
+    }
+  ],
+  "stand": "2026-12"
+}

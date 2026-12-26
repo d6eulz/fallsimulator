@@ -1,0 +1,224 @@
+{
+  "schema": 1,
+  "id": "lynch-syndrom-3",
+  "kurztitel": "Starke Zwischenblutungen nach einem Darmkrebs mit 42",
+  "krankheitsname": "Endometriumkarzinom bei Lynch-Syndrom (MSH2)",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Gynäkologie",
+    "Onkologie",
+    "Humangenetik"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 48,
+    "geschlecht": "w",
+    "gewicht_kg": 76,
+    "setting": "Gynäkologische Praxis",
+    "vorstellung": "Eine 48-jährige Frau hat seit vier Monaten unregelmäßige, starke Blutungen, auch zwischen den Perioden. Vor sechs Jahren wurde bei ihr Darmkrebs im rechten Dickdarm operiert.",
+    "leitsymptome": [
+      "Zwischenblutungen",
+      "Hypermenorrhö"
+    ],
+    "vitalwerte": {
+      "RR": "132/84 mmHg",
+      "HF": "78/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Bis vor einem Jahr regelmäßiger Zyklus, jetzt Blutungen alle zwei Wochen, teils stark. Zwei Kinder, Familienplanung abgeschlossen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-voroperationen",
+      "antwort": "Vor sechs Jahren Hemikolektomie rechts wegen Kolonkarzinom im Stadium II. Eine genetische Abklärung sei damals nicht erfolgt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Mutter mit 50 Jahren Gebärmutterkrebs, Onkel mütterlicherseits mit 47 Jahren Darmkrebs.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine."
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Adipositas Grad I."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Reizlose Laparotomienarbe, keine Resistenz."
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Guter Allgemeinzustand."
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Keine Lymphknotenvergrößerung."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-sono-tv",
+      "befund": "Endometrium inhomogen, 17 mm hoch, Myometrium glatt begrenzt.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Erste Bildgebung bei Blutungsstörung; beurteilt Endometriumdicke und Struktur."
+    },
+    {
+      "katalog_id": "hist-abrasio",
+      "befund": "Endometrioides Adenokarzinom G2.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Histologische Sicherung durch Hysteroskopie mit fraktionierter Abrasio."
+    },
+    {
+      "katalog_id": "mol-msi",
+      "befund": "Verlust von MSH2 und MSH6 (dMMR).",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Endometriumkarzinome werden auf MMR-Defizienz untersucht; das Muster weist auf das betroffene Gen hin und ist therapeutisch relevant."
+    },
+    {
+      "katalog_id": "gen-keimbahn",
+      "befund": "Pathogene MSH2-Keimbahnvariante.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Zweites Lynch-assoziiertes Karzinom und dMMR: Keimbahntestung nach Beratung."
+    },
+    {
+      "katalog_id": "bild-mrt-becken",
+      "befund": "Myometriuminfiltration unter 50 %, Zervix frei.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Myometriuminfiltration und Zervixbeteiligung für die OP-Planung."
+    },
+    {
+      "katalog_id": "bild-ct-staging",
+      "befund": "Keine Metastasen.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausschluss von Fernmetastasen."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 10.9,
+        "p-mcv": 77,
+        "p-leuko": 6.5,
+        "p-thrombo": 360
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Blutungsanämie."
+    },
+    {
+      "katalog_id": "lab-ca125",
+      "wert": 18,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Für die Diagnose des Endometriumkarzinoms nicht erforderlich."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Uterus myomatosus",
+      "spricht_dagegen": "Glatt begrenztes Myometrium, Histologie Adenokarzinom."
+    },
+    {
+      "name": "Perimenopausale Blutungsstörung",
+      "spricht_dagegen": "Histologie zeigt ein Karzinom statt hormoneller Veränderungen."
+    },
+    {
+      "name": "Zervixkarzinom",
+      "spricht_dagegen": "Zervix frei, Histologie endometrioid."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-tumorboard",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Therapieplanung."
+    },
+    {
+      "katalog_id": "ein-hysterektomie",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Minimalinvasiv",
+      "begruendung": "Totale Hysterektomie mit beidseitiger Adnexektomie, beim Lynch-Syndrom auch wegen des Ovarialkarzinomrisikos; Lymphknotenstaging per Sentinel."
+    },
+    {
+      "katalog_id": "allg-humangenetik",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Beratung zur Bedeutung für sie und ihre Kinder."
+    },
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kinder ab 18 und Geschwister können sich testen lassen."
+    },
+    {
+      "katalog_id": "allg-frueherkennung",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Weiter Koloskopie alle 1–2 Jahre und ÖGD-Überwachung."
+    },
+    {
+      "katalog_id": "med-eisen-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ausgleich der Blutungsanämie."
+    },
+    {
+      "katalog_id": "med-tamoxifen",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Tamoxifen stimuliert das Endometrium und ist kein Therapeutikum des Endometriumkarzinoms in dieser Situation."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Verpasste Chance",
+      "warum": "Nach einem Kolonkarzinom mit 42 Jahren hätte die MMR-Testung des Tumors das Lynch-Syndrom früher gezeigt; dann wäre eine gynäkologische Überwachung möglich gewesen."
+    },
+    {
+      "hinweis": "Blutungsstörung bei Lynch",
+      "warum": "Jede abnorme Blutung bei Lynch-Trägerinnen wird histologisch abgeklärt."
+    }
+  ],
+  "musterloesung": "Eine 48-Jährige mit Kolonkarzinom vor sechs Jahren und starker Blutungsstörung hat ein endometrioides Endometriumkarzinom. Die Tumorimmunhistochemie zeigt MSH2/MSH6-Verlust, die Keimbahn eine MSH2-Variante: Lynch-Syndrom mit zweitem assoziiertem Karzinom. Therapie: Hysterektomie mit Adnexektomie und Sentinel-Staging, Beratung und Kaskadentestung der Familie, Fortführung der Darmüberwachung.",
+  "merksatz": "Das Endometriumkarzinom ist bei Frauen mit Lynch-Syndrom oft der erste Tumor; jedes Endometrium- und Kolonkarzinom wird auf MMR getestet.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Endometriumkarzinom (AWMF 032-034OL)",
+      "herausgeber": "Leitlinienprogramm Onkologie (DKG, Deutsche Krebshilfe, AWMF)",
+      "url": "https://register.awmf.org/de/leitlinien/detail/032-034OL"
+    },
+    {
+      "titel": "Hüneburg R et al. Current recommendations for surveillance, risk reduction and therapy in Lynch syndrome patients. Z Gastroenterol 2019;57:1309–1320",
+      "herausgeber": "Thieme",
+      "jahr": 2019,
+      "url": "https://doi.org/10.1055/a-1008-9827"
+    }
+  ],
+  "stand": "2026-12"
+}

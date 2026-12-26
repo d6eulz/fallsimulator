@@ -1,0 +1,206 @@
+{
+  "schema": 1,
+  "id": "fap-1",
+  "kurztitel": "Blut im Stuhl bei einem 19-Jährigen, dessen Vater keinen Dickdarm mehr hat",
+  "krankheitsname": "Familiäre adenomatöse Polyposis (klassische FAP)",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Gastroenterologie",
+    "Viszeralchirurgie",
+    "Humangenetik"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 19,
+    "geschlecht": "m",
+    "gewicht_kg": 72,
+    "setting": "Gastroenterologische Ambulanz",
+    "vorstellung": "Ein 19-jähriger Mann hat seit einigen Wochen Blut am Stuhl und gelegentlich weiche Stühle. Sein Vater wurde mit 24 Jahren am Darm operiert, „weil er hunderte Polypen hatte“.",
+    "leitsymptome": [
+      "peranaler Blutabgang",
+      "weiche Stühle"
+    ],
+    "vitalwerte": {
+      "RR": "122/74 mmHg",
+      "HF": "72/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Vater mit FAP, Proktokolektomie mit 24, später Duodenaladenome. Zur empfohlenen Kontrolle ab 12 Jahren sei er nie gegangen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Hellrotes Blut am Stuhl, keine Schmerzen, 3 Stühle täglich.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vegetativ",
+      "antwort": "Kein Gewichtsverlust."
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Als Kind eine Zahnfehlstellung und ein „Knubbel“ am Kiefer.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Weich, kein Druckschmerz."
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Tastbares Osteom am Unterkiefer links.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Zwei Epidermoidzysten am Rücken.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Guter Allgemeinzustand."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "endo-koloskopie",
+      "befund": "Mehrere hundert Adenome von 2 bis 12 mm im gesamten Kolon und Rektum, ein 15 mm großes Adenom im Sigma mit hochgradiger Dysplasie.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Erfasst die Zahl und Verteilung der Adenome und das Rektum, das über die OP-Art entscheidet."
+    },
+    {
+      "katalog_id": "gen-keimbahn",
+      "befund": "Pathogene APC-Variante (Codon 1309).",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Bestätigung der familiären APC-Variante."
+    },
+    {
+      "katalog_id": "endo-gastroskopie",
+      "befund": "Mehrere Drüsenkörperzysten im Magen, zwei kleine Duodenaladenome (Spigelman II).",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Duodenaladenome und Papillenadenome sind nach der Kolektomie die wichtigste Todesursache; ÖGD mit Seitblickoptik."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 13.2,
+        "p-leuko": 7.1,
+        "p-thrombo": 260
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Blutungsanämie."
+    },
+    {
+      "katalog_id": "bild-sono-abdomen",
+      "befund": "Unauffällig.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Desmoide und weitere Befunde."
+    },
+    {
+      "katalog_id": "bild-ct-abdomen",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne Karzinom- oder Desmoidverdacht nicht erforderlich."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Attenuierte FAP",
+      "spricht_dagegen": "Mehrere hundert Adenome, frühe Manifestation."
+    },
+    {
+      "name": "MUTYH-assoziierte Polyposis",
+      "spricht_dagegen": "Autosomal-dominante Vererbung über den Vater und APC-Variante."
+    },
+    {
+      "name": "Lynch-Syndrom",
+      "spricht_dagegen": "Massive Polyposis statt einzelner Adenome."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-proktokolektomie",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Restaurative Proktokolektomie mit ileoanalem J-Pouch",
+      "begruendung": "Bei klassischer FAP mit Rektumbefall und hochgradiger Dysplasie ist die prophylaktische Proktokolektomie mit ileoanalem Pouch indiziert; der Zeitpunkt richtet sich nach Adenomlast, meist bis Anfang 20."
+    },
+    {
+      "katalog_id": "allg-humangenetik",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Beratung zu Vererbung und Familienplanung."
+    },
+    {
+      "katalog_id": "allg-frueherkennung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Pouchoskopie jährlich, ÖGD je nach Spigelman-Stadium",
+      "begruendung": "Lebenslange Überwachung des Pouches und des Duodenums."
+    },
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Geschwister testen; eigene Kinder ab etwa 10 Jahren."
+    },
+    {
+      "katalog_id": "ein-polypektomie",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei hunderten Adenomen ist die endoskopische Abtragung keine ausreichende Prophylaxe."
+    },
+    {
+      "katalog_id": "med-ibuprofen-po",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "NSAR können die Adenomzahl senken, ersetzen aber keine Operation."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ohne Kolektomie entwickelt fast jeder FAP-Träger bis zum 40. Lebensjahr ein Karzinom."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Desmoide",
+      "warum": "Nach Bauchoperationen können bei FAP Desmoidtumoren entstehen; sie sind eine wichtige Komplikation."
+    },
+    {
+      "hinweis": "Extrakolonische Manifestationen",
+      "warum": "Osteome, Epidermoidzysten und CHRPE weisen auf FAP hin."
+    }
+  ],
+  "musterloesung": "Ein 19-Jähriger aus einer FAP-Familie hat hunderte Adenome in Kolon und Rektum, eines mit hochgradiger Dysplasie, dazu Kieferosteom und Epidermoidzysten. Die APC-Keimbahnvariante bestätigt die klassische FAP. Therapie: prophylaktische restaurative Proktokolektomie mit ileoanalem Pouch, Duodenalüberwachung nach Spigelman und Pouchoskopien. Angehörige werden beraten und getestet.",
+  "merksatz": "Klassische FAP: Vorsorge ab etwa 10 Jahren, prophylaktische Kolektomie meist vor dem 25. Lebensjahr, danach lebenslang Duodenum überwachen.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Kolorektales Karzinom (AWMF 021-007OL), Kapitel Risikogruppen",
+      "herausgeber": "Leitlinienprogramm Onkologie (DKG, Deutsche Krebshilfe, AWMF)",
+      "url": "https://www.leitlinienprogramm-onkologie.de/leitlinien/kolorektales-karzinom/"
+    }
+  ],
+  "stand": "2026-12"
+}

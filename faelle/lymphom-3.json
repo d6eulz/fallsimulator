@@ -1,0 +1,204 @@
+{
+  "schema": 1,
+  "id": "lymphom-3",
+  "kurztitel": "Auffälliges Blutbild beim Check-up eines Rentners",
+  "krankheitsname": "Chronische lymphatische Leukämie (B-CLL), Binet-Stadium A",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Hämatologie",
+    "Allgemeinmedizin"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 72,
+    "geschlecht": "m",
+    "gewicht_kg": 80,
+    "setting": "Hausarztpraxis",
+    "vorstellung": "Beim Gesundheits-Check-up eines 72-jährigen Mannes fällt eine erhöhte Leukozytenzahl auf. Er fühlt sich gesund.",
+    "leitsymptome": [
+      "keine Beschwerden",
+      "Leukozytose"
+    ],
+    "vitalwerte": {
+      "RR": "136/82 mmHg",
+      "HF": "72/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Keine Beschwerden, keine Infekthäufung.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vegetativ",
+      "antwort": "Kein Fieber, kein Nachtschweiß, kein Gewichtsverlust.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Hypertonie, Arthrose."
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Ramipril 5 mg."
+    },
+    {
+      "katalog_id": "an-impfungen",
+      "antwort": "Grippeimpfung jährlich, Pneumokokken und COVID-19 vollständig."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Zervikal beidseits einzelne weiche, verschiebliche Lymphknoten bis 1,5 cm.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Axillär und inguinal keine vergrößerten Lymphknoten.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Keine Hepatosplenomegalie.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Guter Allgemeinzustand."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 14.2,
+        "p-leuko": 28.4,
+        "p-thrombo": 190
+      },
+      "bewertung": "obligat",
+      "begruendung": "Leukozytose bei normalem Hb und Thrombozyten spricht gegen ein fortgeschrittenes Stadium."
+    },
+    {
+      "katalog_id": "lab-ausstrich",
+      "befund": "85 % kleine reife Lymphozyten, zahlreiche Gumprecht-Kernschatten.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Zeigt kleine reife Lymphozyten und Gumprecht-Kernschatten."
+    },
+    {
+      "katalog_id": "lab-immunphaenotyp",
+      "befund": "Klonale B-Zellen über 5000/µl, CD5, CD19, CD23 positiv, CD20 schwach, Leichtkettenrestriktion Kappa.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Die Durchflusszytometrie sichert die Diagnose ohne Knochenmarkpunktion (Matutes-Score)."
+    },
+    {
+      "katalog_id": "lab-immunglobuline",
+      "werte": {
+        "p-igg": 6.4,
+        "p-iga": 0.9,
+        "p-igm": 0.4
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Antikörpermangel erhöht das Infektrisiko."
+    },
+    {
+      "katalog_id": "lab-ldh",
+      "wert": 210,
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausgangswert."
+    },
+    {
+      "katalog_id": "hist-knochenmark",
+      "befund": "Lymphozytäre Infiltration.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Für die Diagnose der CLL nicht erforderlich."
+    },
+    {
+      "katalog_id": "bild-ct-staging",
+      "befund": "Kleine Lymphknoten zervikal, keine Splenomegalie.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Im Frühstadium ohne Symptome keine Schnittbildgebung; Stadieneinteilung klinisch nach Binet."
+    },
+    {
+      "katalog_id": "mol-tumor",
+      "befund": "Nicht durchgeführt.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "TP53/IGHV-Diagnostik erst vor Therapiebeginn relevant."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Reaktive Lymphozytose",
+      "spricht_dagegen": "Klonale Population mit Leichtkettenrestriktion."
+    },
+    {
+      "name": "Mantelzelllymphom (leukämisch)",
+      "spricht_dagegen": "CD23 positiv, typischer CLL-Immunphänotyp."
+    },
+    {
+      "name": "Akute lymphatische Leukämie",
+      "spricht_dagegen": "Reife kleine Lymphozyten statt Blasten, normales Hb und Thrombozyten."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Kontrollen alle 3–6 Monate",
+      "begruendung": "Im Binet-Stadium A ohne Symptome wird nicht behandelt; frühe Therapie verlängert das Überleben nicht."
+    },
+    {
+      "katalog_id": "allg-laborkontrollen",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Blutbild, Verdopplungszeit der Lymphozyten."
+    },
+    {
+      "katalog_id": "med-r-chop",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Keine Therapieindikation und zudem kein CLL-Schema."
+    },
+    {
+      "katalog_id": "allg-nachsorge",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hautkrebsvorsorge: CLL-Patienten haben ein erhöhtes Risiko für Zweitmalignome."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Therapieindikation",
+      "warum": "Behandelt wird erst bei Stadium Binet C, symptomatischer Erkrankung, B-Symptomen, rascher Progression oder Autoimmunzytopenie."
+    },
+    {
+      "hinweis": "Infektschutz",
+      "warum": "Impfungen (Totimpfstoffe) aktuell halten, Lebendimpfstoffe meiden."
+    }
+  ],
+  "musterloesung": "Ein beschwerdefreier 72-Jähriger hat eine Leukozytose mit 85 % kleinen reifen Lymphozyten und Gumprecht-Kernschatten. Die Durchflusszytometrie zeigt klonale CD5-, CD19- und CD23-positive B-Zellen: CLL. Mit weniger als drei befallenen Lymphknotenregionen und normalem Hb und Thrombozyten liegt Binet A vor. Therapie: abwarten mit Kontrollen („watch and wait“), Impfschutz und Hautkrebsvorsorge.",
+  "merksatz": "CLL Binet A ohne Symptome wird nicht behandelt, sondern beobachtet.",
+  "quellen": [
+    {
+      "titel": "Onkopedia-Leitlinie Chronische Lymphatische Leukämie (CLL)",
+      "herausgeber": "DGHO",
+      "url": "https://www.onkopedia.com/de/onkopedia/guidelines/chronische-lymphatische-leukaemie-cll"
+    }
+  ],
+  "stand": "2026-12"
+}

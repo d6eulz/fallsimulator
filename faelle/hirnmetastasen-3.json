@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "id": "hirnmetastasen-3",
+  "kurztitel": "Morgendliches Erbrechen und Schwäche im rechten Arm",
+  "krankheitsname": "Multiple Hirnmetastasen bei bisher unbekanntem Plattenepithelkarzinom der Lunge",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Neurologie",
+    "Onkologie",
+    "Pneumologie",
+    "Strahlentherapie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 59,
+    "geschlecht": "m",
+    "gewicht_kg": 77,
+    "setting": "Notaufnahme",
+    "vorstellung": "Ein 59-jähriger Mann hat seit drei Wochen zunehmende Kopfschmerzen, morgens muss er erbrechen. Seit zwei Tagen ist der rechte Arm schwächer.",
+    "leitsymptome": [
+      "Kopfschmerzen",
+      "morgendliches Erbrechen",
+      "Armparese rechts"
+    ],
+    "vitalwerte": {
+      "RR": "156/92 mmHg",
+      "HF": "64/min",
+      "AF": "16/min",
+      "SpO2": "96 %",
+      "Temp": "36,8 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Kopfschmerz morgens am stärksten, beim Bücken schlimmer. Kein Fieber.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Raucht seit 40 Jahren, 40 Packungsjahre.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vegetativ",
+      "antwort": "Seit zwei Monaten Husten, 5 kg Gewichtsverlust.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Keine bekannte Tumorerkrankung."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Armparese rechts Kraftgrad 4/5, Stauungspapille beidseits.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Links apikal abgeschwächtes Atemgeräusch.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Supraklavikulär links ein derber Lymphknoten.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Reduzierter Allgemeinzustand, KPS 70.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Drei Metastasen links parietal (2,2 cm), rechts frontal (1,4 cm) und zerebellär (0,9 cm) mit Ödem, keine Hydrozephalus.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Methode der Wahl bei Verdacht auf Hirnmetastasen."
+    },
+    {
+      "katalog_id": "bild-ct-staging",
+      "befund": "4 cm Tumor im linken Oberlappen mit mediastinalen und supraklavikulären Lymphknoten.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Suche nach dem Primärtumor; Lunge ist die häufigste Quelle."
+    },
+    {
+      "katalog_id": "hist-ct-biopsie",
+      "befund": "Plattenepithelkarzinom, PD-L1 TPS 60 %.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Histologie aus dem am leichtesten erreichbaren Herd, hier supraklavikulärer Lymphknoten."
+    },
+    {
+      "katalog_id": "mol-tumor",
+      "befund": "PD-L1 TPS 60 %, keine Treibermutation.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "PD-L1 und Treibermutationen bestimmen die Systemtherapie."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 14.0,
+        "p-leuko": 9.8,
+        "p-thrombo": 340
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausgangswerte."
+    },
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 106,
+      "bewertung": "sinnvoll",
+      "begruendung": "Vor Steroidtherapie."
+    },
+    {
+      "katalog_id": "dia-lumbalpunktion",
+      "befund": "Nicht durchgeführt.",
+      "bewertung": "kontraindiziert",
+      "begruendung": "Stauungspapille und Raumforderungen: Einklemmungsgefahr."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Primäres ZNS-Lymphom",
+      "spricht_dagegen": "Multiple ringförmige Herde mit Ödem und gleichzeitiger Lungenraumforderung."
+    },
+    {
+      "name": "Multiple Hirnabszesse",
+      "spricht_dagegen": "Kein Fieber, Plattenepithelkarzinom gesichert."
+    },
+    {
+      "name": "Glioblastom",
+      "spricht_dagegen": "Drei getrennte Herde in verschiedenen Hirnregionen bei extrakraniellem Primärtumor."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-dexamethason",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "z. B. 8 mg täglich, später ausschleichen",
+      "begruendung": "Symptomatischer Hirndruck: Dexamethason senkt das Ödem rasch."
+    },
+    {
+      "katalog_id": "ein-radiochirurgie",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei bis zu etwa vier bis zehn Metastasen und gutem Allgemeinzustand ist die Radiochirurgie Standard."
+    },
+    {
+      "katalog_id": "med-chemo-immun-nsclc",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Platin plus Pembrolizumab, alternativ Pembrolizumab allein bei PD-L1 ≥ 50 %",
+      "begruendung": "Systemtherapie des metastasierten NSCLC ohne Treibermutation."
+    },
+    {
+      "katalog_id": "allg-tumorboard",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Neuro- und pneumoonkologische Abstimmung."
+    },
+    {
+      "katalog_id": "allg-palliativ",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Frühe palliativmedizinische Mitbetreuung."
+    },
+    {
+      "katalog_id": "allg-rauchstopp",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Auch im metastasierten Stadium sinnvoll."
+    },
+    {
+      "katalog_id": "med-levetiracetam",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ohne Anfall keine Prophylaxe."
+    },
+    {
+      "katalog_id": "ein-lobektomie",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Stadium IV, Resektion des Primarius nicht indiziert."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Morgendliche Kopfschmerzen mit Erbrechen",
+      "warum": "Klassische Hirndruckzeichen; bildgebende Abklärung am selben Tag."
+    },
+    {
+      "hinweis": "Hirnmetastase vor Primärtumor",
+      "warum": "Bei 10–20 % ist die Hirnmetastase die Erstmanifestation; der häufigste Primärtumor ist das Lungenkarzinom."
+    }
+  ],
+  "musterloesung": "Ein 59-jähriger Raucher hat Hirndruckzeichen mit Stauungspapille und eine Armparese rechts. Das MRT zeigt drei Hirnmetastasen, das CT einen Lungentumor mit Lymphknotenmetastasen; die Biopsie des supraklavikulären Knotens ergibt ein Plattenepithelkarzinom mit hoher PD-L1-Expression. Therapie: Dexamethason, Radiochirurgie der drei Herde und Chemoimmuntherapie, dazu palliativmedizinische Mitbetreuung. Lumbalpunktion ist bei Stauungspapille kontraindiziert.",
+  "merksatz": "Unklare Hirnherde: zuerst MRT, dann CT von Thorax und Abdomen, Histologie vom am leichtesten erreichbaren Herd.",
+  "quellen": [
+    {
+      "titel": "Le Rhun E et al. EANO–ESMO Clinical Practice Guidelines for diagnosis, treatment and follow-up of patients with brain metastasis from solid tumours. Ann Oncol 2021;32:1332–1347",
+      "herausgeber": "EANO, ESMO",
+      "jahr": 2021,
+      "url": "https://doi.org/10.1016/j.annonc.2021.07.016"
+    },
+    {
+      "titel": "S3-Leitlinie Prävention, Diagnostik, Therapie und Nachsorge des Lungenkarzinoms (AWMF 020-007OL), Version 4.0",
+      "herausgeber": "Leitlinienprogramm Onkologie (DKG, Deutsche Krebshilfe, AWMF)",
+      "jahr": 2025,
+      "url": "https://register.awmf.org/de/leitlinien/detail/020-007OL"
+    }
+  ],
+  "stand": "2026-12"
+}

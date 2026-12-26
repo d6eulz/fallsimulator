@@ -1,0 +1,262 @@
+{
+  "schema": 1,
+  "id": "brca-2",
+  "kurztitel": "Dicker Bauch und Völlegefühl seit Wochen",
+  "krankheitsname": "High-grade seröses Ovarialkarzinom FIGO IIIC mit BRCA2-Keimbahnvariante",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Gynäkologie",
+    "Onkologie",
+    "Humangenetik"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 56,
+    "geschlecht": "w",
+    "gewicht_kg": 66,
+    "setting": "Gynäkologische Klinik",
+    "vorstellung": "Eine 56-jährige Frau bemerkt seit sechs Wochen einen zunehmenden Bauchumfang, Völlegefühl und frühes Sättigungsgefühl. Die Hose passe nicht mehr, obwohl sie Gewicht verliere.",
+    "leitsymptome": [
+      "zunehmender Bauchumfang",
+      "Völlegefühl",
+      "Gewichtsverlust"
+    ],
+    "vitalwerte": {
+      "RR": "124/78 mmHg",
+      "HF": "92/min",
+      "AF": "18/min",
+      "SpO2": "97 %",
+      "Temp": "36,9 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Blähgefühl, früh satt, gelegentlich Unterbauchdruck. Stuhlgang etwas unregelmäßig.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Seit 5 Jahren postmenopausal, keine Blutungen. Zwei Kinder.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Vater mit 62 Jahren Prostatakrebs, dessen Schwester mit 45 Brustkrebs.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vegetativ",
+      "antwort": "4 kg Gewichtsverlust bei zunehmendem Bauchumfang.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Keine."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Ausladendes Abdomen mit Flankendämpfung und Undulation (Aszites). Im Unterbauch derbe, schlecht abgrenzbare Resistenz.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Leicht reduzierter Allgemeinzustand, ECOG 1.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Rechts basal abgeschwächtes Atemgeräusch.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Keine tastbaren Lymphknoten."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-sono-tv",
+      "befund": "Beidseits solid-zystische Adnextumoren bis 8 cm mit Durchblutung, reichlich Aszites.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Erste Bildgebung des inneren Genitales; beurteilt Adnexbefund und Aszites."
+    },
+    {
+      "katalog_id": "bild-ct-staging",
+      "befund": "Peritonealkarzinose mit Omental Cake, paraaortale Lymphknoten, Pleuraerguss rechts ohne Knoten.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Ausbreitung (Peritonealkarzinose, Lymphknoten, Pleura) und Operabilität."
+    },
+    {
+      "katalog_id": "lab-ca125",
+      "wert": 1850,
+      "bewertung": "obligat",
+      "begruendung": "Prätherapeutischer Ausgangswert und Verlaufsparameter."
+    },
+    {
+      "katalog_id": "dia-aszitespunktion",
+      "befund": "Maligne Zellen eines Adenokarzinoms (PAX8, WT1 positiv).",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Zytologie kann die Malignität sichern, ersetzt aber nicht die operative Histologie."
+    },
+    {
+      "katalog_id": "gen-keimbahn",
+      "befund": "Pathogene Variante im BRCA2-Gen (Keimbahn).",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Jede Patientin mit epithelialem Ovarialkarzinom soll eine BRCA-Testung (Keimbahn und Tumor) erhalten; das Ergebnis bestimmt die Erhaltungstherapie und betrifft die Familie."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 11.6,
+        "p-leuko": 8.4,
+        "p-thrombo": 460
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Präoperativ."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 0.8,
+        "p-harnstoff": 30
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Vor Carboplatin (Dosis nach Nierenfunktion)."
+    },
+    {
+      "katalog_id": "lab-cea",
+      "wert": 2.1,
+      "bewertung": "sinnvoll",
+      "begruendung": "Abgrenzung gegenüber gastrointestinalem Primarius (CA-125/CEA-Quotient)."
+    },
+    {
+      "katalog_id": "endo-koloskopie",
+      "befund": "Unauffällig.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Bei unklarem Primarius ggf. Ausschluss eines gastrointestinalen Tumors."
+    },
+    {
+      "katalog_id": "bild-pet-ct",
+      "befund": "Multiple peritoneale Herde.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Kein Standard in der Primärdiagnostik."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Ovarialmetastasen eines Magenkarzinoms (Krukenberg)",
+      "spricht_dagegen": "PAX8- und WT1-positive Zytologie, unauffällige Endoskopie."
+    },
+    {
+      "name": "Leberzirrhose mit Aszites",
+      "spricht_dagegen": "Keine Leberwerterhöhung, Adnextumoren und Peritonealkarzinose."
+    },
+    {
+      "name": "Benigner Ovarialtumor",
+      "spricht_dagegen": "Solide Anteile mit Durchblutung, Aszites, Peritonealkarzinose und massiv erhöhtes CA 125."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-tumorboard",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Behandlung in einem gynäkoonkologischen Zentrum mit Tumorboard."
+    },
+    {
+      "katalog_id": "ein-debulking",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Längsschnittlaparotomie mit Hysterektomie, Adnexektomie, Omentektomie und Resektion aller Tumorherde",
+      "begruendung": "Ziel der Primäroperation ist die makroskopische Komplettresektion; sie ist der wichtigste beeinflussbare Prognosefaktor."
+    },
+    {
+      "katalog_id": "med-chemo-platin",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Carboplatin AUC 5 plus Paclitaxel 175 mg/m² alle 3 Wochen, 6 Zyklen",
+      "begruendung": "Adjuvant Carboplatin und Paclitaxel über sechs Zyklen."
+    },
+    {
+      "katalog_id": "med-parp",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Olaparib 300 mg 2 × täglich bis zu 2 Jahre",
+      "begruendung": "Bei BRCA-Mutation verlängert die PARP-Erhaltungstherapie nach Ansprechen auf Platin das progressionsfreie Überleben erheblich."
+    },
+    {
+      "katalog_id": "allg-humangenetik",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Genetische Beratung der Patientin und Angebot an Angehörige; Brüder und Söhne haben ebenfalls Risiken (Prostata, männliche Brust)."
+    },
+    {
+      "katalog_id": "ein-parazentese",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Entlastung bei symptomatischem Aszites vor der Operation."
+    },
+    {
+      "katalog_id": "allg-psychoonkologie",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Belastende Diagnose mit familiärer Tragweite."
+    },
+    {
+      "katalog_id": "med-tamoxifen",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Keine Standardtherapie beim high-grade serösen Ovarialkarzinom."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Fortgeschrittenes Ovarialkarzinom erfordert zügige Therapie."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Ovarialkarzinom zeigt sich spät und unspezifisch",
+      "warum": "Zunehmender Bauchumfang, Völlegefühl und Gewichtsverlust bei Frauen über 50 sind Warnzeichen."
+    },
+    {
+      "hinweis": "Testung immer",
+      "warum": "Rund jede fünfte Patientin mit high-grade serösem Karzinom hat eine BRCA-Keimbahnvariante, oft ohne auffällige Familiengeschichte."
+    }
+  ],
+  "musterloesung": "Eine 56-Jährige mit Aszites, beidseitigen Adnextumoren, Peritonealkarzinose und CA 125 von 1850 U/ml hat ein high-grade seröses Ovarialkarzinom FIGO IIIC. Die Familie (Prostatakrebs beim Vater, Brustkrebs bei der Tante) passt zu einer BRCA2-Variante, die die Keimbahntestung bestätigt. Therapie: Zentrumsoperation mit dem Ziel der Komplettresektion, sechs Zyklen Carboplatin/Paclitaxel und PARP-Inhibitor-Erhaltung. Genetische Beratung und Testangebot für Angehörige.",
+  "merksatz": "Jedes Ovarialkarzinom wird auf BRCA getestet: Das Ergebnis entscheidet über PARP-Inhibitoren und betrifft die ganze Familie.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Diagnostik, Therapie und Nachsorge maligner Ovarialtumoren (AWMF 032-035OL), Version 6.1",
+      "herausgeber": "Leitlinienprogramm Onkologie (DKG, Deutsche Krebshilfe, AWMF)",
+      "jahr": 2026,
+      "url": "https://register.awmf.org/de/leitlinien/detail/032-035OL"
+    },
+    {
+      "titel": "Deutsches Konsortium Familiärer Brust- und Eierstockkrebs: Einschlusskriterien und intensiviertes Früherkennungsprogramm",
+      "herausgeber": "Deutsches Konsortium Familiärer Brust- und Eierstockkrebs",
+      "url": "https://www.konsortium-familiaerer-brustkrebs.de"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -1,0 +1,270 @@
+{
+  "schema": 1,
+  "id": "mammakarzinom-3",
+  "kurztitel": "Rote, geschwollene Brust, die auf Antibiotika nicht besser wird",
+  "krankheitsname": "Inflammatorisches Mammakarzinom links (cT4d cN1), triple-negativ",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Gynäkologie",
+    "Onkologie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 52,
+    "geschlecht": "w",
+    "gewicht_kg": 70,
+    "setting": "Brustzentrum",
+    "vorstellung": "Eine 52-jährige Frau hat seit vier Wochen eine gerötete, überwärmte und geschwollene linke Brust. Der Hausarzt dachte an eine Brustentzündung und verordnete zweimal ein Antibiotikum, ohne Besserung.",
+    "leitsymptome": [
+      "Rötung und Schwellung der Brust",
+      "Orangenhaut"
+    ],
+    "vitalwerte": {
+      "RR": "126/78 mmHg",
+      "HF": "80/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,8 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Die Rötung hat sich in wenigen Wochen über die halbe Brust ausgebreitet. Kaum Schmerzen, kein Fieber.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Perimenopausal, unregelmäßige Blutungen. Nicht stillend, letzte Geburt vor 20 Jahren.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Zwei Antibiotikazyklen (Cefuroxim, danach Amoxicillin/Clavulansäure) ohne Wirkung.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Keine Krebsfälle bekannt."
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Keine."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Linke Brust über mehr als ein Drittel gerötet, überwärmt, Peau d’orange, kein abgrenzbarer Knoten, keine Fluktuation, Mamille leicht eingezogen.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Links axillär derbes Lymphknotenpaket.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Kein Fieber, guter Allgemeinzustand.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Unauffällig."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-sono-mamma",
+      "befund": "Diffuse Hautverdickung, Ödem, unscharf begrenztes echoarmes Areal 4 cm, kein Abszess, axilläre Lymphknotenmetastasen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Erste Bildgebung; schließt einen Abszess aus und zeigt Hautverdickung und Lymphknoten."
+    },
+    {
+      "katalog_id": "bild-mammographie",
+      "befund": "Hautverdickung, diffuse Dichteerhöhung, Mikrokalk (BI-RADS 5).",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Ergänzt die Sonographie."
+    },
+    {
+      "katalog_id": "hist-stanzbiopsie",
+      "befund": "Invasives NST-Karzinom G3, ER 0 %, PR 0 %, HER2 1+ (negativ), Ki-67 60 %. Haut: Tumorzellemboli in dermalen Lymphgefäßen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Stanzbiopsie des Tumors und Hautbiopsie sichern Diagnose und Rezeptorstatus; die Tumorzellemboli in dermalen Lymphgefäßen bestätigen das Bild."
+    },
+    {
+      "katalog_id": "bild-ct-staging",
+      "befund": "Keine Fernmetastasen.",
+      "bewertung": "obligat",
+      "begruendung": "Inflammatorische Karzinome sind hochrisiko; Staging ist obligat."
+    },
+    {
+      "katalog_id": "bild-skelettszinti",
+      "befund": "Keine Knochenmetastasen.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Knochenstaging bei hohem Risiko."
+    },
+    {
+      "katalog_id": "dia-echo",
+      "befund": "LVEF 60 %.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Vor anthrazyklinhaltiger Chemotherapie."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 13.0,
+        "p-leuko": 7.1,
+        "p-thrombo": 290
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausgangswerte; normales CRP und Leukozyten sprechen gegen Mastitis."
+    },
+    {
+      "katalog_id": "lab-crp",
+      "wert": 4,
+      "bewertung": "sinnvoll",
+      "begruendung": "Unauffälliges CRP passt nicht zu einer bakteriellen Mastitis."
+    },
+    {
+      "katalog_id": "gen-keimbahn",
+      "befund": "Keine pathogene Keimbahnvariante.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Bei triple-negativem Mammakarzinom vor dem 60. Lebensjahr ist eine Keimbahntestung (BRCA1/2) angezeigt."
+    },
+    {
+      "katalog_id": "lab-blutkultur",
+      "befund": "Steril.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne Fieber und Entzündungszeichen keine Indikation."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Nonpuerperale Mastitis",
+      "spricht_dagegen": "Kein Fieber, kein Abszess, unauffälliges CRP, kein Ansprechen auf zwei Antibiotika."
+    },
+    {
+      "name": "Mammaabszess",
+      "spricht_dagegen": "Sonographisch keine Einschmelzung."
+    },
+    {
+      "name": "Erysipel der Brust",
+      "spricht_dagegen": "Kein Fieber, Peau d’orange und Lymphknotenpaket, Histologie mit Tumorzellemboli."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-tumorboard",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Prätherapeutische Planung."
+    },
+    {
+      "katalog_id": "med-chemo-mamma",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Taxan, Carboplatin, danach Anthrazyklin/Cyclophosphamid",
+      "begruendung": "Das inflammatorische Karzinom wird immer primär systemisch behandelt."
+    },
+    {
+      "katalog_id": "med-anti-pd1",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": "Pembrolizumab 200 mg alle 3 Wochen neoadjuvant und adjuvant",
+      "begruendung": "Beim triple-negativen Karzinom im Stadium II–III verbessert Pembrolizumab zusätzlich zur neoadjuvanten Chemotherapie die Komplettremissionsrate und das Überleben."
+    },
+    {
+      "katalog_id": "ein-mastektomie",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nach Systemtherapie folgt beim inflammatorischen Karzinom die modifiziert radikale Mastektomie."
+    },
+    {
+      "katalog_id": "ein-lad",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Axilläre Lymphonodektomie; der Wächterlymphknoten ist beim inflammatorischen Karzinom nicht zuverlässig."
+    },
+    {
+      "katalog_id": "ein-radiatio",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Postoperative Bestrahlung von Thoraxwand und Lymphabfluss."
+    },
+    {
+      "katalog_id": "ein-port",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Venöser Zugang für die Chemotherapie."
+    },
+    {
+      "katalog_id": "ein-bet",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Brusterhaltung ist beim inflammatorischen Karzinom wegen der diffusen Haut- und Lymphgefäßinfiltration kontraindiziert."
+    },
+    {
+      "katalog_id": "ein-sentinel",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Die Lymphabflusswege sind durch Tumorzellen blockiert; die Wächterlymphknotenbiopsie ist unzuverlässig."
+    },
+    {
+      "katalog_id": "med-amoxclav-iv",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ein weiteres Antibiotikum verzögert nur die Diagnose."
+    },
+    {
+      "katalog_id": "med-tamoxifen",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hormonrezeptornegativ, daher wirkungslos."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "„Mastitis“ ohne Fieber und ohne Ansprechen",
+      "warum": "Eine Bruströtung außerhalb der Stillzeit, die nach einer Antibiotikatherapie nicht abklingt, muss bioptisch abgeklärt werden."
+    },
+    {
+      "hinweis": "Kein Brusterhalt",
+      "warum": "Inflammatorisches Karzinom heißt: Systemtherapie, dann Mastektomie mit Axilladissektion und Bestrahlung."
+    }
+  ],
+  "musterloesung": "Eine 52-Jährige hat seit vier Wochen eine gerötete, ödematöse Brust mit Orangenhaut, ohne Fieber und ohne Ansprechen auf zwei Antibiotika. Sonographie, Mammographie und Biopsie ergeben ein triple-negatives inflammatorisches Mammakarzinom mit Tumorzellemboli in den dermalen Lymphgefäßen und axillärem Lymphknotenbefall. Nach Staging folgt eine neoadjuvante Chemotherapie mit Pembrolizumab, dann modifiziert radikale Mastektomie mit Axilladissektion und Bestrahlung. Brusterhalt und Wächterlymphknoten sind kontraindiziert; eine Keimbahntestung ist bei triple-negativem Karzinom unter 60 Jahren angezeigt.",
+  "merksatz": "Therapieresistente „Mastitis“ außerhalb der Stillzeit ist ein inflammatorisches Karzinom, bis die Biopsie etwas anderes zeigt.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Früherkennung, Diagnostik, Therapie und Nachsorge des Mammakarzinoms (AWMF 032-045OL), Version 5.1",
+      "herausgeber": "Leitlinienprogramm Onkologie (DKG, Deutsche Krebshilfe, AWMF)",
+      "jahr": 2026,
+      "url": "https://register.awmf.org/de/leitlinien/detail/032-045OL"
+    },
+    {
+      "titel": "AGO-Empfehlungen Diagnostik und Therapie früher und fortgeschrittener Mammakarzinome, Version 2025",
+      "herausgeber": "AGO Kommission Mamma",
+      "jahr": 2025,
+      "url": "https://www.ago-online.de/leitlinien-empfehlungen/leitlinien-empfehlungen/kommission-mamma"
+    }
+  ],
+  "stand": "2026-12"
+}

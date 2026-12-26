@@ -1,0 +1,266 @@
+{
+  "schema": 1,
+  "id": "lungenkarzinom-1",
+  "kurztitel": "Hartnäckiger Husten bei einer Nichtraucherin",
+  "krankheitsname": "Adenokarzinom der Lunge, Stadium IVB, EGFR-Exon-19-Deletion",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Pneumologie",
+    "Onkologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 58,
+    "geschlecht": "w",
+    "gewicht_kg": 59,
+    "setting": "Pneumologische Ambulanz",
+    "vorstellung": "Eine 58-jährige Frau hustet seit drei Monaten trocken, ein Antibiotikum vom Hausarzt habe nicht geholfen. Seit einigen Wochen schmerze zusätzlich die rechte Hüfte.",
+    "leitsymptome": [
+      "chronischer Husten",
+      "Hüftschmerz rechts",
+      "Gewichtsverlust"
+    ],
+    "vitalwerte": {
+      "RR": "124/78 mmHg",
+      "HF": "84/min",
+      "AF": "18/min",
+      "SpO2": "94 %",
+      "Temp": "36,9 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Trockener Reizhusten, kein Blut. Bei Belastung etwas kurzatmig. Hüftschmerz auch in Ruhe und nachts.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Hat nie geraucht, kein Passivrauch zu Hause. Bibliothekarin.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vegetativ",
+      "antwort": "5 kg Gewichtsverlust in drei Monaten.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Keine relevanten."
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Ibuprofen bei Bedarf."
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Keine Lungenerkrankungen."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Rechts basal Dämpfung und abgeschwächtes Atemgeräusch.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-wirbelsaeule",
+      "befund": "Druckschmerz über dem rechten Beckenkamm und Trochanter.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Rechts supraklavikulär 1,5 cm großer, derber Lymphknoten.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Keine fokalen Ausfälle.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Schlank, ECOG 1."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-ct-staging",
+      "befund": "4,5 cm Tumor im rechten Unterlappen, mediastinale und supraklavikuläre Lymphknoten, Pleuraerguss rechts, Osteolyse im rechten Os ilium, Nebenniere links 2 cm.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "CT von Thorax und Oberbauch ist die Basis des Stagings."
+    },
+    {
+      "katalog_id": "endo-bronchoskopie",
+      "befund": "Endobronchial unauffällig, EBUS-Biopsie eines mediastinalen Lymphknotens: Adenokarzinom (TTF-1 positiv).",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Histologische Sicherung mit ausreichend Material für die molekulare Diagnostik; alternativ Punktion des supraklavikulären Lymphknotens."
+    },
+    {
+      "katalog_id": "mol-tumor",
+      "befund": "EGFR-Exon-19-Deletion, PD-L1 TPS 10 %.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Bei nichtplattenepithelialem NSCLC im Stadium IV ist die breite molekulare Testung (EGFR, ALK, ROS1, BRAF, KRAS, MET, RET, NTRK, HER2) plus PD-L1 Voraussetzung für die Therapiewahl."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Keine zerebralen Metastasen.",
+      "bewertung": "obligat",
+      "begruendung": "Bei EGFR-mutierten Tumoren sind Hirnmetastasen häufig; das MRT gehört zum Staging."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 12.4,
+        "p-leuko": 7.6,
+        "p-thrombo": 330
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausgangswerte."
+    },
+    {
+      "katalog_id": "lab-calcium",
+      "wert": 2.48,
+      "bewertung": "sinnvoll",
+      "begruendung": "Bei Knochenmetastasen Hyperkalzämie ausschließen."
+    },
+    {
+      "katalog_id": "lab-leber",
+      "werte": {
+        "p-alt": 20,
+        "p-ast": 24,
+        "p-ggt": 35,
+        "p-bili": 0.5
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausgangswerte vor Tyrosinkinasehemmer."
+    },
+    {
+      "katalog_id": "dia-ekg",
+      "befund": "Sinusrhythmus, QTc 420 ms.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Osimertinib kann die QT-Zeit verlängern."
+    },
+    {
+      "katalog_id": "bild-pet-ct",
+      "befund": "Multiple stoffwechselaktive Herde.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei bereits gesicherter Fernmetastasierung ändert ein PET/CT das Vorgehen nicht."
+    },
+    {
+      "katalog_id": "lab-cea",
+      "wert": 24,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Tumormarker sind für Diagnose und Staging des Lungenkarzinoms nicht empfohlen."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Lungentuberkulose",
+      "spricht_dagegen": "Keine Kavernen, Histologie Adenokarzinom statt Granulome."
+    },
+    {
+      "name": "Pleuramesotheliom",
+      "spricht_dagegen": "Primärtumor im Parenchym, TTF-1-positives Adenokarzinom, keine Asbestexposition."
+    },
+    {
+      "name": "Lungenmetastasen eines Mammakarzinoms",
+      "spricht_dagegen": "Mammographie unauffällig, TTF-1-positiv, EGFR-Mutation typisch für primäres Lungenadenokarzinom."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-tumorboard",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Alle neu diagnostizierten Patientinnen werden im pneumoonkologischen Tumorboard vorgestellt."
+    },
+    {
+      "katalog_id": "med-egfr-tki",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Osimertinib 80 mg 1 × täglich bis Progress",
+      "begruendung": "Bei aktivierender EGFR-Mutation ist ein Tyrosinkinasehemmer der dritten Generation Standard der Erstlinie; Kombinationen mit Chemotherapie oder mit Amivantamab sind weitere Optionen."
+    },
+    {
+      "katalog_id": "med-denosumab",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Knochenschutz",
+      "dosierung": "120 mg s.c. alle 4 Wochen plus Calcium und Vitamin D",
+      "begruendung": "Knochenschutz bei Knochenmetastasen reduziert skelettale Ereignisse."
+    },
+    {
+      "katalog_id": "med-zoledronat",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Knochenschutz",
+      "dosierung": "4 mg i.v. alle 4 Wochen",
+      "begruendung": "Alternative zu Denosumab."
+    },
+    {
+      "katalog_id": "allg-zahnstatus",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Vor Knochenschutztherapie."
+    },
+    {
+      "katalog_id": "ein-radiatio",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": "z. B. 8 Gy einmalig oder 5 × 4 Gy",
+      "begruendung": "Palliative Bestrahlung der schmerzhaften Beckenmetastase."
+    },
+    {
+      "katalog_id": "allg-palliativ",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Im Stadium IV soll frühzeitig eine palliativmedizinische Mitbetreuung angeboten werden."
+    },
+    {
+      "katalog_id": "med-chemo-immun-nsclc",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Checkpoint-Inhibitoren wirken bei EGFR-mutierten Tumoren schlecht; vor oder mit Osimertinib steigt das Risiko schwerer Pneumonitis."
+    },
+    {
+      "katalog_id": "ein-lobektomie",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Im Stadium IV ist die Resektion des Primärtumors nicht indiziert."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Molekulare Testung vor Therapiebeginn abwarten",
+      "warum": "Eine vorschnell begonnene Immuntherapie kann bei Treibermutation schaden und spätere TKI-Therapie gefährden."
+    },
+    {
+      "hinweis": "Lungenkarzinom auch bei Nichtrauchern",
+      "warum": "Rund jedes zehnte Lungenkarzinom betrifft Nieraucher, dann häufig Adenokarzinome mit Treibermutation."
+    }
+  ],
+  "musterloesung": "Eine nie rauchende 58-Jährige mit Husten, Pleuraerguss und Beckenschmerz hat ein Adenokarzinom der Lunge mit Lymphknoten-, Knochen- und Nebennierenmetastasen (Stadium IVB). Die molekulare Testung zeigt eine EGFR-Exon-19-Deletion. Erstlinie ist Osimertinib, ergänzt durch Knochenschutz, palliative Bestrahlung der schmerzhaften Metastase und frühe Palliativversorgung. Eine Chemoimmuntherapie ist bei EGFR-Mutation nicht angezeigt.",
+  "merksatz": "Beim nichtplattenepithelialen NSCLC im Stadium IV zuerst die Treibermutation kennen, dann behandeln.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Prävention, Diagnostik, Therapie und Nachsorge des Lungenkarzinoms (AWMF 020-007OL), Version 4.0",
+      "herausgeber": "Leitlinienprogramm Onkologie (DKG, Deutsche Krebshilfe, AWMF)",
+      "jahr": 2025,
+      "url": "https://register.awmf.org/de/leitlinien/detail/020-007OL"
+    }
+  ],
+  "stand": "2026-12"
+}

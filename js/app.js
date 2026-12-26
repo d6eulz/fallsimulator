@@ -4,7 +4,7 @@
 
   const P = window.Pruefung;
   const L = window.Logik;
-  const VERSION = "1.0.0";
+  const VERSION = "1.1.0";
   const KEY = { theme: "fs.theme", fortschritt: "fs.fortschritt", laufend: "fs.laufend", ansicht: "fs.ansicht" };
   const SCHRITTE = ["Vorstellung", "Anamnese und Untersuchung", "Diagnostik", "Verdachtsdiagnose", "Therapie", "Feedback"];
   const SCHWIERIGKEIT = [["leicht", "leicht"], ["mittel", "mittel"], ["schwer", "schwer"]];

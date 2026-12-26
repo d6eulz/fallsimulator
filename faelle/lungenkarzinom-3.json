@@ -1,0 +1,286 @@
+{
+  "schema": 1,
+  "id": "lungenkarzinom-3",
+  "kurztitel": "Verwirrt und übel bei einem starken Raucher",
+  "krankheitsname": "Kleinzelliges Lungenkarzinom, Extensive Disease, mit SIADH",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Pneumologie",
+    "Onkologie",
+    "Endokrinologie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 64,
+    "geschlecht": "m",
+    "gewicht_kg": 70,
+    "setting": "Notaufnahme",
+    "vorstellung": "Ein 64-jähriger Mann wird von seiner Frau gebracht, weil er seit zwei Tagen verwirrt ist, über Übelkeit klagt und unsicher läuft. Seit Wochen huste er mehr als sonst.",
+    "leitsymptome": [
+      "Verwirrtheit",
+      "Übelkeit",
+      "Gangunsicherheit"
+    ],
+    "vitalwerte": {
+      "RR": "132/80 mmHg",
+      "HF": "86/min",
+      "AF": "18/min",
+      "SpO2": "95 %",
+      "Temp": "36,8 °C",
+      "GCS": "14"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Laut Ehefrau zunehmend durcheinander, kein Sturz, kein Fieber. Er habe weder erbrochen noch Durchfall gehabt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Raucht seit 45 Jahren über eine Schachtel täglich (50 Packungsjahre).",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine Diuretika, keine Antidepressiva.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vegetativ",
+      "antwort": "7 kg Gewichtsverlust in zwei Monaten, Husten mit gelegentlich blutigem Auswurf.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "COPD."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Desorientiert zur Zeit, verlangsamt, keine fokalen Defizite, kein Meningismus.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Euvoläm: feuchte Schleimhäute, keine Ödeme, normaler Hautturgor.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Rechts hilusnah abgeschwächtes Atemgeräusch.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Leber 3 cm unter dem Rippenbogen tastbar.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Supraklavikulärer Lymphknoten rechts tastbar.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 119,
+        "p-k": 4.0,
+        "p-cl": 86
+      },
+      "bewertung": "obligat",
+      "begruendung": "Hyponatriämie ist die häufigste Elektrolytstörung bei Verwirrtheit; der Wert entscheidet über die Akuttherapie."
+    },
+    {
+      "katalog_id": "lab-osmolalitaet",
+      "wert": 252,
+      "bewertung": "obligat",
+      "begruendung": "Hypotone Hyponatriämie bestätigen."
+    },
+    {
+      "katalog_id": "lab-urin-osmo",
+      "befund": "Urin-Osmolalität 480 mosmol/kg, Urin-Natrium 62 mmol/l.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Inadäquat konzentrierter Urin mit hohem Natrium bei Euvolämie spricht für ein SIADH."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 1.8,
+      "bewertung": "obligat",
+      "begruendung": "Hypothyreose als Differenzialdiagnose der euvolämen Hyponatriämie ausschließen."
+    },
+    {
+      "katalog_id": "bild-ct-staging",
+      "befund": "Zentraler Tumor rechts hilär mit ausgedehnten mediastinalen Lymphknoten, multiple Lebermetastasen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Suche nach der Ursache des SIADH und Staging."
+    },
+    {
+      "katalog_id": "endo-bronchoskopie",
+      "befund": "Kleinzelliges Karzinom (Synaptophysin, Chromogranin positiv, Ki-67 über 80 %).",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Histologische Sicherung."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Keine Metastasen.",
+      "bewertung": "obligat",
+      "begruendung": "Hirnmetastasen sind beim kleinzelligen Karzinom häufig und können ebenfalls verwirren."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 0.7,
+        "p-harnstoff": 18
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Nierenfunktion."
+    },
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 104,
+      "bewertung": "sinnvoll",
+      "begruendung": "Pseudohyponatriämie durch Hyperglykämie ausschließen."
+    },
+    {
+      "katalog_id": "lab-leber",
+      "werte": {
+        "p-alt": 55,
+        "p-ast": 62,
+        "p-ggt": 180,
+        "p-bili": 0.9
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Bei Lebermetastasen."
+    },
+    {
+      "katalog_id": "bild-ct-schaedel",
+      "befund": "Keine Blutung, keine Raumforderung.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Notfallbildgebung bei Verwirrtheit, falls MRT nicht verfügbar."
+    },
+    {
+      "katalog_id": "dia-lumbalpunktion",
+      "befund": "Nicht indiziert.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne Fieber und Meningismus kein Anhalt für eine Meningitis."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Hyponatriämie durch Thiaziddiuretika",
+      "spricht_dagegen": "Keine Diuretika in der Medikation."
+    },
+    {
+      "name": "Hypovoläme Hyponatriämie",
+      "spricht_dagegen": "Klinisch euvoläm, Urin-Natrium hoch, kein Erbrechen."
+    },
+    {
+      "name": "Nicht-kleinzelliges Lungenkarzinom",
+      "spricht_dagegen": "Histologie mit neuroendokrinen Markern und sehr hoher Proliferation."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-nacl3",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "150 ml NaCl 3 % über 20 Minuten, Natrium nach 20 Minuten kontrollieren; Ziel Anstieg 5 mmol/l",
+      "begruendung": "Bei mittelschweren bis schweren Symptomen hebt ein Bolus hypertoner Kochsalzlösung das Natrium rasch um wenige mmol/l."
+    },
+    {
+      "katalog_id": "allg-trinkmenge",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Unter 800–1000 ml pro Tag",
+      "begruendung": "Flüssigkeitsrestriktion ist die Basistherapie des SIADH."
+    },
+    {
+      "katalog_id": "allg-laborkontrollen",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Anstieg maximal 10 mmol/l in 24 Stunden",
+      "begruendung": "Engmaschige Natriumkontrollen, um eine Überkorrektur zu vermeiden."
+    },
+    {
+      "katalog_id": "med-chemo-immun-sclc",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "4 Zyklen, danach Erhaltung mit dem Antikörper",
+      "begruendung": "Die Therapie des Tumors behebt oft auch das SIADH; Standard bei Extensive Disease ist Platin/Etoposid plus Anti-PD-L1."
+    },
+    {
+      "katalog_id": "allg-tumorboard",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Therapieplanung."
+    },
+    {
+      "katalog_id": "allg-palliativ",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei nicht heilbarer Erkrankung früh einbinden."
+    },
+    {
+      "katalog_id": "med-nacl-iv",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Beim euvolämen SIADH mit konzentriertem Urin hebt isotone Kochsalzlösung das Natrium kaum; bei sehr hoher Urinosmolalität kann sie es sogar senken, weil das Salz ausgeschieden und das Wasser zurückgehalten wird."
+    },
+    {
+      "katalog_id": "ein-lobektomie",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Das kleinzellige Karzinom im Stadium Extensive Disease wird nicht operiert."
+    },
+    {
+      "katalog_id": "med-furosemid-iv",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kein Bestandteil der Initialtherapie bei euvolämer Hyponatriämie."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Zu schnelle Natriumkorrektur",
+      "warum": "Kann eine osmotische Demyelinisierung (zentrale pontine Myelinolyse) auslösen; Anstieg höchstens 10 mmol/l in den ersten 24 Stunden."
+    },
+    {
+      "hinweis": "Paraneoplasien beim kleinzelligen Karzinom",
+      "warum": "SIADH, ektopes ACTH-Syndrom und Lambert-Eaton-Syndrom können das erste Zeichen sein."
+    }
+  ],
+  "musterloesung": "Ein 64-jähriger starker Raucher ist durch eine schwere hypotone Hyponatriämie (119 mmol/l) verwirrt. Er ist euvoläm, der Urin ist inadäquat konzentriert und natriumreich, Schilddrüse und Medikamente sind unauffällig: SIADH. Die Ursache ist ein kleinzelliges Lungenkarzinom mit Lebermetastasen (Extensive Disease). Akut wird ein Bolus NaCl 3 % gegeben, gefolgt von Trinkmengenbeschränkung und engmaschigen Natriumkontrollen mit maximal 10 mmol/l Anstieg pro Tag. Die Tumortherapie mit Platin/Etoposid plus Anti-PD-L1 behandelt die Ursache.",
+  "merksatz": "Euvoläme Hyponatriämie mit konzentriertem Urin bei einem Raucher: an SIADH durch ein kleinzelliges Lungenkarzinom denken.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Prävention, Diagnostik, Therapie und Nachsorge des Lungenkarzinoms (AWMF 020-007OL), Version 4.0",
+      "herausgeber": "Leitlinienprogramm Onkologie (DKG, Deutsche Krebshilfe, AWMF)",
+      "jahr": 2025,
+      "url": "https://register.awmf.org/de/leitlinien/detail/020-007OL"
+    },
+    {
+      "titel": "Spasovski G et al. Clinical practice guideline on diagnosis and treatment of hyponatraemia. Eur J Endocrinol 2014;170:G1–G47",
+      "herausgeber": "ESE, ESICM, ERBP",
+      "jahr": 2014,
+      "url": "https://doi.org/10.1530/EJE-13-1020"
+    }
+  ],
+  "stand": "2026-12"
+}

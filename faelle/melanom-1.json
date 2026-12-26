@@ -1,0 +1,255 @@
+{
+  "schema": 1,
+  "id": "melanom-1",
+  "kurztitel": "Ein Muttermal am Rücken hat sich verändert",
+  "krankheitsname": "Malignes Melanom (superfiziell spreitend), Stadium IB",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Dermatologie",
+    "Onkologie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 54,
+    "geschlecht": "m",
+    "gewicht_kg": 88,
+    "setting": "Hautarztpraxis",
+    "vorstellung": "Ein 54-jähriger Mann kommt zum Hautarzt, weil seine Frau ihn auf ein Muttermal am Rücken angesprochen hat. Es sei in den letzten Monaten größer und dunkler geworden und habe jetzt mehrere Farben.",
+    "leitsymptome": [
+      "wachsendes pigmentiertes Hautmal",
+      "Farbveränderung"
+    ],
+    "vitalwerte": {
+      "RR": "135/85 mmHg",
+      "HF": "72/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,7 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Das Mal ist ihm selbst nie aufgefallen. Seine Frau sagt, es sei seit dem Sommer deutlich größer geworden. Kein Jucken, keine Blutung.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Arterielle Hypertonie. Mehrere Sonnenbrände in der Kindheit, als Jugendlicher oft ohne Sonnenschutz in der Sonne.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Die Mutter hatte mit 70 einen „schwarzen Hautkrebs“ am Unterschenkel.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Candesartan 8 mg morgens."
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Dachdecker seit über 30 Jahren, arbeitet viel im Freien. Nichtraucher."
+    },
+    {
+      "katalog_id": "an-vegetativ",
+      "antwort": "Kein Gewichtsverlust, kein Nachtschweiß, kein Fieber."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Hauttyp II. Am oberen Rücken links 11 × 8 mm große, asymmetrische, unscharf begrenzte Pigmentläsion mit hell- bis dunkelbraunen und schwarzen Anteilen, leicht erhaben. Etwa 60 melanozytäre Nävi am Stamm.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Zervikale und supraklavikuläre Lymphknoten nicht tastbar.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Axilläre und inguinale Lymphknoten beidseits nicht vergrößert tastbar.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Guter Allgemein- und Ernährungszustand."
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Weich, keine Hepatosplenomegalie."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-dermatoskopie",
+      "befund": "Asymmetrie in zwei Achsen, atypisches Pigmentnetz, irreguläre Punkte und Schollen, blau-weißlicher Schleier, mindestens vier Farben. Dringender Melanomverdacht.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Die Dermatoskopie erhöht die diagnostische Sicherheit bei pigmentierten Läsionen deutlich und gehört vor jede Entscheidung zur Exzision."
+    },
+    {
+      "katalog_id": "hist-exzisionsbiopsie",
+      "befund": "Superfiziell spreitendes Melanom, Tumordicke nach Breslow 1,4 mm, keine Ulzeration, Mitoserate 2/mm², in sano mit 2 mm Abstand exzidiert. pT2a.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Ein melanomverdächtiger Befund wird primär vollständig mit kleinem Sicherheitsabstand exzidiert; erst die Histologie mit Tumordicke sichert Diagnose und Stadium."
+    },
+    {
+      "katalog_id": "bild-sono-lk",
+      "befund": "Axilläre Lymphknoten beidseits mit erhaltenem Fetthilus, kein Metastasenverdacht.",
+      "bewertung": "obligat",
+      "begruendung": "Ab Stadium IB gehört die Sonographie der regionären Lymphknoten zur Ausbreitungsdiagnostik."
+    },
+    {
+      "katalog_id": "lab-s100",
+      "wert": 0.06,
+      "bewertung": "sinnvoll",
+      "begruendung": "S100B ist ab Stadium IB als Ausgangswert für die Nachsorge empfohlen."
+    },
+    {
+      "katalog_id": "lab-ldh",
+      "wert": 190,
+      "bewertung": "sinnvoll",
+      "begruendung": "LDH ist ein prognostischer Marker, vor allem im metastasierten Stadium; als Ausgangswert vertretbar."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 15.1,
+        "p-leuko": 6.9,
+        "p-thrombo": 245
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Basislabor vor der Operation."
+    },
+    {
+      "katalog_id": "bild-ct-staging",
+      "befund": "Kein Hinweis auf Metastasen.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Schnittbildgebung ist erst ab Stadium IIB empfohlen; im Stadium IB ist die Ausbeute sehr gering und die Strahlenbelastung unnötig."
+    },
+    {
+      "katalog_id": "bild-pet-ct",
+      "befund": "Kein pathologischer Glukosestoffwechsel.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ein PET/CT ist im Stadium I nicht indiziert."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Unauffälliges Neurokranium.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Eine Hirnbildgebung ist erst ab Stadium III oder bei Symptomen vorgesehen."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Dysplastischer (atypischer) Nävus",
+      "spricht_dagegen": "Die Histologie zeigt ein invasives Melanom mit messbarer Tumordicke."
+    },
+    {
+      "name": "Seborrhoische Keratose",
+      "spricht_dagegen": "Dermatoskopisch fehlen Pseudohornzysten und Komedo-artige Öffnungen; stattdessen atypisches Netz und blau-weißer Schleier."
+    },
+    {
+      "name": "Pigmentiertes Basalzellkarzinom",
+      "spricht_dagegen": "Keine baumartig verzweigten Gefäße, keine blaugrauen Ovoidnester; histologisch melanozytärer Tumor."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-nachexzision",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "1 cm Sicherheitsabstand bei Tumordicke bis 2 mm",
+      "begruendung": "Nach Diagnosesicherung folgt die Nachexzision mit Sicherheitsabstand, um lokale Rezidive zu senken."
+    },
+    {
+      "katalog_id": "ein-sentinel",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Im selben Eingriff wie die Nachexzision",
+      "begruendung": "Ab einer Tumordicke von 1 mm wird die Wächterlymphknotenbiopsie empfohlen; sie bestimmt das Stadium und damit eine mögliche adjuvante Therapie."
+    },
+    {
+      "katalog_id": "allg-nachsorge",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Stadium IB: in den ersten 3 Jahren alle 3 Monate, danach seltener",
+      "begruendung": "Das Risiko für Rezidiv und Zweitmelanom ist erhöht; die Nachsorge umfasst Ganzkörperinspektion, Lymphknotenstatus und je nach Stadium Sonographie und S100B."
+    },
+    {
+      "katalog_id": "allg-uv-schutz",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Sonnenschutz und monatliche Selbstuntersuchung senken das Risiko neuer Melanome und fördern frühe Entdeckung. Für Erstgradangehörige ist eine Hautkrebsfrüherkennung sinnvoll."
+    },
+    {
+      "katalog_id": "allg-tumorboard",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Die Vorstellung im Tumorboard ist spätestens bei positivem Wächterlymphknoten verpflichtend, im Stadium I optional."
+    },
+    {
+      "katalog_id": "ein-lad",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Eine radikale Lymphknotendissektion ist ohne klinische oder sonographische Lymphknotenmetastase nicht indiziert; selbst bei positivem Wächterlymphknoten wird sie nicht mehr routinemäßig empfohlen."
+    },
+    {
+      "katalog_id": "med-anti-pd1",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Eine adjuvante Immuntherapie kommt erst ab Stadium IIB in Frage; im Stadium IB überwiegen die Nebenwirkungen."
+    },
+    {
+      "katalog_id": "ein-radiatio",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Eine Bestrahlung des vollständig exzidierten Primärtumors ist nicht indiziert."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ein gesichertes invasives Melanom muss nachexzidiert und gestagt werden; Abwarten verschenkt Heilungschancen."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Keine Shave- oder Laserabtragung bei Melanomverdacht",
+      "warum": "Ohne vollständige Exzision lässt sich die Tumordicke nicht bestimmen, und damit fehlen Stadium und Therapieplanung."
+    },
+    {
+      "hinweis": "Tumordicke bestimmt Sicherheitsabstand und Diagnostik",
+      "warum": "Bis 2 mm reichen 1 cm Sicherheitsabstand, über 2 mm sind 2 cm empfohlen; Wächterlymphknoten ab 1 mm."
+    }
+  ],
+  "musterloesung": "Bei einem asymmetrischen, mehrfarbigen und wachsenden Pigmentmal besteht dermatoskopisch dringender Melanomverdacht. Die vollständige Exzisionsbiopsie zeigt ein superfiziell spreitendes Melanom mit 1,4 mm Tumordicke ohne Ulzeration (pT2a). Es folgen Lymphknotensonographie und S100B als Ausgangswert, die Nachexzision mit 1 cm Sicherheitsabstand und die Wächterlymphknotenbiopsie. Schnittbildgebung ist im Stadium IB nicht nötig. Anschließend strukturierte Nachsorge, UV-Schutz und Früherkennung bei Angehörigen.",
+  "merksatz": "Die Tumordicke nach Breslow entscheidet über Sicherheitsabstand, Wächterlymphknoten und Staging-Umfang.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Diagnostik, Therapie und Nachsorge des Melanoms (AWMF 032-024OL), Version 3.3",
+      "herausgeber": "Leitlinienprogramm Onkologie (DKG, Deutsche Krebshilfe, AWMF)",
+      "jahr": 2020,
+      "url": "https://register.awmf.org/de/leitlinien/detail/032-024OL"
+    },
+    {
+      "titel": "Hautkrebsprävention, S3-Leitlinie (AWMF 032-052OL)",
+      "herausgeber": "Leitlinienprogramm Onkologie (DKG, Deutsche Krebshilfe, AWMF)",
+      "url": "https://www.leitlinienprogramm-onkologie.de/leitlinien/hautkrebs-praevention"
+    }
+  ],
+  "stand": "2026-12"
+}

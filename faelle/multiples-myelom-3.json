@@ -1,0 +1,293 @@
+{
+  "schema": 1,
+  "id": "multiples-myelom-3",
+  "kurztitel": "Plötzlich schwache Beine und kein Wasserlassen mehr",
+  "krankheitsname": "Multiples Myelom mit pathologischer Wirbelkörperfraktur und Myelonkompression (Th10)",
+  "module": [
+    "neoplasien"
+  ],
+  "fachgebiete": [
+    "Hämatologie",
+    "Neurochirurgie",
+    "Strahlentherapie",
+    "Notfallmedizin"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 72,
+    "geschlecht": "m",
+    "gewicht_kg": 80,
+    "setting": "Notaufnahme",
+    "vorstellung": "Ein 72-jähriger Mann hat seit sechs Wochen Schmerzen im Rücken, die gürtelförmig um den Bauch ziehen. Seit gestern Abend sind beide Beine schwach, heute Morgen konnte er kein Wasser lassen.",
+    "leitsymptome": [
+      "gürtelförmige Rückenschmerzen",
+      "Paraparese",
+      "Harnverhalt"
+    ],
+    "vitalwerte": {
+      "RR": "146/84 mmHg",
+      "HF": "92/min",
+      "AF": "16/min",
+      "SpO2": "96 %",
+      "Temp": "36,8 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Die Schwäche hat über Nacht deutlich zugenommen. Taubheit an beiden Beinen bis zum Bauchnabel.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vegetativ",
+      "antwort": "Seit Monaten müde, 5 kg Gewichtsverlust, seit heute kein Wasserlassen möglich.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Vor einem Jahr Anämie unklarer Ursache, nicht weiter abgeklärt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Pantoprazol 20 mg."
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Lebt mit Ehefrau, bisher selbstständig mobil."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Paraparese der Beine Kraftgrad 3/5, Sensibilitätsminderung ab Höhe Th10 abwärts, Muskeleigenreflexe an den Beinen gesteigert, Babinski beidseits positiv.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-wirbelsaeule",
+      "befund": "Klopfschmerz über Th9 bis Th11.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Prall gefüllte, tastbare Harnblase.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Blass, wach, orientiert.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-mrt-ws",
+      "befund": "Pathologische Fraktur von BWK 10 mit epiduraler Tumorkomponente und Kompression des Myelons; weitere Herde in BWK 5 und LWK 2 ohne Kompression.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Bei Verdacht auf Myelonkompression ist das MRT der gesamten Wirbelsäule die Notfalldiagnostik der Wahl."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 9.8,
+        "p-mcv": 94,
+        "p-leuko": 5.6,
+        "p-thrombo": 180
+      },
+      "bewertung": "obligat",
+      "begruendung": "Anämie und Ausgangswerte."
+    },
+    {
+      "katalog_id": "lab-calcium",
+      "wert": 2.62,
+      "bewertung": "obligat",
+      "begruendung": "Hyperkalzämie ausschließen."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 1.3,
+        "p-harnstoff": 48
+      },
+      "bewertung": "obligat",
+      "begruendung": "Nierenfunktion vor Therapie."
+    },
+    {
+      "katalog_id": "lab-elektrophorese",
+      "befund": "M-Gradient in der Beta-Fraktion, 3,4 g/dl.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Suche nach M-Protein als Ursache der Wirbelkörperdestruktion."
+    },
+    {
+      "katalog_id": "lab-immunfixation",
+      "befund": "Monoklonales IgA-Lambda.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Typisierung."
+    },
+    {
+      "katalog_id": "lab-leichtketten",
+      "werte": {
+        "p-kappa": 6,
+        "p-lambda": 410,
+        "p-klratio": 0.015
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Verlaufsparameter."
+    },
+    {
+      "katalog_id": "hist-knochenmark",
+      "befund": "40 % monoklonale Plasmazellen.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Sichert die Diagnose, sobald die Notfallversorgung läuft."
+    },
+    {
+      "katalog_id": "lab-gerinnung",
+      "werte": {
+        "p-quick": 96,
+        "p-inr": 1.0,
+        "p-aptt": 31
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Vor Operation."
+    },
+    {
+      "katalog_id": "dia-lumbalpunktion",
+      "befund": "Nicht durchgeführt.",
+      "bewertung": "kontraindiziert",
+      "begruendung": "Bei spinaler Raumforderung mit Myelonkompression kann eine Lumbalpunktion durch Druckverschiebung die Lähmung verschlechtern; sie bringt keinen diagnostischen Gewinn."
+    },
+    {
+      "katalog_id": "bild-roe-thorax",
+      "befund": "Kein Infiltrat.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Präoperative Basisdiagnostik."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Wirbelkörpermetastase eines soliden Tumors",
+      "spricht_dagegen": "M-Protein und Plasmazellinfiltration belegen ein Myelom."
+    },
+    {
+      "name": "Spondylodiszitis mit Epiduralabszess",
+      "spricht_dagegen": "Kein Fieber, keine Entzündungszeichen, MRT mit Tumorgewebe statt Abszess."
+    },
+    {
+      "name": "Bandscheibenvorfall",
+      "spricht_dagegen": "Höhe Th10 untypisch, pathologische Fraktur mit Weichteilkomponente und Allgemeinsymptome."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-dexamethason",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "z. B. 40 mg i.v. als Bolus, danach nach Schema",
+      "begruendung": "Hochdosiertes Dexamethason reduziert das Ödem und wirkt beim Myelom zugleich antitumoral; sofort geben."
+    },
+    {
+      "katalog_id": "ein-radiatio",
+      "bewertung": "obligat",
+      "alternativgruppe": "Entlastung des Myelons",
+      "dosierung": "Beginn innerhalb von 24 Stunden",
+      "begruendung": "Myelome sind sehr strahlensensibel; ohne Instabilität ist die Notfallbestrahlung die Standardtherapie der Kompression."
+    },
+    {
+      "katalog_id": "ein-dekompression",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Entlastung des Myelons",
+      "dosierung": null,
+      "begruendung": "Bei Instabilität, rasch progredientem Defizit oder unklarer Histologie operative Dekompression und Stabilisierung."
+    },
+    {
+      "katalog_id": "ein-blasenkatheter",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Harnverhalt bei Myelonkompression erfordert eine Blasenentleerung."
+    },
+    {
+      "katalog_id": "med-enoxaparin-proph-sc",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": "40 mg s.c. 1 × täglich",
+      "begruendung": "Thromboseprophylaxe bei Immobilität, sobald keine Operation unmittelbar ansteht."
+    },
+    {
+      "katalog_id": "med-myelom-induktion",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nach Diagnosesicherung beginnt die systemische Myelomtherapie."
+    },
+    {
+      "katalog_id": "med-zoledronat",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Knochenschutz",
+      "dosierung": "4 mg i.v. alle 4 Wochen",
+      "begruendung": "Knochenschutz bei Osteolysen; Nierenfunktion beachten, vorher Zahnstatus."
+    },
+    {
+      "katalog_id": "med-denosumab",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Knochenschutz",
+      "dosierung": "120 mg s.c. alle 4 Wochen",
+      "begruendung": "Gleichwertige Alternative zum Bisphosphonat."
+    },
+    {
+      "katalog_id": "ein-kyphoplastie",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Hinterkantenbeteiligung und epiduraler Tumormasse kann Zement in den Spinalkanal austreten und die Kompression verstärken."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Die Prognose der Gehfähigkeit hängt von der Zeit bis zur Entlastung ab."
+    },
+    {
+      "katalog_id": "allg-mobilisation",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bis zur Klärung der Stabilität ist eine forcierte Mobilisation riskant."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Myelonkompression ist ein onkologischer Notfall",
+      "warum": "Rückenschmerz bei Tumorpatienten plus neurologische Symptome: sofort MRT der ganzen Wirbelsäule und Dexamethason."
+    },
+    {
+      "hinweis": "Neurologischer Status vor Therapie",
+      "warum": "Wer bei Therapiebeginn noch gehen kann, bleibt meist gehfähig; Verzögerung kostet Funktion."
+    }
+  ],
+  "musterloesung": "Ein 72-Jähriger mit wochenlangen gürtelförmigen Rückenschmerzen entwickelt eine Paraparese mit sensiblem Niveau Th10 und Harnverhalt. Das Notfall-MRT zeigt eine pathologische Fraktur von BWK 10 mit Myelonkompression; Elektrophorese und Immunfixation ergeben ein IgA-Lambda-Myelom. Sofort hochdosiertes Dexamethason, Blasenkatheter und Notfallbestrahlung; bei Instabilität operative Dekompression. Danach Myelomtherapie und Knochenschutz. Lumbalpunktion und Kyphoplastie sind kontraindiziert.",
+  "merksatz": "Rückenschmerz plus neurologisches Defizit bei Myelomverdacht: MRT der ganzen Wirbelsäule, Dexamethason, Bestrahlung oder Dekompression – innerhalb von Stunden.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Diagnostik, Therapie und Nachsorge für Patienten mit monoklonaler Gammopathie unklarer Signifikanz (MGUS) oder Multiplem Myelom (AWMF 018-035OL), Version 1.0",
+      "herausgeber": "Leitlinienprogramm Onkologie (DKG, Deutsche Krebshilfe, AWMF)",
+      "jahr": 2022,
+      "url": "https://www.leitlinienprogramm-onkologie.de/leitlinien/multiples-myelom/"
+    },
+    {
+      "titel": "Onkopedia-Leitlinie Multiples Myelom",
+      "herausgeber": "DGHO",
+      "url": "https://www.onkopedia.com/de/onkopedia/guidelines/multiples-myelom"
+    }
+  ],
+  "stand": "2026-12"
+}
