@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "id": "triple-x-2",
+  "kurztitel": "Große Neunjährige mit Sprach- und Lernproblemen",
+  "krankheitsname": "Triple-X-Syndrom mit Sprachentwicklungs- und Lernstörung",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Pädiatrie",
+    "Humangenetik"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 9,
+    "geschlecht": "w",
+    "gewicht_kg": 34,
+    "setting": "Sozialpädiatrisches Zentrum",
+    "vorstellung": "Ein 9-jähriges Mädchen ist das größte in der Klasse, hat Schwierigkeiten beim Lesen und Rechnen und spricht wenig. Es ist sehr ängstlich und hat kaum Freundinnen.",
+    "leitsymptome": [
+      "Großwuchs",
+      "Lernstörung",
+      "Angst"
+    ],
+    "vitalwerte": {
+      "RR": "104/64 mmHg",
+      "HF": "86/min",
+      "AF": "18/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Sprachentwicklung verzögert, Logopädie im Kindergarten. Motorik etwas ungeschickt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Eltern durchschnittlich groß.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Keine Krampfanfälle."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Größe über der 97. Perzentile, lange Beine, Epikanthus, Klinodaktylie.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Leichte Hypotonie, Koordinationsschwäche.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "gen-karyotyp",
+      "befund": "47,XXX.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Großwuchs mit Lern- und Sprachstörung beim Mädchen."
+    },
+    {
+      "katalog_id": "test-iq",
+      "befund": "IQ 86, Sprachskalen schwächer als Handlungsskalen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Kognitives Profil."
+    },
+    {
+      "katalog_id": "bild-sono-nieren",
+      "befund": "Regelrecht.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Nierenfehlbildungen sind etwas häufiger."
+    },
+    {
+      "katalog_id": "dia-echo",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne Herzgeräusch nicht routinemäßig."
+    },
+    {
+      "katalog_id": "lab-gonadotropine",
+      "werte": {
+        "p-fsh": 2,
+        "p-lh": 0.5,
+        "p-e2": 10
+      },
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Im präpubertären Alter ohne Aussage."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Familiärer Großwuchs",
+      "spricht_dagegen": "Eltern durchschnittlich groß, Lern- und Sprachstörung."
+    },
+    {
+      "name": "Marfan-Syndrom",
+      "spricht_dagegen": "Keine Linsenluxation oder Aortenerweiterung, Karyotyp."
+    },
+    {
+      "name": "Fragiles-X-Syndrom",
+      "spricht_dagegen": "Karyotyp erklärt das Bild."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-schule",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Sprach- und Lernförderung, Nachteilsausgleich."
+    },
+    {
+      "katalog_id": "allg-psychotherapie",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Angst und soziale Unsicherheit behandeln."
+    },
+    {
+      "katalog_id": "allg-fruehfoerderung",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Logopädie und Ergotherapie."
+    },
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Aufklärung über Prognose; Pubertät und Fruchtbarkeit im Verlauf beobachten."
+    },
+    {
+      "katalog_id": "med-hormonersatz",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Keine Indikation; Pubertät verläuft meist normal."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Unterdiagnostiziert",
+      "warum": "Nur ein kleiner Teil der Frauen mit 47,XXX wird je diagnostiziert."
+    },
+    {
+      "hinweis": "Ovarialinsuffizienz",
+      "warum": "Im Verlauf auf vorzeitige Ovarialinsuffizienz achten."
+    }
+  ],
+  "musterloesung": "Ein großwüchsiges 9-jähriges Mädchen hat Sprach- und Lernstörungen, motorische Ungeschicklichkeit und Ängste. Der Karyotyp zeigt 47,XXX, der IQ 86 mit schwächeren Sprachskalen. Vorgehen: schulische und sprachliche Förderung, Behandlung der Angst und Aufklärung der Eltern; keine Hormontherapie.",
+  "merksatz": "Großes Mädchen mit Sprach- und Lernproblemen: an 47,XXX denken.",
+  "quellen": [
+    {
+      "titel": "Tartaglia NR et al. A review of trisomy X (47,XXX). Orphanet J Rare Dis 2010;5:8",
+      "jahr": 2010,
+      "url": "https://doi.org/10.1186/1750-1172-5-8"
+    }
+  ],
+  "stand": "2026-12"
+}

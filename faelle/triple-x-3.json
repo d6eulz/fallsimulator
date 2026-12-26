@@ -1,0 +1,184 @@
+{
+  "schema": 1,
+  "id": "triple-x-3",
+  "kurztitel": "Sechzehnjährige hat seit einem Jahr keine Periode mehr",
+  "krankheitsname": "Vorzeitige Ovarialinsuffizienz bei Triple-X-Syndrom",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Gynäkologie",
+    "Endokrinologie",
+    "Humangenetik"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 16,
+    "geschlecht": "w",
+    "gewicht_kg": 58,
+    "setting": "Kinder- und Jugendgynäkologie",
+    "vorstellung": "Eine 16-jährige große Jugendliche hatte mit 12 Jahren die erste Regelblutung, seit einem Jahr aber keine mehr. Sie hat Hitzewallungen und schläft schlecht.",
+    "leitsymptome": [
+      "sekundäre Amenorrhö",
+      "Hitzewallungen"
+    ],
+    "vitalwerte": {
+      "RR": "112/70 mmHg",
+      "HF": "76/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Menarche mit 12, anfangs regelmäßig, seit 12 Monaten keine Blutung. Nicht sexuell aktiv.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Logopädie und Förderunterricht in der Grundschule.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Normales Essverhalten, kein Leistungssport.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Größe 183 cm, BMI 17,3, Brustentwicklung Tanner 4.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Keine Akne, kein Hirsutismus.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-schwangerschaftstest",
+      "befund": "Negativ.",
+      "bewertung": "obligat",
+      "begruendung": "Bei jeder sekundären Amenorrhö zuerst."
+    },
+    {
+      "katalog_id": "lab-gonadotropine",
+      "werte": {
+        "p-fsh": 68,
+        "p-lh": 42,
+        "p-e2": 12
+      },
+      "bewertung": "obligat",
+      "begruendung": "Erhöhtes FSH bei niedrigem Östradiol (zweimal im Abstand von Wochen) zeigt die Ovarialinsuffizienz."
+    },
+    {
+      "katalog_id": "gen-karyotyp",
+      "befund": "47,XXX.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Vorzeitige Ovarialinsuffizienz bei Jugendlichen: Karyotyp und FMR1-Prämutation prüfen."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 2.2,
+      "bewertung": "obligat",
+      "begruendung": "Schilddrüsenstörungen als Ursache und Autoimmunkomorbidität."
+    },
+    {
+      "katalog_id": "bild-sono-tv",
+      "befund": "Kleine Ovarien mit wenigen Follikeln.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Ovarielle Reserve (transabdominal bei nicht sexuell aktiver Patientin)."
+    },
+    {
+      "katalog_id": "bild-ldct-skelett",
+      "befund": "Nicht indiziert.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Knochendichte mit DXA, nicht mit CT."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Funktionelle hypothalamische Amenorrhö",
+      "spricht_dagegen": "FSH stark erhöht statt erniedrigt."
+    },
+    {
+      "name": "Schwangerschaft",
+      "spricht_dagegen": "Test negativ."
+    },
+    {
+      "name": "Turner-Mosaik",
+      "spricht_dagegen": "Karyotyp 47,XXX."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-hormonersatz",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Östrogen-Gestagen-Ersatz bis zum natürlichen Menopausealter schützt Knochen und Herz-Kreislauf-System."
+    },
+    {
+      "katalog_id": "allg-humangenetik",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Beratung zu Fruchtbarkeit; Eizellspende bzw. frühe Fertilitätsberatung."
+    },
+    {
+      "katalog_id": "allg-psychotherapie",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Psychologische Unterstützung bei belastender Diagnose."
+    },
+    {
+      "katalog_id": "med-vitamin-d",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Knochengesundheit."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Unbehandelter Östrogenmangel führt zu Osteoporose und erhöhtem kardiovaskulärem Risiko."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "POI",
+      "warum": "Vorzeitige Ovarialinsuffizienz ist bei 47,XXX häufiger; Autoimmunerkrankungen mit abklären."
+    },
+    {
+      "hinweis": "Hormonersatz ist keine Verhütung",
+      "warum": "Spontane Ovulationen sind möglich."
+    }
+  ],
+  "musterloesung": "Eine große 16-Jährige mit früheren Sprach- und Lernproblemen hat seit einem Jahr eine sekundäre Amenorrhö mit Hitzewallungen. FSH ist stark erhöht bei niedrigem Östradiol, der Karyotyp zeigt 47,XXX: vorzeitige Ovarialinsuffizienz bei Triple-X-Syndrom. Therapie: Hormonersatz bis zum natürlichen Menopausealter, Fertilitäts- und genetische Beratung, psychologische Unterstützung.",
+  "merksatz": "Sekundäre Amenorrhö mit hohem FSH bei Jugendlichen: Karyotyp – und Hormonersatz bis etwa 50.",
+  "quellen": [
+    {
+      "titel": "Tartaglia NR et al. A review of trisomy X (47,XXX). Orphanet J Rare Dis 2010;5:8",
+      "jahr": 2010,
+      "url": "https://doi.org/10.1186/1750-1172-5-8"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -1,0 +1,196 @@
+{
+  "schema": 1,
+  "id": "herzfehler-zyanotisch-1",
+  "kurztitel": "Säugling wird beim Schreien blau",
+  "krankheitsname": "Fallot-Tetralogie mit hypoxämischen Anfällen",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Kinderkardiologie",
+    "Pädiatrie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 0,
+    "geschlecht": "m",
+    "gewicht_kg": 6.0,
+    "setting": "Kinderkardiologische Ambulanz",
+    "vorstellung": "Ein 4 Monate alter Junge mit bekanntem Herzgeräusch wird beim Schreien und morgens beim Trinken plötzlich tiefblau und schlapp. Nach Beruhigung bessert es sich.",
+    "leitsymptome": [
+      "Zyanoseanfälle",
+      "Herzgeräusch"
+    ],
+    "vitalwerte": {
+      "RR": "84/48 mmHg",
+      "HF": "132/min",
+      "AF": "40/min",
+      "SpO2": "86 %",
+      "Temp": "36,8 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Anfälle zuletzt häufiger, bis zu zweimal täglich, mit Atemnot und Bewusstseinstrübung für wenige Minuten.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Herzgeräusch seit der U3.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-herz",
+      "befund": "Lautes raues Systolikum 3/6 links parasternal, singulärer zweiter Herzton.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Leichte zentrale Zyanose der Lippen.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Unauffällig.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-echo",
+      "befund": "Fallot-Tetralogie: großer subaortaler VSD, überreitende Aorta, infundibuläre Pulmonalstenose, rechtsventrikuläre Hypertrophie.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Diagnose und Operationsplanung."
+    },
+    {
+      "katalog_id": "dia-ekg",
+      "befund": "Rechtstyp, Rechtshypertrophie.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Rechtsherzhypertrophie."
+    },
+    {
+      "katalog_id": "bild-roe-thorax",
+      "befund": "Holzschuhform, verminderte Lungengefäßzeichnung.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Typische Herzform."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 15.2,
+        "p-mcv": 72,
+        "p-leuko": 9.0,
+        "p-thrombo": 280
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Polyglobulie, Eisenmangel verstärkt Anfälle."
+    },
+    {
+      "katalog_id": "gen-array",
+      "befund": "Unauffällig.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Bei konotrunkalen Herzfehlern 22q11-Mikrodeletion ausschließen."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Transposition der großen Arterien",
+      "spricht_dagegen": "Echo zeigt normale Gefäßabgänge mit Fallot-Anatomie."
+    },
+    {
+      "name": "Pulmonalatresie mit VSD",
+      "spricht_dagegen": "Antegrader Fluss über die Pulmonalklappe."
+    },
+    {
+      "name": "Affektkrampf",
+      "spricht_dagegen": "Zyanose mit Herzbefund und Hypoxämie in Ruhe."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-hockstellung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Im Anfall Knie-Brust-Lagerung erhöht den systemischen Widerstand und den Lungenfluss."
+    },
+    {
+      "katalog_id": "med-sauerstoff",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Im Anfall."
+    },
+    {
+      "katalog_id": "med-morphin-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Im schweren Anfall Sedierung senkt den Infundibulumspasmus."
+    },
+    {
+      "katalog_id": "med-betablocker-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Propranolol reduziert Anfälle bis zur Operation."
+    },
+    {
+      "katalog_id": "ein-herzop",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Häufige hypoxämische Anfälle: zeitnahe Korrekturoperation (VSD-Verschluss, Erweiterung des rechtsventrikulären Ausflusstrakts)."
+    },
+    {
+      "katalog_id": "med-eisen-iv",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Eisenmangel oral ausgleichen."
+    },
+    {
+      "katalog_id": "med-noradrenalin-iv",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Phenylephrin wäre im refraktären Anfall die Vasopressoroption."
+    },
+    {
+      "katalog_id": "med-pge1",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kein duktusabhängiger Lungenfluss mehr; Prostaglandin ist hier nicht indiziert."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Hypoxämischer Anfall",
+      "warum": "Schreien, Defäkation oder Fieber steigern den Infundibulumspasmus; Systolikum wird im Anfall leiser."
+    },
+    {
+      "hinweis": "Eisenmangel",
+      "warum": "Relative Anämie bei Zyanose begünstigt Anfälle."
+    }
+  ],
+  "musterloesung": "Ein 4 Monate alter Säugling mit Systolikum hat zunehmend hypoxämische Anfälle. Echokardiographisch Fallot-Tetralogie. Akut helfen Knie-Brust-Lagerung, Sauerstoff und gegebenenfalls Morphin; bis zur Operation Propranolol. Wegen der Anfälle ist eine zeitnahe Korrekturoperation indiziert.",
+  "merksatz": "Fallot-Anfall: Knie zur Brust, Sauerstoff, Morphin – und zeitnah operieren.",
+  "quellen": [
+    {
+      "titel": "Leitlinien der Deutschen Gesellschaft für Pädiatrische Kardiologie und Angeborene Herzfehler (Fallot-Tetralogie, Transposition der großen Arterien)",
+      "herausgeber": "DGPK",
+      "url": "https://www.dgpk.org/leitlinien"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -1,0 +1,194 @@
+{
+  "schema": 1,
+  "id": "konnatale-infektion-2",
+  "kurztitel": "Kleines Neugeborenes mit Petechien, großer Leber und Hörstörung",
+  "krankheitsname": "Symptomatische konnatale CMV-Infektion",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Neonatologie",
+    "Pädiatrische Infektiologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 0,
+    "geschlecht": "w",
+    "gewicht_kg": 2.2,
+    "setting": "Neonatologie",
+    "vorstellung": "Ein reifes Mädchen ist mit 2200 g zu klein und hat einen kleinen Kopf. Am ersten Tag fallen Petechien und ein Ikterus auf. Das Hörscreening ist rechts auffällig.",
+    "leitsymptome": [
+      "Mangelgeburt",
+      "Petechien",
+      "Ikterus"
+    ],
+    "vitalwerte": {
+      "RR": "62/36 mmHg",
+      "HF": "144/min",
+      "AF": "46/min",
+      "SpO2": "98 %",
+      "Temp": "36,9 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Schwangerschaft ohne Serologie; Mutter hatte im ersten Trimenon eine fieberhafte Erkältung.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Mutter Erzieherin in einer Krippe.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Petechien am Rumpf, Ikterus.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Hepatosplenomegalie.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Mikrozephalie (Kopfumfang unter der 3. Perzentile).",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-cmv-pcr",
+      "befund": "CMV-DNA im Urin hoch positiv.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Beweis der konnatalen Infektion."
+    },
+    {
+      "katalog_id": "bild-sono-schaedel",
+      "befund": "Periventrikuläre Verkalkungen, leichte Ventrikelerweiterung.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "ZNS-Beteiligung."
+    },
+    {
+      "katalog_id": "dia-bera",
+      "befund": "Rechts Innenohrschwerhörigkeit 60 dB, links normal.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Hörschaden quantifizieren."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 15.0,
+        "p-leuko": 8.0,
+        "p-thrombo": 42
+      },
+      "bewertung": "obligat",
+      "begruendung": "Thrombozytopenie, Neutropenie vor Therapie."
+    },
+    {
+      "katalog_id": "lab-leber",
+      "werte": {
+        "p-alt": 180,
+        "p-ast": 220,
+        "p-ggt": 260,
+        "p-bili": 9.8
+      },
+      "bewertung": "obligat",
+      "begruendung": "Hepatitis."
+    },
+    {
+      "katalog_id": "dia-augenkonsil",
+      "befund": "Kleiner chorioretinitischer Herd links.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Chorioretinitis."
+    },
+    {
+      "katalog_id": "lab-torch",
+      "befund": "Toxoplasmose, Röteln und Lues negativ.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Andere konnatale Infektionen ausschließen."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Konnatale Toxoplasmose",
+      "spricht_dagegen": "Periventrikuläre statt diffuse Verkalkungen, CMV-Nachweis."
+    },
+    {
+      "name": "Konnatale Röteln",
+      "spricht_dagegen": "Kein Herzfehler, keine Katarakt, Serologie negativ."
+    },
+    {
+      "name": "Bakterielle Sepsis",
+      "spricht_dagegen": "CMV-Nachweis, typisches Gesamtbild."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-valganciclovir",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "16 mg/kg zweimal täglich p.o.",
+      "begruendung": "Symptomatische konnatale CMV-Infektion mit ZNS-Beteiligung: Beginn im ersten Lebensmonat, Dauer 6 Monate."
+    },
+    {
+      "katalog_id": "allg-laborkontrollen",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Blutbild wegen Neutropenie unter Therapie engmaschig."
+    },
+    {
+      "katalog_id": "allg-hoerkontrollen",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hörverlauf und Hörgeräteversorgung rechts."
+    },
+    {
+      "katalog_id": "allg-fruehfoerderung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Entwicklungsrisiko bei Mikrozephalie."
+    },
+    {
+      "katalog_id": "med-toxo",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Keine Toxoplasmose; Pyrimethamin verstärkt die Knochenmarksuppression."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Therapiebeginn",
+      "warum": "Valganciclovir im ersten Lebensmonat beginnen; späterer Beginn ist weniger belegt."
+    },
+    {
+      "hinweis": "Neutropenie",
+      "warum": "Häufigste Nebenwirkung; Blutbildkontrollen."
+    }
+  ],
+  "musterloesung": "Ein hypotrophes Neugeborenes mit Mikrozephalie, Petechien, Ikterus, Hepatosplenomegalie, Thrombozytopenie, Hepatitis, periventrikulären Verkalkungen, Chorioretinitis und einseitiger Innenohrschwerhörigkeit hat eine positive CMV-PCR im Urin: symptomatische konnatale CMV-Infektion. Therapie: Valganciclovir über 6 Monate mit Blutbildkontrollen, Hörgeräteversorgung und Frühförderung.",
+  "merksatz": "Symptomatische konnatale CMV-Infektion: Valganciclovir im ersten Monat beginnen, 6 Monate geben.",
+  "quellen": [
+    {
+      "titel": "Rawlinson WD et al. Congenital cytomegalovirus infection in pregnancy and the neonate: consensus recommendations for prevention, diagnosis, and therapy. Lancet Infect Dis 2017;17:e177–e188",
+      "jahr": 2017,
+      "url": "https://doi.org/10.1016/S1473-3099(17)30143-3"
+    }
+  ],
+  "stand": "2026-12"
+}

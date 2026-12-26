@@ -1,0 +1,183 @@
+{
+  "schema": 1,
+  "id": "oesophagusatresie-1",
+  "kurztitel": "Neugeborenes hat schaumigen Speichel und hustet beim ersten Trinken",
+  "krankheitsname": "Ösophagusatresie mit unterer tracheoösophagealer Fistel (Typ Vogt IIIb)",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Neonatologie",
+    "Kinderchirurgie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 0,
+    "geschlecht": "w",
+    "gewicht_kg": 2.9,
+    "setting": "Kreißsaal",
+    "vorstellung": "Ein reifes Mädchen hat kurz nach der Geburt schaumigen Speichel vor dem Mund. Beim ersten Anlegen hustet es, wird blau und spuckt alles zurück. In der Schwangerschaft bestand ein Polyhydramnion.",
+    "leitsymptome": [
+      "Hypersalivation",
+      "Husten beim Trinken",
+      "Zyanose"
+    ],
+    "vitalwerte": {
+      "RR": "62/36 mmHg",
+      "HF": "144/min",
+      "AF": "46/min",
+      "SpO2": "93 %",
+      "Temp": "36,9 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Pränatal Polyhydramnion, kleine Magenblase im Ultraschall.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Unauffällig."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Schaumiger Speichel, Magensonde stößt bei 10 cm auf Widerstand.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Leicht gebläht.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Rasselgeräusche rechts.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-roe-magensonde",
+      "befund": "Sonde im oberen Blindsack auf Höhe Th2 umgeschlagen, Luft in Magen und Darm.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Umgeschlagene Sonde im oberen Blindsack und Luft im Magen beweisen die Atresie mit unterer Fistel."
+    },
+    {
+      "katalog_id": "dia-echo",
+      "befund": "Kleiner VSD, linker Aortenbogen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Herzfehler (VACTERL) und Lage des Aortenbogens vor der Operation."
+    },
+    {
+      "katalog_id": "bild-sono-nieren",
+      "befund": "Regelrecht.",
+      "bewertung": "sinnvoll",
+      "begruendung": "VACTERL-Assoziation."
+    },
+    {
+      "katalog_id": "bild-oesophagogramm",
+      "befund": "Nicht durchgeführt.",
+      "bewertung": "kontraindiziert",
+      "begruendung": "Kontrastmittel im Blindsack wird aspiriert."
+    },
+    {
+      "katalog_id": "lab-bga-venoes",
+      "werte": {
+        "p-ph": 7.32,
+        "p-pco2v": 50,
+        "p-hco3": 24,
+        "p-be": -2,
+        "p-laktat": 1.8,
+        "p-k": 4.6
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausgangsbefund."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Choanalatresie",
+      "spricht_dagegen": "Magensonde nicht im Magen, Röntgenbefund."
+    },
+    {
+      "name": "H-Fistel ohne Atresie",
+      "spricht_dagegen": "Sonde stößt auf Widerstand."
+    },
+    {
+      "name": "Neugeborenen-Atemnotsyndrom",
+      "spricht_dagegen": "Hypersalivation und Husten beim Trinken."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-replogle",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Dauerabsaugung des Blindsacks, Oberkörperhochlagerung, keine orale Nahrung."
+    },
+    {
+      "katalog_id": "ein-oesophagus",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Primäre Fistelligatur und End-zu-End-Anastomose in den ersten Lebenstagen."
+    },
+    {
+      "katalog_id": "med-glukose5-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Parenterale Flüssigkeit."
+    },
+    {
+      "katalog_id": "med-amoxclav-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Aspirationspneumonie."
+    },
+    {
+      "katalog_id": "ein-intubation",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nur bei respiratorischer Insuffizienz; Maskenbeatmung bläht über die Fistel den Magen."
+    },
+    {
+      "katalog_id": "allg-ernaehrung-enteral",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Orale Nahrung wird aspiriert."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Magensonde legen",
+      "warum": "Bei Polyhydramnion oder Hypersalivation vor dem ersten Trinken sondieren."
+    },
+    {
+      "hinweis": "VACTERL",
+      "warum": "Wirbel, Anus, Herz, Trachea/Ösophagus, Niere, Extremitäten untersuchen."
+    }
+  ],
+  "musterloesung": "Ein Neugeborenes mit pränatalem Polyhydramnion hat schaumigen Speichel und hustet beim ersten Trinken; die Magensonde stößt bei 10 cm an. Röntgen: umgeschlagene Sonde im Blindsack und Luft im Magen, also Ösophagusatresie mit unterer Fistel. Therapie: Replogle-Sonde, Hochlagerung, keine orale Nahrung, VACTERL-Diagnostik und primäre Korrekturoperation.",
+  "merksatz": "Schaum vor dem Mund beim Neugeborenen: Magensonde – stößt sie an, Ösophagusatresie.",
+  "quellen": [
+    {
+      "titel": "Krishnan U et al. ESPGHAN-NASPGHAN guidelines for the evaluation and treatment of gastrointestinal and nutritional complications in children with esophageal atresia–tracheoesophageal fistula. J Pediatr Gastroenterol Nutr 2016;63:550–570",
+      "herausgeber": "ESPGHAN, NASPGHAN",
+      "jahr": 2016,
+      "url": "https://doi.org/10.1097/MPG.0000000000001401"
+    }
+  ],
+  "stand": "2026-12"
+}

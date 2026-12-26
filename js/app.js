@@ -4,7 +4,7 @@
 
   const P = window.Pruefung;
   const L = window.Logik;
-  const VERSION = "1.1.0";
+  const VERSION = "1.2.0";
   const KEY = { theme: "fs.theme", fortschritt: "fs.fortschritt", laufend: "fs.laufend", ansicht: "fs.ansicht" };
   const SCHRITTE = ["Vorstellung", "Anamnese und Untersuchung", "Diagnostik", "Verdachtsdiagnose", "Therapie", "Feedback"];
   const SCHWIERIGKEIT = [["leicht", "leicht"], ["mittel", "mittel"], ["schwer", "schwer"]];
@@ -75,6 +75,7 @@
   };
   const sterne = (n, big) => '<span class="stars' + (big ? " big" : "") + '" aria-label="' + n + ' von 3 Sternen">' +
     [1, 2, 3].map((i) => '<span class="' + (i <= n ? "on" : "") + '">' + ICON.star + "</span>").join("") + "</span>";
+  function alterText(a) { return a < 1 ? "unter 1 Jahr" : a === 1 ? "1 Jahr" : a + " Jahre"; }
   const geschlechtText = { w: "weiblich", m: "männlich", d: "divers" };
   const heute = () => L.tagString(new Date());
 
@@ -442,7 +443,7 @@
     const p = fall.patient;
     let h = '<aside class="card akte' + (state.ui.akteOffen ? "" : " collapsed") + '">';
     h += '<button class="akte-toggle" id="akteToggle"><span>Patientenakte</span><span class="muted">' + (state.ui.akteOffen ? "ausblenden" : "anzeigen") + "</span></button>";
-    h += '<div class="akte-body"><div class="akte-sec"><h3>Patient</h3><div>' + p.alter + " Jahre, " + geschlechtText[p.geschlecht] + (p.gewicht_kg ? ", " + fmt(p.gewicht_kg) + " kg" : "") +
+    h += '<div class="akte-body"><div class="akte-sec"><h3>Patient</h3><div>' + alterText(p.alter) + ", " + geschlechtText[p.geschlecht] + (p.gewicht_kg ? ", " + fmt(p.gewicht_kg) + " kg" : "") +
       (p.setting ? " · " + esc(p.setting) : "") + "</div>" + vitalwerte(p) + "</div>";
     if (s.anamnese.length) h += '<div class="akte-sec"><h3>Anamnese</h3>' + s.anamnese.map((id) => {
       const a = L.antwortAnamnese(fall, state.kat, id);
@@ -481,7 +482,7 @@
   function schrittVorstellung(fall) {
     const p = fall.patient;
     return "<h2>Vorstellung</h2>" +
-      '<div class="patient-line">' + p.alter + " Jahre, " + geschlechtText[p.geschlecht] + (p.gewicht_kg ? ", " + fmt(p.gewicht_kg) + " kg" : "") + (p.setting ? " · " + esc(p.setting) : "") + "</div>" +
+      '<div class="patient-line">' + alterText(p.alter) + ", " + geschlechtText[p.geschlecht] + (p.gewicht_kg ? ", " + fmt(p.gewicht_kg) + " kg" : "") + (p.setting ? " · " + esc(p.setting) : "") + "</div>" +
       '<p class="quote">' + esc(p.vorstellung) + "</p>" +
       '<div class="subhead">Leitsymptome</div><div class="tags">' + p.leitsymptome.map((x) => '<span class="tag tag-brand">' + esc(x) + "</span>").join("") + "</div>" +
       '<div class="subhead">Vitalwerte</div>' + vitalwerte(p).replace(' style="margin-top:10px"', "") +

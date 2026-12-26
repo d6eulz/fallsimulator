@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "id": "herzfehler-zyanotisch-3",
+  "kurztitel": "Neugeborenes am zweiten Tag tiefblau trotz Sauerstoff",
+  "krankheitsname": "Transposition der großen Arterien mit restriktivem Foramen ovale",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Neonatologie",
+    "Kinderkardiologie",
+    "Kinderherzchirurgie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 0,
+    "geschlecht": "m",
+    "gewicht_kg": 3.6,
+    "setting": "Wochenbettstation",
+    "vorstellung": "Ein reifer Junge ist am zweiten Lebenstag zunehmend blau. Das Pulsoxymetrie-Screening war grenzwertig. Unter Sauerstoff bessert sich die Sättigung nicht. Er atmet schnell, aber ohne Anstrengung.",
+    "leitsymptome": [
+      "zentrale Zyanose",
+      "Tachypnoe"
+    ],
+    "vitalwerte": {
+      "RR": "58/32 mmHg",
+      "HF": "168/min",
+      "AF": "68/min",
+      "SpO2": "62 %",
+      "Temp": "36,8 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Pränatal kein Herzfehler bekannt, Mutter Diabetikerin.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Keine Herzfehler in der Familie."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Ausgeprägte zentrale Zyanose.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-herz",
+      "befund": "Kein relevantes Geräusch, singulärer lauter zweiter Herzton.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Tachypnoe ohne Einziehungen.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-pulsoxy",
+      "befund": "Präduktal 64 %, postduktal 60 %.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Screening auf kritische Herzfehler."
+    },
+    {
+      "katalog_id": "dia-echo",
+      "befund": "D-Transposition der großen Arterien, intaktes Ventrikelseptum, restriktives Foramen ovale, kleiner Ductus.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Diagnose."
+    },
+    {
+      "katalog_id": "lab-bga-arteriell",
+      "werte": {
+        "p-ph": 7.18,
+        "p-pco2a": 38,
+        "p-po2a": 28,
+        "p-hco3": 14,
+        "p-be": -13,
+        "p-sao2": 60,
+        "p-laktat": 6.8
+      },
+      "bewertung": "obligat",
+      "begruendung": "Hypoxämie und Laktatazidose."
+    },
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 38,
+      "bewertung": "obligat",
+      "begruendung": "Hypoglykämie beim Kind einer diabetischen Mutter."
+    },
+    {
+      "katalog_id": "bild-roe-thorax",
+      "befund": "Eiförmiges Herz mit schmalem Gefäßband, vermehrte Lungengefäßzeichnung.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Herzform."
+    },
+    {
+      "katalog_id": "lab-blutkultur",
+      "befund": "Steril.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Sepsis als Differenzialdiagnose, bevor Antibiotika begonnen werden."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Persistierende pulmonale Hypertension",
+      "spricht_dagegen": "Echokardiographisch Transposition, kaum prä-/postduktale Differenz."
+    },
+    {
+      "name": "Sepsis",
+      "spricht_dagegen": "Keine Infektzeichen, Echo erklärt das Bild."
+    },
+    {
+      "name": "Fallot-Tetralogie",
+      "spricht_dagegen": "Kein Geräusch, intaktes Ventrikelseptum."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-pge1",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "0,01–0,05 µg/kg/min, Apnoen beachten",
+      "begruendung": "Wiedereröffnung des Ductus verbessert die Durchmischung."
+    },
+    {
+      "katalog_id": "ein-rashkind",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Restriktives Foramen ovale mit schwerer Hypoxämie: notfallmäßige Ballonatrioseptostomie."
+    },
+    {
+      "katalog_id": "ein-herzop",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Arterielle Switch-Operation in den ersten Lebenswochen."
+    },
+    {
+      "katalog_id": "med-glukose40-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hypoglykämie korrigieren (beim Neugeborenen als 10%ige Glukose verdünnt)."
+    },
+    {
+      "katalog_id": "med-bicarb-iv",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Azidose bessert sich mit verbesserter Oxygenierung."
+    },
+    {
+      "katalog_id": "med-sauerstoff",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Transposition kaum wirksam und kann den Ductusverschluss fördern; nicht vor PGE1."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Hyperoxietest",
+      "warum": "Fehlender Sättigungsanstieg unter Sauerstoff spricht für zyanotischen Herzfehler."
+    },
+    {
+      "hinweis": "PGE1 und Apnoe",
+      "warum": "Prostaglandin kann Apnoen auslösen; Beatmungsbereitschaft."
+    }
+  ],
+  "musterloesung": "Ein Neugeborenes ist am zweiten Tag tief zyanotisch ohne Ansprechen auf Sauerstoff, mit Laktatazidose und Hypoglykämie. Das Echo zeigt eine D-Transposition mit restriktivem Foramen ovale. Therapie: Prostaglandin E1, notfallmäßige Rashkind-Atrioseptostomie, Glukosegabe und arterielle Switch-Operation in den ersten Lebenswochen.",
+  "merksatz": "Neugeborenes blau, ohne Geräusch und ohne Besserung unter Sauerstoff: Transposition – Prostaglandin und Rashkind.",
+  "quellen": [
+    {
+      "titel": "Leitlinien der Deutschen Gesellschaft für Pädiatrische Kardiologie und Angeborene Herzfehler (Fallot-Tetralogie, Transposition der großen Arterien)",
+      "herausgeber": "DGPK",
+      "url": "https://www.dgpk.org/leitlinien"
+    }
+  ],
+  "stand": "2026-12"
+}

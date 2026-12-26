@@ -1,0 +1,184 @@
+{
+  "schema": 1,
+  "id": "autismus-3",
+  "kurztitel": "Jugendlicher mit Autismus schlägt seit Tagen den Kopf gegen die Wand",
+  "krankheitsname": "Selbstverletzendes Verhalten bei Autismus und Intelligenzminderung mit unerkanntem Zahnabszess",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Kinder- und Jugendpsychiatrie",
+    "Pädiatrie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 15,
+    "geschlecht": "m",
+    "gewicht_kg": 62,
+    "setting": "Kinder- und jugendpsychiatrische Notaufnahme",
+    "vorstellung": "Ein 15-jähriger Jugendlicher mit frühkindlichem Autismus und schwerer Intelligenzminderung, der nicht spricht, schlägt seit fünf Tagen immer wieder den Kopf gegen die Wand und hat die Betreuerin gebissen. Er isst kaum. Die Wohngruppe fordert Medikamente.",
+    "leitsymptome": [
+      "Selbstverletzung",
+      "Aggression",
+      "Nahrungsverweigerung"
+    ],
+    "vitalwerte": {
+      "RR": "134/82 mmHg",
+      "HF": "108/min",
+      "AF": "18/min",
+      "SpO2": "98 %",
+      "Temp": "37,8 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Fremdanamnese: Schlägt vor allem gegen die rechte Gesichtshälfte, kaut nur links, schläft schlecht.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine Dauermedikation.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Kein Wechsel der Bezugspersonen, keine Änderungen im Tagesablauf.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Schwellung der rechten Wange, kariöser Backenzahn rechts unten mit Fistel, druckdolente Lymphknoten.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Hämatome an der rechten Stirn.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Weich, Stuhlgang regelmäßig.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-crp",
+      "wert": 58,
+      "bewertung": "obligat",
+      "begruendung": "Infektzeichen bei Fieber."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 14.2,
+        "p-leuko": 14.0,
+        "p-thrombo": 280
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Leukozytose."
+    },
+    {
+      "katalog_id": "bild-ct-schaedel",
+      "befund": "Keine Blutung, periapikaler Abszess am Zahn 46.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Nach wiederholtem Kopfanschlagen Blutung ausschließen; bei kooperationsunfähigem Patienten in Sedierung mit der Zahnsanierung kombinieren."
+    },
+    {
+      "katalog_id": "lab-urinstatus",
+      "befund": "Unauffällig.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Weitere Schmerzursachen."
+    },
+    {
+      "katalog_id": "dia-eeg",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Kein Anfallsverdacht."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Reaktion auf Umgebungsveränderung",
+      "spricht_dagegen": "Keine Veränderungen im Alltag."
+    },
+    {
+      "name": "Obstipation oder Harnwegsinfekt als Schmerzursache",
+      "spricht_dagegen": "Stuhlgang regelmäßig, Urin unauffällig."
+    },
+    {
+      "name": "Depression oder Psychose",
+      "spricht_dagegen": "Somatische Ursache gefunden."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-amoxclav-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Odontogener Abszess."
+    },
+    {
+      "katalog_id": "med-ibuprofen-po",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Schmerz behandeln – oft löst das das Verhalten auf."
+    },
+    {
+      "katalog_id": "allg-zahnstatus",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Zahnsanierung in Narkose."
+    },
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Betreuer schulen: Verhaltensänderung bei nicht sprechenden Menschen zuerst als Schmerz deuten."
+    },
+    {
+      "katalog_id": "med-antipsychotikum-po",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Sedierende Medikamente ohne Ursachensuche verdecken die Schmerzursache."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Herausforderndes Verhalten ist Kommunikation",
+      "warum": "Bei nicht sprechenden Menschen sind Schmerzen (Zähne, Obstipation, Reflux, Otitis) häufige Auslöser."
+    },
+    {
+      "hinweis": "Risperidon nur nachrangig",
+      "warum": "Erst nach Ausschluss somatischer Ursachen und bei fehlendem Erfolg verhaltenstherapeutischer Maßnahmen."
+    }
+  ],
+  "musterloesung": "Ein nicht sprechender Jugendlicher mit Autismus und Intelligenzminderung zeigt plötzlich Selbstverletzung, Aggression und Nahrungsverweigerung mit Fieber. Er schlägt gegen die rechte Gesichtshälfte; die Untersuchung zeigt einen Zahnabszess. Therapie: Analgesie, Antibiose und Zahnsanierung in Narkose statt Antipsychotika.",
+  "merksatz": "Neues herausforderndes Verhalten bei nicht sprechenden Menschen: zuerst nach Schmerzen suchen.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Autismus-Spektrum-Störungen im Kindes-, Jugend- und Erwachsenenalter, Teil 2: Therapie (AWMF 028-047)",
+      "herausgeber": "DGKJP, DGPPN",
+      "jahr": 2021,
+      "url": "https://register.awmf.org/de/leitlinien/detail/028-047"
+    },
+    {
+      "titel": "S2k-Praxisleitlinie Intelligenzminderung (AWMF 028-042)",
+      "herausgeber": "DGKJP",
+      "jahr": 2021,
+      "url": "https://register.awmf.org/de/leitlinien/detail/028-042"
+    }
+  ],
+  "stand": "2026-12"
+}

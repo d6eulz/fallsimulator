@@ -1,0 +1,184 @@
+{
+  "schema": 1,
+  "id": "huntington-2",
+  "kurztitel": "Unruhige Hände, zappelige Bewegungen und zunehmend reizbar",
+  "krankheitsname": "Manifeste Chorea Huntington",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Neurologie",
+    "Psychiatrie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 44,
+    "geschlecht": "m",
+    "gewicht_kg": 70,
+    "setting": "Neurologische Ambulanz",
+    "vorstellung": "Ein 44-jähriger Mann wird von seiner Frau gebracht. Seit einem Jahr zuckt er unwillkürlich mit Gesicht und Händen, lässt Dinge fallen und ist reizbar. Bei der Arbeit macht er Fehler. Er selbst bemerkt wenig.",
+    "leitsymptome": [
+      "unwillkürliche Bewegungen",
+      "Reizbarkeit",
+      "Konzentrationsstörung"
+    ],
+    "vitalwerte": {
+      "RR": "128/80 mmHg",
+      "HF": "78/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Mutter mit Anfang 50 an einer „Nervenkrankheit“ verstorben, war im Pflegeheim.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Gewichtsverlust 5 kg, schläft schlecht, wenig Antrieb.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine Neuroleptika, keine Kontrazeptiva oder Dopaminergika.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Choreatische Hyperkinesen von Gesicht, Händen und Rumpf, Motorimpersistenz der Zunge, verlangsamte Sakkaden, tänzelnder Gang.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Gereizt, wenig Krankheitseinsicht.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "gen-gezielt",
+      "befund": "CAG-Repeat 44 im HTT-Gen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Diagnosesicherung bei typischem Bild (diagnostische, nicht prädiktive Testung)."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Atrophie des Caudatuskopfs beidseits.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausschluss anderer Ursachen, Atrophie des Nucleus caudatus."
+    },
+    {
+      "katalog_id": "test-kognition",
+      "befund": "Exekutive Defizite.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausgangsbefund der kognitiven Störung."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 1.4,
+      "bewertung": "sinnvoll",
+      "begruendung": "Hyperthyreose als Ursache einer Chorea."
+    },
+    {
+      "katalog_id": "lab-ausstrich",
+      "befund": "Keine Akanthozyten.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Akanthozyten bei Neuroakanthozytose."
+    },
+    {
+      "katalog_id": "test-suizid",
+      "befund": "Keine aktuellen Suizidgedanken.",
+      "bewertung": "obligat",
+      "begruendung": "Suizidrate ist bei Huntington deutlich erhöht."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Medikamenteninduzierte Chorea",
+      "spricht_dagegen": "Keine auslösenden Medikamente."
+    },
+    {
+      "name": "Chorea bei Hyperthyreose oder SLE",
+      "spricht_dagegen": "TSH normal, positive Familienanamnese, Genbefund."
+    },
+    {
+      "name": "Neuroakanthozytose",
+      "spricht_dagegen": "Keine Akanthozyten, Genbefund."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-tiaprid",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Langsam aufdosieren",
+      "begruendung": "Behandlung der störenden Chorea; in deutschsprachigen Ländern bevorzugt Tiaprid."
+    },
+    {
+      "katalog_id": "allg-humangenetik",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Beratung der Familie, Kinder haben ein Risiko von 50 %."
+    },
+    {
+      "katalog_id": "allg-physio",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Physio-, Ergo- und Logopädie."
+    },
+    {
+      "katalog_id": "med-ssri-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Reizbarkeit und Depressivität."
+    },
+    {
+      "katalog_id": "allg-ernaehrungsberatung",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hoher Energiebedarf durch Hyperkinesen."
+    },
+    {
+      "katalog_id": "med-benzodiazepin-po",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kein Mittel der Wahl gegen Chorea; Sturz- und Abhängigkeitsrisiko."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Antizipation",
+      "warum": "Bei väterlicher Vererbung können die Repeats wachsen und die Krankheit früher beginnen."
+    },
+    {
+      "hinweis": "Keine kausale Therapie",
+      "warum": "Behandlung ist symptomatisch und multiprofessionell."
+    }
+  ],
+  "musterloesung": "Ein 44-Jähriger mit verdächtiger Familienanamnese hat Chorea, Motorimpersistenz, Sakkadenverlangsamung, Reizbarkeit und kognitive Defizite. Die molekulargenetische Untersuchung zeigt 44 CAG-Repeats, das MRT eine Caudatusatrophie: manifeste Chorea Huntington. Therapie: Tiaprid gegen die Chorea, SSRI bei Reizbarkeit, Physio-, Ergo- und Logopädie, Ernährungsberatung, Suizidrisiko beachten und humangenetische Beratung der Familie.",
+  "merksatz": "Chorea plus Wesensänderung plus Familienanamnese: Huntington – Gentest sichert, Therapie bleibt symptomatisch.",
+  "quellen": [
+    {
+      "titel": "Saft C et al. S2k-Leitlinie Chorea/Morbus Huntington (AWMF 030-028)",
+      "herausgeber": "DGN",
+      "jahr": 2022,
+      "url": "https://register.awmf.org/de/leitlinien/detail/030-028"
+    }
+  ],
+  "stand": "2026-12"
+}

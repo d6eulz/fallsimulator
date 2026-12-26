@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "id": "konnatale-infektion-1",
+  "kurztitel": "Mutter hatte in der Schwangerschaft eine CMV-Infektion, das Baby wirkt gesund",
+  "krankheitsname": "Asymptomatische konnatale CMV-Infektion",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Neonatologie",
+    "Pädiatrische Infektiologie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 0,
+    "geschlecht": "m",
+    "gewicht_kg": 3.4,
+    "setting": "Wochenbettstation",
+    "vorstellung": "Bei der Mutter wurde in der 14. Schwangerschaftswoche eine CMV-Erstinfektion festgestellt. Das reife Neugeborene wirkt gesund, das Hörscreening war beidseits unauffällig. Die Eltern fragen, ob das Kind krank ist.",
+    "leitsymptome": [
+      "mütterliche CMV-Primärinfektion"
+    ],
+    "vitalwerte": {
+      "RR": "62/36 mmHg",
+      "HF": "144/min",
+      "AF": "46/min",
+      "SpO2": "99 %",
+      "Temp": "36,9 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Mutter: CMV-IgM positiv, niedrige IgG-Avidität in der 14. SSW. Unauffällige Ultraschalluntersuchungen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Ältere Schwester im Kindergarten."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Eutroph, normaler Kopfumfang, keine Petechien, kein Ikterus.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Keine Hepatosplenomegalie.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Unauffällig.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-cmv-pcr",
+      "befund": "CMV-DNA im Urin und Speichel positiv.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Nachweis in den ersten drei Lebenswochen beweist die konnatale Infektion."
+    },
+    {
+      "katalog_id": "dia-bera",
+      "befund": "Normalhörig beidseits.",
+      "bewertung": "obligat",
+      "begruendung": "Hirnstammaudiometrie, denn OAE erfassen retrocochleäre und leichte Schäden nicht sicher."
+    },
+    {
+      "katalog_id": "bild-sono-schaedel",
+      "befund": "Unauffällig.",
+      "bewertung": "obligat",
+      "begruendung": "Verkalkungen, Ventrikulomegalie, Zysten."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 17.6,
+        "p-leuko": 11.0,
+        "p-thrombo": 260
+      },
+      "bewertung": "obligat",
+      "begruendung": "Thrombozytopenie, Neutropenie."
+    },
+    {
+      "katalog_id": "lab-leber",
+      "werte": {
+        "p-alt": 22,
+        "p-ast": 38,
+        "p-ggt": 80,
+        "p-bili": 5.2
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Hepatitis."
+    },
+    {
+      "katalog_id": "dia-augenkonsil",
+      "befund": "Unauffällig.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Chorioretinitis ausschließen."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Postnatale CMV-Infektion",
+      "spricht_dagegen": "Nachweis in der ersten Lebenswoche."
+    },
+    {
+      "name": "Symptomatische konnatale CMV-Infektion",
+      "spricht_dagegen": "Keine klinischen, Labor-, Hör- oder Bildgebungsauffälligkeiten."
+    },
+    {
+      "name": "Konnatale Toxoplasmose",
+      "spricht_dagegen": "CMV-Nachweis, mütterliche CMV-Serologie."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-hoerkontrollen",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Spät auftretende Hörstörungen sind möglich: Hörkontrollen bis ins Schulalter."
+    },
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Beratung: Die meisten asymptomatischen Kinder entwickeln sich normal."
+    },
+    {
+      "katalog_id": "med-valganciclovir",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei asymptomatischer konnataler CMV-Infektion mit normalem Hören wird keine antivirale Therapie empfohlen (Nebenwirkung Neutropenie)."
+    },
+    {
+      "katalog_id": "allg-hygiene",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hygieneberatung für künftige Schwangerschaften (Speichel und Urin von Kleinkindern)."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "CMV ist die häufigste konnatale Infektion",
+      "warum": "Und die häufigste nicht-genetische Ursache angeborener Schwerhörigkeit."
+    },
+    {
+      "hinweis": "Drei-Wochen-Fenster",
+      "warum": "Später erhobene Befunde können postnatal erworben sein."
+    }
+  ],
+  "musterloesung": "Nach mütterlicher CMV-Primärinfektion im ersten Trimenon ist das Neugeborene klinisch unauffällig. Die CMV-PCR im Urin in der ersten Lebenswoche ist positiv, BERA, Schädelsonographie, Blutbild und Augenbefund sind normal: asymptomatische konnatale CMV-Infektion. Vorgehen: keine antivirale Therapie, Hörkontrollen bis ins Schulalter und Elternberatung.",
+  "merksatz": "Asymptomatische konnatale CMV-Infektion: nicht behandeln, aber das Hören jahrelang kontrollieren.",
+  "quellen": [
+    {
+      "titel": "Rawlinson WD et al. Congenital cytomegalovirus infection in pregnancy and the neonate: consensus recommendations for prevention, diagnosis, and therapy. Lancet Infect Dis 2017;17:e177–e188",
+      "jahr": 2017,
+      "url": "https://doi.org/10.1016/S1473-3099(17)30143-3"
+    }
+  ],
+  "stand": "2026-12"
+}

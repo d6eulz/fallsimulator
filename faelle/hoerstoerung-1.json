@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "id": "hoerstoerung-1",
+  "kurztitel": "Dreijähriger spricht wenig und dreht den Fernseher laut",
+  "krankheitsname": "Schallleitungsschwerhörigkeit durch beidseitigen Paukenerguss bei Adenoidhyperplasie",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Pädiatrie",
+    "HNO",
+    "Pädaudiologie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 3,
+    "geschlecht": "m",
+    "gewicht_kg": 15,
+    "setting": "Kinderarztpraxis",
+    "vorstellung": "Ein dreijähriger Junge spricht deutlich weniger als Gleichaltrige, reagiert oft nicht auf Ansprache und stellt den Fernseher laut. Er schnarcht und atmet viel durch den Mund.",
+    "leitsymptome": [
+      "Sprachentwicklungsverzögerung",
+      "Hörminderung",
+      "Mundatmung"
+    ],
+    "vitalwerte": {
+      "RR": "96/58 mmHg",
+      "HF": "104/min",
+      "AF": "24/min",
+      "SpO2": "99 %",
+      "Temp": "36,8 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Seit dem Winter wiederholt Mittelohrentzündungen und Schnupfen, seitdem hört er schlechter.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Neugeborenen-Hörscreening beidseits unauffällig.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Besucht die Kita."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Mundatmung, nasale Sprache, Trommelfelle beidseits retrahiert und matt mit Flüssigkeitsspiegel.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Altersgerechte Motorik.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-tympanometrie",
+      "befund": "Beidseits Typ B.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Flaches Tympanogramm (Typ B) beweist den Paukenerguss."
+    },
+    {
+      "katalog_id": "dia-audiometrie",
+      "befund": "Schallleitungsschwerhörigkeit beidseits um 30 dB.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Kinderaudiometrie (Spielaudiometrie) zur Quantifizierung des Hörverlusts."
+    },
+    {
+      "katalog_id": "test-sprache",
+      "befund": "Expressiver Wortschatz deutlich unter Altersnorm.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausmaß der Sprachentwicklungsstörung."
+    },
+    {
+      "katalog_id": "dia-bera",
+      "befund": "Hörschwelle 30 dB, Knochenleitung normal.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei kooperativem Kind und eindeutiger Schallleitungsstörung nicht nötig."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Kein Hinweis auf zentrale Ursache."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Schallempfindungsschwerhörigkeit",
+      "spricht_dagegen": "Flaches Tympanogramm, Schallleitungskomponente."
+    },
+    {
+      "name": "Autismus-Spektrum-Störung",
+      "spricht_dagegen": "Sozial zugewandt, Hörminderung erklärt die Befunde."
+    },
+    {
+      "name": "Umschriebene Sprachentwicklungsstörung",
+      "spricht_dagegen": "Hörminderung als Ursache muss zuerst behandelt werden."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-paukenroehrchen",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Persistierender beidseitiger Paukenerguss über drei Monate mit Hörminderung und Sprachentwicklungsverzögerung: Paukenröhrchen, bei Adenoidhyperplasie zusammen mit Adenotomie."
+    },
+    {
+      "katalog_id": "allg-fruehfoerderung",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Logopädie, wenn die Sprache nach Hörverbesserung nicht aufholt."
+    },
+    {
+      "katalog_id": "allg-hoerkontrollen",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hörkontrolle nach dem Eingriff."
+    },
+    {
+      "katalog_id": "allg-hoergeraet",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ursache ist mechanisch behebbar."
+    },
+    {
+      "katalog_id": "med-amoxclav-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Antibiotika lösen einen chronischen Paukenerguss nicht auf."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Hörscreening schützt nicht vor späteren Hörstörungen",
+      "warum": "Erworbene Hörstörungen sind bei Sprachauffälligkeiten immer auszuschließen."
+    },
+    {
+      "hinweis": "Sprachrelevanz",
+      "warum": "Schon leichte beidseitige Hörminderungen über Monate beeinträchtigen den Spracherwerb."
+    }
+  ],
+  "musterloesung": "Ein Dreijähriger mit Sprachentwicklungsverzögerung, Mundatmung und rezidivierenden Infekten hat beidseits matte, retrahierte Trommelfelle, ein flaches Tympanogramm und eine Schallleitungsschwerhörigkeit von 30 dB: chronischer Paukenerguss bei Adenoidhyperplasie. Therapie: Paukenröhrchen mit Adenotomie, Hörkontrolle und Logopädie bei Bedarf.",
+  "merksatz": "Sprachverzögerung beim Kleinkind: erst das Hören prüfen – Paukenerguss ist die häufigste Ursache.",
+  "quellen": [
+    {
+      "titel": "S2k-Leitlinie Periphere Hörstörungen im Kindesalter (AWMF 049-010)",
+      "herausgeber": "DGPP",
+      "jahr": 2013,
+      "url": "https://register.awmf.org/de/leitlinien/detail/049-010"
+    }
+  ],
+  "stand": "2026-12"
+}

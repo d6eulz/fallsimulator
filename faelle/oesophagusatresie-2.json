@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "id": "oesophagusatresie-2",
+  "kurztitel": "Säugling nach Ösophagusatresie-Operation verschluckt sich und erbricht",
+  "krankheitsname": "Anastomosenstenose nach Korrektur einer Ösophagusatresie mit gastroösophagealem Reflux",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Kinderchirurgie",
+    "Kindergastroenterologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 0,
+    "geschlecht": "m",
+    "gewicht_kg": 5.2,
+    "setting": "Kinderchirurgische Ambulanz",
+    "vorstellung": "Ein 4 Monate alter Junge wurde nach der Geburt wegen Ösophagusatresie operiert. Seit dem Beginn der Breikost verschluckt er sich, würgt und erbricht unverdaute Nahrung. Er nimmt nicht mehr zu.",
+    "leitsymptome": [
+      "Dysphagie",
+      "Erbrechen",
+      "Gedeihstörung"
+    ],
+    "vitalwerte": {
+      "RR": "80/44 mmHg",
+      "HF": "132/min",
+      "AF": "38/min",
+      "SpO2": "97 %",
+      "Temp": "36,8 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Flüssigkeiten gehen, Brei bleibt stecken. Bellender Husten.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Postoperativ kleine Anastomoseninsuffizienz, konservativ geheilt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine Säureblockade.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Gewicht unter der 3. Perzentile, war bei Geburt auf der 25.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Bellender Husten, sonst unauffällig.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-oesophagogramm",
+      "befund": "Kurzstreckige Anastomosenstenose auf 3 mm, prästenotische Erweiterung.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Stenose nachweisen und Länge bestimmen."
+    },
+    {
+      "katalog_id": "endo-gastroskopie",
+      "befund": "Narbige Stenose, distale Refluxösophagitis.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Diagnostik und gleichzeitige Dilatation, Refluxösophagitis."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 10.4,
+        "p-leuko": 8.0,
+        "p-thrombo": 300
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Mangelernährung."
+    },
+    {
+      "katalog_id": "bild-ct-thorax",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne Fistelverdacht nicht nötig."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Rezidivfistel",
+      "spricht_dagegen": "Kein Husten beim Trinken, Breischluck ohne Fistel."
+    },
+    {
+      "name": "Tracheomalazie",
+      "spricht_dagegen": "Bellender Husten erklärt sich zusätzlich, aber Dysphagie durch Stenose."
+    },
+    {
+      "name": "Kuhmilchproteinallergie",
+      "spricht_dagegen": "Mechanische Passagestörung im Breischluck."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-bougierung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Endoskopische Ballondilatation, oft wiederholt nötig."
+    },
+    {
+      "katalog_id": "med-pantoprazol-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Säureblockade nach Ösophagusatresie empfohlen, Reflux fördert Stenosen (oral)."
+    },
+    {
+      "katalog_id": "allg-ernaehrungsberatung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kalorienreiche Ernährung, Konsistenz anpassen."
+    },
+    {
+      "katalog_id": "ein-oesophagus",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Resektion erst bei refraktärer Stenose."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Gedeihstörung und Aspirationsgefahr."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Langzeitnachsorge",
+      "warum": "Reflux, Stenosen, Tracheomalazie und später Barrett-Ösophagus erfordern Nachsorge bis ins Erwachsenenalter."
+    },
+    {
+      "hinweis": "Bolusobstruktion",
+      "warum": "Fremdkörper können in der Stenose stecken bleiben."
+    }
+  ],
+  "musterloesung": "Ein Säugling nach Korrektur einer Ösophagusatresie hat seit Breikost Dysphagie, Erbrechen und Gedeihstörung. Breischluck und Endoskopie zeigen eine Anastomosenstenose mit Refluxösophagitis. Therapie: Ballondilatation, Säureblockade und Ernährungsberatung mit langfristiger Nachsorge.",
+  "merksatz": "Nach Ösophagusatresie: Stenose und Reflux gehören zusammen – dilatieren und Säure blockieren.",
+  "quellen": [
+    {
+      "titel": "Krishnan U et al. ESPGHAN-NASPGHAN guidelines for the evaluation and treatment of gastrointestinal and nutritional complications in children with esophageal atresia–tracheoesophageal fistula. J Pediatr Gastroenterol Nutr 2016;63:550–570",
+      "herausgeber": "ESPGHAN, NASPGHAN",
+      "jahr": 2016,
+      "url": "https://doi.org/10.1097/MPG.0000000000001401"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "id": "mikrodeletion-22q11-1",
+  "kurztitel": "Vierjährige spricht näselnd und ist ständig krank",
+  "krankheitsname": "Mikrodeletion 22q11.2 mit velopharyngealer Insuffizienz",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Pädiatrie",
+    "Humangenetik",
+    "Phoniatrie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 4,
+    "geschlecht": "w",
+    "gewicht_kg": 15,
+    "setting": "Sozialpädiatrisches Zentrum",
+    "vorstellung": "Ein 4-jähriges Mädchen spricht stark näselnd und schwer verständlich. Beim Trinken kam früher Milch aus der Nase. Es hat häufig Infekte und ist in der Kita sehr schüchtern.",
+    "leitsymptome": [
+      "offenes Näseln",
+      "Sprachverzögerung",
+      "häufige Infekte"
+    ],
+    "vitalwerte": {
+      "RR": "92/56 mmHg",
+      "HF": "100/min",
+      "AF": "22/min",
+      "SpO2": "99 %",
+      "Temp": "36,7 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Spätes Laufen, spricht in kurzen Sätzen. Mittelohrentzündungen mehrmals im Jahr.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Als Säugling Trinkschwäche, einmal Krampfanfall bei Fieber.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Mutter hatte Lernschwierigkeiten und eine Gaumenspalte.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Hypernasalität, submuköse Gaumenspalte (Uvula bifida), langes Gesicht, kleine Ohren.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-herz",
+      "befund": "Kein Geräusch.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "gen-array",
+      "befund": "Heterozygote Deletion 22q11.2 (etwa 3 Mb).",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Sichert die Deletion."
+    },
+    {
+      "katalog_id": "lab-calcium",
+      "wert": 2.05,
+      "bewertung": "obligat",
+      "begruendung": "Hypoparathyreoidismus."
+    },
+    {
+      "katalog_id": "lab-pth",
+      "wert": 10,
+      "bewertung": "obligat",
+      "begruendung": "Hypoparathyreoidismus."
+    },
+    {
+      "katalog_id": "lab-lymphozyten",
+      "befund": "T-Zellen leicht erniedrigt, Funktion erhalten.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "T-Zell-Defekt durch Thymushypoplasie."
+    },
+    {
+      "katalog_id": "dia-echo",
+      "befund": "Rechtsseitiger Aortenbogen, sonst regelrecht.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Konotrunkale Herzfehler, auch ohne Geräusch."
+    },
+    {
+      "katalog_id": "bild-sono-nieren",
+      "befund": "Regelrecht.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Nierenfehlbildungen."
+    },
+    {
+      "katalog_id": "test-sprache",
+      "befund": "Ausgeprägte Hypernasalität, Sprachentwicklungsverzögerung.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Sprach- und Sprechdiagnostik."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Isolierte Gaumenspalte",
+      "spricht_dagegen": "Hypokalzämie, T-Zell-Defekt und Herzbefund."
+    },
+    {
+      "name": "Fetale Alkoholspektrumstörung",
+      "spricht_dagegen": "Array sichert die Deletion."
+    },
+    {
+      "name": "Fragiles-X-Syndrom",
+      "spricht_dagegen": "Mädchen mit Deletionsnachweis."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-humangenetik",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Autosomal-dominant; die Mutter könnte Trägerin sein (50 % Wiederholungsrisiko)."
+    },
+    {
+      "katalog_id": "allg-fruehfoerderung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Logopädie."
+    },
+    {
+      "katalog_id": "ein-paukenroehrchen",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Erst bei persistierendem Erguss."
+    },
+    {
+      "katalog_id": "med-vitamin-d",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hypokalzämie mit Calcium und aktivem Vitamin D (Calcitriol) behandeln."
+    },
+    {
+      "katalog_id": "allg-spz",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Multidisziplinäre Betreuung, Sprechchirurgie bei velopharyngealer Insuffizienz prüfen."
+    },
+    {
+      "katalog_id": "allg-lebendimpfung-aufschub",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei erhaltener T-Zell-Funktion sind Lebendimpfungen möglich."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Vielgestaltig",
+      "warum": "22q11 kann Herz, Gaumen, Immunsystem, Nebenschilddrüsen, Niere, Entwicklung und Psyche betreffen."
+    },
+    {
+      "hinweis": "Hypokalzämie bei Stress",
+      "warum": "Infekte und Operationen können Hypokalzämien demaskieren."
+    }
+  ],
+  "musterloesung": "Ein 4-jähriges Mädchen mit offenem Näseln, submuköser Gaumenspalte, Sprachverzögerung, häufigen Infekten und einer Mutter mit Gaumenspalte hat im Array eine 22q11.2-Deletion. Hypokalzämie mit niedrigem PTH, leicht verminderte T-Zellen, rechtsseitiger Aortenbogen. Vorgehen: Calcium und Calcitriol, Logopädie, multidisziplinäre Betreuung und genetische Beratung der Familie.",
+  "merksatz": "22q11: Gaumen, Herz, Calcium, T-Zellen, Entwicklung – und die Eltern testen.",
+  "quellen": [
+    {
+      "titel": "Óskarsdóttir S et al. Updated clinical practice recommendations for managing children with 22q11.2 deletion syndrome. Genet Med 2023;25:100338",
+      "jahr": 2023,
+      "url": "https://doi.org/10.1016/j.gim.2022.11.006"
+    }
+  ],
+  "stand": "2026-12"
+}

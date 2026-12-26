@@ -1,0 +1,193 @@
+{
+  "schema": 1,
+  "id": "trisomie-21-1",
+  "kurztitel": "Neugeborenes mit schrägen Lidachsen und schlaffem Muskeltonus",
+  "krankheitsname": "Trisomie 21 (Erstdiagnose beim Neugeborenen)",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Neonatologie",
+    "Pädiatrie",
+    "Humangenetik"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 0,
+    "geschlecht": "m",
+    "gewicht_kg": 3.1,
+    "setting": "Wochenbettstation",
+    "vorstellung": "Bei der U2 fallen bei einem reifen Jungen nach unauffälliger Schwangerschaft ohne Pränataldiagnostik ein schlaffer Muskeltonus, ansteigende Lidachsen und eine Vierfingerfurche auf. Die Mutter ist 41 Jahre alt.",
+    "leitsymptome": [
+      "muskuläre Hypotonie",
+      "Dysmorphiezeichen"
+    ],
+    "vitalwerte": {
+      "RR": "64/38 mmHg",
+      "HF": "142/min",
+      "AF": "44/min",
+      "SpO2": "97 %",
+      "Temp": "36,9 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Mutter 41 Jahre, keine Pränataldiagnostik gewünscht.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Trinkt langsam, ermüdet beim Stillen.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Muskuläre Hypotonie, flaches Profil, ansteigende Lidachsen, Epikanthus, kleine Ohren, überschüssige Nackenhaut, Vierfingerfurche, Sandalenlücke.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-herz",
+      "befund": "Leises Systolikum.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Unauffällig, Mekonium abgesetzt.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "gen-karyotyp",
+      "befund": "47,XY,+21 (freie Trisomie).",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Sicherung und Abgrenzung freie Trisomie, Translokation oder Mosaik (wichtig für die Wiederholungswahrscheinlichkeit)."
+    },
+    {
+      "katalog_id": "dia-echo",
+      "befund": "Kleiner Ventrikelseptumdefekt, sonst regelrecht.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Etwa die Hälfte hat einen Herzfehler, besonders AVSD."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 3.2,
+      "bewertung": "obligat",
+      "begruendung": "Angeborene Hypothyreose ist häufiger; Neugeborenenscreening und Kontrollen."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 19.8,
+        "p-leuko": 14.0,
+        "p-thrombo": 160
+      },
+      "bewertung": "obligat",
+      "begruendung": "Polyglobulie und transiente abnorme Myelopoese."
+    },
+    {
+      "katalog_id": "dia-oae",
+      "befund": "Beidseits pass.",
+      "bewertung": "obligat",
+      "begruendung": "Hörscreening, Hörstörungen sind häufig."
+    },
+    {
+      "katalog_id": "dia-augenkonsil",
+      "befund": "Rotreflex beidseits regelrecht.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Angeborene Katarakt ausschließen."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne neurologische Auffälligkeit nicht indiziert."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Angeborene Hypothyreose",
+      "spricht_dagegen": "TSH normal, typische Dysmorphie."
+    },
+    {
+      "name": "Andere Chromosomenstörung",
+      "spricht_dagegen": "Karyotyp sichert Trisomie 21."
+    },
+    {
+      "name": "Neuromuskuläre Erkrankung",
+      "spricht_dagegen": "Hypotonie im Rahmen der Trisomie, Dysmorphie."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Einfühlsames Diagnosegespräch mit beiden Eltern, Kontakt zu Selbsthilfe."
+    },
+    {
+      "katalog_id": "allg-humangenetik",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Genetische Beratung; bei freier Trisomie geringe Wiederholungswahrscheinlichkeit, bei Translokation Elternkaryotyp."
+    },
+    {
+      "katalog_id": "allg-fruehfoerderung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Frühförderung und Physiotherapie bei Hypotonie."
+    },
+    {
+      "katalog_id": "allg-spz",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Interdisziplinäre Betreuung nach Vorsorgeplan."
+    },
+    {
+      "katalog_id": "ein-herzop",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kleiner VSD ohne Herzinsuffizienz: Verlaufskontrolle."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Vorsorgeplan",
+      "warum": "Regelmäßig Schilddrüse, Hören, Sehen, Herz, Blutbild und Zöliakie kontrollieren."
+    },
+    {
+      "hinweis": "Atlantoaxiale Instabilität",
+      "warum": "Auf neurologische Warnzeichen achten."
+    }
+  ],
+  "musterloesung": "Ein Neugeborenes einer 41-jährigen Mutter zeigt Hypotonie und typische Dysmorphiezeichen, der Karyotyp bestätigt eine freie Trisomie 21. Echokardiographisch kleiner VSD, Schilddrüse, Blutbild und Hörscreening sind unauffällig. Vorgehen: einfühlsame Aufklärung, genetische Beratung, Frühförderung und strukturierte Vorsorge.",
+  "merksatz": "Trisomie 21: Karyotyp, Echo, Schilddrüse, Hören und Sehen – und ein gutes Diagnosegespräch.",
+  "quellen": [
+    {
+      "titel": "S2k-Leitlinie Down-Syndrom im Kindes- und Jugendalter (AWMF 027-051)",
+      "herausgeber": "DGKJ",
+      "jahr": 2016,
+      "url": "https://register.awmf.org/de/leitlinien/detail/027-051"
+    },
+    {
+      "titel": "Bull MJ et al. Health supervision for children and adolescents with Down syndrome. Pediatrics 2022;149:e2022057010",
+      "herausgeber": "AAP",
+      "jahr": 2022,
+      "url": "https://doi.org/10.1542/peds.2022-057010"
+    }
+  ],
+  "stand": "2026-12"
+}

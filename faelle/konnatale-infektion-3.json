@@ -1,0 +1,189 @@
+{
+  "schema": 1,
+  "id": "konnatale-infektion-3",
+  "kurztitel": "Säugling mit großem Kopf und Augenzittern",
+  "krankheitsname": "Konnatale Toxoplasmose mit Hydrozephalus und Chorioretinitis",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Neonatologie",
+    "Pädiatrische Infektiologie",
+    "Neuropädiatrie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 0,
+    "geschlecht": "m",
+    "gewicht_kg": 3.9,
+    "setting": "Kinderklinik",
+    "vorstellung": "Ein 3 Wochen alter Junge hat einen schnell wachsenden Kopf, eine gespannte Fontanelle und ein Augenzittern. Er trinkt schlecht. Die Mutter hatte in der Schwangerschaft keine Serologie.",
+    "leitsymptome": [
+      "Makrozephalie",
+      "Nystagmus",
+      "Trinkschwäche"
+    ],
+    "vitalwerte": {
+      "RR": "72/40 mmHg",
+      "HF": "112/min",
+      "AF": "38/min",
+      "SpO2": "98 %",
+      "Temp": "36,9 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Mutter hat eine Katze und isst gern Mett und Rohmilchkäse; im zweiten Trimenon geschwollene Halslymphknoten.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Kopfumfang seit Geburt über die Perzentilen gestiegen, Sonnenuntergangsphänomen.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Gespannte Fontanelle, klaffende Schädelnähte, Sonnenuntergangsphänomen.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Nystagmus, Hypertonie der Beine.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Leichte Hepatomegalie.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-torch",
+      "befund": "Kind: Toxoplasma-IgM und -IgA positiv; Mutter: IgG hoch, Infektion in der Schwangerschaft.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Serologie bei Kind und Mutter; IgM oder IgA beim Kind beweisend."
+    },
+    {
+      "katalog_id": "bild-sono-schaedel",
+      "befund": "Diffuse intrazerebrale Verkalkungen, Hydrozephalus mit Verschluss am Aquädukt.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Hydrozephalus und Verkalkungen."
+    },
+    {
+      "katalog_id": "dia-augenkonsil",
+      "befund": "Beidseitige Chorioretinitis mit Makulanarbe rechts.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Chorioretinitis."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Aquäduktstenose, ausgeprägter Hydrozephalus.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausdehnung und Planung der Liquorableitung."
+    },
+    {
+      "katalog_id": "dia-lumbalpunktion",
+      "befund": "Nicht durchgeführt.",
+      "bewertung": "kontraindiziert",
+      "begruendung": "Bei Okklusivhydrozephalus Einklemmungsgefahr."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 12.8,
+        "p-leuko": 10.0,
+        "p-thrombo": 210
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausgangsbefund vor Pyrimethamin."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Konnatale CMV-Infektion",
+      "spricht_dagegen": "Diffuse statt periventrikuläre Verkalkungen, Toxoplasma-IgM positiv."
+    },
+    {
+      "name": "Aquäduktstenose genetischer Ursache",
+      "spricht_dagegen": "Verkalkungen und Chorioretinitis."
+    },
+    {
+      "name": "Konnatale Lues",
+      "spricht_dagegen": "Serologie und Befunde."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-toxo",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Pyrimethamin und Sulfadiazin mit Folinsäure über 12 Monate."
+    },
+    {
+      "katalog_id": "ein-dekompression",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Liquorableitung (Shunt oder Ventrikulostomie) bei progredientem Hydrozephalus."
+    },
+    {
+      "katalog_id": "allg-laborkontrollen",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Blutbildkontrollen unter Pyrimethamin."
+    },
+    {
+      "katalog_id": "allg-fruehfoerderung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Seh- und Entwicklungsförderung."
+    },
+    {
+      "katalog_id": "med-prednisolon-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei aktiver Chorioretinitis mit Makulagefährdung ergänzend."
+    },
+    {
+      "katalog_id": "med-valganciclovir",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Keine CMV-Infektion."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Prävention",
+      "warum": "Kein rohes Fleisch, Gemüse waschen, Katzenklo nicht selbst reinigen."
+    },
+    {
+      "hinweis": "Chorioretinitis-Rezidive",
+      "warum": "Lebenslange augenärztliche Kontrollen."
+    }
+  ],
+  "musterloesung": "Ein 3 Wochen alter Säugling hat einen progredienten Hydrozephalus, Nystagmus, diffuse Verkalkungen und eine beidseitige Chorioretinitis. Toxoplasma-IgM und -IgA sind beim Kind positiv: konnatale Toxoplasmose (klassische Trias). Therapie: Pyrimethamin, Sulfadiazin und Folinsäure über 12 Monate, Liquorableitung, Blutbildkontrollen, gegebenenfalls Kortison bei Makulagefährdung und Förderung.",
+  "merksatz": "Hydrozephalus, Verkalkungen und Chorioretinitis: konnatale Toxoplasmose – Pyrimethamin, Sulfadiazin, Folinsäure.",
+  "quellen": [
+    {
+      "titel": "RKI-Ratgeber Toxoplasmose",
+      "herausgeber": "Robert Koch-Institut"
+    }
+  ],
+  "stand": "2026-12"
+}

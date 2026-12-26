@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "id": "hirschsprung-1",
+  "kurztitel": "Neugeborenes hat nach zwei Tagen noch kein Mekonium abgesetzt",
+  "krankheitsname": "Morbus Hirschsprung (rektosigmoidal) beim Neugeborenen",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Kinderchirurgie",
+    "Neonatologie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 0,
+    "geschlecht": "m",
+    "gewicht_kg": 3.5,
+    "setting": "Wochenbettstation",
+    "vorstellung": "Ein reifgeborener Junge hat 50 Stunden nach der Geburt noch kein Mekonium abgesetzt. Der Bauch wird dicker, er trinkt schlechter und hat zweimal grünlich erbrochen.",
+    "leitsymptome": [
+      "verzögerter Mekoniumabgang",
+      "geblähtes Abdomen",
+      "Erbrechen"
+    ],
+    "vitalwerte": {
+      "RR": "64/38 mmHg",
+      "HF": "142/min",
+      "AF": "44/min",
+      "SpO2": "99 %",
+      "Temp": "36,9 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Kein Mekonium seit der Geburt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Onkel als Kind am Darm operiert.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Ausladend gebläht, Darmschlingen sichtbar, kein Druckschmerz. Nach rektaler Untersuchung explosionsartige Entleerung von Stuhl und Luft.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Afebril, wach.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-roe-abdomen",
+      "befund": "Distendierte Darmschlingen bis ins Becken, keine Luft im Rektum.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Tiefe Obstruktion."
+    },
+    {
+      "katalog_id": "bild-kontrasteinlauf",
+      "befund": "Enges Rektum mit Übergangszone im Rektosigmoid.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Kalibersprung zeigt die Übergangszone und plant die Operation."
+    },
+    {
+      "katalog_id": "hist-rektumbiopsie",
+      "befund": "Keine Ganglienzellen, AChE-positive hypertrophe Nervenfasern.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Goldstandard: fehlende Ganglienzellen und vermehrte AChE-positive Nervenfasern."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 138,
+        "p-k": 4.4,
+        "p-cl": 102
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Bei Erbrechen."
+    },
+    {
+      "katalog_id": "lab-crp",
+      "wert": 3,
+      "bewertung": "sinnvoll",
+      "begruendung": "Enterokolitis ausschließen."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Mekoniumileus bei Mukoviszidose",
+      "spricht_dagegen": "Mekoniumpfropf fehlt, Übergangszone im Rektosigmoid, explosionsartige Entleerung."
+    },
+    {
+      "name": "Analatresie",
+      "spricht_dagegen": "Anus regelrecht angelegt."
+    },
+    {
+      "name": "Hypothyreose",
+      "spricht_dagegen": "Neugeborenenscreening unauffällig, mechanische Obstruktion."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-darmspuelung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Rektale Spülungen entlasten den Darm bis zur Operation."
+    },
+    {
+      "katalog_id": "ein-durchzug",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Definitive Therapie: Resektion des aganglionären Segments mit transanaler Durchzugsoperation."
+    },
+    {
+      "katalog_id": "ein-magensonde",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Entlastung bei Erbrechen."
+    },
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Aufklärung über Enterokolitiszeichen."
+    },
+    {
+      "katalog_id": "ein-enterostoma",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei erfolgreicher Spülbehandlung nicht nötig."
+    },
+    {
+      "katalog_id": "med-loperamid",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Motilitätshemmer verschlimmern Obstruktion und Enterokolitisrisiko."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Mekonium nach 48 Stunden",
+      "warum": "Verzögerter Mekoniumabgang beim Reifgeborenen ist bis zum Beweis des Gegenteils Hirschsprung."
+    },
+    {
+      "hinweis": "Enterokolitis",
+      "warum": "Fieber, Durchfall und Distension können lebensbedrohlich sein, auch nach der Operation."
+    }
+  ],
+  "musterloesung": "Ein reifes Neugeborenes setzt nach 50 Stunden kein Mekonium ab, der Bauch ist gebläht, nach rektaler Untersuchung kommt es zur explosionsartigen Entleerung. Kontrasteinlauf mit Übergangszone im Rektosigmoid, Saugbiopsie ohne Ganglienzellen: Morbus Hirschsprung. Therapie: rektale Spülungen und transanale Durchzugsoperation.",
+  "merksatz": "Kein Mekonium nach 48 Stunden: an Hirschsprung denken – Saugbiopsie sichert die Diagnose.",
+  "quellen": [
+    {
+      "titel": "Kyrklund K et al. ERNICA guidelines for the management of rectosigmoid Hirschsprung’s disease. Orphanet J Rare Dis 2020;15:164",
+      "herausgeber": "ERNICA",
+      "jahr": 2020,
+      "url": "https://doi.org/10.1186/s13023-020-01362-3"
+    }
+  ],
+  "stand": "2026-12"
+}

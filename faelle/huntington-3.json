@@ -1,0 +1,183 @@
+{
+  "schema": 1,
+  "id": "huntington-3",
+  "kurztitel": "Vierzehnjähriger wird steif, langsam und schlechter in der Schule",
+  "krankheitsname": "Juvenile Huntington-Erkrankung (Westphal-Variante)",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Neuropädiatrie",
+    "Neurologie",
+    "Humangenetik"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 14,
+    "geschlecht": "m",
+    "gewicht_kg": 48,
+    "setting": "Neuropädiatrische Ambulanz",
+    "vorstellung": "Ein 14-jähriger Junge ist seit einem Jahr zunehmend steif und langsam, seine Schulleistungen fallen stark ab, er spricht verwaschen. Vor zwei Monaten hatte er einen ersten Krampfanfall.",
+    "leitsymptome": [
+      "Rigor",
+      "Leistungsknick",
+      "Dysarthrie"
+    ],
+    "vitalwerte": {
+      "RR": "112/70 mmHg",
+      "HF": "82/min",
+      "AF": "16/min",
+      "SpO2": "99 %",
+      "Temp": "36,7 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Vater mit 35 Jahren an Huntington erkrankt; die Familie hat dem Sohn davon nichts erzählt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Keine Drogen, keine Medikamente.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Bisher normale Entwicklung."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Rigor, Bradykinese, Dystonie der Hände, Dysarthrie, Sakkadenstörung, kaum Chorea.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Kein Kayser-Fleischer-Ring.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "gen-gezielt",
+      "befund": "CAG-Repeat 78 im HTT-Gen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Diagnostische Testung beim symptomatischen Minderjährigen ist zulässig."
+    },
+    {
+      "katalog_id": "lab-leber",
+      "werte": {
+        "p-alt": 22,
+        "p-ast": 24,
+        "p-ggt": 18,
+        "p-bili": 0.5
+      },
+      "bewertung": "obligat",
+      "begruendung": "Morbus Wilson muss bei jungen Patienten mit Bewegungsstörung immer ausgeschlossen werden."
+    },
+    {
+      "katalog_id": "dia-augenkonsil",
+      "befund": "Kein Kayser-Fleischer-Ring.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Kayser-Fleischer-Ring ausschließen."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Striatale Atrophie.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Strukturelle Ursachen, Caudatusatrophie."
+    },
+    {
+      "katalog_id": "dia-eeg",
+      "befund": "Generalisierte epilepsietypische Potenziale.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Epilepsie bei juveniler Form häufig."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Morbus Wilson",
+      "spricht_dagegen": "Leberwerte normal, kein Kayser-Fleischer-Ring; Coeruloplasmin ergänzend."
+    },
+    {
+      "name": "Juveniles Parkinson-Syndrom",
+      "spricht_dagegen": "Familienanamnese und Genbefund."
+    },
+    {
+      "name": "Drogeninduzierte Bewegungsstörung",
+      "spricht_dagegen": "Kein Konsum."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-levetiracetam",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Epilepsie behandeln."
+    },
+    {
+      "katalog_id": "allg-humangenetik",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Beratung der Familie: väterliche Vererbung mit Repeat-Expansion (Antizipation)."
+    },
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Altersgerechte Aufklärung des Jugendlichen, psychosoziale Begleitung der Familie."
+    },
+    {
+      "katalog_id": "allg-physio",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Physio-, Ergo- und Logopädie."
+    },
+    {
+      "katalog_id": "allg-schule",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Schulische Anpassung."
+    },
+    {
+      "katalog_id": "med-tiaprid",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Antidopaminerge Mittel verschlechtern das hypokinetisch-rigide Bild."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Juvenile Form",
+      "warum": "Beginn vor dem 21. Lebensjahr, meist rigide statt choreatisch, häufig Epilepsie, meist väterliche Vererbung mit über 60 Repeats."
+    },
+    {
+      "hinweis": "Wilson ausschließen",
+      "warum": "Jede Bewegungsstörung bei jungen Menschen."
+    }
+  ],
+  "musterloesung": "Ein 14-Jähriger mit früh erkranktem Vater entwickelt Rigor, Bradykinese, Dystonie, Dysarthrie, Leistungsknick und Epilepsie. Morbus Wilson ist ausgeschlossen, die Genuntersuchung zeigt 78 CAG-Repeats: juvenile Huntington-Erkrankung (Westphal-Variante) mit väterlicher Antizipation. Therapie: Antiepileptikum, multiprofessionelle Unterstützung, schulische Anpassung, Familienberatung und psychosoziale Begleitung; keine antidopaminergen Mittel.",
+  "merksatz": "Junger Patient mit Rigor, Leistungsknick und Epilepsie bei krankem Vater: juvenile Huntington-Erkrankung.",
+  "quellen": [
+    {
+      "titel": "Saft C et al. S2k-Leitlinie Chorea/Morbus Huntington (AWMF 030-028)",
+      "herausgeber": "DGN",
+      "jahr": 2022,
+      "url": "https://register.awmf.org/de/leitlinien/detail/030-028"
+    }
+  ],
+  "stand": "2026-12"
+}

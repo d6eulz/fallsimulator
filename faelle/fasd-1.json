@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "id": "fasd-1",
+  "kurztitel": "Pflegekind ist klein, zart und hat ein auffälliges Gesicht",
+  "krankheitsname": "Fetales Alkoholsyndrom (Vollbild)",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Pädiatrie",
+    "Sozialpädiatrie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 4,
+    "geschlecht": "m",
+    "gewicht_kg": 13,
+    "setting": "Sozialpädiatrisches Zentrum",
+    "vorstellung": "Ein vierjähriger Pflegejunge wird vom Jugendamt vorgestellt. Er sei klein, esse schlecht, könne sich kaum konzentrieren und habe Wutanfälle. Die leibliche Mutter hat in der Schwangerschaft getrunken.",
+    "leitsymptome": [
+      "Kleinwuchs",
+      "Entwicklungsverzögerung",
+      "Verhaltensauffälligkeiten"
+    ],
+    "vitalwerte": {
+      "RR": "92/56 mmHg",
+      "HF": "100/min",
+      "AF": "22/min",
+      "SpO2": "99 %",
+      "Temp": "36,7 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Laut Jugendamtsakte regelmäßiger Alkoholkonsum der leiblichen Mutter während der gesamten Schwangerschaft.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Geburtsgewicht 2100 g am Termin, spricht in Zweiwortsätzen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Seit dem zweiten Lebensjahr in Pflegefamilie."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Kurze Lidspalten, verstrichenes Philtrum, schmale Oberlippe (Lippen-Philtrum-Guide Rang 5), Mikrozephalie.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Größe und Gewicht unter der 3. Perzentile.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-herz",
+      "befund": "Leises Systolikum.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "test-fasd",
+      "befund": "Alle Kriterien für das Vollbild FAS erfüllt.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Diagnose nach den vier Kriterien Wachstum, Gesichtsmerkmale, ZNS-Auffälligkeiten und (für FAS nicht zwingend) Alkoholexposition."
+    },
+    {
+      "katalog_id": "test-entwicklung",
+      "befund": "Globale Entwicklungsverzögerung, Sprache und Aufmerksamkeit deutlich unterdurchschnittlich.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "ZNS-Kriterium: funktionelle Auffälligkeiten."
+    },
+    {
+      "katalog_id": "dia-echo",
+      "befund": "Kleiner ASD II.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Herzfehler sind gehäuft."
+    },
+    {
+      "katalog_id": "dia-bera",
+      "befund": "Normalhörig.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Hör- und Sehstörungen sind häufig."
+    },
+    {
+      "katalog_id": "gen-array",
+      "befund": "Unauffällig.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Andere syndromale Ursachen bei Entwicklungsstörung ausschließen."
+    },
+    {
+      "katalog_id": "lab-cdt",
+      "wert": 1.0,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Alkoholmarker beim Kind sind sinnlos."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "22q11-Mikrodeletion",
+      "spricht_dagegen": "Array unauffällig."
+    },
+    {
+      "name": "Familiärer Kleinwuchs",
+      "spricht_dagegen": "Mikrozephalie, Gesichtsmerkmale und Entwicklungsstörung."
+    },
+    {
+      "name": "ADHS",
+      "spricht_dagegen": "ADHS-Symptome sind Teil der FASD-Symptomatik."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-fruehfoerderung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Frühförderung mit Logopädie und Ergotherapie."
+    },
+    {
+      "katalog_id": "allg-jugendhilfe",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Stabile Betreuung, Unterstützung der Pflegefamilie, Eingliederungshilfe."
+    },
+    {
+      "katalog_id": "allg-spz",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Langfristige interdisziplinäre Begleitung."
+    },
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Psychoedukation der Pflegeeltern zu FASD-typischem Verhalten."
+    },
+    {
+      "katalog_id": "med-methylphenidat",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Im Vorschulalter zunächst nichtmedikamentöse Maßnahmen."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Lebenslange Behinderung",
+      "warum": "FASD ist nicht heilbar, aber frühe Diagnose und Förderung verbessern die Prognose."
+    },
+    {
+      "hinweis": "Prävention",
+      "warum": "In der Schwangerschaft gibt es keine sichere Alkoholmenge."
+    }
+  ],
+  "musterloesung": "Ein vierjähriger Pflegejunge mit bekannter pränataler Alkoholexposition hat Kleinwuchs, Mikrozephalie, kurze Lidspalten, verstrichenes Philtrum, schmale Oberlippe und eine globale Entwicklungsverzögerung: Fetales Alkoholsyndrom. Vorgehen: Frühförderung, SPZ-Anbindung, Jugendhilfe und Psychoedukation der Pflegeeltern.",
+  "merksatz": "FAS: Wachstum, Gesicht, ZNS – und in der Schwangerschaft gibt es keine sichere Alkoholmenge.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Fetale Alkoholspektrumstörungen (AWMF 022-025)",
+      "herausgeber": "GNP, DGKJ",
+      "url": "https://register.awmf.org/de/leitlinien/detail/022-025"
+    }
+  ],
+  "stand": "2026-12"
+}

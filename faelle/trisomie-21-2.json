@@ -1,0 +1,190 @@
+{
+  "schema": 1,
+  "id": "trisomie-21-2",
+  "kurztitel": "Achtjährige mit Down-Syndrom wird müde, schnarcht und nimmt zu",
+  "krankheitsname": "Hypothyreose und obstruktive Schlafapnoe bei Trisomie 21",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Pädiatrie",
+    "Endokrinologie",
+    "HNO"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 8,
+    "geschlecht": "w",
+    "gewicht_kg": 34,
+    "setting": "Kinderarztpraxis",
+    "vorstellung": "Ein 8-jähriges Mädchen mit Down-Syndrom ist seit Monaten müde, hat zugenommen, ist verstopft und in der Schule langsamer geworden. Nachts schnarcht es laut mit Atempausen.",
+    "leitsymptome": [
+      "Müdigkeit",
+      "Gewichtszunahme",
+      "Schnarchen mit Atempausen"
+    ],
+    "vitalwerte": {
+      "RR": "102/64 mmHg",
+      "HF": "68/min",
+      "AF": "18/min",
+      "SpO2": "97 %",
+      "Temp": "36,3 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Friert schnell, Haut trocken. Eltern beobachten nachts Atemaussetzer und unruhigen Schlaf.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "AVSD im Säuglingsalter operiert.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Mutter mit Hashimoto-Thyreoiditis."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Große Tonsillen, Schilddrüse nicht vergrößert, Makroglossie.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Trocken, kühl.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Muskelhypotonie wie bekannt, keine Paresen, Gang sicher.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 14.8,
+      "bewertung": "obligat",
+      "begruendung": "Hypothyreose ist bei Trisomie 21 häufig; jährliche Kontrolle."
+    },
+    {
+      "katalog_id": "lab-ft4",
+      "wert": 0.6,
+      "bewertung": "obligat",
+      "begruendung": "Manifeste versus latente Hypothyreose."
+    },
+    {
+      "katalog_id": "dia-polysomnographie",
+      "befund": "Apnoe-Hypopnoe-Index 12/h, Entsättigungen bis 84 %.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Obstruktive Schlafapnoe ist bei Trisomie 21 sehr häufig, klinisch schwer einschätzbar."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 12.6,
+        "p-leuko": 6.2,
+        "p-thrombo": 230
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Anämie als Ursache der Müdigkeit."
+    },
+    {
+      "katalog_id": "lab-autoak-diabetes",
+      "befund": "Negativ.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Kein Hinweis auf Diabetes."
+    },
+    {
+      "katalog_id": "bild-roe-hws",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne neurologische Symptome kein routinemäßiges Screening auf atlantoaxiale Instabilität."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Zöliakie",
+      "spricht_dagegen": "Hypothyreose und Schlafapnoe erklären das Bild; Zöliakie-Serologie bei Verdacht ergänzen."
+    },
+    {
+      "name": "Depression",
+      "spricht_dagegen": "Hormon- und Schlafbefunde erklären die Symptome."
+    },
+    {
+      "name": "Atlantoaxiale Instabilität",
+      "spricht_dagegen": "Keine Nackenschmerzen, keine Gangstörung, keine Pyramidenbahnzeichen."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-levothyroxin-po",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Etwa 2–3 µg/kg täglich, Anpassung nach TSH",
+      "begruendung": "Manifeste Hypothyreose substituieren."
+    },
+    {
+      "katalog_id": "ein-tonsillektomie",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Erste Therapie der kindlichen obstruktiven Schlafapnoe bei Tonsillenhyperplasie; bei Trisomie 21 oft Restbefund, daher Kontrolle."
+    },
+    {
+      "katalog_id": "allg-laborkontrollen",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "TSH nach 6–8 Wochen, danach jährlich."
+    },
+    {
+      "katalog_id": "allg-ernaehrungsberatung",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Gewichtsmanagement und Bewegung."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Unbehandelte Hypothyreose und Schlafapnoe beeinträchtigen Entwicklung, Herz und Lernen."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Symptome werden der Trisomie zugeschrieben",
+      "warum": "Müdigkeit, Leistungsknick und Gewichtszunahme sind behandelbare Begleiterkrankungen."
+    },
+    {
+      "hinweis": "Polysomnographie",
+      "warum": "Bei Trisomie 21 frühzeitig, weil Eltern Apnoen oft unterschätzen."
+    }
+  ],
+  "musterloesung": "Ein Mädchen mit Trisomie 21 wird müde, nimmt zu, ist verstopft und schnarcht mit Atempausen. TSH 14,8 mU/l mit erniedrigtem fT4 und ein Apnoe-Hypopnoe-Index von 12/h sichern eine manifeste Hypothyreose und eine obstruktive Schlafapnoe. Therapie: Levothyroxin, Adenotonsillektomie und Kontrollen.",
+  "merksatz": "Bei Trisomie 21 nichts auf das Syndrom schieben: Schilddrüse und Schlafapnoe aktiv suchen.",
+  "quellen": [
+    {
+      "titel": "S2k-Leitlinie Down-Syndrom im Kindes- und Jugendalter (AWMF 027-051)",
+      "herausgeber": "DGKJ",
+      "jahr": 2016,
+      "url": "https://register.awmf.org/de/leitlinien/detail/027-051"
+    },
+    {
+      "titel": "Bull MJ et al. Health supervision for children and adolescents with Down syndrome. Pediatrics 2022;149:e2022057010",
+      "herausgeber": "AAP",
+      "jahr": 2022,
+      "url": "https://doi.org/10.1542/peds.2022-057010"
+    }
+  ],
+  "stand": "2026-12"
+}

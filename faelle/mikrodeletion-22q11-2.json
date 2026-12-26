@@ -1,0 +1,190 @@
+{
+  "schema": 1,
+  "id": "mikrodeletion-22q11-2",
+  "kurztitel": "Neugeborenes mit Herzfehler krampft am dritten Lebenstag",
+  "krankheitsname": "Mikrodeletion 22q11.2 mit unterbrochenem Aortenbogen, hypokalzämischen Krampfanfällen und T-Zell-Defekt",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Neonatologie",
+    "Kinderkardiologie",
+    "Immunologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 0,
+    "geschlecht": "m",
+    "gewicht_kg": 3.0,
+    "setting": "Neonatologische Intensivstation",
+    "vorstellung": "Ein Neugeborenes mit pränatal bekanntem Herzfehler, das unter Prostaglandin steht, hat am dritten Lebenstag Krampfanfälle mit Zuckungen beider Arme.",
+    "leitsymptome": [
+      "Krampfanfälle",
+      "Herzfehler"
+    ],
+    "vitalwerte": {
+      "RR": "Rechter Arm 72/42 mmHg, Bein 50/30 mmHg",
+      "HF": "164/min",
+      "AF": "52/min",
+      "SpO2": "93 %",
+      "Temp": "36,8 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Pränatal unterbrochener Aortenbogen Typ B; Prostaglandin seit Geburt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Unauffällig."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Fokal-klonische Anfälle beider Arme, übererregbar.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-herz",
+      "befund": "Systolikum, schwache Femoralispulse.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Kleine, tief angesetzte Ohren, kurzes Philtrum.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-calcium",
+      "wert": 1.45,
+      "bewertung": "obligat",
+      "begruendung": "Hypokalzämie als Anfallsursache."
+    },
+    {
+      "katalog_id": "lab-pth",
+      "wert": 4,
+      "bewertung": "obligat",
+      "begruendung": "Hypoparathyreoidismus."
+    },
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 72,
+      "bewertung": "obligat",
+      "begruendung": "Hypoglykämie ausschließen."
+    },
+    {
+      "katalog_id": "gen-array",
+      "befund": "Deletion 22q11.2.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Unterbrochener Aortenbogen Typ B ist stark mit 22q11 assoziiert."
+    },
+    {
+      "katalog_id": "lab-lymphozyten",
+      "befund": "CD3-T-Zellen stark vermindert.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Thymusaplasie mit schwerem T-Zell-Defekt ausschließen."
+    },
+    {
+      "katalog_id": "dia-echo",
+      "befund": "Unterbrochener Aortenbogen Typ B, VSD, Ductus offen.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Operationsplanung."
+    },
+    {
+      "katalog_id": "dia-eeg",
+      "befund": "Fokale Anfallsmuster.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Anfallsdokumentation."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Hypoxisch-ischämische Enzephalopathie",
+      "spricht_dagegen": "Calcium stark erniedrigt."
+    },
+    {
+      "name": "Neonatale Sepsis bzw. Meningitis",
+      "spricht_dagegen": "Hypokalzämie erklärt die Anfälle; Infektion trotzdem prüfen."
+    },
+    {
+      "name": "Maternaler Hyperparathyreoidismus",
+      "spricht_dagegen": "Herzfehler und Deletion."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-calcium-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Calciumglukonat 10 % 1–2 ml/kg über 10 min",
+      "begruendung": "Symptomatische Hypokalzämie langsam i.v. unter Monitor."
+    },
+    {
+      "katalog_id": "med-pge1",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ductusabhängige Systemperfusion bis zur Operation."
+    },
+    {
+      "katalog_id": "allg-bestrahlte-ek",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei T-Zell-Defekt nur bestrahlte, CMV-negative Blutprodukte (Graft-versus-Host-Gefahr)."
+    },
+    {
+      "katalog_id": "allg-lebendimpfung-aufschub",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Lebendimpfungen bis zur Immunprüfung zurückstellen."
+    },
+    {
+      "katalog_id": "ein-herzop",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Korrektur des Aortenbogens mit VSD-Verschluss."
+    },
+    {
+      "katalog_id": "med-levetiracetam",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Anfälle sistieren nach Calciumausgleich; Dauertherapie meist nicht nötig."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Thymusaplasie",
+      "warum": "Bei sehr wenigen T-Zellen Thymustransplantation erwägen."
+    },
+    {
+      "hinweis": "Calcium vor Operationen",
+      "warum": "Perioperativ Calcium engmaschig kontrollieren."
+    }
+  ],
+  "musterloesung": "Ein Neugeborenes mit unterbrochenem Aortenbogen Typ B krampft am dritten Tag bei Calcium 1,45 mmol/l und supprimiertem PTH. Array: 22q11.2-Deletion; zusätzlich stark verminderte T-Zellen. Therapie: Calciumglukonat i.v., Prostaglandin bis zur Herzoperation, nur bestrahlte CMV-negative Blutprodukte, keine Lebendimpfungen bis zur Immunprüfung und Korrekturoperation.",
+  "merksatz": "Herzfehler plus hypokalzämischer Krampf beim Neugeborenen: 22q11 – nur bestrahlte Blutprodukte.",
+  "quellen": [
+    {
+      "titel": "Óskarsdóttir S et al. Updated clinical practice recommendations for managing children with 22q11.2 deletion syndrome. Genet Med 2023;25:100338",
+      "jahr": 2023,
+      "url": "https://doi.org/10.1016/j.gim.2022.11.006"
+    }
+  ],
+  "stand": "2026-12"
+}

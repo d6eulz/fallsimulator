@@ -1,0 +1,189 @@
+{
+  "schema": 1,
+  "id": "mikrodeletion-22q11-3",
+  "kurztitel": "Jugendliche mit 22q11-Deletion hört Stimmen und hatte einen Krampfanfall",
+  "krankheitsname": "Psychose bei Mikrodeletion 22q11.2 mit Hypokalzämie",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Kinder- und Jugendpsychiatrie",
+    "Endokrinologie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 16,
+    "geschlecht": "w",
+    "gewicht_kg": 52,
+    "setting": "Kinder- und jugendpsychiatrische Klinik",
+    "vorstellung": "Eine 16-Jährige mit bekannter 22q11.2-Deletion zieht sich seit Monaten zurück, hört Stimmen, die sie beschimpfen, und glaubt, die Nachbarn überwachen sie. Gestern hatte sie erstmals einen generalisierten Krampfanfall.",
+    "leitsymptome": [
+      "akustische Halluzinationen",
+      "Wahn",
+      "Krampfanfall"
+    ],
+    "vitalwerte": {
+      "RR": "112/70 mmHg",
+      "HF": "84/min",
+      "AF": "16/min",
+      "SpO2": "99 %",
+      "Temp": "36,7 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Fallot-Korrektur als Säugling, Lernbehinderung, Calciumsubstitution vor zwei Jahren eigenmächtig beendet.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Kein Drogenkonsum laut Patientin und Eltern.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Chvostek-Zeichen positiv, Kribbeln um den Mund, keine fokalen Ausfälle.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Misstrauisch, formale Denkstörung, Stimmenhören.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-calcium",
+      "wert": 1.7,
+      "bewertung": "obligat",
+      "begruendung": "Hypokalzämie als Anfallsursache und mögliche Mitursache psychischer Symptome."
+    },
+    {
+      "katalog_id": "lab-pth",
+      "wert": 6,
+      "bewertung": "obligat",
+      "begruendung": "Hypoparathyreoidismus."
+    },
+    {
+      "katalog_id": "lab-magnesium",
+      "wert": 0.68,
+      "bewertung": "sinnvoll",
+      "begruendung": "Magnesiummangel verstärkt Hypokalzämie."
+    },
+    {
+      "katalog_id": "dia-ekg",
+      "befund": "QTc 490 ms.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "QT-Verlängerung durch Hypokalzämie und vor Antipsychotikum."
+    },
+    {
+      "katalog_id": "lab-drogenscreening",
+      "befund": "Negativ.",
+      "bewertung": "obligat",
+      "begruendung": "Substanzinduzierte Psychose ausschließen."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 2.4,
+      "bewertung": "sinnvoll",
+      "begruendung": "Schilddrüsenstörungen sind bei 22q11 häufiger."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Keine akuten Veränderungen.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Erste Psychose mit Krampfanfall."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Substanzinduzierte Psychose",
+      "spricht_dagegen": "Drogenscreening negativ."
+    },
+    {
+      "name": "Delir durch Hypokalzämie",
+      "spricht_dagegen": "Wache, orientierte Patientin, Symptome seit Monaten."
+    },
+    {
+      "name": "Autoimmunenzephalitis",
+      "spricht_dagegen": "Kein akuter Verlauf, keine fokalen Zeichen; bei Zweifel Liquor."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-calcium-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Symptomatische Hypokalzämie i.v. ausgleichen, danach oral mit Calcitriol."
+    },
+    {
+      "katalog_id": "med-antipsychotikum-po",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "z. B. Aripiprazol oder Risperidon niedrig",
+      "begruendung": "Psychose bei 22q11 behandeln; erst nach Calcium- und QTc-Korrektur, niedrig beginnen."
+    },
+    {
+      "katalog_id": "allg-psychiatrie-stationaer",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Stationäre Behandlung der Erstpsychose."
+    },
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Psychoedukation, Adhärenz der Calciumtherapie."
+    },
+    {
+      "katalog_id": "med-haloperidol",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei verlängerter QTc und gesenkter Krampfschwelle ungeeignet."
+    },
+    {
+      "katalog_id": "med-levetiracetam",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Provozierter Anfall durch Hypokalzämie."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Psychoserisiko",
+      "warum": "Etwa ein Viertel der Menschen mit 22q11 entwickelt eine Psychose."
+    },
+    {
+      "hinweis": "Krampfschwelle",
+      "warum": "Antipsychotika und Hypokalzämie senken die Krampfschwelle."
+    }
+  ],
+  "musterloesung": "Eine 16-Jährige mit 22q11.2-Deletion entwickelt eine psychotische Symptomatik und einen ersten Krampfanfall. Nach eigenmächtigem Absetzen der Substitution besteht eine Hypokalzämie mit niedrigem PTH und QTc-Verlängerung, Drogenscreening negativ. Therapie: Calcium i.v., danach oral mit Calcitriol, stationäre psychiatrische Behandlung und niedrig dosiertes Antipsychotikum nach QTc-Kontrolle; kein Haloperidol.",
+  "merksatz": "22q11 und Psychose: Calcium und QTc zuerst – dann vorsichtig antipsychotisch behandeln.",
+  "quellen": [
+    {
+      "titel": "Óskarsdóttir S et al. Updated clinical practice recommendations for managing children with 22q11.2 deletion syndrome. Genet Med 2023;25:100338",
+      "jahr": 2023,
+      "url": "https://doi.org/10.1016/j.gim.2022.11.006"
+    }
+  ],
+  "stand": "2026-12"
+}

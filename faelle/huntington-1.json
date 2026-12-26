@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "id": "huntington-1",
+  "kurztitel": "Tochter eines Huntington-Kranken möchte wissen, ob sie das Gen trägt",
+  "krankheitsname": "Prädiktive Diagnostik bei Risiko für Chorea Huntington",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Humangenetik",
+    "Neurologie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 25,
+    "geschlecht": "w",
+    "gewicht_kg": 62,
+    "setting": "Humangenetische Beratungsstelle",
+    "vorstellung": "Eine gesunde 25-jährige Frau, deren Vater an Chorea Huntington erkrankt ist, möchte wissen, ob sie die Mutation trägt. Sie plant mit ihrem Partner eine Familie.",
+    "leitsymptome": [
+      "Wunsch nach prädiktiver Testung"
+    ],
+    "vitalwerte": {
+      "RR": "118/74 mmHg",
+      "HF": "72/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Vater mit 48 Jahren erkrankt, CAG-Repeat 45; Großmutter väterlicherseits ebenfalls betroffen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Keine Bewegungsstörung, keine Wesensänderung. Hat Angst, schläft schlechter seit der Diagnose des Vaters.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Keine psychischen Vorerkrankungen.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Keine choreatischen Bewegungen, Sakkaden und Feinmotorik regelrecht.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Gefasst, leicht angespannt."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "test-suizid",
+      "befund": "Keine Suizidgedanken, stabiles soziales Umfeld.",
+      "bewertung": "obligat",
+      "begruendung": "Vor prädiktiver Testung psychische Stabilität und Suizidalität klären."
+    },
+    {
+      "katalog_id": "test-phq9",
+      "befund": "6 Punkte.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Psychischer Ausgangsbefund."
+    },
+    {
+      "katalog_id": "gen-gezielt",
+      "befund": "CAG-Repeat 17 und 43 im HTT-Gen: Mutationsträgerin.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Prädiktive Testung erst nach Beratung, Bedenkzeit und schriftlicher Einwilligung."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei asymptomatischer Person nicht indiziert."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Nicht-Trägerin",
+      "spricht_dagegen": "Testergebnis zeigt ein expandiertes Allel."
+    },
+    {
+      "name": "Beginnende Huntington-Erkrankung",
+      "spricht_dagegen": "Keine motorischen oder psychiatrischen Symptome."
+    },
+    {
+      "name": "Anpassungsstörung",
+      "spricht_dagegen": "Belastung durch die Familiensituation, keine Erkrankung."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-humangenetik",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Prädiktive Diagnostik nur nach genetischer Beratung, mit Bedenkzeit und schriftlicher Einwilligung (Gendiagnostikgesetz); Befundmitteilung persönlich mit Begleitperson."
+    },
+    {
+      "katalog_id": "allg-psychotherapie",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Psychologische Begleitung vor und nach dem Befund."
+    },
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Beratung zur Familienplanung, einschließlich Pränatal- und Präimplantationsdiagnostik."
+    },
+    {
+      "katalog_id": "med-tiaprid",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Keine Symptome, keine medikamentöse Therapie."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Recht auf Nichtwissen",
+      "warum": "Andere Familienmitglieder haben ein Recht auf Nichtwissen; Minderjährige werden nicht prädiktiv getestet."
+    },
+    {
+      "hinweis": "Penetranz",
+      "warum": "Ab 40 CAG-Repeats volle Penetranz, 36–39 reduzierte Penetranz."
+    }
+  ],
+  "musterloesung": "Eine gesunde 25-Jährige mit an Chorea Huntington erkranktem Vater wünscht eine prädiktive Testung. Nach humangenetischer Beratung, Bedenkzeit, psychischer Stabilitätsprüfung und schriftlicher Einwilligung zeigt der Test 43 CAG-Repeats: Mutationsträgerin ohne Symptome. Begleitung durch Psychologie und Beratung zur Familienplanung.",
+  "merksatz": "Prädiktive Huntington-Testung: nur nach Beratung, Bedenkzeit und Einwilligung – nie bei Minderjährigen.",
+  "quellen": [
+    {
+      "titel": "Saft C et al. S2k-Leitlinie Chorea/Morbus Huntington (AWMF 030-028)",
+      "herausgeber": "DGN",
+      "jahr": 2022,
+      "url": "https://register.awmf.org/de/leitlinien/detail/030-028"
+    }
+  ],
+  "stand": "2026-12"
+}

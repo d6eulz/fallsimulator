@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "id": "oesophagusatresie-3",
+  "kurztitel": "Säugling hustet bei jedem Trinken und hatte schon drei Lungenentzündungen",
+  "krankheitsname": "Isolierte tracheoösophageale H-Fistel (Typ Vogt IV, Gross E)",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Kinderchirurgie",
+    "Kinderpneumologie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 0,
+    "geschlecht": "w",
+    "gewicht_kg": 5.6,
+    "setting": "Kinderklinik",
+    "vorstellung": "Ein 5 Monate altes Mädchen hustet und läuft bei jedem Trinken blau an. Es hatte bereits drei Lungenentzündungen, jeweils im rechten Oberlappen. Der Bauch ist nach dem Trinken oft gebläht.",
+    "leitsymptome": [
+      "Husten beim Trinken",
+      "rezidivierende Pneumonien",
+      "Meteorismus"
+    ],
+    "vitalwerte": {
+      "RR": "84/46 mmHg",
+      "HF": "138/min",
+      "AF": "42/min",
+      "SpO2": "95 %",
+      "Temp": "37,4 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Bei dünnflüssiger Nahrung schlimmer als bei Brei.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Reif geboren, Magensonde bei Geburt problemlos gelegt.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Rasselgeräusche rechts apikal.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Gebläht, tympanitisch.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-oesophagogramm",
+      "befund": "Fraglicher Kontrastmittelübertritt in die Trachea auf Höhe Th1.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "In Bauchlage mit langsam zurückgezogener Sonde lässt sich die Fistel oft darstellen, ein negatives Ergebnis schließt sie nicht aus."
+    },
+    {
+      "katalog_id": "endo-tracheoskopie",
+      "befund": "Fistelöffnung in der Pars membranacea auf Höhe Th1.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Sicherster Nachweis und gleichzeitige Markierung (Sondierung) vor der Operation."
+    },
+    {
+      "katalog_id": "bild-roe-thorax",
+      "befund": "Infiltrat rechter Oberlappen.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Pneumonie."
+    },
+    {
+      "katalog_id": "lab-crp",
+      "wert": 36,
+      "bewertung": "sinnvoll",
+      "begruendung": "Infektaktivität."
+    },
+    {
+      "katalog_id": "dia-echo",
+      "befund": "Unauffällig.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Begleitfehlbildungen vor der Operation."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Gastroösophagealer Reflux mit Aspiration",
+      "spricht_dagegen": "Husten beim Schlucken selbst, Bronchoskopie zeigt Fistel."
+    },
+    {
+      "name": "Schluckstörung",
+      "spricht_dagegen": "Neurologisch unauffällig, Fistelnachweis."
+    },
+    {
+      "name": "Laryngotracheoösophageale Spalte",
+      "spricht_dagegen": "Fistel statt Spalte."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-fistelverschluss",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Operativer Verschluss, meist über einen zervikalen Zugang nach bronchoskopischer Markierung."
+    },
+    {
+      "katalog_id": "med-amoxclav-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Aspirationspneumonie behandeln."
+    },
+    {
+      "katalog_id": "ein-magensonde",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bis zur Operation Ernährung über Sonde reduziert Aspirationen."
+    },
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Aufklärung über Recurrensparese als Operationsrisiko."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Weitere Aspirationen schädigen die Lunge."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Späte Diagnose",
+      "warum": "Die H-Fistel wird oft erst nach Monaten erkannt, weil die Speiseröhre durchgängig ist."
+    },
+    {
+      "hinweis": "Negativer Breischluck",
+      "warum": "Schließt die Fistel nicht aus; Bronchoskopie."
+    }
+  ],
+  "musterloesung": "Ein 5 Monate alter Säugling hustet bei jedem Trinken, wird zyanotisch, hat einen geblähten Bauch und rezidivierende Oberlappenpneumonien rechts. Die Tracheobronchoskopie zeigt eine isolierte tracheoösophageale H-Fistel. Therapie: Antibiose, Sondenernährung bis zur Operation und operativer Fistelverschluss.",
+  "merksatz": "Husten bei jedem Trinken und wiederkehrende Pneumonien: an die H-Fistel denken – Bronchoskopie.",
+  "quellen": [
+    {
+      "titel": "Krishnan U et al. ESPGHAN-NASPGHAN guidelines for the evaluation and treatment of gastrointestinal and nutritional complications in children with esophageal atresia–tracheoesophageal fistula. J Pediatr Gastroenterol Nutr 2016;63:550–570",
+      "herausgeber": "ESPGHAN, NASPGHAN",
+      "jahr": 2016,
+      "url": "https://doi.org/10.1097/MPG.0000000000001401"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -1,0 +1,189 @@
+{
+  "schema": 1,
+  "id": "intelligenzminderung-3",
+  "kurztitel": "Säugling mit Entwicklungsrückschritt und Beugekrämpfen",
+  "krankheitsname": "Tuberöse-Sklerose-Komplex mit BNS-Anfällen (West-Syndrom) und drohender Intelligenzminderung",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Neuropädiatrie",
+    "Pädiatrie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 0,
+    "geschlecht": "w",
+    "gewicht_kg": 7.4,
+    "setting": "Neuropädiatrische Station",
+    "vorstellung": "Ein 6 Monate altes Mädchen hat seit einer Woche Serien von kurzen Beugekrämpfen nach dem Aufwachen. Es lächelt nicht mehr und greift kaum noch nach Spielzeug.",
+    "leitsymptome": [
+      "Anfallsserien",
+      "Entwicklungsrückschritt"
+    ],
+    "vitalwerte": {
+      "RR": "84/48 mmHg",
+      "HF": "126/min",
+      "AF": "34/min",
+      "SpO2": "99 %",
+      "Temp": "36,8 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Serien von 10–20 Beugungen von Kopf, Rumpf und Armen, mehrmals täglich.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Pränatal Rhabdomyome im Herzen beschrieben.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Keine Epilepsie bekannt."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Mehrere weiße, blattförmige depigmentierte Flecken an Rumpf und Beinen (Woodlicht).",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Reduzierter Blickkontakt, Hypotonie, keine Paresen.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-herz",
+      "befund": "Unauffällig."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-eeg",
+      "befund": "Hypsarrhythmie.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Hypsarrhythmie bestätigt das West-Syndrom."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Multiple kortikale Tubera, subependymale Knoten.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Kortikale Tubera und subependymale Knoten."
+    },
+    {
+      "katalog_id": "dia-echo",
+      "befund": "Zwei kleine Rhabdomyome ohne Obstruktion.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Rhabdomyome."
+    },
+    {
+      "katalog_id": "gen-gezielt",
+      "befund": "Pathogene TSC2-Variante.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "TSC1/TSC2 sichern und für die Familie beraten."
+    },
+    {
+      "katalog_id": "bild-sono-nieren",
+      "befund": "Einzelne kleine Nierenzysten.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Angiomyolipome und Zysten."
+    },
+    {
+      "katalog_id": "dia-lumbalpunktion",
+      "befund": "Nicht indiziert.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Kein Hinweis auf Infektion."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Benigne Myoklonien des Säuglings",
+      "spricht_dagegen": "Entwicklungsrückschritt und Hypsarrhythmie."
+    },
+    {
+      "name": "Koliken bzw. Reflux",
+      "spricht_dagegen": "Serienartige Anfälle mit EEG-Korrelat."
+    },
+    {
+      "name": "Neurofibromatose Typ 1",
+      "spricht_dagegen": "Depigmentierte statt Café-au-lait-Flecken, Tubera."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-vigabatrin",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Mittel der ersten Wahl bei BNS-Anfällen durch tuberöse Sklerose; rascher Beginn verbessert die kognitive Prognose."
+    },
+    {
+      "katalog_id": "allg-fruehfoerderung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Frühförderung."
+    },
+    {
+      "katalog_id": "allg-humangenetik",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Elternuntersuchung, autosomal-dominant, häufig Neumutation."
+    },
+    {
+      "katalog_id": "med-everolimus",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei therapierefraktärer Epilepsie oder wachsenden Tumoren."
+    },
+    {
+      "katalog_id": "allg-nachsorge",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Regelmäßige Kontrollen von Entwicklung, Augen, Nieren und Herz nach Leitlinie."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Jede Woche unbehandelter Hypsarrhythmie verschlechtert die Entwicklung."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Augenhintergrund",
+      "warum": "Retinale Hamartome kontrollieren; unter Vigabatrin Gesichtsfeld beachten."
+    },
+    {
+      "hinweis": "Häufige Ursache",
+      "warum": "Viele Kinder mit tuberöser Sklerose entwickeln Epilepsie und Intelligenzminderung."
+    }
+  ],
+  "musterloesung": "Ein 6 Monate alter Säugling mit pränatalen Herzrhabdomyomen hat BNS-Anfallsserien, Entwicklungsrückschritt und depigmentierte Hautflecken. EEG mit Hypsarrhythmie, MRT mit Tubera und subependymalen Knoten, TSC2-Variante: Tuberöse-Sklerose-Komplex mit West-Syndrom. Therapie: sofort Vigabatrin, Frühförderung, genetische Beratung und Organkontrollen, bei Refraktärität Everolimus.",
+  "merksatz": "BNS-Anfälle plus weiße Flecken: tuberöse Sklerose – sofort Vigabatrin, um die Intelligenz zu schützen.",
+  "quellen": [
+    {
+      "titel": "S2k-Praxisleitlinie Intelligenzminderung (AWMF 028-042)",
+      "herausgeber": "DGKJP",
+      "jahr": 2021,
+      "url": "https://register.awmf.org/de/leitlinien/detail/028-042"
+    }
+  ],
+  "stand": "2026-12"
+}

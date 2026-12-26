@@ -1,0 +1,208 @@
+{
+  "schema": 1,
+  "id": "hirschsprung-3",
+  "kurztitel": "Säugling mit Hirschsprung-Diagnose hat Fieber und stinkenden Durchfall",
+  "krankheitsname": "Hirschsprung-assoziierte Enterokolitis",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Kinderchirurgie",
+    "Pädiatrie",
+    "Intensivmedizin"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 0,
+    "geschlecht": "m",
+    "gewicht_kg": 4.8,
+    "setting": "Kinder-Notaufnahme",
+    "vorstellung": "Ein 6 Wochen alter Junge mit Trisomie 21 und biopsiegesichertem Morbus Hirschsprung, der auf die Operation wartet, hat seit gestern Fieber, wässrig-explosiven, übelriechenden Durchfall und einen prall geblähten Bauch. Er trinkt kaum.",
+    "leitsymptome": [
+      "Fieber",
+      "explosive Durchfälle",
+      "Distension"
+    ],
+    "vitalwerte": {
+      "RR": "68/34 mmHg",
+      "HF": "186/min",
+      "AF": "58/min",
+      "SpO2": "96 %",
+      "Temp": "39,1 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Seit zwei Tagen zu Hause keine Darmspülungen gemacht.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Trisomie 21, Morbus Hirschsprung seit 3 Wochen bekannt.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Prall gebläht, druckschmerzhaft, nach Spülung Entleerung von reichlich übelriechendem, flüssigem Stuhl und Gas.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Lethargisch, Rekapillarisierung 3 s, eingesunkene Fontanelle.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-roe-abdomen",
+      "befund": "Massiv distendiertes Kolon, keine freie Luft.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Darmdistension, Pneumatosis, freie Luft."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 13.0,
+        "p-leuko": 24.0,
+        "p-thrombo": 420
+      },
+      "bewertung": "obligat",
+      "begruendung": "Infektzeichen."
+    },
+    {
+      "katalog_id": "lab-crp",
+      "wert": 126,
+      "bewertung": "obligat",
+      "begruendung": "Entzündung."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 131,
+        "p-k": 3.0,
+        "p-cl": 98
+      },
+      "bewertung": "obligat",
+      "begruendung": "Durchfall und Dehydratation."
+    },
+    {
+      "katalog_id": "lab-blutkultur",
+      "befund": "Escherichia coli.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Sepsis."
+    },
+    {
+      "katalog_id": "lab-bga-venoes",
+      "werte": {
+        "p-ph": 7.26,
+        "p-pco2v": 36,
+        "p-hco3": 16,
+        "p-be": -10,
+        "p-laktat": 3.8,
+        "p-k": 3.0
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Azidose."
+    },
+    {
+      "katalog_id": "bild-kontrasteinlauf",
+      "befund": "Nicht durchgeführt.",
+      "bewertung": "kontraindiziert",
+      "begruendung": "In der akuten Enterokolitis Perforationsgefahr."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Infektiöse Gastroenteritis",
+      "spricht_dagegen": "Bekannter Hirschsprung mit massiver Distension."
+    },
+    {
+      "name": "Nekrotisierende Enterokolitis",
+      "spricht_dagegen": "Reifgeborener, keine Pneumatosis intestinalis."
+    },
+    {
+      "name": "Volvulus",
+      "spricht_dagegen": "Distales Kolon distendiert, Entleerung nach Spülung."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-darmspuelung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Rektale Dekompression und Spülungen mehrmals täglich."
+    },
+    {
+      "katalog_id": "med-metronidazol-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Breite Antibiose mit Anaerobierwirkung."
+    },
+    {
+      "katalog_id": "med-piptazo-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kombinationspartner bei Sepsis."
+    },
+    {
+      "katalog_id": "med-balanciert-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "10–20 ml/kg Bolus",
+      "begruendung": "Volumentherapie und Elektrolytausgleich."
+    },
+    {
+      "katalog_id": "allg-nahrungskarenz",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nahrungspause mit Magensonde."
+    },
+    {
+      "katalog_id": "ein-enterostoma",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei fehlendem Ansprechen auf Dekompression entlastendes Stoma."
+    },
+    {
+      "katalog_id": "med-loperamid",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Motilitätshemmer können ein toxisches Megakolon auslösen."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Hohe Letalität",
+      "warum": "Die Enterokolitis ist die häufigste Todesursache beim Morbus Hirschsprung."
+    },
+    {
+      "hinweis": "Risikofaktor Trisomie 21",
+      "warum": "Kinder mit Trisomie 21 haben ein erhöhtes Enterokolitisrisiko."
+    }
+  ],
+  "musterloesung": "Ein Säugling mit Trisomie 21 und bekanntem Morbus Hirschsprung hat nach Unterbrechung der Spülungen Fieber, explosive übelriechende Durchfälle, massive Distension, Hyponatriämie, Hypokaliämie, Laktatazidose und eine E.-coli-Bakteriämie: Hirschsprung-assoziierte Enterokolitis mit Sepsis. Therapie: Dekompression und Spülungen, Antibiose mit Metronidazol plus Breitspektrum, Volumen- und Elektrolytausgleich, Nahrungspause; bei Versagen Stoma; kein Kontrasteinlauf und keine Motilitätshemmer.",
+  "merksatz": "Hirschsprung mit Fieber und Durchfall: Enterokolitis – spülen, Antibiotika, Volumen.",
+  "quellen": [
+    {
+      "titel": "Kyrklund K et al. ERNICA guidelines for the management of rectosigmoid Hirschsprung’s disease. Orphanet J Rare Dis 2020;15:164",
+      "herausgeber": "ERNICA",
+      "jahr": 2020,
+      "url": "https://doi.org/10.1186/s13023-020-01362-3"
+    }
+  ],
+  "stand": "2026-12"
+}

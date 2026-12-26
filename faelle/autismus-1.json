@@ -1,0 +1,182 @@
+{
+  "schema": 1,
+  "id": "autismus-1",
+  "kurztitel": "Zweieinhalbjähriger spricht nicht und zeigt nicht auf Dinge",
+  "krankheitsname": "Frühkindlicher Autismus",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Pädiatrie",
+    "Kinder- und Jugendpsychiatrie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 2,
+    "geschlecht": "m",
+    "gewicht_kg": 13,
+    "setting": "Kinderarztpraxis",
+    "vorstellung": "Bei der U7a fällt ein Junge auf, der kaum Blickkontakt hält, nicht auf seinen Namen reagiert, keine Wörter spricht und nicht auf Dinge zeigt. Er reiht stundenlang Autos auf und wird wütend, wenn man die Reihe stört.",
+    "leitsymptome": [
+      "fehlende Sprache",
+      "eingeschränkter Blickkontakt",
+      "repetitives Spiel"
+    ],
+    "vitalwerte": {
+      "RR": "94/58 mmHg",
+      "HF": "102/min",
+      "AF": "24/min",
+      "SpO2": "99 %",
+      "Temp": "36,7 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Kein soziales Lächeln mehr seit dem ersten Geburtstag, kein Als-ob-Spiel, flattert mit den Händen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Neugeborenen-Hörscreening unauffällig, motorische Entwicklung altersgerecht.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Cousin mit Autismus."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Kein Blickkontakt, keine Reaktion auf Namen, Handflattern, Motorik regelrecht.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Keine Café-au-lait-Flecken, keine depigmentierten Flecken.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "test-mchat",
+      "befund": "Hohes Risiko.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Screening bestätigt den Verdacht."
+    },
+    {
+      "katalog_id": "dia-bera",
+      "befund": "Normalhörig.",
+      "bewertung": "obligat",
+      "begruendung": "Hörstörung als Ursache fehlender Sprache ausschließen."
+    },
+    {
+      "katalog_id": "test-autismus",
+      "befund": "Kriterien für Autismus-Spektrum-Störung erfüllt.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Diagnostik durch erfahrene Untersucher mit standardisierten Verfahren."
+    },
+    {
+      "katalog_id": "test-entwicklung",
+      "befund": "Sprache deutlich verzögert, nonverbale Fähigkeiten im unteren Durchschnitt.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Kognitives und sprachliches Niveau einschätzen."
+    },
+    {
+      "katalog_id": "gen-array",
+      "befund": "Unauffällig.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Genetische Basisdiagnostik bei ASS mit Entwicklungsverzögerung (Array, Fragiles-X)."
+    },
+    {
+      "katalog_id": "dia-eeg",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne Anfälle oder Regression nicht routinemäßig."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Hörstörung",
+      "spricht_dagegen": "Normale Hirnstammaudiometrie."
+    },
+    {
+      "name": "Umschriebene Sprachentwicklungsstörung",
+      "spricht_dagegen": "Sozialkommunikative Defizite und repetitives Verhalten."
+    },
+    {
+      "name": "Intelligenzminderung",
+      "spricht_dagegen": "Nonverbale Fähigkeiten im unteren Durchschnitt; Kernsymptome sind sozial."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-elterntraining",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Frühe, intensive autismusspezifische Intervention unter Einbezug der Eltern."
+    },
+    {
+      "katalog_id": "allg-fruehfoerderung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Logopädie und Ergotherapie."
+    },
+    {
+      "katalog_id": "allg-spz",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Langfristige interdisziplinäre Betreuung."
+    },
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Aufklärung, Selbsthilfe, Pflegegrad und Eingliederungshilfe."
+    },
+    {
+      "katalog_id": "med-antipsychotikum-po",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Keine Medikamente gegen Kernsymptome; Antipsychotika nur bei schwerer Aggression oder Selbstverletzung."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Früh erkennen",
+      "warum": "Frühe Intervention verbessert Kommunikation und Anpassung."
+    },
+    {
+      "hinweis": "Keine Impfursache",
+      "warum": "Impfungen verursachen keinen Autismus."
+    }
+  ],
+  "musterloesung": "Ein 2,5-jähriger Junge spricht nicht, zeigt nicht, reagiert nicht auf seinen Namen, meidet Blickkontakt und spielt repetitiv. Hörstörung ausgeschlossen, standardisierte Diagnostik bestätigt eine Autismus-Spektrum-Störung (frühkindlicher Autismus). Therapie: frühe autismusspezifische Intervention mit Elterntraining, Logopädie und Ergotherapie, interdisziplinäre Betreuung; keine Medikamente gegen Kernsymptome.",
+  "merksatz": "Kein Zeigen, kein Blickkontakt, keine Wörter: Hören prüfen und früh autismusspezifisch fördern.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Autismus-Spektrum-Störungen im Kindes-, Jugend- und Erwachsenenalter, Teil 1: Diagnostik (AWMF 028-018)",
+      "herausgeber": "DGKJP, DGPPN",
+      "jahr": 2016,
+      "url": "https://register.awmf.org/de/leitlinien/detail/028-018"
+    },
+    {
+      "titel": "S3-Leitlinie Autismus-Spektrum-Störungen im Kindes-, Jugend- und Erwachsenenalter, Teil 2: Therapie (AWMF 028-047)",
+      "herausgeber": "DGKJP, DGPPN",
+      "jahr": 2021,
+      "url": "https://register.awmf.org/de/leitlinien/detail/028-047"
+    }
+  ],
+  "stand": "2026-12"
+}

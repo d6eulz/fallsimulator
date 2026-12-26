@@ -1,0 +1,196 @@
+{
+  "schema": 1,
+  "id": "trisomie-21-3",
+  "kurztitel": "Neugeborenes mit Down-Syndrom erbricht grün",
+  "krankheitsname": "Duodenalatresie bei Trisomie 21 mit atrioventrikulärem Septumdefekt",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Neonatologie",
+    "Kinderchirurgie",
+    "Kinderkardiologie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 0,
+    "geschlecht": "w",
+    "gewicht_kg": 2.7,
+    "setting": "Neonatologische Intensivstation",
+    "vorstellung": "Ein reifgeborenes Mädchen mit pränatal bekannter Trisomie 21 erbricht seit den ersten Mahlzeiten wiederholt galliges Sekret. In der Schwangerschaft bestand ein Polyhydramnion.",
+    "leitsymptome": [
+      "galliges Erbrechen",
+      "Trinkschwäche"
+    ],
+    "vitalwerte": {
+      "RR": "60/36 mmHg",
+      "HF": "158/min",
+      "AF": "56/min",
+      "SpO2": "94 %",
+      "Temp": "36,8 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Erbrechen nach jeder Mahlzeit, Oberbauch vorgewölbt, Mekonium abgesetzt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Pränatal Trisomie 21 und Herzfehler bekannt.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Oberbauch gebläht, Unterbauch eingesunken.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-herz",
+      "befund": "Systolikum 3/6, Tachypnoe.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Typische Stigmata der Trisomie 21, leicht exsikkiert.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-roe-abdomen",
+      "befund": "Double-Bubble, keine Luft im übrigen Darm.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Double-Bubble-Zeichen ohne distale Luft beweist die Duodenalatresie."
+    },
+    {
+      "katalog_id": "dia-echo",
+      "befund": "Kompletter atrioventrikulärer Septumdefekt mit Links-rechts-Shunt.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Herzfehler vor der Narkose klären."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 133,
+        "p-k": 3.3,
+        "p-cl": 92
+      },
+      "bewertung": "obligat",
+      "begruendung": "Erbrechen führt zu Elektrolytverschiebungen."
+    },
+    {
+      "katalog_id": "lab-bga-venoes",
+      "werte": {
+        "p-ph": 7.48,
+        "p-pco2v": 46,
+        "p-hco3": 30,
+        "p-be": 6,
+        "p-laktat": 1.4,
+        "p-k": 3.3
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Metabolische Alkalose."
+    },
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 52,
+      "bewertung": "sinnvoll",
+      "begruendung": "Hypoglykämie bei Nahrungskarenz."
+    },
+    {
+      "katalog_id": "bild-kontrasteinlauf",
+      "befund": "Mikrokolon.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei eindeutigem Double-Bubble ohne distale Luft nicht nötig."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Malrotation mit Volvulus",
+      "spricht_dagegen": "Komplett fehlende distale Luft; bei Teilverschluss muss ein Volvulus notfallmäßig ausgeschlossen werden."
+    },
+    {
+      "name": "Pylorusstenose",
+      "spricht_dagegen": "Galliges Erbrechen ab dem ersten Tag, Double-Bubble."
+    },
+    {
+      "name": "Morbus Hirschsprung",
+      "spricht_dagegen": "Mekonium abgesetzt, Obstruktion hoch im Duodenum."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-magensonde",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Entlastung und Aspirationsschutz."
+    },
+    {
+      "katalog_id": "med-glukose5-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Parenterale Flüssigkeit mit Glukose und Elektrolyten."
+    },
+    {
+      "katalog_id": "ein-laparotomie",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Duodeno-Duodenostomie nach Stabilisierung, in Kenntnis des Herzfehlers."
+    },
+    {
+      "katalog_id": "ein-herzop",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Korrektur des AVSD im Alter von etwa 3–6 Monaten, früher bei Herzinsuffizienz."
+    },
+    {
+      "katalog_id": "med-furosemid-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Zeichen der Herzinsuffizienz."
+    },
+    {
+      "katalog_id": "allg-ernaehrung-enteral",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Enterale Ernährung vor der Operation ist bei kompletter Obstruktion nicht möglich."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Assoziationen",
+      "warum": "Etwa ein Drittel der Kinder mit Duodenalatresie hat eine Trisomie 21; Herzfehler sind häufig."
+    },
+    {
+      "hinweis": "Galliges Erbrechen beim Neugeborenen",
+      "warum": "Immer chirurgischer Notfall bis zum Beweis des Gegenteils."
+    }
+  ],
+  "musterloesung": "Ein Neugeborenes mit Trisomie 21 erbricht galliges Sekret, im Röntgen Double-Bubble ohne distale Luft: Duodenalatresie. Das Echo zeigt einen kompletten AVSD. Therapie: Magensonde, parenterale Flüssigkeit mit Elektrolytausgleich, Duodeno-Duodenostomie nach Stabilisierung und spätere AVSD-Korrektur, bei Herzinsuffizienz Diuretika.",
+  "merksatz": "Double-Bubble beim Neugeborenen mit Trisomie 21: Duodenalatresie – und an den AVSD denken.",
+  "quellen": [
+    {
+      "titel": "S2k-Leitlinie Down-Syndrom im Kindes- und Jugendalter (AWMF 027-051)",
+      "herausgeber": "DGKJ",
+      "jahr": 2016,
+      "url": "https://register.awmf.org/de/leitlinien/detail/027-051"
+    }
+  ],
+  "stand": "2026-12"
+}

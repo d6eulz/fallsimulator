@@ -1,0 +1,203 @@
+{
+  "schema": 1,
+  "id": "herzfehler-zyanotisch-2",
+  "kurztitel": "Junge Frau mit Herzfehler seit der Kindheit möchte schwanger werden",
+  "krankheitsname": "Eisenmenger-Syndrom bei nicht korrigiertem Ventrikelseptumdefekt",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Kardiologie",
+    "EMAH-Kardiologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 28,
+    "geschlecht": "w",
+    "gewicht_kg": 54,
+    "setting": "EMAH-Ambulanz",
+    "vorstellung": "Eine 28-jährige Frau mit einem in der Kindheit nicht operierten Herzfehler ist zunehmend kurzatmig und hat blaue Lippen. Sie und ihr Partner wünschen sich ein Kind.",
+    "leitsymptome": [
+      "Belastungsdyspnoe",
+      "Zyanose",
+      "Kinderwunsch"
+    ],
+    "vitalwerte": {
+      "RR": "108/68 mmHg",
+      "HF": "88/min",
+      "AF": "20/min",
+      "SpO2": "84 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Großer VSD, als Kind im Ausland diagnostiziert, keine Operation.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Belastbarkeit 1 Stockwerk, gelegentlich Kopfschmerzen und Schwindel, einmal Hämoptysen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Kombinierte Pille vor Jahren abgesetzt, aktuell keine Verhütung.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Zentrale Zyanose, Trommelschlegelfinger, Uhrglasnägel.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-herz",
+      "befund": "Lauter, betonter zweiter Herzton, kein relevantes Systolikum mehr.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Unauffällig.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-echo",
+      "befund": "Großer perimembranöser VSD mit bidirektionalem, überwiegend Rechts-links-Shunt, systemische Drücke im rechten Ventrikel.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Shuntumkehr und pulmonale Hypertonie."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 20.4,
+        "p-mcv": 76,
+        "p-leuko": 7.0,
+        "p-thrombo": 140
+      },
+      "bewertung": "obligat",
+      "begruendung": "Sekundäre Erythrozytose und Eisenmangel."
+    },
+    {
+      "katalog_id": "lab-ferritin",
+      "wert": 12,
+      "bewertung": "obligat",
+      "begruendung": "Eisenmangel ist bei Zyanose häufig und schädlich."
+    },
+    {
+      "katalog_id": "lab-schwangerschaftstest",
+      "befund": "Negativ.",
+      "bewertung": "obligat",
+      "begruendung": "Vor jeder Beratung und Therapie."
+    },
+    {
+      "katalog_id": "lab-harnsaeure",
+      "wert": 7.8,
+      "bewertung": "sinnvoll",
+      "begruendung": "Hyperurikämie bei Erythrozytose."
+    },
+    {
+      "katalog_id": "lab-ntprobnp",
+      "wert": 820,
+      "bewertung": "sinnvoll",
+      "begruendung": "Prognose und Verlauf."
+    },
+    {
+      "katalog_id": "dia-spirometrie",
+      "befund": "Normal.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Kein Hinweis auf Lungenerkrankung."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Idiopathische pulmonal-arterielle Hypertonie",
+      "spricht_dagegen": "Großer VSD mit Shuntumkehr."
+    },
+    {
+      "name": "Pulmonalstenose mit VSD",
+      "spricht_dagegen": "Kein Ausflusstraktgradient, betonter P2."
+    },
+    {
+      "name": "Chronische Lungenembolie",
+      "spricht_dagegen": "Bekannter Shuntvitium, Echobefund."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-kontrazeption",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Schwangerschaft ist beim Eisenmenger-Syndrom wegen hoher mütterlicher Sterblichkeit kontraindiziert; sichere östrogenfreie Verhütung."
+    },
+    {
+      "katalog_id": "med-pah",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Endothelin-Rezeptorantagonist (Bosentan) verbessert Belastbarkeit; teratogen, daher sichere Verhütung."
+    },
+    {
+      "katalog_id": "med-eisen-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Eisenmangel vorsichtig ausgleichen."
+    },
+    {
+      "katalog_id": "allg-aderlass",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Routineaderlässe verstärken Eisenmangel und Schlaganfallrisiko; nur bei symptomatischer Hyperviskosität."
+    },
+    {
+      "katalog_id": "med-kok",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Östrogene erhöhen das Thromboserisiko bei Zyanose."
+    },
+    {
+      "katalog_id": "ein-herzop",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ein VSD-Verschluss bei Eisenmenger-Physiologie führt zum Rechtsherzversagen."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Schwangerschaft",
+      "warum": "Mütterliche Sterblichkeit sehr hoch; Abbruch muss angeboten werden."
+    },
+    {
+      "hinweis": "Luftfilter",
+      "warum": "Bei i.v.-Zugängen paradoxe Luftembolien vermeiden."
+    }
+  ],
+  "musterloesung": "Eine 28-Jährige mit nie operiertem großem VSD hat Zyanose, Trommelschlegelfinger, Erythrozytose mit Eisenmangel und echokardiographisch einen Rechts-links-Shunt bei systemischer pulmonaler Hypertonie: Eisenmenger-Syndrom. Vorgehen: Beratung, dass eine Schwangerschaft kontraindiziert ist, sichere östrogenfreie Verhütung, Bosentan, vorsichtiger Eisenausgleich; keine Routineaderlässe, kein VSD-Verschluss.",
+  "merksatz": "Eisenmenger: Shuntumkehr ist irreversibel – keine Schwangerschaft, kein Defektverschluss, keine Routineaderlässe.",
+  "quellen": [
+    {
+      "titel": "Baumgartner H et al. 2020 ESC Guidelines for the management of adult congenital heart disease. Eur Heart J 2021;42:563–645",
+      "herausgeber": "ESC",
+      "jahr": 2020,
+      "url": "https://doi.org/10.1093/eurheartj/ehaa554"
+    }
+  ],
+  "stand": "2026-12"
+}

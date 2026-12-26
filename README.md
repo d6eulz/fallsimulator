@@ -74,4 +74,4 @@ Bei Änderungen an `css/` oder `js/` in `index.html` und `sw.js` die Zahl hinter
 - Keine wörtlichen Inhalte aus Vorlesungen, Büchern oder Lernplattformen.
 - Jede fachliche Aussage mit Quelle; neue Fälle immer als `entwurf`, bis sie fachlich durchgesehen sind.
 
-Version 1.1.0
+Version 1.2.0

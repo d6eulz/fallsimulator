@@ -2326,6 +2326,389 @@
     "Ethinylestradiol",
     "Verhütung"
    ]
+  },
+  {
+   "id": "allg-hoergeraet",
+   "name": "Beidohrige Hörgeräteversorgung",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Hörgerät",
+    "Hörhilfe"
+   ]
+  },
+  {
+   "id": "ein-ci",
+   "name": "Cochlea-Implantat",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "CI",
+    "Implantat",
+    "Ertaubung"
+   ]
+  },
+  {
+   "id": "ein-paukenroehrchen",
+   "name": "Paukendrainage (Paukenröhrchen), ggf. mit Adenotomie",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Paukenröhrchen",
+    "Adenotomie",
+    "Parazentese"
+   ]
+  },
+  {
+   "id": "allg-fruehfoerderung",
+   "name": "Frühförderung (Logopädie, Ergo-, Physiotherapie, Heilpädagogik)",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Förderung",
+    "Logopädie",
+    "Frühförderstelle"
+   ]
+  },
+  {
+   "id": "allg-spz",
+   "name": "Betreuung im Sozialpädiatrischen Zentrum",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "SPZ",
+    "interdisziplinär"
+   ]
+  },
+  {
+   "id": "allg-schule",
+   "name": "Schulische Förderung und Nachteilsausgleich",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Förderschule",
+    "Inklusion",
+    "Nachteilsausgleich",
+    "Schulbegleitung"
+   ]
+  },
+  {
+   "id": "allg-jugendhilfe",
+   "name": "Einbindung von Jugendhilfe und Kinderschutz",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Jugendamt",
+    "Kindeswohl",
+    "Hilfe zur Erziehung"
+   ]
+  },
+  {
+   "id": "allg-elterntraining",
+   "name": "Autismusspezifische Frühintervention, Verhaltenstherapie und Elterntraining",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "ABA",
+    "Elterntraining",
+    "Frühintervention",
+    "Autismustherapie"
+   ]
+  },
+  {
+   "id": "med-methylphenidat",
+   "name": "Methylphenidat",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "ADHS",
+    "Stimulanzien",
+    "Ritalin"
+   ]
+  },
+  {
+   "id": "med-valganciclovir",
+   "name": "Valganciclovir",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "CMV",
+    "antiviral",
+    "Ganciclovir"
+   ]
+  },
+  {
+   "id": "med-toxo",
+   "name": "Pyrimethamin, Sulfadiazin und Folinsäure",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Toxoplasmose",
+    "Pyrimethamin",
+    "Sulfadiazin"
+   ]
+  },
+  {
+   "id": "med-pge1",
+   "name": "Prostaglandin E1 (Alprostadil)",
+   "kategorie": "Medikament",
+   "applikationsweg": "i.v.",
+   "suchbegriffe": [
+    "Ductus",
+    "Prostaglandin",
+    "Alprostadil"
+   ]
+  },
+  {
+   "id": "ein-rashkind",
+   "name": "Ballonatrioseptostomie (Rashkind)",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Atrioseptostomie",
+    "Rashkind"
+   ]
+  },
+  {
+   "id": "ein-herzop",
+   "name": "Kardiochirurgische Korrekturoperation",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Herzoperation",
+    "Korrektur",
+    "arterielle Switch-Operation",
+    "Fallot-Korrektur"
+   ]
+  },
+  {
+   "id": "allg-hockstellung",
+   "name": "Knie-Brust-Lagerung und Beruhigung",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Hockstellung",
+    "hypoxämischer Anfall"
+   ]
+  },
+  {
+   "id": "med-pah",
+   "name": "Pulmonal-arterielle Vasodilatatoren (z. B. Bosentan, Sildenafil)",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Endothelin",
+    "Sildenafil",
+    "pulmonale Hypertonie"
+   ]
+  },
+  {
+   "id": "allg-aderlass",
+   "name": "Routinemäßiger Aderlass",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Aderlass",
+    "Hämatokrit"
+   ]
+  },
+  {
+   "id": "allg-kontrazeption",
+   "name": "Beratung zu Kontrazeption und Schwangerschaftsrisiko",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Verhütung",
+    "Schwangerschaft"
+   ]
+  },
+  {
+   "id": "med-tiaprid",
+   "name": "Tiaprid",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Chorea",
+    "Antidopaminerg"
+   ]
+  },
+  {
+   "id": "ein-durchzug",
+   "name": "Transanale endorektale Durchzugsoperation",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Soave",
+    "Swenson",
+    "Durchzug",
+    "Hirschsprung-Operation"
+   ]
+  },
+  {
+   "id": "ein-enterostoma",
+   "name": "Entlastendes Enterostoma",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Stoma",
+    "Kolostomie",
+    "Ileostomie"
+   ]
+  },
+  {
+   "id": "allg-darmspuelung",
+   "name": "Rektale Darmspülungen",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Spülung",
+    "Darmrohr",
+    "Irrigation"
+   ]
+  },
+  {
+   "id": "med-metronidazol-iv",
+   "name": "Metronidazol",
+   "kategorie": "Medikament",
+   "applikationsweg": "i.v.",
+   "suchbegriffe": [
+    "Anaerobier",
+    "Antibiotikum"
+   ]
+  },
+  {
+   "id": "med-loperamid",
+   "name": "Loperamid",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Antidiarrhoikum",
+    "Durchfall"
+   ]
+  },
+  {
+   "id": "ein-oesophagus",
+   "name": "Operative Korrektur mit Fistelverschluss und Ösophagusanastomose",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Ösophagusatresie",
+    "Anastomose",
+    "Fistel"
+   ]
+  },
+  {
+   "id": "ein-fistelverschluss",
+   "name": "Operativer Verschluss einer H-Fistel",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "H-Fistel",
+    "tracheoösophageal"
+   ]
+  },
+  {
+   "id": "ein-bougierung",
+   "name": "Endoskopische Ballondilatation bzw. Bougierung",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Dilatation",
+    "Striktur",
+    "Stenose"
+   ]
+  },
+  {
+   "id": "allg-replogle",
+   "name": "Replogle-Sonde mit Dauerabsaugung, Oberkörperhochlagerung, keine orale Nahrung",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Schlürfsonde",
+    "Absaugung",
+    "Nahrungskarenz"
+   ]
+  },
+  {
+   "id": "ein-gastrostomie",
+   "name": "Gastrostomie",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "PEG",
+    "Ernährungssonde"
+   ]
+  },
+  {
+   "id": "med-calcium-iv",
+   "name": "Calciumglukonat",
+   "kategorie": "Medikament",
+   "applikationsweg": "i.v.",
+   "suchbegriffe": [
+    "Hypokalzämie",
+    "Calcium"
+   ]
+  },
+  {
+   "id": "allg-bestrahlte-ek",
+   "name": "Nur bestrahlte und CMV-negative Blutprodukte",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Bestrahlung",
+    "GvHD",
+    "Blutprodukte"
+   ]
+  },
+  {
+   "id": "allg-lebendimpfung-aufschub",
+   "name": "Lebendimpfungen bis zur Immunprüfung zurückstellen",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Impfung",
+    "MMR",
+    "Immundefekt"
+   ]
+  },
+  {
+   "id": "med-hormonersatz",
+   "name": "Hormonersatztherapie (Östrogen und Gestagen)",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o./transdermal",
+   "suchbegriffe": [
+    "HRT",
+    "Östrogen",
+    "Pubertätsinduktion"
+   ]
+  },
+  {
+   "id": "med-vigabatrin",
+   "name": "Vigabatrin",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "BNS-Anfälle",
+    "West-Syndrom",
+    "Antiepileptikum"
+   ]
+  },
+  {
+   "id": "med-everolimus",
+   "name": "Everolimus",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "mTOR",
+    "Tuberöse Sklerose"
+   ]
+  },
+  {
+   "id": "allg-hygiene",
+   "name": "Hygieneberatung in der Schwangerschaft",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Hygiene",
+    "Prävention",
+    "CMV"
+   ]
+  },
+  {
+   "id": "allg-hoerkontrollen",
+   "name": "Regelmäßige Hör- und Entwicklungskontrollen",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Nachsorge",
+    "Audiologie",
+    "Verlaufskontrolle"
+   ]
+  },
+  {
+   "id": "ein-tonsillektomie",
+   "name": "Adenotonsillektomie",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Tonsillen",
+    "Polypen",
+    "Schlafapnoe"
+   ]
   }
  ]
 }

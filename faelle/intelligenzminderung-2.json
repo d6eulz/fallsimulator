@@ -1,0 +1,178 @@
+{
+  "schema": 1,
+  "id": "intelligenzminderung-2",
+  "kurztitel": "Vierjähriger mit Entwicklungsverzögerung, großen Ohren und Handflattern",
+  "krankheitsname": "Fragiles-X-Syndrom mit mittelgradiger Intelligenzminderung",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Pädiatrie",
+    "Humangenetik",
+    "Neuropädiatrie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 4,
+    "geschlecht": "m",
+    "gewicht_kg": 18,
+    "setting": "Sozialpädiatrisches Zentrum",
+    "vorstellung": "Ein 4-jähriger Junge spricht nur einzelne Wörter, läuft seit 20 Monaten frei und ist sehr unruhig. Er meidet Blickkontakt und flattert mit den Händen.",
+    "leitsymptome": [
+      "globale Entwicklungsverzögerung",
+      "Hyperaktivität",
+      "Handflattern"
+    ],
+    "vitalwerte": {
+      "RR": "96/58 mmHg",
+      "HF": "96/min",
+      "AF": "22/min",
+      "SpO2": "99 %",
+      "Temp": "36,7 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Onkel mütterlicherseits geistig behindert; Großvater mütterlicherseits hat Zittern und Gangstörung seit dem 60. Lebensjahr.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Kein Krampfanfall, normale Schwangerschaft und Geburt.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Langes Gesicht, große abstehende Ohren, Makrozephalie.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Überstreckbare Fingergelenke, weiche Haut.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Muskuläre Hypotonie, keine Paresen.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "test-entwicklung",
+      "befund": "Entwicklungsalter etwa 2 Jahre, globale Verzögerung.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Ausmaß der Entwicklungsstörung."
+    },
+    {
+      "katalog_id": "gen-gezielt",
+      "befund": "FMR1-Vollmutation (über 200 CGG-Repeats) mit Methylierung.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "FMR1-Analyse bei Entwicklungsstörung mit passender Familienanamnese (Array erfasst die Repeat-Expansion nicht)."
+    },
+    {
+      "katalog_id": "dia-bera",
+      "befund": "Normalhörig.",
+      "bewertung": "obligat",
+      "begruendung": "Hörstörung bei Sprachverzögerung ausschließen."
+    },
+    {
+      "katalog_id": "test-autismus",
+      "befund": "Autistische Züge.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Autistische Symptome sind bei Fragilem X häufig."
+    },
+    {
+      "katalog_id": "dia-echo",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne Herzgeräusch nicht routinemäßig im Kleinkindalter."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei gesicherter genetischer Diagnose ohne neurologische Zeichen nicht nötig."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Autismus-Spektrum-Störung",
+      "spricht_dagegen": "Kann als Komorbidität bestehen; Genbefund erklärt das Gesamtbild."
+    },
+    {
+      "name": "Andere syndromale Intelligenzminderung",
+      "spricht_dagegen": "FMR1-Vollmutation."
+    },
+    {
+      "name": "Hörstörung",
+      "spricht_dagegen": "Normalhörig."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-fruehfoerderung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Logopädie, Ergotherapie, Heilpädagogik."
+    },
+    {
+      "katalog_id": "allg-humangenetik",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "X-chromosomale Vererbung: Mutter ist Prämutations- oder Vollmutationsträgerin; Kaskadentestung, Großvater mit FXTAS."
+    },
+    {
+      "katalog_id": "allg-spz",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Langfristige Betreuung, Eingliederungshilfe."
+    },
+    {
+      "katalog_id": "med-methylphenidat",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Im Vorschulalter zunächst verhaltenstherapeutische Maßnahmen."
+    },
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Elternberatung, Selbsthilfe."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Familienmitglieder",
+      "warum": "Prämutationsträgerinnen haben ein Risiko für vorzeitige Ovarialinsuffizienz, Männer für FXTAS."
+    },
+    {
+      "hinweis": "Häufigste erbliche Ursache",
+      "warum": "Fragiles X ist die häufigste vererbte Ursache einer Intelligenzminderung bei Jungen."
+    }
+  ],
+  "musterloesung": "Ein 4-Jähriger mit globaler Entwicklungsverzögerung, langem Gesicht, großen Ohren, überstreckbaren Gelenken und autistischen Zügen hat einen geistig behinderten Onkel und einen Großvater mit Tremor über die mütterliche Linie. Die FMR1-Analyse zeigt eine Vollmutation: Fragiles-X-Syndrom. Vorgehen: Frühförderung, SPZ, humangenetische Beratung mit Kaskadentestung der Familie.",
+  "merksatz": "Junge mit Intelligenzminderung und mütterlicher Familienanamnese: FMR1 testen – das Array erfasst Fragiles X nicht.",
+  "quellen": [
+    {
+      "titel": "S2k-Praxisleitlinie Intelligenzminderung (AWMF 028-042)",
+      "herausgeber": "DGKJP",
+      "jahr": 2021,
+      "url": "https://register.awmf.org/de/leitlinien/detail/028-042"
+    }
+  ],
+  "stand": "2026-12"
+}

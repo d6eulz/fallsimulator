@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "id": "hoerstoerung-3",
+  "kurztitel": "Nach der Hirnhautentzündung reagiert das Kind nicht mehr auf Geräusche",
+  "krankheitsname": "Beidseitige Ertaubung nach Pneumokokkenmeningitis mit drohender Cochleaobliteration",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Pädaudiologie",
+    "HNO",
+    "Pädiatrie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 2,
+    "geschlecht": "w",
+    "gewicht_kg": 12,
+    "setting": "Kinderklinik",
+    "vorstellung": "Ein zweijähriges Mädchen wird nach einer Pneumokokkenmeningitis entlassen. Die Eltern merken, dass es auf Rufen und laute Geräusche nicht mehr reagiert. Vor der Erkrankung sprach es erste Sätze.",
+    "leitsymptome": [
+      "fehlende Reaktion auf Geräusche",
+      "Gangunsicherheit"
+    ],
+    "vitalwerte": {
+      "RR": "94/56 mmHg",
+      "HF": "110/min",
+      "AF": "24/min",
+      "SpO2": "99 %",
+      "Temp": "36,7 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Meningitis vor drei Wochen, mit Antibiotika und Dexamethason behandelt. Seitdem kein Reagieren auf Geräusche, läuft unsicher.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-impfungen",
+      "antwort": "Pneumokokkenimpfung nicht vollständig.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Vorher normale Hör- und Sprachentwicklung."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Breitbeinige Gangunsicherheit (Vestibularisausfall), keine Paresen.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Trommelfelle regelrecht.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-bera",
+      "befund": "Beidseits keine Reizantworten bis 100 dB: Taubheit.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Objektive Hörschwellenbestimmung."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Fehlende Flüssigkeitssignale in der basalen Schneckenwindung beidseits.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Dünnschichtige MRT der Cochlea zeigt eine beginnende Obliteration (Labyrinthitis ossificans)."
+    },
+    {
+      "katalog_id": "dia-tympanometrie",
+      "befund": "Beidseits regelrecht.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Mittelohr unauffällig."
+    },
+    {
+      "katalog_id": "dia-audiometrie",
+      "befund": "Keine Reaktion.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Verhaltensaudiometrie zur Bestätigung."
+    },
+    {
+      "katalog_id": "dia-lumbalpunktion",
+      "befund": "Nicht indiziert.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Meningitis ausbehandelt, keine neuen Zeichen."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Schallleitungsstörung durch Erguss",
+      "spricht_dagegen": "Regelrechte Trommelfelle und Tympanogramme."
+    },
+    {
+      "name": "Zentrale Hörstörung",
+      "spricht_dagegen": "Ausfall von Cochlea und Vestibularorgan, MRT-Befund."
+    },
+    {
+      "name": "Mutismus nach Krankheit",
+      "spricht_dagegen": "Objektiv fehlende Hirnstammantworten."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-ci",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nach Meningitis droht eine rasche Verknöcherung der Cochlea; beidseitige Cochlea-Implantation dringlich, bevor eine Elektrodeninsertion unmöglich wird."
+    },
+    {
+      "katalog_id": "allg-fruehfoerderung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hör- und Sprachtherapie nach Implantation."
+    },
+    {
+      "katalog_id": "allg-physio",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Gleichgewichtstraining bei Vestibularisausfall."
+    },
+    {
+      "katalog_id": "allg-hoergeraet",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Taubheit ohne Nutzen und verzögert die Implantation."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Abwarten auf spontane Erholung riskiert die Obliteration der Cochlea."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Hörtest nach Meningitis",
+      "warum": "Nach bakterieller Meningitis zeitnah Hörprüfung, weil Ertaubung häufig und zeitkritisch ist."
+    },
+    {
+      "hinweis": "Impfungen",
+      "warum": "Pneumokokken- und Hib-Impfung verhindern die meisten bakteriellen Meningitiden."
+    }
+  ],
+  "musterloesung": "Nach einer Pneumokokkenmeningitis ist ein zweijähriges Mädchen beidseits ertaubt und hat einen Vestibularisausfall. Die MRT zeigt eine beginnende Obliteration der Cochlea. Therapie: dringliche beidseitige Cochlea-Implantation, Hör- und Sprachtherapie und Gleichgewichtstraining; keine Hörgeräteversuche, kein Abwarten.",
+  "merksatz": "Ertaubung nach Meningitis ist ein Notfall: Cochlea-Implantat, bevor die Schnecke verknöchert.",
+  "quellen": [
+    {
+      "titel": "S2k-Leitlinie Cochlea-Implantat-Versorgung (AWMF 017-071)",
+      "herausgeber": "DGHNO-KHC",
+      "jahr": 2020,
+      "url": "https://register.awmf.org/de/leitlinien/detail/017-071"
+    },
+    {
+      "titel": "S2k-Leitlinie Periphere Hörstörungen im Kindesalter (AWMF 049-010)",
+      "herausgeber": "DGPP",
+      "jahr": 2013,
+      "url": "https://register.awmf.org/de/leitlinien/detail/049-010"
+    }
+  ],
+  "stand": "2026-12"
+}

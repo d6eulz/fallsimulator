@@ -673,6 +673,59 @@
     "min": 3.9,
     "max": 26.8
    }
+  },
+  {
+   "id": "p-ft4",
+   "name": "fT4",
+   "einheit": "ng/dl",
+   "normal": 1.2,
+   "referenz": {
+    "min": 0.9,
+    "max": 1.7
+   }
+  },
+  {
+   "id": "p-pth",
+   "name": "Parathormon",
+   "einheit": "pg/ml",
+   "normal": 35,
+   "referenz": {
+    "min": 15,
+    "max": 65
+   }
+  },
+  {
+   "id": "p-fsh",
+   "name": "FSH",
+   "einheit": "IE/l",
+   "normal": 6,
+   "referenz": {
+    "min": null,
+    "max": 12
+   },
+   "hinweis": "Referenz zyklusabhängig, Wert für Follikelphase"
+  },
+  {
+   "id": "p-lh",
+   "name": "LH",
+   "einheit": "IE/l",
+   "normal": 5,
+   "referenz": {
+    "min": null,
+    "max": 12
+   },
+   "hinweis": "Referenz zyklusabhängig, Wert für Follikelphase"
+  },
+  {
+   "id": "p-e2",
+   "name": "Östradiol",
+   "einheit": "pg/ml",
+   "normal": 80,
+   "referenz": {
+    "min": 30,
+    "max": 400
+   },
+   "hinweis": "Referenz zyklusabhängig"
   }
  ],
  "eintraege": [
@@ -2082,6 +2135,340 @@
     "Handflächenregel",
     "VKOF",
     "Verbrennungsgrad"
+   ]
+  },
+  {
+   "id": "lab-ft4",
+   "name": "fT4",
+   "kategorie": "Labor",
+   "parameter": [
+    "p-ft4"
+   ],
+   "suchbegriffe": [
+    "Schilddrüse",
+    "Thyroxin"
+   ]
+  },
+  {
+   "id": "lab-pth",
+   "name": "Parathormon",
+   "kategorie": "Labor",
+   "parameter": [
+    "p-pth"
+   ],
+   "suchbegriffe": [
+    "PTH",
+    "Nebenschilddrüse"
+   ]
+  },
+  {
+   "id": "lab-gonadotropine",
+   "name": "FSH, LH und Östradiol",
+   "kategorie": "Labor",
+   "parameter": [
+    "p-fsh",
+    "p-lh",
+    "p-e2"
+   ],
+   "suchbegriffe": [
+    "Hormone",
+    "Ovarialinsuffizienz",
+    "Gonadotropine"
+   ]
+  },
+  {
+   "id": "lab-lymphozyten",
+   "name": "Lymphozytentypisierung (T-, B-, NK-Zellen)",
+   "kategorie": "Labor",
+   "normalbefund": "Regelrechte Lymphozytensubpopulationen.",
+   "suchbegriffe": [
+    "Immunstatus",
+    "CD4",
+    "T-Zellen",
+    "Immundefekt"
+   ]
+  },
+  {
+   "id": "lab-cmv-pcr",
+   "name": "CMV-PCR aus Urin oder Speichel",
+   "kategorie": "Mikrobiologie",
+   "normalbefund": "Negativ.",
+   "suchbegriffe": [
+    "Zytomegalie",
+    "CMV",
+    "konnatal"
+   ]
+  },
+  {
+   "id": "lab-torch",
+   "name": "Serologie auf konnatale Infektionen (Toxoplasmose, Röteln, CMV, Lues)",
+   "kategorie": "Mikrobiologie",
+   "normalbefund": "Kein Hinweis auf frische Infektion.",
+   "suchbegriffe": [
+    "TORCH",
+    "IgM",
+    "Avidität",
+    "Lues"
+   ]
+  },
+  {
+   "id": "dia-oae",
+   "name": "Otoakustische Emissionen (TEOAE)",
+   "kategorie": "EKG und Funktion",
+   "normalbefund": "Beidseits nachweisbar (pass).",
+   "suchbegriffe": [
+    "Hörscreening",
+    "OAE",
+    "Neugeborenen-Hörscreening"
+   ]
+  },
+  {
+   "id": "dia-bera",
+   "name": "Hirnstammaudiometrie (AABR bzw. BERA)",
+   "kategorie": "EKG und Funktion",
+   "normalbefund": "Hörschwelle beidseits im Normbereich.",
+   "suchbegriffe": [
+    "BERA",
+    "AABR",
+    "Hirnstamm",
+    "Hörschwelle"
+   ]
+  },
+  {
+   "id": "dia-tympanometrie",
+   "name": "Tympanometrie",
+   "kategorie": "EKG und Funktion",
+   "normalbefund": "Beidseits Typ A.",
+   "suchbegriffe": [
+    "Impedanz",
+    "Paukenerguss",
+    "Mittelohr"
+   ]
+  },
+  {
+   "id": "dia-pulsoxy",
+   "name": "Pulsoxymetrie prä- und postduktal",
+   "kategorie": "EKG und Funktion",
+   "normalbefund": "Beide Werte ab 96 %, Differenz unter 3 %.",
+   "suchbegriffe": [
+    "Screening",
+    "Sättigung",
+    "Herzfehler"
+   ]
+  },
+  {
+   "id": "dia-polysomnographie",
+   "name": "Polysomnographie",
+   "kategorie": "EKG und Funktion",
+   "normalbefund": "Kein Hinweis auf schlafbezogene Atmungsstörung.",
+   "suchbegriffe": [
+    "Schlaflabor",
+    "Schlafapnoe",
+    "OSAS"
+   ]
+  },
+  {
+   "id": "bild-roe-abdomen",
+   "name": "Röntgen-Abdomen (Übersicht)",
+   "kategorie": "Bildgebung",
+   "normalbefund": "Regelrechte Luftverteilung, keine Spiegel, keine freie Luft.",
+   "suchbegriffe": [
+    "Abdomenübersicht",
+    "Double bubble",
+    "Ileus"
+   ]
+  },
+  {
+   "id": "bild-kontrasteinlauf",
+   "name": "Kontrastmitteleinlauf",
+   "kategorie": "Bildgebung",
+   "normalbefund": "Regelrechtes Kolon ohne Kalibersprung.",
+   "suchbegriffe": [
+    "Kolonkontrast",
+    "Einlauf",
+    "Übergangszone"
+   ]
+  },
+  {
+   "id": "bild-oesophagogramm",
+   "name": "Ösophagusbreischluck bzw. Kontrastdarstellung des Ösophagus",
+   "kategorie": "Bildgebung",
+   "normalbefund": "Regelrechte Passage ohne Stenose oder Fistel.",
+   "suchbegriffe": [
+    "Breischluck",
+    "Kontrast",
+    "Fistel",
+    "Stenose"
+   ]
+  },
+  {
+   "id": "bild-roe-magensonde",
+   "name": "Röntgen mit liegender Magensonde (Babygramm)",
+   "kategorie": "Bildgebung",
+   "normalbefund": "Magensonde regelrecht im Magen.",
+   "suchbegriffe": [
+    "Babygramm",
+    "Coiled tube",
+    "Sonde"
+   ]
+  },
+  {
+   "id": "bild-sono-schaedel",
+   "name": "Schädelsonographie",
+   "kategorie": "Bildgebung",
+   "normalbefund": "Regelrechte Hirnstrukturen, keine Verkalkungen, Ventrikel normal weit.",
+   "suchbegriffe": [
+    "Fontanelle",
+    "Sonographie",
+    "Neugeborenes"
+   ]
+  },
+  {
+   "id": "bild-sono-nieren",
+   "name": "Nierensonographie",
+   "kategorie": "Bildgebung",
+   "normalbefund": "Beide Nieren regelrecht.",
+   "suchbegriffe": [
+    "Niere",
+    "Harntrakt",
+    "Ultraschall"
+   ]
+  },
+  {
+   "id": "hist-rektumbiopsie",
+   "name": "Rektumsaugbiopsie mit Acetylcholinesterase-Färbung",
+   "kategorie": "Histologie und Genetik",
+   "normalbefund": "Ganglienzellen nachweisbar, keine vermehrten AChE-positiven Nervenfasern.",
+   "suchbegriffe": [
+    "Saugbiopsie",
+    "Ganglienzellen",
+    "AChE"
+   ]
+  },
+  {
+   "id": "dia-manometrie",
+   "name": "Anorektale Manometrie",
+   "kategorie": "EKG und Funktion",
+   "normalbefund": "Rektoanaler Inhibitionsreflex auslösbar.",
+   "suchbegriffe": [
+    "Manometrie",
+    "RAIR",
+    "Sphinkter"
+   ]
+  },
+  {
+   "id": "gen-array",
+   "name": "Chromosomale Microarray-Analyse (bzw. FISH/MLPA)",
+   "kategorie": "Histologie und Genetik",
+   "normalbefund": "Keine pathogene Kopienzahlveränderung.",
+   "suchbegriffe": [
+    "Array-CGH",
+    "Mikrodeletion",
+    "FISH",
+    "MLPA",
+    "CNV"
+   ]
+  },
+  {
+   "id": "gen-gezielt",
+   "name": "Gezielte molekulargenetische Einzelgenuntersuchung",
+   "kategorie": "Histologie und Genetik",
+   "normalbefund": "Kein pathogener Befund.",
+   "suchbegriffe": [
+    "Gentest",
+    "Mutation",
+    "Repeat",
+    "Molekulargenetik"
+   ]
+  },
+  {
+   "id": "test-entwicklung",
+   "name": "Standardisierte Entwicklungsdiagnostik",
+   "kategorie": "Testverfahren",
+   "normalbefund": "Altersgerechte Entwicklung in allen Bereichen.",
+   "suchbegriffe": [
+    "Bayley",
+    "Entwicklungstest",
+    "Meilensteine"
+   ]
+  },
+  {
+   "id": "test-iq",
+   "name": "Standardisierter Intelligenztest",
+   "kategorie": "Testverfahren",
+   "normalbefund": "Intelligenz im Durchschnittsbereich.",
+   "suchbegriffe": [
+    "IQ",
+    "WISC",
+    "Intelligenz",
+    "Psychometrie"
+   ]
+  },
+  {
+   "id": "test-autismus",
+   "name": "Autismusdiagnostik (ADOS-2, ADI-R)",
+   "kategorie": "Testverfahren",
+   "normalbefund": "Kein Hinweis auf Autismus-Spektrum-Störung.",
+   "suchbegriffe": [
+    "ADOS",
+    "ADI-R",
+    "Autismus"
+   ]
+  },
+  {
+   "id": "test-mchat",
+   "name": "Autismus-Screening (M-CHAT)",
+   "kategorie": "Testverfahren",
+   "normalbefund": "Unauffällig.",
+   "suchbegriffe": [
+    "M-CHAT",
+    "Screening",
+    "Autismus"
+   ]
+  },
+  {
+   "id": "test-fasd",
+   "name": "Strukturierte FASD-Diagnostik (Wachstum, Gesicht, ZNS, Alkoholexposition)",
+   "kategorie": "Testverfahren",
+   "normalbefund": "Kriterien nicht erfüllt.",
+   "suchbegriffe": [
+    "FAS",
+    "Lippen-Philtrum-Guide",
+    "Lidspalte",
+    "4-Digit"
+   ]
+  },
+  {
+   "id": "test-sprache",
+   "name": "Sprachentwicklungs- und Sprechdiagnostik",
+   "kategorie": "Testverfahren",
+   "normalbefund": "Altersgerechte Sprachentwicklung.",
+   "suchbegriffe": [
+    "Logopädie",
+    "Sprache",
+    "Nasalität"
+   ]
+  },
+  {
+   "id": "dia-augenkonsil",
+   "name": "Augenärztliche Untersuchung mit Funduskopie",
+   "kategorie": "Sonstige",
+   "normalbefund": "Regelrechter Befund, keine Chorioretinitis.",
+   "suchbegriffe": [
+    "Augenarzt",
+    "Chorioretinitis",
+    "Katarakt"
+   ]
+  },
+  {
+   "id": "endo-tracheoskopie",
+   "name": "Tracheobronchoskopie",
+   "kategorie": "Endoskopie",
+   "normalbefund": "Regelrechte Trachea, keine Fistel.",
+   "suchbegriffe": [
+    "Bronchoskopie",
+    "Fistel",
+    "Trachea"
    ]
   }
  ]

@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "id": "autismus-2",
+  "kurztitel": "Neunjährige ohne Freundinnen, die nur über Pferderassen spricht",
+  "krankheitsname": "Autismus-Spektrum-Störung ohne Sprachentwicklungsstörung mit komorbider Angststörung",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Kinder- und Jugendpsychiatrie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 9,
+    "geschlecht": "w",
+    "gewicht_kg": 29,
+    "setting": "Kinder- und jugendpsychiatrische Ambulanz",
+    "vorstellung": "Eine 9-jährige Schülerin hat keine Freundinnen, spricht ausführlich nur über Pferderassen und hat in der Schule regelmäßig Zusammenbrüche, wenn sich der Stundenplan ändert. Morgens klagt sie über Bauchschmerzen und will nicht zur Schule.",
+    "leitsymptome": [
+      "soziale Schwierigkeiten",
+      "Spezialinteresse",
+      "Schulangst"
+    ],
+    "vitalwerte": {
+      "RR": "102/62 mmHg",
+      "HF": "84/min",
+      "AF": "18/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Sehr gute Sprache und Noten, versteht Ironie nicht, trägt nur bestimmte Kleidung wegen Etiketten, laute Pausen sind unerträglich.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Schon im Kindergarten Einzelgängerin, früher als schüchtern eingeordnet.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Mitschüler hänseln sie."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Formelle Sprache, wenig Mimik, wenig Wechselseitigkeit im Gespräch.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Unauffällig.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "test-autismus",
+      "befund": "Kriterien für ASS erfüllt.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Standardisierte Verfahren mit Fremdanamnese zur frühen Entwicklung; Mädchen kompensieren oft und werden später erkannt."
+    },
+    {
+      "katalog_id": "test-iq",
+      "befund": "IQ 112.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Kognitives Profil."
+    },
+    {
+      "katalog_id": "test-phq9",
+      "befund": "Ausgeprägte Ängste, keine Depression.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Komorbide Angst und Depression erfassen (kindgerechte Instrumente)."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 1.9,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Kein Hinweis auf somatische Ursache."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Soziale Angststörung",
+      "spricht_dagegen": "Spezialinteressen, Reizempfindlichkeit und Probleme mit Veränderungen seit früher Kindheit."
+    },
+    {
+      "name": "ADHS",
+      "spricht_dagegen": "Keine Hyperaktivität oder Impulsivität im Vordergrund."
+    },
+    {
+      "name": "Mobbingreaktion",
+      "spricht_dagegen": "Symptome bestanden schon vorher."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-psychotherapie",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Verhaltenstherapeutisches Training sozialer Fertigkeiten und Behandlung der Angst."
+    },
+    {
+      "katalog_id": "allg-schule",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nachteilsausgleich, Rückzugsmöglichkeiten, Vorankündigung von Änderungen, ggf. Schulbegleitung."
+    },
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Psychoedukation für Eltern und Schule."
+    },
+    {
+      "katalog_id": "med-ssri-po",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Erst bei unzureichendem Ansprechen der Psychotherapie auf eine schwere Angst."
+    },
+    {
+      "katalog_id": "med-methylphenidat",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kein ADHS; Stimulanzien verstärken eher Angst."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Mädchen werden spät diagnostiziert",
+      "warum": "Unauffällige Sprache und Kompensation verschleiern die Symptomatik."
+    },
+    {
+      "hinweis": "Komorbiditäten",
+      "warum": "Angst, Depression und ADHS sind bei ASS häufig."
+    }
+  ],
+  "musterloesung": "Eine 9-Jährige mit sehr guter Sprache und Intelligenz hat seit früher Kindheit Schwierigkeiten in der sozialen Interaktion, ein intensives Spezialinteresse, Reizempfindlichkeit und starre Routinen, dazu Schulangst. Standardisierte Diagnostik bestätigt eine Autismus-Spektrum-Störung ohne Intelligenz- oder Sprachstörung mit komorbider Angst. Therapie: Verhaltenstherapie mit sozialem Kompetenztraining, schulische Anpassungen und Psychoedukation.",
+  "merksatz": "Autismus bei Mädchen wird oft übersehen: gute Sprache schließt ASS nicht aus.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Autismus-Spektrum-Störungen im Kindes-, Jugend- und Erwachsenenalter, Teil 1: Diagnostik (AWMF 028-018)",
+      "herausgeber": "DGKJP, DGPPN",
+      "jahr": 2016,
+      "url": "https://register.awmf.org/de/leitlinien/detail/028-018"
+    },
+    {
+      "titel": "S3-Leitlinie Autismus-Spektrum-Störungen im Kindes-, Jugend- und Erwachsenenalter, Teil 2: Therapie (AWMF 028-047)",
+      "herausgeber": "DGKJP, DGPPN",
+      "jahr": 2021,
+      "url": "https://register.awmf.org/de/leitlinien/detail/028-047"
+    }
+  ],
+  "stand": "2026-12"
+}

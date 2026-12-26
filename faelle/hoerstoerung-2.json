@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "id": "hoerstoerung-2",
+  "kurztitel": "Neugeborenes fällt zweimal im Hörscreening durch",
+  "krankheitsname": "Angeborene beidseitige Schallempfindungsschwerhörigkeit",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Pädaudiologie",
+    "Neonatologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 0,
+    "geschlecht": "w",
+    "gewicht_kg": 3.4,
+    "setting": "Pädaudiologie",
+    "vorstellung": "Ein drei Wochen altes Mädchen wird überwiesen, weil das Neugeborenen-Hörscreening mit otoakustischen Emissionen und das Kontrollscreening mit AABR beidseits auffällig waren. Die Eltern sind verunsichert.",
+    "leitsymptome": [
+      "auffälliges Hörscreening"
+    ],
+    "vitalwerte": {
+      "RR": "64/38 mmHg",
+      "HF": "142/min",
+      "AF": "44/min",
+      "SpO2": "99 %",
+      "Temp": "36,9 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Ein Onkel väterlicherseits trägt seit der Kindheit Hörgeräte.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Termingeborenes, unauffällige Schwangerschaft, keine Infektion bekannt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine ototoxischen Medikamente in der Neonatalzeit."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Ohrmuscheln und Gehörgänge regelrecht, keine Fehlbildungen, keine Pigmentstörungen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Gesundes Neugeborenes, gutes Gedeihen."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-bera",
+      "befund": "Hörschwelle beidseits bei 70 dB, Innenohrschwerhörigkeit.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Konfirmationsdiagnostik mit frequenzspezifischer Hirnstammaudiometrie bis zum Alter von 3 Monaten."
+    },
+    {
+      "katalog_id": "dia-tympanometrie",
+      "befund": "Beidseits regelrecht.",
+      "bewertung": "obligat",
+      "begruendung": "Mittelohrerguss als Ursache ausschließen (1000-Hz-Sonde)."
+    },
+    {
+      "katalog_id": "lab-cmv-pcr",
+      "befund": "Negativ.",
+      "bewertung": "obligat",
+      "begruendung": "Konnatale CMV-Infektion ist die häufigste nicht-genetische Ursache; Nachweis nur in den ersten drei Lebenswochen beweisend."
+    },
+    {
+      "katalog_id": "gen-gezielt",
+      "befund": "Biallelische GJB2-Variante.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Häufigste genetische Ursache: GJB2 (Connexin 26)."
+    },
+    {
+      "katalog_id": "dia-augenkonsil",
+      "befund": "Unauffällig.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Syndromale Ursachen (Usher-Syndrom) und spätere Sehschärfe sind für hörgeschädigte Kinder wichtig."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bildgebung erst vor Implantatplanung."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Paukenerguss beim Neugeborenen",
+      "spricht_dagegen": "Tympanometrie regelrecht."
+    },
+    {
+      "name": "Konnatale CMV-Infektion",
+      "spricht_dagegen": "PCR negativ."
+    },
+    {
+      "name": "Auditorische Neuropathie",
+      "spricht_dagegen": "Kombination aus OAE und BERA passt zu Haarzellschaden."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-hoergeraet",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hörgeräteversorgung beidseits bis spätestens zum 6. Lebensmonat."
+    },
+    {
+      "katalog_id": "allg-fruehfoerderung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hörgeschädigtenpädagogische Frühförderung."
+    },
+    {
+      "katalog_id": "allg-humangenetik",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Genetische Beratung der Familie."
+    },
+    {
+      "katalog_id": "allg-hoerkontrollen",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Engmaschige pädaudiologische Kontrollen; bei unzureichendem Nutzen CI-Abklärung."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Abwarten bis zum Sprechbeginn verpasst die sensible Phase der Hörbahnreifung."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Zeitplan",
+      "warum": "Screening im 1. Lebensmonat, Diagnose bis zum 3. Monat, Therapiebeginn bis zum 6. Monat."
+    },
+    {
+      "hinweis": "CMV-Fenster",
+      "warum": "Nach der 3. Lebenswoche ist ein positiver Befund nicht mehr sicher konnatal."
+    }
+  ],
+  "musterloesung": "Ein Neugeborenes ist beidseits im OAE- und AABR-Screening auffällig. Die BERA zeigt eine beidseitige Innenohrschwerhörigkeit von 70 dB, CMV-PCR negativ, genetisch GJB2-bedingt. Therapie: beidseitige Hörgeräteversorgung vor dem 6. Lebensmonat, hörgeschädigtenpädagogische Frühförderung, genetische Beratung und engmaschige Kontrollen.",
+  "merksatz": "Auffälliges Hörscreening: Diagnose bis 3 Monate, Versorgung bis 6 Monate – und CMV in den ersten 3 Wochen testen.",
+  "quellen": [
+    {
+      "titel": "S2k-Leitlinie Periphere Hörstörungen im Kindesalter (AWMF 049-010)",
+      "herausgeber": "DGPP",
+      "jahr": 2013,
+      "url": "https://register.awmf.org/de/leitlinien/detail/049-010"
+    }
+  ],
+  "stand": "2026-12"
+}

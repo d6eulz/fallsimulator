@@ -1,0 +1,159 @@
+{
+  "schema": 1,
+  "id": "intelligenzminderung-1",
+  "kurztitel": "Erstklässler kommt im Unterricht nicht mit",
+  "krankheitsname": "Lernbehinderung (grenzwertige Intelligenz)",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Pädiatrie",
+    "Kinder- und Jugendpsychiatrie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 7,
+    "geschlecht": "m",
+    "gewicht_kg": 22,
+    "setting": "Kinderarztpraxis",
+    "vorstellung": "Ein 7-jähriger Junge kommt in der ersten Klasse nicht mit. Er lernt die Buchstaben langsam, kann sich Zahlen schlecht merken und wird zunehmend traurig. Die Lehrerin vermutet ADHS.",
+    "leitsymptome": [
+      "Lernschwierigkeiten",
+      "Traurigkeit"
+    ],
+    "vitalwerte": {
+      "RR": "98/60 mmHg",
+      "HF": "88/min",
+      "AF": "18/min",
+      "SpO2": "99 %",
+      "Temp": "36,7 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Sitzt bei Hausaufgaben lange, ist aber nicht unruhig. Spielt gern Fußball, hat Freunde.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Sprache etwas spät, sonst normale Entwicklung; U-Untersuchungen unauffällig.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Vater mit Schulschwierigkeiten."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Unauffällige Neurologie, keine Dysmorphiezeichen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Hör- und Sehtest unauffällig.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "test-iq",
+      "befund": "Gesamt-IQ 78, gleichmäßiges Profil.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Standardisierte Intelligenztestung zur Einordnung."
+    },
+    {
+      "katalog_id": "dia-audiometrie",
+      "befund": "Normalhörig.",
+      "bewertung": "obligat",
+      "begruendung": "Hörstörung ausschließen."
+    },
+    {
+      "katalog_id": "dia-augenkonsil",
+      "befund": "Regelrecht.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Sehstörung ausschließen."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 2.0,
+      "bewertung": "sinnvoll",
+      "begruendung": "Hypothyreose."
+    },
+    {
+      "katalog_id": "gen-array",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei grenzwertiger Intelligenz ohne Dysmorphie oder Begleitauffälligkeiten nicht routinemäßig."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Umschriebene Lese-Rechtschreib- oder Rechenstörung",
+      "spricht_dagegen": "Gleichmäßig niedriges Profil statt isolierter Schwäche."
+    },
+    {
+      "name": "ADHS",
+      "spricht_dagegen": "Keine Unruhe oder Impulsivität."
+    },
+    {
+      "name": "Leichte Intelligenzminderung",
+      "spricht_dagegen": "IQ über 70."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-schule",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Sonderpädagogischer Förderbedarf im Schwerpunkt Lernen prüfen, individuelle Förderung."
+    },
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Eltern und Schule über Stärken und realistische Ziele aufklären."
+    },
+    {
+      "katalog_id": "allg-spz",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Bedarf interdisziplinäre Begleitung."
+    },
+    {
+      "katalog_id": "med-methylphenidat",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kein ADHS; Stimulanzien verbessern keine Lernbehinderung."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Begriffe",
+      "warum": "IQ 70–84: grenzwertige Intelligenz bzw. Lernbehinderung; unter 70 mit Anpassungsdefiziten: Intelligenzminderung."
+    },
+    {
+      "hinweis": "Sekundäre Probleme",
+      "warum": "Überforderung führt zu Traurigkeit und Verhaltensauffälligkeiten."
+    }
+  ],
+  "musterloesung": "Ein Erstklässler hat globale Lernschwierigkeiten und wird traurig; Hören, Sehen und Schilddrüse sind normal, der IQ liegt mit gleichmäßigem Profil bei 78: Lernbehinderung bei grenzwertiger Intelligenz, kein ADHS. Vorgehen: sonderpädagogische Förderung, Aufklärung von Eltern und Schule, kein Methylphenidat.",
+  "merksatz": "Schulprobleme: erst Hören, Sehen und IQ testen, bevor ADHS diagnostiziert wird.",
+  "quellen": [
+    {
+      "titel": "S2k-Praxisleitlinie Intelligenzminderung (AWMF 028-042)",
+      "herausgeber": "DGKJP",
+      "jahr": 2021,
+      "url": "https://register.awmf.org/de/leitlinien/detail/028-042"
+    }
+  ],
+  "stand": "2026-12"
+}

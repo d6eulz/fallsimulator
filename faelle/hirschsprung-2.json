@@ -1,0 +1,186 @@
+{
+  "schema": 1,
+  "id": "hirschsprung-2",
+  "kurztitel": "Dreijährige ist seit der Geburt verstopft und gedeiht nicht",
+  "krankheitsname": "Morbus Hirschsprung mit Spätdiagnose (kurzes Segment)",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Kinderchirurgie",
+    "Kindergastroenterologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 3,
+    "geschlecht": "w",
+    "gewicht_kg": 11.5,
+    "setting": "Kindergastroenterologische Ambulanz",
+    "vorstellung": "Ein dreijähriges Mädchen hat seit der Geburt Verstopfung, nur alle 5–7 Tage mit Einläufen Stuhlgang und einen dicken Bauch. Es ist zart und isst wenig. Laxanzien helfen kaum.",
+    "leitsymptome": [
+      "chronische Obstipation",
+      "Gedeihstörung",
+      "geblähtes Abdomen"
+    ],
+    "vitalwerte": {
+      "RR": "92/56 mmHg",
+      "HF": "104/min",
+      "AF": "24/min",
+      "SpO2": "99 %",
+      "Temp": "36,7 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Mekonium erst am dritten Lebenstag. Kein Stuhlschmieren, kein Zurückhalten von Stuhl.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Zweimal Fieber mit Durchfall, im Krankenhaus behandelt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Macrogol täglich."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Deutlich gebläht, tastbare Stuhlwalzen im Oberbauch.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Gewicht unter der 3. Perzentile.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-wirbelsaeule",
+      "befund": "Keine Auffälligkeiten über dem Sakrum.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-manometrie",
+      "befund": "Rektoanaler Inhibitionsreflex nicht auslösbar.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Fehlender rektoanaler Inhibitionsreflex spricht für Hirschsprung."
+    },
+    {
+      "katalog_id": "hist-rektumbiopsie",
+      "befund": "Keine Ganglienzellen, AChE-positive Fasern.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Diagnosesicherung."
+    },
+    {
+      "katalog_id": "bild-kontrasteinlauf",
+      "befund": "Übergangszone im distalen Rektum, Megakolon proximal.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Länge des aganglionären Segments."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 2.1,
+      "bewertung": "sinnvoll",
+      "begruendung": "Hypothyreose als Ursache der Obstipation."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 139,
+        "p-k": 4.1,
+        "p-cl": 103
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Hyperkalzämie als Ursache."
+    },
+    {
+      "katalog_id": "bild-mrt-ws",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Kein Hinweis auf spinale Dysraphie."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Funktionelle Obstipation",
+      "spricht_dagegen": "Beginn ab Geburt, verzögertes Mekonium, leeres Rektum, Gedeihstörung, kein Stuhlverhalten."
+    },
+    {
+      "name": "Zöliakie",
+      "spricht_dagegen": "Biopsie sichert Hirschsprung; Serologie ergänzend."
+    },
+    {
+      "name": "Hypothyreose",
+      "spricht_dagegen": "TSH normal."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-durchzug",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Resektion des aganglionären Segments mit Durchzugsoperation."
+    },
+    {
+      "katalog_id": "allg-darmspuelung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Präoperativ Entleerung des Megakolons."
+    },
+    {
+      "katalog_id": "allg-ernaehrungsberatung",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Gedeihstörung behandeln."
+    },
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Aufklärung über Enterokolitis und Kontinenz im Verlauf."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Fortführen der Laxanzientherapie verschleppt die Diagnose und erhöht das Enterokolitisrisiko."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Warnzeichen bei Obstipation",
+      "warum": "Beginn in der Neugeborenenzeit, verzögertes Mekonium, Gedeihstörung, Enterokolitis: Hirschsprung abklären."
+    },
+    {
+      "hinweis": "Leeres Rektum",
+      "warum": "Bei funktioneller Obstipation ist das Rektum meist mit Stuhl gefüllt."
+    }
+  ],
+  "musterloesung": "Ein dreijähriges Mädchen hat seit Geburt Obstipation, verzögertes Mekonium, Gedeihstörung und zwei Enterokolitisepisoden. Die Manometrie zeigt keinen rektoanalen Inhibitionsreflex, die Saugbiopsie keine Ganglienzellen: Morbus Hirschsprung mit kurzem Segment. Therapie: Darmentleerung und Durchzugsoperation.",
+  "merksatz": "Obstipation seit Geburt mit Gedeihstörung ist nicht funktionell: Biopsie.",
+  "quellen": [
+    {
+      "titel": "Kyrklund K et al. ERNICA guidelines for the management of rectosigmoid Hirschsprung’s disease. Orphanet J Rare Dis 2020;15:164",
+      "herausgeber": "ERNICA",
+      "jahr": 2020,
+      "url": "https://doi.org/10.1186/s13023-020-01362-3"
+    }
+  ],
+  "stand": "2026-12"
+}

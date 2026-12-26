@@ -1,0 +1,174 @@
+{
+  "schema": 1,
+  "id": "fasd-3",
+  "kurztitel": "Jugendlicher gerät immer wieder in Schwierigkeiten mit der Polizei",
+  "krankheitsname": "Alkoholbedingte entwicklungsneurologische Störung (ARND) ohne Gesichtsmerkmale",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Kinder- und Jugendpsychiatrie",
+    "Sozialpädiatrie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 15,
+    "geschlecht": "m",
+    "gewicht_kg": 58,
+    "setting": "Kinder- und jugendpsychiatrische Ambulanz",
+    "vorstellung": "Ein 15-jähriger Jugendlicher in einer Wohngruppe wird nach mehreren Diebstählen vorgestellt. Er handle impulsiv, verstehe Konsequenzen nicht und lasse sich leicht von anderen anstiften. Mehrere Therapien wegen ADHS und Störung des Sozialverhaltens blieben erfolglos.",
+    "leitsymptome": [
+      "Impulsivität",
+      "Delinquenz",
+      "Schulversagen"
+    ],
+    "vitalwerte": {
+      "RR": "118/72 mmHg",
+      "HF": "76/min",
+      "AF": "16/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Laut Jugendamtsakte bestätigter massiver Alkoholkonsum der Mutter in der Schwangerschaft, Inobhutnahme mit 3 Jahren.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Kann Abläufe nicht planen, Geld nicht verwalten, vergisst Termine. Kein eigener Drogenkonsum.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Methylphenidat mit Teilwirkung."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Keine typischen Gesichtsmerkmale.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Normale Körpergröße und Kopfumfang.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "test-fasd",
+      "befund": "Kriterien für ARND erfüllt.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "ARND: keine Gesichtsmerkmale, aber ZNS-Auffälligkeiten in mindestens drei Bereichen und bestätigte Alkoholexposition."
+    },
+    {
+      "katalog_id": "test-iq",
+      "befund": "IQ 88, schwere Störung von Exekutivfunktion, Gedächtnis und sozialen Fertigkeiten.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Ausführliche neuropsychologische Diagnostik."
+    },
+    {
+      "katalog_id": "lab-drogenscreening",
+      "befund": "Negativ.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Eigenkonsum ausschließen."
+    },
+    {
+      "katalog_id": "gen-array",
+      "befund": "Unauffällig.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Genetische Differenzialdiagnosen."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Für die Diagnose nicht erforderlich."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Primäre Störung des Sozialverhaltens",
+      "spricht_dagegen": "Neuropsychologische Defizite und Alkoholexposition."
+    },
+    {
+      "name": "Primäre ADHS",
+      "spricht_dagegen": "Nur teilweises Ansprechen, breite kognitive Defizite."
+    },
+    {
+      "name": "Substanzinduzierte Störung",
+      "spricht_dagegen": "Drogenscreening negativ."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-jugendhilfe",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hilfeplan mit FASD-spezifischer, enger Struktur und Begleitung bis ins Erwachsenenalter (Eingliederungshilfe, ggf. rechtliche Betreuung)."
+    },
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Schulung der Betreuer: Verhalten ist Folge der Hirnschädigung, Struktur statt Strafe."
+    },
+    {
+      "katalog_id": "allg-schule",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Schulische bzw. berufliche Förderung."
+    },
+    {
+      "katalog_id": "med-methylphenidat",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Fortführen, wenn Teilwirkung besteht."
+    },
+    {
+      "katalog_id": "allg-psychiatrie-stationaer",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Keine akute Gefährdung."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ohne Diagnose und angepasste Hilfen drohen weitere Straftaten, Ausnutzung und Sucht."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Unsichtbare Behinderung",
+      "warum": "Ohne Gesichtsmerkmale wird FASD meist übersehen; die Diagnose entlastet und öffnet Hilfen."
+    },
+    {
+      "hinweis": "Gutachten",
+      "warum": "Im Strafverfahren kann die Diagnose für die Beurteilung der Schuldfähigkeit relevant sein."
+    }
+  ],
+  "musterloesung": "Ein 15-Jähriger mit bestätigter pränataler Alkoholexposition hat keine Gesichtsmerkmale, aber schwere Störungen von Exekutivfunktion, Gedächtnis und sozialem Verständnis und wird wiederholt straffällig: alkoholbedingte entwicklungsneurologische Störung (ARND). Vorgehen: FASD-spezifische Jugendhilfe mit enger Struktur, Schulung der Betreuer, schulische und berufliche Förderung und Fortführung des Methylphenidats.",
+  "merksatz": "FASD ohne Gesichtsmerkmale (ARND): Diagnose nur mit bestätigter Alkoholexposition und ZNS-Defiziten.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Fetale Alkoholspektrumstörungen (AWMF 022-025)",
+      "herausgeber": "GNP, DGKJ",
+      "url": "https://register.awmf.org/de/leitlinien/detail/022-025"
+    }
+  ],
+  "stand": "2026-12"
+}

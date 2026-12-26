@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "id": "triple-x-1",
+  "kurztitel": "Pränataltest zeigt ein zusätzliches X-Chromosom",
+  "krankheitsname": "Pränatal diagnostiziertes Triple-X-Syndrom (47,XXX)",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Gynäkologie",
+    "Humangenetik"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 34,
+    "geschlecht": "w",
+    "gewicht_kg": 66,
+    "setting": "Pränatalmedizinische Sprechstunde",
+    "vorstellung": "Eine 34-jährige Schwangere in der 17. Schwangerschaftswoche erhält nach einem nicht-invasiven Pränataltest den Hinweis auf eine Geschlechtschromosomenabweichung. Sie ist sehr verunsichert und fragt nach den Folgen.",
+    "leitsymptome": [
+      "auffälliger Pränataltest"
+    ],
+    "vitalwerte": {
+      "RR": "116/72 mmHg",
+      "HF": "78/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,7 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Erste Schwangerschaft, unauffälliger Ultraschall.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "NIPT als Selbstzahlerleistung, Ergebnis: erhöhte Wahrscheinlichkeit für 47,XXX.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Keine genetischen Erkrankungen bekannt."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Uterus schwangerschaftsentsprechend.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-sono-tv",
+      "befund": "Unauffällige Feindiagnostik.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Detaillierter Fehlbildungsultraschall."
+    },
+    {
+      "katalog_id": "gen-karyotyp",
+      "befund": "Fruchtwasser: 47,XXX.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Ein NIPT ist ein Screening; die Bestätigung erfolgt invasiv (Amniozentese)."
+    },
+    {
+      "katalog_id": "lab-schwangerschaftstest",
+      "befund": "Positiv.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Schwangerschaft bekannt."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Falsch positiver NIPT",
+      "spricht_dagegen": "Karyotyp bestätigt den Befund."
+    },
+    {
+      "name": "Mosaik 46,XX/47,XXX",
+      "spricht_dagegen": "Karyotyp ohne Mosaik."
+    },
+    {
+      "name": "Turner-Syndrom",
+      "spricht_dagegen": "Zusätzliches statt fehlendes X-Chromosom."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-humangenetik",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ergebnisoffene genetische Beratung nach Gendiagnostikgesetz: meist unauffällige körperliche Entwicklung, Großwuchs, erhöhtes Risiko für Lern- und Sprachprobleme, oft nie diagnostiziert."
+    },
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Psychosoziale Beratung und Kontakt zu Selbsthilfe; Bedenkzeit."
+    },
+    {
+      "katalog_id": "allg-fruehfoerderung",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nach Geburt Entwicklungsbeobachtung und Förderung bei Bedarf."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Die Schwangere ohne Beratung mit dem Befund allein zu lassen, widerspricht dem Gendiagnostikgesetz."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Screening ist keine Diagnose",
+      "warum": "NIPT-Befunde zu Geschlechtschromosomen müssen invasiv bestätigt werden."
+    },
+    {
+      "hinweis": "Gute Prognose",
+      "warum": "Die meisten Frauen mit 47,XXX führen ein selbstständiges Leben."
+    }
+  ],
+  "musterloesung": "Bei einer Schwangeren zeigt ein NIPT den Verdacht auf eine Geschlechtschromosomenabweichung; die Amniozentese bestätigt 47,XXX, der Fehlbildungsultraschall ist unauffällig. Vorgehen: ergebnisoffene genetische und psychosoziale Beratung (meist milde Ausprägung, Großwuchs, Lern- und Sprachrisiko) und Entwicklungsbeobachtung nach der Geburt.",
+  "merksatz": "Triple-X ist meist mild: NIPT invasiv bestätigen und ergebnisoffen beraten.",
+  "quellen": [
+    {
+      "titel": "Tartaglia NR et al. A review of trisomy X (47,XXX). Orphanet J Rare Dis 2010;5:8",
+      "jahr": 2010,
+      "url": "https://doi.org/10.1186/1750-1172-5-8"
+    }
+  ],
+  "stand": "2026-12"
+}

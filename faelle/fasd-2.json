@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "id": "fasd-2",
+  "kurztitel": "Neunjährige kann sich nicht konzentrieren und vergisst alles",
+  "krankheitsname": "Partielles fetales Alkoholsyndrom mit ADHS-Symptomatik",
+  "module": [
+    "kindliche-entwicklung"
+  ],
+  "fachgebiete": [
+    "Pädiatrie",
+    "Kinder- und Jugendpsychiatrie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 9,
+    "geschlecht": "w",
+    "gewicht_kg": 25,
+    "setting": "Kinder- und jugendpsychiatrische Ambulanz",
+    "vorstellung": "Ein 9-jähriges Adoptivmädchen fällt in der Schule durch Unaufmerksamkeit, Impulsivität und Rechenschwäche auf. Es lerne Regeln nicht aus Fehlern und vertraue jedem Fremden.",
+    "leitsymptome": [
+      "Aufmerksamkeitsstörung",
+      "Lernschwierigkeiten",
+      "distanzloses Verhalten"
+    ],
+    "vitalwerte": {
+      "RR": "100/62 mmHg",
+      "HF": "88/min",
+      "AF": "18/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Adoption aus dem Ausland mit 2 Jahren, laut Unterlagen Alkoholkonsum der leiblichen Mutter in der Schwangerschaft.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Rechnen und Planen sehr schwer, Lesen besser, gute Sprache.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Kurze Lidspalten und schmale Oberlippe, Philtrum normal.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Größe auf der 25. Perzentile, Kopfumfang 10. Perzentile.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "test-fasd",
+      "befund": "Kriterien für partielles FAS erfüllt.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Zwei Gesichtsmerkmale, ZNS-Auffälligkeiten in mindestens drei Bereichen und bestätigte Alkoholexposition ergeben ein partielles FAS."
+    },
+    {
+      "katalog_id": "test-iq",
+      "befund": "IQ 82, deutliche Defizite in Exekutivfunktionen, Rechnen und Aufmerksamkeit.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Neuropsychologische Testung von Intelligenz, Exekutivfunktionen und Rechnen."
+    },
+    {
+      "katalog_id": "dia-augenkonsil",
+      "befund": "Leichte Myopie.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Seh- und Augenbefunde sind häufig auffällig."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Für die Diagnose nicht erforderlich."
+    },
+    {
+      "katalog_id": "dia-eeg",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Kein Anfallsverdacht."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Primäre ADHS",
+      "spricht_dagegen": "Gesichtsmerkmale, Exekutivstörung und Alkoholexposition sprechen für FASD."
+    },
+    {
+      "name": "Bindungsstörung",
+      "spricht_dagegen": "Distanzlosigkeit kann beides sein; neuropsychologische Defizite sprechen für FASD."
+    },
+    {
+      "name": "Umschriebene Rechenstörung",
+      "spricht_dagegen": "Defizite in mehreren Bereichen."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-schule",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Strukturierter Unterricht, Nachteilsausgleich, Schulbegleitung."
+    },
+    {
+      "katalog_id": "med-methylphenidat",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei ausgeprägter ADHS-Symptomatik ist Methylphenidat auch bei FASD wirksam."
+    },
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Psychoedukation: Defizite sind hirnorganisch, nicht Absicht."
+    },
+    {
+      "katalog_id": "allg-psychotherapie",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Verhaltenstherapeutische Unterstützung, Schutz vor Ausnutzung."
+    },
+    {
+      "katalog_id": "med-antipsychotikum-po",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ohne schwere Verhaltensstörung nicht indiziert."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "FASD ohne Vollbild",
+      "warum": "Die meisten Betroffenen haben kein Vollbild und werden als ADHS oder Bindungsstörung verkannt."
+    },
+    {
+      "hinweis": "Exekutivfunktionen",
+      "warum": "Normale Intelligenz schließt FASD nicht aus."
+    }
+  ],
+  "musterloesung": "Ein Adoptivmädchen mit bestätigter pränataler Alkoholexposition zeigt zwei typische Gesichtsmerkmale sowie Defizite in Aufmerksamkeit, Exekutivfunktionen und Rechnen bei IQ 82: partielles fetales Alkoholsyndrom. Vorgehen: schulische Unterstützung und Nachteilsausgleich, Psychoedukation, Verhaltenstherapie und bei ausgeprägter ADHS-Symptomatik Methylphenidat.",
+  "merksatz": "pFAS wird oft als ADHS verkannt: nach Alkoholexposition fragen und Exekutivfunktionen testen.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Fetale Alkoholspektrumstörungen (AWMF 022-025)",
+      "herausgeber": "GNP, DGKJ",
+      "url": "https://register.awmf.org/de/leitlinien/detail/022-025"
+    }
+  ],
+  "stand": "2026-12"
+}
