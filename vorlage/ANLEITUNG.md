@@ -202,4 +202,4 @@ Warnungen (zum Beispiel „unbekanntes Feld“) verhindern das Laden nicht.
 
 ## 7. Fälle mit einem anderen Chat erzeugen
 
-Die Datei `vorlage/PROMPT.md` enthält einen fertigen Prompt. Mitgeben: den Prompt, die Dateien `module.json` und `katalog/*.json`, das Krankheitsbild und eigene Lerninhalte. Das Ergebnis ist immer ein `entwurf` und muss vor dem Status `geprueft` fachlich durchgesehen werden.
+Die Datei `vorlage/PROMPT.md` enthält einen fertigen Prompt. Er erzeugt je Krankheitsbild drei Fälle (`-1` leicht, `-2` mittel, `-3` schwer). Mitgeben: den Prompt, die in `PROMPT.md` genannten Dateien, das Krankheitsbild und eigene Lerninhalte. Das Ergebnis ist immer ein `entwurf` und muss vor dem Status `geprueft` fachlich durchgesehen werden.
