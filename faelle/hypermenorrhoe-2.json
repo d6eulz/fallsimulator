@@ -1,0 +1,186 @@
+{
+  "schema": 1,
+  "id": "hypermenorrhoe-2",
+  "kurztitel": "Starke Blutungen und Hb 8 bei einer 44-Jährigen",
+  "krankheitsname": "Hypermenorrhö durch submuköses Myom",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Gynäkologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 44,
+    "geschlecht": "w",
+    "gewicht_kg": 74,
+    "setting": "Gynäkologische Praxis",
+    "vorstellung": "Eine 44-jährige Frau hat seit zwei Jahren zunehmend starke und verlängerte Regelblutungen von 10 Tagen, dazwischen Schmierblutungen. Sie ist erschöpft und kurzatmig.",
+    "leitsymptome": [
+      "Menorrhagie",
+      "Zwischenblutungen",
+      "Anämie"
+    ],
+    "vitalwerte": {
+      "RR": "118/72 mmHg",
+      "HF": "96/min",
+      "AF": "16/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Zwei Kinder, Familienplanung abgeschlossen, Vorsorge unauffällig.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine Antikoagulation.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Keine."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Uterus leicht vergrößert, nicht druckschmerzhaft.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Blass.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-sono-tv",
+      "befund": "Submuköses Myom 3 cm (FIGO Typ 1), das Cavum verdrängt.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Strukturelle Ursache."
+    },
+    {
+      "katalog_id": "endo-hysteroskopie",
+      "befund": "Submuköses Myom an der Hinterwand.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Bestätigung und gleichzeitige Resektion möglich."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 8.2,
+        "p-mcv": 70,
+        "p-leuko": 6.4,
+        "p-thrombo": 410
+      },
+      "bewertung": "obligat",
+      "begruendung": "Anämie."
+    },
+    {
+      "katalog_id": "lab-ferritin",
+      "wert": 4,
+      "bewertung": "obligat",
+      "begruendung": "Eisenmangel."
+    },
+    {
+      "katalog_id": "hist-abrasio",
+      "befund": "Proliferationsendometrium, keine Hyperplasie.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Über 40 Jahre mit Zwischenblutungen Endometrium histologisch beurteilen."
+    },
+    {
+      "katalog_id": "bild-mrt-becken",
+      "befund": "Submuköses Myom.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Sonographie und Hysteroskopie reichen."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Endometriumpolyp",
+      "spricht_dagegen": "Sonographisch und hysteroskopisch Myom."
+    },
+    {
+      "name": "Endometriumkarzinom",
+      "spricht_dagegen": "Histologie unauffällig."
+    },
+    {
+      "name": "Adenomyose",
+      "spricht_dagegen": "Umschriebenes Myom."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-myomresektion",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Submuköse Myome bis etwa 4 cm werden hysteroskopisch reseziert."
+    },
+    {
+      "katalog_id": "med-eisen-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Anämie präoperativ ausgleichen."
+    },
+    {
+      "katalog_id": "med-txa",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Blutungsreduktion bis zur Operation."
+    },
+    {
+      "katalog_id": "ein-lng-iup",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei cavumverformendem Myom wenig wirksam und häufig Expulsion."
+    },
+    {
+      "katalog_id": "ein-hysterektomie",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Organerhaltende Therapie zuerst möglich."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Myomlage",
+      "warum": "Submuköse Myome verursachen Blutungen, subseröse eher Druckbeschwerden."
+    },
+    {
+      "hinweis": "Über 45 Jahre",
+      "warum": "Histologische Abklärung bei Blutungsstörungen."
+    }
+  ],
+  "musterloesung": "Eine 44-Jährige hat zunehmend starke und verlängerte Blutungen mit Zwischenblutungen und einer Eisenmangelanämie von 8,2 g/dl. Sonographie und Hysteroskopie zeigen ein submuköses Myom Typ 1, die Histologie ist unauffällig. Therapie: hysteroskopische Myomresektion nach Eisensubstitution, überbrückend Tranexamsäure.",
+  "merksatz": "Hypermenorrhö mit submukösem Myom: hysteroskopisch resezieren – vorher Eisen auffüllen.",
+  "quellen": [
+    {
+      "titel": "Munro MG et al. The two FIGO systems for normal and abnormal uterine bleeding symptoms and classification of causes of abnormal uterine bleeding in the reproductive years: 2018 revisions. Int J Gynaecol Obstet 2018;143:393–408",
+      "herausgeber": "FIGO",
+      "jahr": 2018,
+      "url": "https://doi.org/10.1002/ijgo.12666"
+    },
+    {
+      "titel": "Heavy menstrual bleeding: assessment and management (NG88)",
+      "herausgeber": "NICE",
+      "jahr": 2021,
+      "url": "https://www.nice.org.uk/guidance/ng88"
+    }
+  ],
+  "stand": "2026-12"
+}

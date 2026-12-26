@@ -1,0 +1,177 @@
+{
+  "schema": 1,
+  "id": "pcos-2",
+  "kurztitel": "Seit einem Jahr Kinderwunsch, aber keine regelmäßige Periode",
+  "krankheitsname": "PCOS mit anovulatorischer Infertilität",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Reproduktionsmedizin",
+    "Gynäkologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 29,
+    "geschlecht": "w",
+    "gewicht_kg": 74,
+    "setting": "Kinderwunschzentrum",
+    "vorstellung": "Eine 29-jährige Frau mit bekanntem PCOS versucht seit 14 Monaten, schwanger zu werden. Sie hat nur drei- bis viermal im Jahr eine Blutung.",
+    "leitsymptome": [
+      "unerfüllter Kinderwunsch",
+      "Oligomenorrhö"
+    ],
+    "vitalwerte": {
+      "RR": "122/76 mmHg",
+      "HF": "72/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Zyklen 90–120 Tage, keine Eileiterentzündungen, Partner 31 Jahre.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Folsäure.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Raucht nicht, BMI 27.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Leichter Hirsutismus.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-schwangerschaftstest",
+      "befund": "Negativ.",
+      "bewertung": "obligat",
+      "begruendung": "Ausschluss."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 2.1,
+      "bewertung": "obligat",
+      "begruendung": "Vor Kinderwunschbehandlung."
+    },
+    {
+      "katalog_id": "lab-prl",
+      "wert": 16,
+      "bewertung": "obligat",
+      "begruendung": "Hyperprolaktinämie."
+    },
+    {
+      "katalog_id": "lab-amh",
+      "wert": 9.2,
+      "bewertung": "sinnvoll",
+      "begruendung": "Bei PCOS typischerweise erhöht."
+    },
+    {
+      "katalog_id": "bild-sono-tv",
+      "befund": "Polyzystische Ovarien, Endometrium 6 mm.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Follikelmonitoring unter Stimulation."
+    },
+    {
+      "katalog_id": "lab-ogtt",
+      "werte": {
+        "p-ogtt0": 92,
+        "p-ogtt60": 150,
+        "p-ogtt120": 128
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Metabolisches Risiko vor Schwangerschaft."
+    },
+    {
+      "katalog_id": "lab-urinstatus",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne Beschwerden ohne Nutzen."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Tubarer Sterilitätsfaktor",
+      "spricht_dagegen": "Keine Adnexitis; Tubendurchgängigkeit vor Therapie prüfen."
+    },
+    {
+      "name": "Andrologischer Faktor",
+      "spricht_dagegen": "Spermiogramm des Partners gehört zur Basisdiagnostik."
+    },
+    {
+      "name": "Hypothalamische Amenorrhö",
+      "spricht_dagegen": "AMH hoch, polyzystische Ovarien, normales Gewicht ohne Unterernährung."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-letrozol",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "2,5–7,5 mg an Zyklustag 3–7",
+      "begruendung": "Erste Wahl zur Ovulationsinduktion bei PCOS, höhere Lebendgeburtenrate als Clomifen."
+    },
+    {
+      "katalog_id": "allg-lebensstil",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Gewichtsreduktion verbessert Ovulation und Schwangerschaftsverlauf."
+    },
+    {
+      "katalog_id": "allg-schwangerschaftsplanung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Spermiogramm, Tubenprüfung, Rötelnimmunität, Folsäure."
+    },
+    {
+      "katalog_id": "med-metformin-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ergänzend bei Insulinresistenz."
+    },
+    {
+      "katalog_id": "med-kok",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Unterdrückt die Ovulation bei Kinderwunsch."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Mehrlinge und Überstimulation",
+      "warum": "Follikelmonitoring unter Stimulation."
+    },
+    {
+      "hinweis": "Schwangerschaftsrisiken",
+      "warum": "Erhöhtes Risiko für Gestationsdiabetes, frühzeitig testen."
+    }
+  ],
+  "musterloesung": "Eine 29-Jährige mit PCOS und Oligomenorrhö hat seit 14 Monaten unerfüllten Kinderwunsch; Schilddrüse und Prolaktin sind normal, das AMH ist erhöht. Therapie: Ovulationsinduktion mit Letrozol unter Follikelmonitoring, Lebensstil und Gewichtsreduktion, Basisdiagnostik des Paares (Spermiogramm, Tubenprüfung) und gegebenenfalls Metformin.",
+  "merksatz": "PCOS mit Kinderwunsch: Letrozol ist erste Wahl zur Ovulationsinduktion.",
+  "quellen": [
+    {
+      "titel": "Teede HJ et al. Recommendations from the 2023 international evidence-based guideline for the assessment and management of polycystic ovary syndrome. Fertil Steril 2023;120:767–793",
+      "jahr": 2023,
+      "url": "https://doi.org/10.1016/j.fertnstert.2023.07.025"
+    }
+  ],
+  "stand": "2026-12"
+}

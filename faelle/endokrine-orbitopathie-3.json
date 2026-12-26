@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "id": "endokrine-orbitopathie-3",
+  "kurztitel": "Basedow-Patientin sieht plötzlich Farben blasser und schlechter",
+  "krankheitsname": "Dysthyreote Optikusneuropathie",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Augenheilkunde",
+    "Endokrinologie",
+    "HNO"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 62,
+    "geschlecht": "w",
+    "gewicht_kg": 70,
+    "setting": "Augenklinik",
+    "vorstellung": "Eine 62-jährige Frau mit bekannter endokriner Orbitopathie bemerkt seit einer Woche, dass sie rechts schlechter sieht und Farben blasser erscheinen.",
+    "leitsymptome": [
+      "Visusminderung",
+      "Farbsinnstörung"
+    ],
+    "vitalwerte": {
+      "RR": "142/86 mmHg",
+      "HF": "80/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Morbus Basedow, Orbitopathie seit einem Jahr, Diabetes Typ 2.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Thiamazol, Metformin.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Raucherin."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Exophthalmus kaum ausgeprägt, aber straffe Orbita, Motilität in allen Richtungen eingeschränkt, relativer afferenter Pupillendefekt rechts.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-augenkonsil",
+      "befund": "Visus rechts 0,4, Farbsinnstörung, RAPD rechts, Papille leicht geschwollen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Visus, Farbsehen, Pupillenreaktion, Papille."
+    },
+    {
+      "katalog_id": "dia-perimetrie",
+      "befund": "Zentrales Skotom rechts.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Gesichtsfeldausfall dokumentieren."
+    },
+    {
+      "katalog_id": "bild-mrt-orbita",
+      "befund": "Massiv verdickte Muskeln mit Kompression des N. opticus im Apex.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Apikales Crowding der Augenmuskeln."
+    },
+    {
+      "katalog_id": "lab-hba1c",
+      "wert": 7.2,
+      "bewertung": "sinnvoll",
+      "begruendung": "Vor Hochdosis-Steroiden."
+    },
+    {
+      "katalog_id": "lab-ft4",
+      "wert": 1.2,
+      "bewertung": "sinnvoll",
+      "begruendung": "Euthyreose."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Ischämische Optikusneuropathie",
+      "spricht_dagegen": "Apikales Crowding im MRT bei aktiver Orbitopathie."
+    },
+    {
+      "name": "Retrobulbärneuritis",
+      "spricht_dagegen": "Alter, Orbitopathie, MRT-Befund."
+    },
+    {
+      "name": "Diabetische Makulopathie",
+      "spricht_dagegen": "Farbsinnstörung und RAPD sprechen für Optikus."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-methylprednisolon-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "500–1000 mg an 3 Tagen",
+      "begruendung": "Notfall: sehr hohe Methylprednisolon-Pulse über drei Tage, Wiederholung nach einer Woche."
+    },
+    {
+      "katalog_id": "ein-orbitadekompression",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei unzureichender Besserung innerhalb von 1–2 Wochen dringliche Orbitadekompression."
+    },
+    {
+      "katalog_id": "allg-laborkontrollen",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Blutzucker unter Steroiden engmaschig."
+    },
+    {
+      "katalog_id": "allg-rauchstopp",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Prognose."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Abwarten riskiert die dauerhafte Erblindung."
+    },
+    {
+      "katalog_id": "med-selen",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Optikusneuropathie ohne Bedeutung."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Kein Exophthalmus heißt nicht harmlos",
+      "warum": "Gerade straffe Orbitae ohne Exophthalmus komprimieren den Sehnerv."
+    },
+    {
+      "hinweis": "Notfall",
+      "warum": "Dysthyreote Optikusneuropathie ist ein augenärztlicher Notfall."
+    }
+  ],
+  "musterloesung": "Eine Basedow-Patientin mit Orbitopathie hat einseitige Visusminderung, Farbsinnstörung, relativen afferenten Pupillendefekt und zentrales Skotom bei apikalem Crowding im MRT, ohne ausgeprägten Exophthalmus: dysthyreote Optikusneuropathie. Therapie: sofort hochdosierte Methylprednisolon-Pulse und bei unzureichendem Ansprechen innerhalb von 1–2 Wochen dringliche Orbitadekompression; Blutzucker überwachen.",
+  "merksatz": "Farbsehen und Visus nehmen bei Orbitopathie ab: Optikusneuropathie – Steroidpuls und Dekompression.",
+  "quellen": [
+    {
+      "titel": "Bartalena L et al. The 2021 EUGOGO clinical practice guidelines for the medical management of Graves’ orbitopathy. Eur J Endocrinol 2021;185:G43–G67",
+      "herausgeber": "EUGOGO",
+      "jahr": 2021,
+      "url": "https://doi.org/10.1530/EJE-21-0479"
+    }
+  ],
+  "stand": "2026-12"
+}

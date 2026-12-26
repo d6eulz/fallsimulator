@@ -1,0 +1,192 @@
+{
+  "schema": 1,
+  "id": "mitochondriopathie-3",
+  "kurztitel": "Junge Frau mit Kopfschmerzen, Erbrechen und plötzlicher Sehstörung",
+  "krankheitsname": "MELAS mit schlaganfallähnlicher Episode",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Neurologie",
+    "Stoffwechselmedizin",
+    "Intensivmedizin"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 24,
+    "geschlecht": "w",
+    "gewicht_kg": 46,
+    "setting": "Stroke Unit",
+    "vorstellung": "Eine 24-jährige kleinwüchsige Frau hat seit gestern starke Kopfschmerzen, Erbrechen und sieht links nichts mehr. Heute hatte sie einen fokalen Krampfanfall.",
+    "leitsymptome": [
+      "Kopfschmerz",
+      "Hemianopsie",
+      "Krampfanfall"
+    ],
+    "vitalwerte": {
+      "RR": "124/76 mmHg",
+      "HF": "96/min",
+      "AF": "18/min",
+      "SpO2": "98 %",
+      "Temp": "37,2 °C",
+      "GCS": "14"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Schwerhörigkeit seit der Jugend, Migräne, Diabetes.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Mutter schwerhörig mit Diabetes.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Insulin."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Hemianopsie nach links, leichte Verwirrtheit, keine Paresen.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Kleinwuchs, Untergewicht.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Kortikale Läsion rechts okzipital-temporal, nicht territorial, mit ödematöser Schwellung.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Schlaganfallähnliche Läsion, die keinem Gefäßterritorium folgt, mit kortikaler Betonung."
+    },
+    {
+      "katalog_id": "lab-laktat-liquor",
+      "befund": "Blutlaktat 4,6 mmol/l, Liquorlaktat 5,2 mmol/l.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Laktat in Blut und Liquor erhöht."
+    },
+    {
+      "katalog_id": "gen-panel",
+      "befund": "m.3243A>G mit 68 % Heteroplasmie im Urin.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "m.3243A>G."
+    },
+    {
+      "katalog_id": "dia-eeg",
+      "befund": "Rechts okzipitale epilepsietypische Potenziale.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Fokale Anfallsaktivität, nonkonvulsiver Status."
+    },
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 146,
+      "bewertung": "sinnvoll",
+      "begruendung": "Hypoglykämie ausschließen."
+    },
+    {
+      "katalog_id": "bild-ct-schaedel",
+      "befund": "Keine Blutung.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Blutung ausschließen."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Ischämischer Schlaganfall",
+      "spricht_dagegen": "Nicht territoriale kortikale Läsion, Laktat erhöht, junge Patientin mit Syndrom."
+    },
+    {
+      "name": "Herpesenzephalitis",
+      "spricht_dagegen": "Okzipital statt temporomesial, Liquor ohne Pleozytose zu prüfen."
+    },
+    {
+      "name": "Migräne mit Aura",
+      "spricht_dagegen": "Strukturelle MRT-Läsion, Krampfanfall."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-arginin-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "500 mg/kg als Bolus, dann täglich",
+      "begruendung": "L-Arginin i.v. bei akuter schlaganfallähnlicher Episode."
+    },
+    {
+      "katalog_id": "med-levetiracetam",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Anfallsbehandlung mit mitochondrial verträglichem Antiepileptikum."
+    },
+    {
+      "katalog_id": "med-glukose10-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Katabolie vermeiden, ausreichende Kalorienzufuhr."
+    },
+    {
+      "katalog_id": "med-alteplase-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Keine Gefäßokklusion; Lyse hat keinen Nutzen und schadet."
+    },
+    {
+      "katalog_id": "med-valproat",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Valproat kann bei Mitochondriopathien Leberversagen und Verschlechterung auslösen."
+    },
+    {
+      "katalog_id": "allg-humangenetik",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Familienberatung."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Schlaganfallähnliche Episoden",
+      "warum": "Nicht vaskulär, sondern metabolisch; Lyse und Thrombektomie helfen nicht."
+    },
+    {
+      "hinweis": "Medikamente meiden",
+      "warum": "Valproat, Metformin und langes Propofol bei Mitochondriopathie vermeiden."
+    }
+  ],
+  "musterloesung": "Eine kleinwüchsige 24-Jährige mit Schwerhörigkeit, Diabetes und maternaler Familienanamnese hat Kopfschmerz, Erbrechen, Hemianopsie und einen fokalen Anfall. Das MRT zeigt eine nicht territoriale kortikale Läsion, Laktat in Blut und Liquor ist erhöht, m.3243A>G mit hoher Heteroplasmie: MELAS mit schlaganfallähnlicher Episode. Therapie: L-Arginin i.v., Levetiracetam, ausreichende Kalorienzufuhr; keine Lyse, kein Valproat.",
+  "merksatz": "Junger Schlaganfall, der keinem Gefäß folgt, mit hohem Laktat: MELAS – Arginin statt Lyse.",
+  "quellen": [
+    {
+      "titel": "Parikh S et al. Diagnosis and management of mitochondrial disease: a consensus statement from the Mitochondrial Medicine Society. Genet Med 2015;17:689–701",
+      "herausgeber": "Mitochondrial Medicine Society",
+      "jahr": 2015,
+      "url": "https://doi.org/10.1038/gim.2014.177"
+    },
+    {
+      "titel": "Parikh S et al. Patient care standards for primary mitochondrial disease: a consensus statement from the Mitochondrial Medicine Society. Genet Med 2017;19:1380",
+      "herausgeber": "Mitochondrial Medicine Society",
+      "jahr": 2017,
+      "url": "https://doi.org/10.1038/gim.2017.107"
+    }
+  ],
+  "stand": "2026-12"
+}

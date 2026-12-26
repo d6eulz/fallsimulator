@@ -1,0 +1,197 @@
+{
+  "schema": 1,
+  "id": "nagma-2",
+  "kurztitel": "Nierensteine, Muskelschwäche und trockene Augen",
+  "krankheitsname": "Distale renale tubuläre Azidose (Typ 1) bei Sjögren-Syndrom",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Nephrologie",
+    "Rheumatologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 42,
+    "geschlecht": "w",
+    "gewicht_kg": 60,
+    "setting": "Nephrologische Ambulanz",
+    "vorstellung": "Eine 42-jährige Frau hat wiederholt Nierensteine, ist zunehmend schwach in den Beinen und hat seit Jahren trockene Augen und einen trockenen Mund.",
+    "leitsymptome": [
+      "Muskelschwäche",
+      "Nephrolithiasis",
+      "Sicca-Symptomatik"
+    ],
+    "vitalwerte": {
+      "RR": "118/74 mmHg",
+      "HF": "78/min",
+      "AF": "18/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Muss Brot mit Wasser essen, Augen brennen, zwei Steinabgänge in einem Jahr.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine Diuretika, keine Laxanzien.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Keine Durchfälle.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Trockene Mundschleimhaut, Parotisschwellung beidseits.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Proximale Schwäche der Beine, Reflexe abgeschwächt.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-bga-venoes",
+      "werte": {
+        "p-ph": 7.3,
+        "p-pco2v": 34,
+        "p-hco3": 16,
+        "p-be": -9,
+        "p-laktat": 1.0,
+        "p-k": 2.8
+      },
+      "bewertung": "obligat",
+      "begruendung": "Metabolische Azidose."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 140,
+        "p-k": 2.8,
+        "p-cl": 114
+      },
+      "bewertung": "obligat",
+      "begruendung": "Normale Anionenlücke, Hypokaliämie."
+    },
+    {
+      "katalog_id": "lab-urin-ph",
+      "wert": 6.6,
+      "bewertung": "obligat",
+      "begruendung": "Trotz Azidose Urin-pH über 5,5: distale Ansäuerungsstörung."
+    },
+    {
+      "katalog_id": "lab-urin-elyte",
+      "werte": {
+        "p-urin-na": 50,
+        "p-urin-k": 35,
+        "p-urin-cl": 60
+      },
+      "bewertung": "obligat",
+      "begruendung": "Positive Urin-Anionenlücke: renale Ursache."
+    },
+    {
+      "katalog_id": "bild-sono-nieren",
+      "befund": "Medulläre Nephrokalzinose beidseits.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Nephrokalzinose."
+    },
+    {
+      "katalog_id": "lab-antikoerper-sjoegren",
+      "befund": "ANA positiv, Anti-Ro/SSA und Anti-La/SSB positiv.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Ursache: Sjögren-Syndrom."
+    },
+    {
+      "katalog_id": "lab-ck",
+      "wert": 420,
+      "bewertung": "sinnvoll",
+      "begruendung": "Hypokaliämische Myopathie."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Proximale RTA (Typ 2)",
+      "spricht_dagegen": "Urin-pH bleibt über 5,5, Nephrokalzinose typisch für Typ 1."
+    },
+    {
+      "name": "Diarrhö",
+      "spricht_dagegen": "Keine Durchfälle, positive Urin-Anionenlücke."
+    },
+    {
+      "name": "Typ-4-RTA",
+      "spricht_dagegen": "Hypokaliämie statt Hyperkaliämie."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-citrat",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kaliumcitrat gleicht Azidose und Hypokaliämie aus und hemmt Steinbildung."
+    },
+    {
+      "katalog_id": "med-kcl-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei ausgeprägter Hypokaliämie mit Schwäche initial i.v."
+    },
+    {
+      "katalog_id": "allg-nachsorge",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Rheumatologische Betreuung des Sjögren-Syndroms (Lymphomrisiko)."
+    },
+    {
+      "katalog_id": "med-thiazid",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kein Mittel bei RTA Typ 1."
+    },
+    {
+      "katalog_id": "med-bicarb-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bicarbonat vor Kaliumausgleich kann eine lebensbedrohliche Hypokaliämie auslösen."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Urin-pH frisch messen",
+      "warum": "Mit pH-Meter, nicht mit Teststreifen; Infekt verfälscht."
+    },
+    {
+      "hinweis": "Ursachen der distalen RTA",
+      "warum": "Sjögren, Lupus, Amphotericin B, Lithium, genetische Formen."
+    }
+  ],
+  "musterloesung": "Eine Frau mit Sicca-Symptomatik, Parotisschwellung, rezidivierenden Nierensteinen und hypokaliämischer Muskelschwäche hat eine metabolische Azidose mit normaler Anionenlücke, positiver Urin-Anionenlücke, Urin-pH 6,6 und medullärer Nephrokalzinose; Anti-Ro/La positiv: distale renale tubuläre Azidose bei Sjögren-Syndrom. Therapie: Kaliumcitrat, Kaliumausgleich vor Alkalisierung und rheumatologische Betreuung.",
+  "merksatz": "Azidose mit Urin-pH über 5,5, Hypokaliämie und Nephrokalzinose: distale RTA – an Sjögren denken.",
+  "quellen": [
+    {
+      "titel": "Kraut JA, Madias NE. Differential diagnosis of nongap metabolic acidosis: value of a systematic approach. Clin J Am Soc Nephrol 2012;7:671–679",
+      "jahr": 2012,
+      "url": "https://doi.org/10.2215/CJN.09450911"
+    }
+  ],
+  "stand": "2026-12"
+}

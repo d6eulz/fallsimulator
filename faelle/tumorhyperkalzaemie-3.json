@@ -1,0 +1,185 @@
+{
+  "schema": 1,
+  "id": "tumorhyperkalzaemie-3",
+  "kurztitel": "Calcium steigt trotz Bisphosphonat immer wieder",
+  "krankheitsname": "Refraktäre PTHrP-vermittelte Hyperkalzämie bei fortgeschrittenem Plattenepithelkarzinom des Ösophagus",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Onkologie",
+    "Palliativmedizin",
+    "Endokrinologie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 64,
+    "geschlecht": "w",
+    "gewicht_kg": 48,
+    "setting": "Palliativstation",
+    "vorstellung": "Eine 64-jährige Frau mit metastasiertem Plattenepithelkarzinom des Ösophagus hat seit Wochen wiederkehrende Hyperkalzämien. Vor zwölf Tagen bekam sie Zoledronat, das Calcium ist wieder gestiegen. Sie ist sehr schwach und möchte keine belastenden Maßnahmen mehr.",
+    "leitsymptome": [
+      "rezidivierende Hyperkalzämie",
+      "Schwäche",
+      "Übelkeit"
+    ],
+    "vitalwerte": {
+      "RR": "108/64 mmHg",
+      "HF": "96/min",
+      "AF": "18/min",
+      "SpO2": "94 %",
+      "Temp": "36,8 °C",
+      "GCS": "14"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Plattenepithelkarzinom des Ösophagus mit Leber- und Lungenmetastasen, Tumorprogress unter Zweitlinientherapie.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Zoledronat vor 12 Tagen, Morphin, Dexamethason niedrig.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Patientenverfügung: keine Intensivtherapie, keine Dialyse.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Kachektisch, verlangsamt, orientiert.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-calcium",
+      "wert": 3.35,
+      "bewertung": "obligat",
+      "begruendung": "Erneuter Anstieg."
+    },
+    {
+      "katalog_id": "lab-pthrp",
+      "wert": 15.2,
+      "bewertung": "sinnvoll",
+      "begruendung": "Mechanismus bestätigt."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 1.1,
+        "p-harnstoff": 52
+      },
+      "bewertung": "obligat",
+      "begruendung": "Nierenfunktion."
+    },
+    {
+      "katalog_id": "lab-eiweiss",
+      "werte": {
+        "p-eiweiss": 5.4,
+        "p-albumin": 2.6
+      },
+      "bewertung": "obligat",
+      "begruendung": "Calcium bei Hypalbuminämie korrigieren."
+    },
+    {
+      "katalog_id": "bild-pet-ct",
+      "befund": "Progress.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "In palliativer Situation ohne therapeutische Konsequenz."
+    },
+    {
+      "katalog_id": "lab-pth",
+      "wert": 5,
+      "bewertung": "sinnvoll",
+      "begruendung": "Supprimiert."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Osteolytische Metastasen",
+      "spricht_dagegen": "PTHrP stark erhöht; beides möglich."
+    },
+    {
+      "name": "Calcitriol-vermittelt",
+      "spricht_dagegen": "Plattenepithelkarzinom mit PTHrP."
+    },
+    {
+      "name": "Pseudohyperkalzämie",
+      "spricht_dagegen": "Albuminkorrigiert weiterhin hoch."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-denosumab",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Rezidiv innerhalb von 7–30 Tagen nach Bisphosphonat Denosumab einsetzen."
+    },
+    {
+      "katalog_id": "allg-palliativ",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Therapieziele mit Patientin und Angehörigen besprechen; Linderung der Symptome steht im Vordergrund."
+    },
+    {
+      "katalog_id": "med-nacl-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Moderate Flüssigkeit zur Symptomlinderung, wenn gewünscht."
+    },
+    {
+      "katalog_id": "med-ondansetron-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Übelkeit."
+    },
+    {
+      "katalog_id": "ein-dialyse",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Von der Patientin abgelehnt und ohne Nutzen für die Lebensqualität."
+    },
+    {
+      "katalog_id": "med-zoledronat",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Erneute Gabe nach 12 Tagen ohne Wirkung zu erwarten."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Patientenwille",
+      "warum": "Patientenverfügung und Therapieziel bestimmen die Intensität der Behandlung."
+    },
+    {
+      "hinweis": "Hyperkalzämie als Sterbebegleiter",
+      "warum": "Eine unbehandelte Hyperkalzämie kann zu Somnolenz führen; Behandlung oder Verzicht mit der Patientin abwägen."
+    }
+  ],
+  "musterloesung": "Bei einer Patientin mit progredientem Ösophaguskarzinom rezidiviert eine PTHrP-vermittelte Hyperkalzämie zwölf Tage nach Zoledronat (Calcium 3,35 mmol/l bei Hypalbuminämie). Vorgehen: Denosumab als Rescue-Therapie, symptomorientierte Flüssigkeit und Antiemese, palliative Zielbesprechung entsprechend der Patientenverfügung; keine Dialyse, keine erneute Bisphosphonatgabe.",
+  "merksatz": "Rezidiv nach Bisphosphonat: Denosumab – und immer das Therapieziel mit der Patientin klären.",
+  "quellen": [
+    {
+      "titel": "El-Hajj Fuleihan G et al. Treatment of hypercalcemia of malignancy in adults: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab 2023;108:507–528",
+      "herausgeber": "Endocrine Society",
+      "jahr": 2023,
+      "url": "https://doi.org/10.1210/clinem/dgac621"
+    }
+  ],
+  "stand": "2026-12"
+}

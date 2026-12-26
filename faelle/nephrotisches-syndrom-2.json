@@ -1,0 +1,200 @@
+{
+  "schema": 1,
+  "id": "nephrotisches-syndrom-2",
+  "kurztitel": "Mann mit massiven Beinödemen und schäumendem Urin",
+  "krankheitsname": "Primäre membranöse Nephropathie (PLA2R-positiv)",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Nephrologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 56,
+    "geschlecht": "m",
+    "gewicht_kg": 92,
+    "setting": "Nephrologische Ambulanz",
+    "vorstellung": "Ein 56-jähriger Mann hat seit zwei Monaten zunehmende Beinödeme, 8 kg Gewichtszunahme und schäumenden Urin. Der Blutdruck ist leicht erhöht.",
+    "leitsymptome": [
+      "Ödeme",
+      "Proteinurie"
+    ],
+    "vitalwerte": {
+      "RR": "146/88 mmHg",
+      "HF": "76/min",
+      "AF": "16/min",
+      "SpO2": "97 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Keine Tumorerkrankung bekannt, keine Hepatitis.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine NSAR, kein Gold, kein Penicillamin.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Raucher."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Ausgeprägte eindrückbare Ödeme bis zum Oberschenkel.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Kleiner Pleuraerguss rechts basal.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-uprot",
+      "wert": 8200,
+      "bewertung": "obligat",
+      "begruendung": "Nephrotische Proteinurie."
+    },
+    {
+      "katalog_id": "lab-eiweiss",
+      "werte": {
+        "p-eiweiss": 4.6,
+        "p-albumin": 2.2
+      },
+      "bewertung": "obligat",
+      "begruendung": "Hypalbuminämie."
+    },
+    {
+      "katalog_id": "lab-pla2r",
+      "befund": "Anti-PLA2R 160 RU/ml.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Anti-PLA2R-Antikörper sichern bei typischem Bild die primäre membranöse Nephropathie, oft ohne Biopsie."
+    },
+    {
+      "katalog_id": "lab-egfr",
+      "wert": 78,
+      "bewertung": "obligat",
+      "begruendung": "Nierenfunktion."
+    },
+    {
+      "katalog_id": "lab-hepatitis",
+      "befund": "Negativ.",
+      "bewertung": "obligat",
+      "begruendung": "Sekundäre Ursachen (Hepatitis B und C)."
+    },
+    {
+      "katalog_id": "lab-lipide",
+      "werte": {
+        "p-chol": 360,
+        "p-ldl": 240,
+        "p-hdl": 44,
+        "p-tg": 280
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Hyperlipidämie."
+    },
+    {
+      "katalog_id": "bild-ct-thorax",
+      "befund": "Kein Tumor.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Altersentsprechende Tumorsuche bei membranöser Nephropathie."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Diabetische Nephropathie",
+      "spricht_dagegen": "Kein Diabetes, Anti-PLA2R positiv."
+    },
+    {
+      "name": "Sekundäre membranöse Nephropathie (Tumor, Lupus, Hepatitis)",
+      "spricht_dagegen": "Serologie und Tumorsuche negativ."
+    },
+    {
+      "name": "Amyloidose",
+      "spricht_dagegen": "Anti-PLA2R positiv."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-ras-blocker",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Supportiv antiproteinurisch, Blutdruckziel unter 130/80 mmHg."
+    },
+    {
+      "katalog_id": "med-furosemid-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ödeme ausschwemmen (oral im Verlauf)."
+    },
+    {
+      "katalog_id": "med-statin",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hyperlipidämie."
+    },
+    {
+      "katalog_id": "med-rituximab",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei hohem Progressionsrisiko (hohe Antikörper, große Proteinurie) immunsuppressive Therapie mit Rituximab."
+    },
+    {
+      "katalog_id": "med-enoxaparin-proph-sc",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Thromboseprophylaxe bei Albumin unter etwa 2,5 g/dl und niedrigem Blutungsrisiko abwägen."
+    },
+    {
+      "katalog_id": "allg-rauchstopp",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kardiovaskuläres Risiko."
+    },
+    {
+      "katalog_id": "med-prednisolon-po",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kortikosteroide allein sind bei membranöser Nephropathie unwirksam."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Thromboserisiko",
+      "warum": "Bei membranöser Nephropathie besonders hoch, vor allem Nierenvenenthrombose."
+    },
+    {
+      "hinweis": "Spontanremission",
+      "warum": "Ist möglich; Immunsuppression nach Risiko."
+    }
+  ],
+  "musterloesung": "Ein 56-Jähriger hat ein nephrotisches Syndrom mit Proteinurie 8,2 g/g, Albumin 2,2 g/dl und hohen Anti-PLA2R-Antikörpern; sekundäre Ursachen sind ausgeschlossen: primäre membranöse Nephropathie mit hohem Risiko. Therapie: RAS-Blocker, Diuretika, Statin, Thromboseprophylaxe nach Abwägung und Rituximab; keine Steroidmonotherapie.",
+  "merksatz": "Erwachsener mit nephrotischem Syndrom und Anti-PLA2R: membranöse Nephropathie – supportiv plus Rituximab nach Risiko.",
+  "quellen": [
+    {
+      "titel": "KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases. Kidney Int 2021;100(4S):S1–S276",
+      "herausgeber": "KDIGO",
+      "jahr": 2021,
+      "url": "https://doi.org/10.1016/j.kint.2021.05.021"
+    }
+  ],
+  "stand": "2026-12"
+}

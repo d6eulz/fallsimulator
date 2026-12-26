@@ -1,0 +1,194 @@
+{
+  "schema": 1,
+  "id": "osteoporose-2",
+  "kurztitel": "Beim Anheben der Wasserkiste plötzlich Rückenschmerzen",
+  "krankheitsname": "Osteoporotische Wirbelkörperfraktur mit sehr hohem Frakturrisiko",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Orthopädie",
+    "Endokrinologie",
+    "Geriatrie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 76,
+    "geschlecht": "w",
+    "gewicht_kg": 58,
+    "setting": "Notaufnahme",
+    "vorstellung": "Eine 76-jährige Frau hat beim Anheben einer Wasserkiste plötzlich starke Schmerzen in der mittleren Brustwirbelsäule bekommen. Sie ist in den letzten Jahren 5 cm kleiner geworden.",
+    "leitsymptome": [
+      "akuter Rückenschmerz",
+      "Größenverlust"
+    ],
+    "vitalwerte": {
+      "RR": "142/84 mmHg",
+      "HF": "84/min",
+      "AF": "16/min",
+      "SpO2": "97 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Vor zwei Jahren distale Radiusfraktur nach Sturz, nicht weiter abgeklärt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Keine Ausstrahlung, keine Lähmungen, kein Fieber, kein Gewichtsverlust.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine Osteoporosetherapie.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-wirbelsaeule",
+      "befund": "Klopfschmerz BWK 8, Hyperkyphose, Tannenbaumphänomen.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Unauffällig.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-roe-ws",
+      "befund": "Frische Keilwirbelfraktur BWK 8, ältere Deckplattenimpression LWK 1.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Frakturnachweis."
+    },
+    {
+      "katalog_id": "bild-dxa",
+      "befund": "T-Score LWS −3,4, Hüfte −2,9.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Ausgangswert."
+    },
+    {
+      "katalog_id": "lab-elektrophorese",
+      "befund": "Unauffällig.",
+      "bewertung": "obligat",
+      "begruendung": "Multiples Myelom als Ursache pathologischer Wirbelfrakturen ausschließen."
+    },
+    {
+      "katalog_id": "lab-calcium",
+      "wert": 2.32,
+      "bewertung": "obligat",
+      "begruendung": "Sekundäre Ursachen."
+    },
+    {
+      "katalog_id": "lab-knochen",
+      "werte": {
+        "p-phosphat": 1.0,
+        "p-ap": 110,
+        "p-25ohd": 22
+      },
+      "bewertung": "obligat",
+      "begruendung": "Basislabor."
+    },
+    {
+      "katalog_id": "lab-crp",
+      "wert": 3,
+      "bewertung": "sinnvoll",
+      "begruendung": "Entzündung bzw. Malignom."
+    },
+    {
+      "katalog_id": "bild-mrt-ws",
+      "befund": "Frisches Knochenmarködem BWK 8, keine Tumorzeichen.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Bei Unsicherheit über Frische oder Malignität."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Wirbelkörpermetastase",
+      "spricht_dagegen": "MRT ohne Tumorzeichen."
+    },
+    {
+      "name": "Multiples Myelom",
+      "spricht_dagegen": "Elektrophorese unauffällig."
+    },
+    {
+      "name": "Spondylodiszitis",
+      "spricht_dagegen": "Kein Fieber, CRP normal."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-osteoanabol",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "z. B. Teriparatid täglich s.c. bzw. Romosozumab monatlich",
+      "begruendung": "Sehr hohes Frakturrisiko (frische Wirbelfraktur, multiple Frakturen, T-Score unter −3): osteoanabole Therapie bevorzugt, danach antiresorptiv."
+    },
+    {
+      "katalog_id": "med-metamizol-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Schmerztherapie ermöglicht Mobilisation."
+    },
+    {
+      "katalog_id": "allg-mobilisation",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Frühe Mobilisation, Physiotherapie, keine Bettruhe."
+    },
+    {
+      "katalog_id": "med-vitamin-d",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Basistherapie."
+    },
+    {
+      "katalog_id": "ein-kyphoplastie",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nur bei persistierenden starken Schmerzen trotz konservativer Therapie."
+    },
+    {
+      "katalog_id": "allg-bettruhe",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Immobilisation verstärkt Knochenabbau und Komplikationen."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Fraktur nach Fraktur",
+      "warum": "Nach einer Wirbelfraktur ist das Risiko für weitere Frakturen im ersten Jahr stark erhöht."
+    },
+    {
+      "hinweis": "Romosozumab",
+      "warum": "Bei kardiovaskulären Ereignissen in der Vorgeschichte kontraindiziert."
+    }
+  ],
+  "musterloesung": "Eine 76-Jährige mit früherer Radiusfraktur und Größenverlust erleidet beim Heben eine frische osteoporotische Wirbelkörperfraktur BWK 8 bei älterer Fraktur LWK 1 und T-Score −3,4. Myelom und Metastasen sind ausgeschlossen. Diagnose: manifeste Osteoporose mit sehr hohem Frakturrisiko. Therapie: Analgesie, frühe Mobilisation, Basistherapie und osteoanabole Therapie mit anschließender Antiresorption.",
+  "merksatz": "Frische Wirbelfraktur bei Osteoporose: sehr hohes Risiko – osteoanabol beginnen, früh mobilisieren.",
+  "quellen": [
+    {
+      "titel": "DVO-Leitlinie Prophylaxe, Diagnostik und Therapie der Osteoporose (AWMF 183-001)",
+      "herausgeber": "DVO",
+      "jahr": 2023,
+      "url": "https://register.awmf.org/de/leitlinien/detail/183-001"
+    }
+  ],
+  "stand": "2026-12"
+}

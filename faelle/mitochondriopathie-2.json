@@ -1,0 +1,186 @@
+{
+  "schema": 1,
+  "id": "mitochondriopathie-2",
+  "kurztitel": "Schlanke junge Frau mit Diabetes und Schwerhörigkeit wie ihre Mutter",
+  "krankheitsname": "Maternal vererbter Diabetes mit Schwerhörigkeit (MIDD, m.3243A>G)",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Diabetologie",
+    "Humangenetik",
+    "HNO"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 32,
+    "geschlecht": "w",
+    "gewicht_kg": 52,
+    "setting": "Diabetologische Schwerpunktpraxis",
+    "vorstellung": "Eine 32-jährige schlanke Frau wurde mit Diabetes diagnostiziert. Sie trägt seit dem 25. Lebensjahr Hörgeräte. Ihre Mutter hatte ebenfalls früh Diabetes und ist schwerhörig.",
+    "leitsymptome": [
+      "Diabetes",
+      "Schwerhörigkeit"
+    ],
+    "vitalwerte": {
+      "RR": "112/70 mmHg",
+      "HF": "76/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Mutter und Großmutter mütterlicherseits mit Diabetes und Schwerhörigkeit, Onkel mütterlicherseits mit Herzmuskelerkrankung.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "BMI 19, keine Ketoazidose.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Hausarzt hat Metformin begonnen.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Schlank, Kleinwuchs (156 cm).",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Hörgeräte beidseits.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-hba1c",
+      "wert": 8.2,
+      "bewertung": "obligat",
+      "begruendung": "Einstellung."
+    },
+    {
+      "katalog_id": "lab-autoak-diabetes",
+      "befund": "Negativ.",
+      "bewertung": "obligat",
+      "begruendung": "Typ-1-Diabetes abgrenzen."
+    },
+    {
+      "katalog_id": "lab-insulin",
+      "werte": {
+        "p-insulin": 4,
+        "p-cpeptid": 0.7
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Fortschreitender Insulinmangel."
+    },
+    {
+      "katalog_id": "gen-panel",
+      "befund": "m.3243A>G mit 32 % Heteroplasmie im Urin.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Mitochondriale Variante m.3243A>G (im Urinsediment oder Wangenschleimhaut höhere Nachweisrate als im Blut)."
+    },
+    {
+      "katalog_id": "dia-echo",
+      "befund": "Leichte linksventrikuläre Hypertrophie.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Kardiomyopathie-Screening."
+    },
+    {
+      "katalog_id": "dia-augenkonsil",
+      "befund": "Makuläre Pigmentveränderungen.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Makuläre Dystrophie ist typisch."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Typ-1-Diabetes",
+      "spricht_dagegen": "Autoantikörper negativ, maternale Vererbung, Schwerhörigkeit."
+    },
+    {
+      "name": "MODY",
+      "spricht_dagegen": "Maternale statt autosomal-dominante Vererbung mit Schwerhörigkeit."
+    },
+    {
+      "name": "Typ-2-Diabetes",
+      "spricht_dagegen": "Schlank, jung, Schwerhörigkeit."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-insulin-sc",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Progredienter Insulinmangel; Insulin ist bei MIDD oft früh nötig."
+    },
+    {
+      "katalog_id": "med-metformin-po",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Metformin erhöht das Laktatazidoserisiko bei Mitochondriopathie."
+    },
+    {
+      "katalog_id": "allg-humangenetik",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Maternale Vererbung: Kinder einer betroffenen Frau können die Variante erben, Kinder eines Mannes nicht."
+    },
+    {
+      "katalog_id": "allg-nachsorge",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Herz, Niere, Augen, Hören regelmäßig kontrollieren."
+    },
+    {
+      "katalog_id": "allg-diabetesschulung",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Schulung."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "MELAS-Risiko",
+      "warum": "Dieselbe Variante kann bei höherer Heteroplasmie MELAS verursachen."
+    },
+    {
+      "hinweis": "Metformin",
+      "warum": "Bei Mitochondriopathien meiden."
+    }
+  ],
+  "musterloesung": "Eine schlanke 32-Jährige mit früher Schwerhörigkeit, Kleinwuchs, antikörpernegativem Diabetes und maternaler Familienanamnese hat die mitochondriale Variante m.3243A>G: maternal vererbter Diabetes mit Schwerhörigkeit (MIDD) mit kardialer und makulärer Beteiligung. Therapie: Metformin absetzen, Insulin, genetische Beratung zur maternalen Vererbung und Organkontrollen.",
+  "merksatz": "Diabetes plus Schwerhörigkeit über die mütterliche Linie: MIDD – kein Metformin, Herz prüfen.",
+  "quellen": [
+    {
+      "titel": "Parikh S et al. Diagnosis and management of mitochondrial disease: a consensus statement from the Mitochondrial Medicine Society. Genet Med 2015;17:689–701",
+      "herausgeber": "Mitochondrial Medicine Society",
+      "jahr": 2015,
+      "url": "https://doi.org/10.1038/gim.2014.177"
+    },
+    {
+      "titel": "Parikh S et al. Patient care standards for primary mitochondrial disease: a consensus statement from the Mitochondrial Medicine Society. Genet Med 2017;19:1380",
+      "herausgeber": "Mitochondrial Medicine Society",
+      "jahr": 2017,
+      "url": "https://doi.org/10.1038/gim.2017.107"
+    }
+  ],
+  "stand": "2026-12"
+}

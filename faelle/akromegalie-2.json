@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "id": "akromegalie-2",
+  "kurztitel": "Nach der Hypophysenoperation ist das IGF-1 immer noch zu hoch",
+  "krankheitsname": "Persistierende Akromegalie nach transsphenoidaler Operation",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Endokrinologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 52,
+    "geschlecht": "w",
+    "gewicht_kg": 78,
+    "setting": "Endokrinologische Ambulanz",
+    "vorstellung": "Bei einer 52-jährigen Frau wurde vor vier Monaten ein GH-produzierendes Makroadenom operiert. Das IGF-1 ist weiterhin deutlich erhöht, die Kopfschmerzen sind besser, das Schwitzen nicht.",
+    "leitsymptome": [
+      "persistierendes IGF-1",
+      "Schwitzen"
+    ],
+    "vitalwerte": {
+      "RR": "144/88 mmHg",
+      "HF": "76/min",
+      "AF": "14/min",
+      "SpO2": "97 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Makroadenom mit Infiltration des Sinus cavernosus links, Typ-2-Diabetes.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Metformin, Ramipril.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Gelegentlich Oberbauchbeschwerden nach fettem Essen."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Akromegale Gesichtszüge.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Unauffällig."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-igf1",
+      "wert": 520,
+      "bewertung": "obligat",
+      "begruendung": "Persistenz der Erkrankung."
+    },
+    {
+      "katalog_id": "bild-mrt-hypophyse",
+      "befund": "Resttumor im Sinus cavernosus links, nicht resektabel.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Resttumor."
+    },
+    {
+      "katalog_id": "bild-sono-abdomen",
+      "befund": "Kleine Gallenblasenkonkremente.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Vor Somatostatinanaloga: Gallensteine dokumentieren."
+    },
+    {
+      "katalog_id": "lab-hba1c",
+      "wert": 7.1,
+      "bewertung": "obligat",
+      "begruendung": "Glukosestoffwechsel unter Therapie."
+    },
+    {
+      "katalog_id": "endo-koloskopie",
+      "befund": "Zwei kleine tubuläre Adenome, abgetragen.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Erhöhtes Risiko für Kolonpolypen."
+    },
+    {
+      "katalog_id": "dia-echo",
+      "befund": "Konzentrische linksventrikuläre Hypertrophie.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Akromegale Kardiomyopathie."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Postoperative Normalisierung verzögert",
+      "spricht_dagegen": "IGF-1 nach 4 Monaten weiterhin deutlich erhöht, Resttumor."
+    },
+    {
+      "name": "Falsch hohes IGF-1 durch Labormethode",
+      "spricht_dagegen": "Resttumor bestätigt die Persistenz."
+    },
+    {
+      "name": "Rezidiv",
+      "spricht_dagegen": "Persistenz, kein Intervall mit Remission."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-somatostatinanalog",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "z. B. Lanreotid oder Octreotid monatlich",
+      "begruendung": "Erste Wahl bei Persistenz und nicht resektablem Resttumor."
+    },
+    {
+      "katalog_id": "med-pegvisomant",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei unzureichendem Ansprechen zusätzlich oder als Alternative; wirkt nicht auf das Tumorwachstum."
+    },
+    {
+      "katalog_id": "ein-radiochirurgie",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Resttumor und fehlendem medikamentösem Ansprechen."
+    },
+    {
+      "katalog_id": "allg-nachsorge",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "IGF-1, Glukose, Gallenblase, Herz, Kolon im Verlauf."
+    },
+    {
+      "katalog_id": "ein-transsphenoidal",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Resttumor im Sinus cavernosus ist nicht sicher resektabel."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Somatostatinanaloga",
+      "warum": "Gallensteine und Glukoseveränderungen als Nebenwirkung."
+    },
+    {
+      "hinweis": "Pegvisomant",
+      "warum": "Wirkt am Rezeptor; Kontrolle über IGF-1, nicht über GH."
+    }
+  ],
+  "musterloesung": "Vier Monate nach Operation eines in den Sinus cavernosus infiltrierenden GH-Makroadenoms ist das IGF-1 weiterhin erhöht, es besteht ein nicht resektabler Resttumor: persistierende Akromegalie. Komplikationen: Diabetes, Kolonadenome, linksventrikuläre Hypertrophie, Gallensteine. Therapie: Somatostatinanalogon, bei unzureichendem Ansprechen Pegvisomant bzw. Radiochirurgie, und strukturierte Nachsorge.",
+  "merksatz": "Persistierende Akromegalie: Somatostatinanalogon, dann Pegvisomant – Komplikationen konsequent suchen.",
+  "quellen": [
+    {
+      "titel": "Fleseriu M et al. A Pituitary Society update to acromegaly management guidelines. Pituitary 2021;24:1–13",
+      "herausgeber": "Pituitary Society",
+      "jahr": 2021,
+      "url": "https://doi.org/10.1007/s11102-020-01091-7"
+    }
+  ],
+  "stand": "2026-12"
+}

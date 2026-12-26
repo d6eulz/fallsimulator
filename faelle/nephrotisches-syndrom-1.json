@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "id": "nephrotisches-syndrom-1",
+  "kurztitel": "Vierjähriger hat morgens geschwollene Augen und schäumenden Urin",
+  "krankheitsname": "Idiopathisches nephrotisches Syndrom im Kindesalter (Minimal-Change)",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Pädiatrie",
+    "Kindernephrologie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 4,
+    "geschlecht": "m",
+    "gewicht_kg": 19,
+    "setting": "Kinderklinik",
+    "vorstellung": "Ein 4-jähriger Junge hat seit einer Woche morgens geschwollene Augenlider, die Schuhe passen nicht mehr und der Urin schäumt. Vor zwei Wochen hatte er eine Erkältung.",
+    "leitsymptome": [
+      "Lidödeme",
+      "Beinödeme",
+      "schäumender Urin"
+    ],
+    "vitalwerte": {
+      "RR": "98/58 mmHg",
+      "HF": "104/min",
+      "AF": "24/min",
+      "SpO2": "99 %",
+      "Temp": "36,8 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Gewichtszunahme 2 kg, kein Fieber, keine Bauchschmerzen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Gesund."
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Keine Nierenerkrankungen."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Lidödeme, prätibiale Ödeme, Skrotalödem.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Leichter Aszites, kein Druckschmerz.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-urinstatus",
+      "befund": "Eiweiß ++++, keine Erythrozyten.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Große Proteinurie ohne relevante Hämaturie."
+    },
+    {
+      "katalog_id": "lab-uprot",
+      "wert": 6800,
+      "bewertung": "obligat",
+      "begruendung": "Quantifizierung: über 2000 mg/g ist nephrotisch."
+    },
+    {
+      "katalog_id": "lab-eiweiss",
+      "werte": {
+        "p-eiweiss": 4.1,
+        "p-albumin": 1.6
+      },
+      "bewertung": "obligat",
+      "begruendung": "Hypalbuminämie."
+    },
+    {
+      "katalog_id": "lab-lipide",
+      "werte": {
+        "p-chol": 420,
+        "p-ldl": 280,
+        "p-hdl": 52,
+        "p-tg": 320
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Hyperlipidämie."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 0.3,
+        "p-harnstoff": 22
+      },
+      "bewertung": "obligat",
+      "begruendung": "Nierenfunktion meist normal."
+    },
+    {
+      "katalog_id": "hist-nierenbiopsie",
+      "befund": "Nicht indiziert.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei typischem Alter und Verlauf zunächst Steroidtherapie; Biopsie nur bei Steroidresistenz oder atypischen Befunden."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Akute Glomerulonephritis",
+      "spricht_dagegen": "Keine Hämaturie, keine Hypertonie, normale Nierenfunktion."
+    },
+    {
+      "name": "Herzinsuffizienz",
+      "spricht_dagegen": "Große Proteinurie und Hypalbuminämie."
+    },
+    {
+      "name": "Allergisches Ödem",
+      "spricht_dagegen": "Proteinurie und Hypalbuminämie."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-prednisolon-po",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Standard: Prednisolon 60 mg/m² täglich für 4 Wochen, dann 40 mg/m² jeden zweiten Tag für 4 Wochen."
+    },
+    {
+      "katalog_id": "allg-laborkontrollen",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Urinstix täglich zu Hause; Remission meist innerhalb von 1–2 Wochen."
+    },
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Schulung zu Rezidiven, Infekten und Thromboserisiko."
+    },
+    {
+      "katalog_id": "allg-ernaehrungsberatung",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kochsalzarm, keine Eiweißrestriktion."
+    },
+    {
+      "katalog_id": "med-furosemid-iv",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei mäßigen Ödemen nicht nötig; bei Hypovolämie gefährlich."
+    },
+    {
+      "katalog_id": "allg-lebendimpfung-aufschub",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Unter hochdosierten Steroiden keine Lebendimpfungen."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Komplikationen",
+      "warum": "Infektionen (Peritonitis durch Pneumokokken), Thrombosen und Hypovolämie."
+    },
+    {
+      "hinweis": "Steroidsensibel",
+      "warum": "Die meisten Kinder sprechen an, Rezidive sind häufig."
+    }
+  ],
+  "musterloesung": "Ein 4-Jähriger hat nach einem Infekt Lid-, Bein- und Skrotalödeme mit großer Proteinurie, Hypalbuminämie und Hyperlipidämie bei normaler Nierenfunktion und ohne Hämaturie: idiopathisches nephrotisches Syndrom, typisch Minimal-Change. Therapie: Prednisolon nach Standardschema ohne Biopsie, Urinkontrollen zu Hause, Schulung zu Komplikationen und kochsalzarme Kost.",
+  "merksatz": "Nephrotisches Syndrom beim Kleinkind: erst Prednisolon, Biopsie nur bei Steroidresistenz.",
+  "quellen": [
+    {
+      "titel": "Trautmann A et al. IPNA clinical practice recommendations for the diagnosis and management of children with steroid-sensitive nephrotic syndrome. Pediatr Nephrol 2023;38:877–919",
+      "herausgeber": "IPNA",
+      "jahr": 2023,
+      "url": "https://doi.org/10.1007/s00467-022-05739-3"
+    }
+  ],
+  "stand": "2026-12"
+}

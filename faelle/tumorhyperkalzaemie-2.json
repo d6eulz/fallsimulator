@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "id": "tumorhyperkalzaemie-2",
+  "kurztitel": "Nierenkrebspatient verwirrt mit Calcium 3,6 und schlechter Niere",
+  "krankheitsname": "Schwere PTHrP-vermittelte Hyperkalzämie bei Nierenzellkarzinom mit akutem Nierenversagen",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Onkologie",
+    "Nephrologie",
+    "Endokrinologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 71,
+    "geschlecht": "m",
+    "gewicht_kg": 76,
+    "setting": "Notaufnahme",
+    "vorstellung": "Ein 71-jähriger Mann mit metastasiertem Nierenzellkarzinom wird verwirrt und schläfrig gebracht. Er hat seit Tagen kaum getrunken und erbrochen.",
+    "leitsymptome": [
+      "Verwirrtheit",
+      "Erbrechen",
+      "Somnolenz"
+    ],
+    "vitalwerte": {
+      "RR": "102/60 mmHg",
+      "HF": "104/min",
+      "AF": "18/min",
+      "SpO2": "95 %",
+      "Temp": "36,8 °C",
+      "GCS": "12"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Nierenzellkarzinom, Nephrektomie links, Lungenmetastasen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Immuntherapie, Hydrochlorothiazid.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Somnolent, desorientiert, keine Seitenzeichen.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Exsikkiert.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-calcium",
+      "wert": 3.62,
+      "bewertung": "obligat",
+      "begruendung": "Schwere Hyperkalzämie."
+    },
+    {
+      "katalog_id": "lab-pth",
+      "wert": 4,
+      "bewertung": "obligat",
+      "begruendung": "Supprimiert."
+    },
+    {
+      "katalog_id": "lab-pthrp",
+      "wert": 12.6,
+      "bewertung": "obligat",
+      "begruendung": "Erhöht."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 2.8,
+        "p-harnstoff": 112
+      },
+      "bewertung": "obligat",
+      "begruendung": "Akutes Nierenversagen bei Einzelniere."
+    },
+    {
+      "katalog_id": "lab-egfr",
+      "wert": 22,
+      "bewertung": "sinnvoll",
+      "begruendung": "Dosisanpassung."
+    },
+    {
+      "katalog_id": "dia-ekg",
+      "befund": "QTc 340 ms, AV-Block I.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Rhythmusstörungen."
+    },
+    {
+      "katalog_id": "bild-ct-schaedel",
+      "befund": "Keine Metastasen.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Hirnmetastasen als Ursache der Verwirrtheit ausschließen."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Hirnmetastasen",
+      "spricht_dagegen": "CT unauffällig, Calcium erklärt die Bewusstseinsstörung."
+    },
+    {
+      "name": "Thiazidbedingte Hyperkalzämie",
+      "spricht_dagegen": "PTHrP stark erhöht, Calcium über 3,5 mmol/l."
+    },
+    {
+      "name": "Primärer Hyperparathyreoidismus",
+      "spricht_dagegen": "PTH supprimiert."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-nacl-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Rehydratation."
+    },
+    {
+      "katalog_id": "med-denosumab",
+      "bewertung": "obligat",
+      "alternativgruppe": "Antiresorptiv",
+      "dosierung": "120 mg s.c.",
+      "begruendung": "Bei eingeschränkter Nierenfunktion ist Denosumab dem Bisphosphonat vorzuziehen (Hypokalzämierisiko beachten)."
+    },
+    {
+      "katalog_id": "med-zoledronat",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Antiresorptiv",
+      "dosierung": null,
+      "begruendung": "Möglich mit Dosisreduktion, aber nephrotoxisch."
+    },
+    {
+      "katalog_id": "med-thiazid",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Absetzen; Thiazide erhöhen Calcium."
+    },
+    {
+      "katalog_id": "ein-dialyse",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei weiterem Nierenversagen und refraktärer Hyperkalzämie."
+    },
+    {
+      "katalog_id": "allg-intensiv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Überwachung bei Bewusstseinsstörung und EKG-Veränderungen."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Calcitonin",
+      "warum": "Wirkt rasch, aber kurz und mit Tachyphylaxie; nur als Überbrückung."
+    },
+    {
+      "hinweis": "Denosumab bei Niereninsuffizienz",
+      "warum": "Starke Hypokalzämien möglich; Calcium kontrollieren."
+    }
+  ],
+  "musterloesung": "Ein Patient mit metastasiertem Nierenzellkarzinom und Einzelniere ist somnolent bei Calcium 3,62 mmol/l, supprimiertem PTH und hohem PTHrP, dazu akutes Nierenversagen und EKG-Veränderungen. Hirnmetastasen sind ausgeschlossen. Therapie: Rehydratation, Thiazid absetzen, Denosumab wegen der Niereninsuffizienz, Überwachung, bei Refraktärität Dialyse.",
+  "merksatz": "Tumorhyperkalzämie mit Nierenversagen: rehydrieren und Denosumab statt Bisphosphonat erwägen.",
+  "quellen": [
+    {
+      "titel": "El-Hajj Fuleihan G et al. Treatment of hypercalcemia of malignancy in adults: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab 2023;108:507–528",
+      "herausgeber": "Endocrine Society",
+      "jahr": 2023,
+      "url": "https://doi.org/10.1210/clinem/dgac621"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -3182,6 +3182,82 @@
     "Polyp",
     "Myom"
    ]
+  },
+  {
+   "id": "lab-renin-aldosteron",
+   "name": "Renin und Aldosteron",
+   "kategorie": "Labor",
+   "normalbefund": "Renin und Aldosteron im Normbereich, Quotient unauffällig.",
+   "suchbegriffe": [
+    "Aldosteron",
+    "Renin",
+    "Hypoaldosteronismus",
+    "Conn"
+   ]
+  },
+  {
+   "id": "lab-vitd-aktiv",
+   "name": "1,25-Dihydroxy-Vitamin D (Calcitriol)",
+   "kategorie": "Labor",
+   "normalbefund": "Im Normbereich.",
+   "suchbegriffe": [
+    "Calcitriol",
+    "1,25-OH-D"
+   ]
+  },
+  {
+   "id": "bild-dopa-pet",
+   "name": "18F-DOPA-PET/CT des Pankreas",
+   "kategorie": "Bildgebung",
+   "normalbefund": "Diffuse, gleichmäßige Anreicherung.",
+   "suchbegriffe": [
+    "DOPA-PET",
+    "fokaler Hyperinsulinismus"
+   ]
+  },
+  {
+   "id": "lab-laktat-liquor",
+   "name": "Laktat in Blut und Liquor",
+   "kategorie": "Labor",
+   "normalbefund": "Laktat normal.",
+   "suchbegriffe": [
+    "Laktat",
+    "Liquorlaktat",
+    "Mitochondrien"
+   ]
+  },
+  {
+   "id": "lab-antikoerper-sjoegren",
+   "name": "Autoantikörper (ANA, Anti-Ro/SSA, Anti-La/SSB)",
+   "kategorie": "Labor",
+   "normalbefund": "Negativ.",
+   "suchbegriffe": [
+    "ANA",
+    "SSA",
+    "SSB",
+    "Sjögren"
+   ]
+  },
+  {
+   "id": "lab-pla2r",
+   "name": "Anti-PLA2R-Antikörper",
+   "kategorie": "Labor",
+   "normalbefund": "Negativ.",
+   "suchbegriffe": [
+    "PLA2R",
+    "membranöse Nephropathie"
+   ]
+  },
+  {
+   "id": "test-blutungskalender",
+   "name": "Blutungs- und Zykluskalender mit Blutungsscore",
+   "kategorie": "Testverfahren",
+   "normalbefund": "Regelmäßige Zyklen, normale Blutungsstärke.",
+   "suchbegriffe": [
+    "Menstruationskalender",
+    "PBAC",
+    "Zyklus"
+   ]
   }
  ]
 }

@@ -1,0 +1,180 @@
+{
+  "schema": 1,
+  "id": "mitochondriopathie-1",
+  "kurztitel": "Die Augenlider hängen immer mehr",
+  "krankheitsname": "Chronisch progressive externe Ophthalmoplegie (CPEO) durch mtDNA-Deletion",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Neurologie",
+    "Augenheilkunde"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 41,
+    "geschlecht": "w",
+    "gewicht_kg": 58,
+    "setting": "Neuromuskuläre Ambulanz",
+    "vorstellung": "Eine 41-jährige Frau bemerkt seit Jahren, dass ihre Oberlider immer tiefer hängen. Sie muss den Kopf nach hinten neigen, um gut zu sehen. Doppelbilder hat sie nicht.",
+    "leitsymptome": [
+      "beidseitige Ptosis",
+      "Blickeinschränkung"
+    ],
+    "vitalwerte": {
+      "RR": "118/72 mmHg",
+      "HF": "72/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Langsam über 10 Jahre, keine Schwankungen im Tagesverlauf, leichte Belastungsintoleranz.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Keine ähnlichen Erkrankungen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Keine."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Beidseitige symmetrische Ptosis, Augenbewegungen in alle Richtungen stark eingeschränkt, keine Ermüdbarkeit.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Leichte proximale Schwäche der Arme.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-ck",
+      "wert": 210,
+      "bewertung": "sinnvoll",
+      "begruendung": "Oft normal oder leicht erhöht."
+    },
+    {
+      "katalog_id": "lab-laktat-liquor",
+      "befund": "Blutlaktat 2,9 mmol/l.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Laktat in Ruhe erhöht spricht für mitochondriale Störung."
+    },
+    {
+      "katalog_id": "hist-muskelbiopsie",
+      "befund": "Ragged red fibers, COX-negative Fasern, Einzeldeletion der mtDNA.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Ragged red fibers und COX-negative Fasern; mtDNA-Deletion ist im Muskel nachweisbar, nicht immer im Blut."
+    },
+    {
+      "katalog_id": "dia-ekg",
+      "befund": "Sinusrhythmus, kein AV-Block.",
+      "bewertung": "obligat",
+      "begruendung": "Erregungsleitungsstörungen (Kearns-Sayre-Spektrum) ausschließen."
+    },
+    {
+      "katalog_id": "dia-augenkonsil",
+      "befund": "Keine Pigmentretinopathie.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Retinopathie (Kearns-Sayre)."
+    },
+    {
+      "katalog_id": "lab-hba1c",
+      "wert": 5.4,
+      "bewertung": "sinnvoll",
+      "begruendung": "Diabetes als Begleiterkrankung."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Okuläre Myasthenia gravis",
+      "spricht_dagegen": "Keine Ermüdbarkeit, langsam progredient, keine Doppelbilder."
+    },
+    {
+      "name": "Okulopharyngeale Muskeldystrophie",
+      "spricht_dagegen": "Keine Schluckstörung, Muskelbiopsie mit mitochondrialen Veränderungen."
+    },
+    {
+      "name": "Endokrine Orbitopathie",
+      "spricht_dagegen": "Kein Exophthalmus, Ptosis statt Lidretraktion."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-nachsorge",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Jährliche EKG- bzw. Langzeit-EKG-Kontrollen, Hör- und Augenkontrollen."
+    },
+    {
+      "katalog_id": "allg-physio",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Moderates Ausdauertraining verbessert die Belastbarkeit."
+    },
+    {
+      "katalog_id": "allg-humangenetik",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Einzeldeletionen treten meist sporadisch auf; geringes Wiederholungsrisiko."
+    },
+    {
+      "katalog_id": "med-coenzym",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kofaktoren haben nur schwache Evidenz."
+    },
+    {
+      "katalog_id": "med-valproat",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Valproat ist bei Mitochondriopathien zu meiden."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Kearns-Sayre-Syndrom",
+      "warum": "CPEO plus Pigmentretinopathie und Herzleitungsblock vor dem 20. Lebensjahr; Schrittmacher kann nötig werden."
+    },
+    {
+      "hinweis": "Narkoserisiko",
+      "warum": "Vor Narkosen Anästhesie informieren."
+    }
+  ],
+  "musterloesung": "Eine 41-Jährige hat eine langsam progrediente beidseitige Ptosis und Ophthalmoplegie ohne Doppelbilder oder Ermüdbarkeit, leichtes Ruhelaktat und in der Muskelbiopsie Ragged red fibers mit mtDNA-Einzeldeletion: CPEO. Vorgehen: kardiale, Hör- und Augenkontrollen, moderates Training, Ptosischirurgie bei Bedarf, genetische Beratung; kein Valproat.",
+  "merksatz": "Ptosis plus Ophthalmoplegie ohne Ermüdbarkeit: CPEO – Herzleitung regelmäßig kontrollieren.",
+  "quellen": [
+    {
+      "titel": "Parikh S et al. Diagnosis and management of mitochondrial disease: a consensus statement from the Mitochondrial Medicine Society. Genet Med 2015;17:689–701",
+      "herausgeber": "Mitochondrial Medicine Society",
+      "jahr": 2015,
+      "url": "https://doi.org/10.1038/gim.2014.177"
+    },
+    {
+      "titel": "Parikh S et al. Patient care standards for primary mitochondrial disease: a consensus statement from the Mitochondrial Medicine Society. Genet Med 2017;19:1380",
+      "herausgeber": "Mitochondrial Medicine Society",
+      "jahr": 2017,
+      "url": "https://doi.org/10.1038/gim.2017.107"
+    }
+  ],
+  "stand": "2026-12"
+}

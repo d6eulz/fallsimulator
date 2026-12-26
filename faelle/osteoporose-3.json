@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "id": "osteoporose-3",
+  "kurztitel": "Nach neun Jahren Alendronat Schmerzen im Oberschenkel",
+  "krankheitsname": "Atypische Femurfraktur unter Langzeit-Bisphosphonattherapie",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Orthopädie",
+    "Unfallchirurgie",
+    "Endokrinologie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 71,
+    "geschlecht": "w",
+    "gewicht_kg": 62,
+    "setting": "Unfallchirurgische Sprechstunde",
+    "vorstellung": "Eine 71-jährige Frau nimmt seit neun Jahren Alendronat. Seit zwei Monaten hat sie dumpfe Schmerzen im rechten Oberschenkel, vor allem beim Gehen. Heute ist sie beim normalen Gehen mit einem Knacken zusammengesackt.",
+    "leitsymptome": [
+      "Oberschenkelschmerz",
+      "Sturz aus dem Gehen"
+    ],
+    "vitalwerte": {
+      "RR": "136/80 mmHg",
+      "HF": "84/min",
+      "AF": "16/min",
+      "SpO2": "98 %",
+      "Temp": "36,7 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Alendronat seit 9 Jahren, Omeprazol, Prednisolon 5 mg wegen rheumatoider Arthritis.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Prodromale Schmerzen über Wochen, kein Trauma.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Rheumatoide Arthritis, Osteoporose ohne frühere Frakturen."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Rechter Oberschenkel schmerzhaft, Bein nicht belastbar, Fehlstellung.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Intakt.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-roe-extremitaet",
+      "befund": "Quere subtrochantäre Femurfraktur rechts mit kortikalem Beaking lateral.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Querverlaufende subtrochantäre Fraktur mit lateraler Kortikalisverdickung (Beaking) ist typisch."
+    },
+    {
+      "katalog_id": "bild-ct-skelett",
+      "befund": "Laterale Kortikalisverdickung mit Stressreaktion links.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Gegenseite untersuchen: Atypische Frakturen treten oft beidseitig auf."
+    },
+    {
+      "katalog_id": "lab-calcium",
+      "wert": 2.34,
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausgangswert."
+    },
+    {
+      "katalog_id": "lab-knochen",
+      "werte": {
+        "p-phosphat": 1.0,
+        "p-ap": 76,
+        "p-25ohd": 34
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Vitamin D vor Teriparatid."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 12.4,
+        "p-leuko": 7.8,
+        "p-thrombo": 240
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Präoperativ."
+    },
+    {
+      "katalog_id": "bild-skelettszinti",
+      "befund": "Mehrbelegung beidseits subtrochantär.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "CT bzw. MRT der Gegenseite reicht."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Typische osteoporotische Hüftfraktur",
+      "spricht_dagegen": "Subtrochantärer Querbruch ohne adäquates Trauma, Beaking, Prodromi."
+    },
+    {
+      "name": "Pathologische Fraktur durch Metastase",
+      "spricht_dagegen": "Keine Osteolyse."
+    },
+    {
+      "name": "Stressfraktur bei Osteomalazie",
+      "spricht_dagegen": "Vitamin D normal."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-osteosynthese",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Intramedulläre Marknagelung der Fraktur."
+    },
+    {
+      "katalog_id": "allg-medikationspruefung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bisphosphonat sofort absetzen; Kortison und PPI kritisch prüfen."
+    },
+    {
+      "katalog_id": "allg-ruhigstellung",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Konservative Behandlung einer kompletten atypischen Fraktur heilt schlecht."
+    },
+    {
+      "katalog_id": "med-osteoanabol",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Teriparatid kann die Heilung fördern und die Osteoporose weiter behandeln."
+    },
+    {
+      "katalog_id": "med-vitamin-d",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Basistherapie fortführen."
+    },
+    {
+      "katalog_id": "med-denosumab",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ebenfalls mit atypischen Frakturen assoziiert; nicht als Ersatz."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Prodromi",
+      "warum": "Neue Leisten- oder Oberschenkelschmerzen unter Bisphosphonaten sind ein Warnzeichen; beide Femora röntgen."
+    },
+    {
+      "hinweis": "Therapiepause",
+      "warum": "Nach 3–5 Jahren Bisphosphonat Nutzen und Risiko neu bewerten."
+    }
+  ],
+  "musterloesung": "Nach neun Jahren Alendronat und Prednisolon hat eine Patientin nach wochenlangen Oberschenkelschmerzen eine quere subtrochantäre Femurfraktur mit lateralem Kortikalis-Beaking ohne adäquates Trauma; die Gegenseite zeigt eine Stressreaktion: atypische Femurfraktur. Therapie: Marknagelung, Bisphosphonat absetzen, Gegenseite überwachen bzw. prophylaktisch stabilisieren und Teriparatid erwägen.",
+  "merksatz": "Oberschenkelschmerz unter Langzeit-Bisphosphonat: atypische Fraktur suchen – beide Seiten röntgen.",
+  "quellen": [
+    {
+      "titel": "DVO-Leitlinie Prophylaxe, Diagnostik und Therapie der Osteoporose (AWMF 183-001)",
+      "herausgeber": "DVO",
+      "jahr": 2023,
+      "url": "https://register.awmf.org/de/leitlinien/detail/183-001"
+    }
+  ],
+  "stand": "2026-12"
+}

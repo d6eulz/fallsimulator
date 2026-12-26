@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "id": "pcos-3",
+  "kurztitel": "Fünfzehnjährige mit unregelmäßiger Periode, Gewichtszunahme und Niedergeschlagenheit",
+  "krankheitsname": "PCOS im Jugendalter mit metabolischen Folgen und Depression",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Kinder- und Jugendgynäkologie",
+    "Kinderendokrinologie",
+    "Kinder- und Jugendpsychiatrie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 16,
+    "geschlecht": "w",
+    "gewicht_kg": 92,
+    "setting": "Kinderendokrinologische Ambulanz",
+    "vorstellung": "Eine 16-jährige Schülerin hatte mit 12 ihre erste Regel und seitdem nur unregelmäßige Blutungen alle zwei bis vier Monate. Sie hat stark zugenommen, leidet unter Akne und Haaren im Gesicht, zieht sich zurück und ist oft traurig.",
+    "leitsymptome": [
+      "Zyklusstörung",
+      "Adipositas",
+      "Niedergeschlagenheit"
+    ],
+    "vitalwerte": {
+      "RR": "132/82 mmHg",
+      "HF": "84/min",
+      "AF": "16/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Menarche vor 4 Jahren, Zyklen 60–120 Tage.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Isst abends viel, schläft schlecht, wird in der Schule gemobbt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Vater Typ-2-Diabetes.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Hirsutismus, Akne, Acanthosis nigricans.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "BMI 33 (über 99. Perzentile).",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-testo",
+      "wert": 0.78,
+      "bewertung": "obligat",
+      "begruendung": "Hyperandrogenämie."
+    },
+    {
+      "katalog_id": "lab-17ohp",
+      "wert": 1.1,
+      "bewertung": "obligat",
+      "begruendung": "Nicht-klassisches AGS ausschließen."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 2.3,
+      "bewertung": "obligat",
+      "begruendung": "Hypothyreose."
+    },
+    {
+      "katalog_id": "lab-ogtt",
+      "werte": {
+        "p-ogtt0": 104,
+        "p-ogtt60": 196,
+        "p-ogtt120": 168
+      },
+      "bewertung": "obligat",
+      "begruendung": "Glukosestoffwechsel."
+    },
+    {
+      "katalog_id": "lab-leber",
+      "werte": {
+        "p-alt": 68,
+        "p-ast": 44,
+        "p-ggt": 36,
+        "p-bili": 0.5
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Fettleber."
+    },
+    {
+      "katalog_id": "test-phq9",
+      "befund": "16 Punkte, keine akute Suizidalität.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Depression und Essstörung bei Jugendlichen mit PCOS gezielt erfragen."
+    },
+    {
+      "katalog_id": "bild-sono-tv",
+      "befund": "Multifollikuläre Ovarien.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei Jugendlichen in den ersten acht Jahren nach der Menarche ist die Ovarmorphologie kein Diagnosekriterium."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Physiologische Zyklusunregelmäßigkeit nach Menarche",
+      "spricht_dagegen": "Seit über drei Jahren Zyklen über 90 Tage mit Hyperandrogenismus."
+    },
+    {
+      "name": "Nicht-klassisches AGS",
+      "spricht_dagegen": "17-OHP normal."
+    },
+    {
+      "name": "Cushing-Syndrom",
+      "spricht_dagegen": "Keine Striae rubrae, kein Wachstumsknick."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-lebensstil",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Familienbasierte Lebensstilintervention."
+    },
+    {
+      "katalog_id": "med-kok",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Gegen Hirsutismus, Akne und Zyklusstörung; Thromboserisiko bei Adipositas abwägen."
+    },
+    {
+      "katalog_id": "med-metformin-po",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Gestörte Glukosetoleranz und Adipositas."
+    },
+    {
+      "katalog_id": "allg-psychotherapie",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Depression und Mobbing behandeln."
+    },
+    {
+      "katalog_id": "allg-ernaehrungsberatung",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Abendliches Essen und mögliche Binge-Eating-Symptomatik ansprechen."
+    },
+    {
+      "katalog_id": "ein-bariatrisch",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei 16-Jähriger ohne ausgeschöpfte konservative Therapie nicht indiziert."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Diagnose bei Jugendlichen",
+      "warum": "Erfordert Zyklusstörung plus Hyperandrogenismus; Ultraschall und AMH sind nicht verwertbar."
+    },
+    {
+      "hinweis": "Psychische Gesundheit",
+      "warum": "Depression, Angst und Essstörungen sind bei PCOS häufiger."
+    }
+  ],
+  "musterloesung": "Eine 16-Jährige hat seit der Menarche vor vier Jahren Oligomenorrhö, Hirsutismus und biochemische Hyperandrogenämie bei Adipositas, gestörter Glukosetoleranz, Fettleber und Depression; AGS und Schilddrüsenstörung sind ausgeschlossen. Diagnose: PCOS im Jugendalter mit metabolischen und psychischen Folgen. Therapie: familienbasierte Lebensstilintervention, Metformin, kombinierte Pille nach Risikoabwägung und psychotherapeutische Behandlung.",
+  "merksatz": "PCOS bei Jugendlichen: Zyklusstörung plus Hyperandrogenismus – Ultraschall zählt nicht, die Psyche schon.",
+  "quellen": [
+    {
+      "titel": "Teede HJ et al. Recommendations from the 2023 international evidence-based guideline for the assessment and management of polycystic ovary syndrome. Fertil Steril 2023;120:767–793",
+      "jahr": 2023,
+      "url": "https://doi.org/10.1016/j.fertnstert.2023.07.025"
+    }
+  ],
+  "stand": "2026-12"
+}

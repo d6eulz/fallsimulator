@@ -1,0 +1,189 @@
+{
+  "schema": 1,
+  "id": "ags-3",
+  "kurztitel": "Zwei Wochen alter Junge erbricht und ist schlapp",
+  "krankheitsname": "Salzverlustkrise bei klassischem AGS (Junge ohne Neugeborenenscreening)",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Pädiatrie",
+    "Kinderendokrinologie",
+    "Intensivmedizin"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 0,
+    "geschlecht": "m",
+    "gewicht_kg": 3.2,
+    "setting": "Kinder-Notaufnahme",
+    "vorstellung": "Ein 14 Tage alter Junge, der zu Hause geboren wurde und kein Neugeborenenscreening erhielt, erbricht seit drei Tagen, trinkt schlecht und ist heute schlapp und grau. Er wiegt weniger als bei Geburt.",
+    "leitsymptome": [
+      "Erbrechen",
+      "Gewichtsverlust",
+      "Lethargie"
+    ],
+    "vitalwerte": {
+      "RR": "52/28 mmHg",
+      "HF": "188/min",
+      "AF": "52/min",
+      "SpO2": "97 %",
+      "Temp": "36,4 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Hausgeburt, kein Screening, Geburtsgewicht 3500 g.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Unauffällig."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Lethargisch, eingesunkene Fontanelle, marmorierte Haut, Rekapillarisierung 4 s.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Hyperpigmentiertes Skrotum, normales männliches Genitale.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 122,
+        "p-k": 7.6,
+        "p-cl": 90
+      },
+      "bewertung": "obligat",
+      "begruendung": "Hyponatriämie und Hyperkaliämie."
+    },
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 40,
+      "bewertung": "obligat",
+      "begruendung": "Hypoglykämie."
+    },
+    {
+      "katalog_id": "lab-bga-venoes",
+      "werte": {
+        "p-ph": 7.22,
+        "p-pco2v": 32,
+        "p-hco3": 13,
+        "p-be": -13,
+        "p-laktat": 3.2,
+        "p-k": 7.6
+      },
+      "bewertung": "obligat",
+      "begruendung": "Metabolische Azidose."
+    },
+    {
+      "katalog_id": "lab-17ohp",
+      "wert": 240,
+      "bewertung": "obligat",
+      "begruendung": "Vor Hydrocortison Blut asservieren."
+    },
+    {
+      "katalog_id": "dia-ekg",
+      "befund": "Spitze T-Wellen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Hyperkaliämie."
+    },
+    {
+      "katalog_id": "bild-sono-abdomen",
+      "befund": "Pylorus unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Pylorusstenose ist bei Hyperkaliämie und Azidose unwahrscheinlich; Therapie nicht verzögern."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Hypertrophe Pylorusstenose",
+      "spricht_dagegen": "Hyperkaliämie und Azidose statt hypokaliämischer Alkalose."
+    },
+    {
+      "name": "Neonatale Sepsis",
+      "spricht_dagegen": "Elektrolytkonstellation und Hyperpigmentierung."
+    },
+    {
+      "name": "Pseudohypoaldosteronismus",
+      "spricht_dagegen": "17-OHP stark erhöht."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-nacl-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "10–20 ml/kg",
+      "begruendung": "Volumenbolus mit isotoner Kochsalzlösung."
+    },
+    {
+      "katalog_id": "med-hydrocortison",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "50–100 mg/m² i.v. Bolus",
+      "begruendung": "Sofort hochdosiert i.v., wirkt auch mineralokortikoid."
+    },
+    {
+      "katalog_id": "med-glukose10-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "2 ml/kg Glukose 10 %",
+      "begruendung": "Hypoglykämie ausgleichen."
+    },
+    {
+      "katalog_id": "med-calcium-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei EKG-Veränderungen durch Hyperkaliämie Membranstabilisierung."
+    },
+    {
+      "katalog_id": "med-fludrocortison",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nach Stabilisierung oral."
+    },
+    {
+      "katalog_id": "med-kcl-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kaliumzufuhr bei Hyperkaliämie."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Jungen werden ohne Screening spät erkannt",
+      "warum": "Normales Genitale verdeckt die Diagnose bis zur Krise."
+    },
+    {
+      "hinweis": "Pylorusstenose versus AGS",
+      "warum": "Pylorus: hypokaliämische Alkalose; AGS: Hyperkaliämie und Azidose."
+    }
+  ],
+  "musterloesung": "Ein 14 Tage alter ungescreenter Junge hat Erbrechen, Gewichtsverlust, Schock, Hyponatriämie, Hyperkaliämie mit EKG-Veränderungen, Hypoglykämie und Azidose bei hyperpigmentiertem Skrotum und 17-OHP 240 ng/ml: Salzverlustkrise bei klassischem AGS. Therapie: isotone Volumenboli, Hydrocortison i.v., Glukose, Calcium bei EKG-Veränderungen, danach Fludrocortison; kein Kalium.",
+  "merksatz": "Neugeborener Junge mit Erbrechen, Hyponatriämie und Hyperkaliämie: Salzverlust-AGS – Hydrocortison sofort.",
+  "quellen": [
+    {
+      "titel": "Speiser PW et al. Congenital adrenal hyperplasia due to steroid 21-hydroxylase deficiency: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab 2018;103:4043–4088",
+      "herausgeber": "Endocrine Society",
+      "jahr": 2018,
+      "url": "https://doi.org/10.1210/jc.2018-01865"
+    }
+  ],
+  "stand": "2026-12"
+}

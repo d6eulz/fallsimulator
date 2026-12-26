@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "id": "hyperinsulinismus-3",
+  "kurztitel": "Säugling mit diffusem Hyperinsulinismus, nichts hilft dauerhaft",
+  "krankheitsname": "Diffuser, Diazoxid-refraktärer kongenitaler Hyperinsulinismus (biallelische ABCC8-Varianten)",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Kinderendokrinologie",
+    "Neonatologie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 0,
+    "geschlecht": "m",
+    "gewicht_kg": 4.6,
+    "setting": "Kinderendokrinologie",
+    "vorstellung": "Ein 5 Wochen alter Junge blutsverwandter Eltern hat einen schweren Hyperinsulinismus mit Glukosebedarf von 18 mg/kg/min. Diazoxid wirkt nicht, das PET zeigt eine diffuse Anreicherung.",
+    "leitsymptome": [
+      "schwere Hypoglykämien",
+      "Krampfanfälle"
+    ],
+    "vitalwerte": {
+      "RR": "70/42 mmHg",
+      "HF": "148/min",
+      "AF": "44/min",
+      "SpO2": "99 %",
+      "Temp": "36,8 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Eltern Cousin und Cousine, ein Geschwister mit Hypoglykämien im Säuglingsalter.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Zwei hypoglykämische Krampfanfälle.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Makrosom, über ZVK versorgt.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Unruhig, sonst unauffällig."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "gen-panel",
+      "befund": "Homozygote ABCC8-Variante.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Biallelische Varianten sprechen für diffuse Form."
+    },
+    {
+      "katalog_id": "bild-dopa-pet",
+      "befund": "Diffuse Anreicherung im gesamten Pankreas.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Diffus oder fokal."
+    },
+    {
+      "katalog_id": "lab-insulin",
+      "werte": {
+        "p-insulin": 18,
+        "p-cpeptid": 2.4
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Persistenz."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Okzipitale Signalveränderungen.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Hypoglykämische Hirnschädigung."
+    },
+    {
+      "katalog_id": "dia-eeg",
+      "befund": "Okzipitale Herdbefunde.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Anfälle."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Fokaler Hyperinsulinismus",
+      "spricht_dagegen": "Homozygote Variante, diffuse Anreicherung."
+    },
+    {
+      "name": "Beckwith-Wiedemann-Syndrom",
+      "spricht_dagegen": "Keine Makroglossie, keine Hemihypertrophie."
+    },
+    {
+      "name": "Glykogenose",
+      "spricht_dagegen": "Insulin erhöht, keine Hepatomegalie."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-somatostatinanalog",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Octreotid bzw. langwirksame Somatostatinanaloga als Zweitlinie."
+    },
+    {
+      "katalog_id": "allg-dauerernaehrung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Häufige Mahlzeiten bzw. kontinuierliche Sondenernährung."
+    },
+    {
+      "katalog_id": "med-glucagon-dauer",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Glucagon kontinuierlich zur Stabilisierung."
+    },
+    {
+      "katalog_id": "ein-pankreasresektion",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nahezu totale Pankreatektomie nur bei Versagen der konservativen Therapie (Folge: Diabetes und exokrine Insuffizienz)."
+    },
+    {
+      "katalog_id": "allg-fruehfoerderung",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Entwicklungsförderung nach hypoglykämischer Hirnschädigung."
+    },
+    {
+      "katalog_id": "med-diazoxid",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ohne Wirkung."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Folgen der Pankreatektomie",
+      "warum": "Fast alle entwickeln später einen Diabetes."
+    },
+    {
+      "hinweis": "Neuroprotektion",
+      "warum": "Jede Hypoglykämie vermeiden; Glukose über 70 mg/dl."
+    }
+  ],
+  "musterloesung": "Ein Säugling blutsverwandter Eltern hat einen schweren, Diazoxid-refraktären Hyperinsulinismus mit homozygoter ABCC8-Variante und diffuser Anreicherung im PET, bereits mit hypoglykämischer Hirnschädigung: diffuser kongenitaler Hyperinsulinismus. Therapie: Somatostatinanaloga, kontinuierliche Ernährung, Glucagon-Dauerinfusion und nahezu totale Pankreatektomie nur bei Versagen der konservativen Therapie, dazu Entwicklungsförderung.",
+  "merksatz": "Diffuser Hyperinsulinismus: konservativ mit Octreotid und Ernährung – Pankreatektomie erst als letzte Option.",
+  "quellen": [
+    {
+      "titel": "Thornton PS et al. Recommendations from the Pediatric Endocrine Society for evaluation and management of persistent hypoglycemia in neonates, infants, and children. J Pediatr 2015;167:238–245",
+      "herausgeber": "Pediatric Endocrine Society",
+      "jahr": 2015,
+      "url": "https://doi.org/10.1016/j.jpeds.2015.03.057"
+    }
+  ],
+  "stand": "2026-12"
+}

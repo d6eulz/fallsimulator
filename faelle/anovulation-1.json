@@ -1,0 +1,168 @@
+{
+  "schema": 1,
+  "id": "anovulation-1",
+  "kurztitel": "Dreizehnjährige blutet unregelmäßig seit der ersten Periode",
+  "krankheitsname": "Anovulatorische Zyklen nach der Menarche (physiologisch)",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Kinder- und Jugendgynäkologie",
+    "Pädiatrie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 13,
+    "geschlecht": "w",
+    "gewicht_kg": 46,
+    "setting": "Kinder- und Jugendgynäkologie",
+    "vorstellung": "Eine 13-jährige Schülerin hatte vor einem Jahr ihre erste Regel. Seitdem kommt die Blutung mal nach drei, mal nach sieben Wochen und dauert manchmal 8 Tage. Die Mutter ist besorgt.",
+    "leitsymptome": [
+      "unregelmäßige Blutungen"
+    ],
+    "vitalwerte": {
+      "RR": "108/66 mmHg",
+      "HF": "78/min",
+      "AF": "16/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Menarche vor 12 Monaten, Zyklusintervalle 21–50 Tage, Binden alle 4–5 Stunden, keine Schwallblutungen, keine Blutungen über 8 Tage.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Kein Nasenbluten, keine Blutungen nach Zahnextraktion.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Normales Essverhalten, Schulsport.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Normalgewichtig, Pubertät Tanner 4, keine Hirsutismuszeichen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Keine Hämatome, keine Akne.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "test-blutungskalender",
+      "befund": "Intervalle 21–50 Tage, Blutungsstärke im Normbereich.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Zyklusintervalle und Blutungsstärke objektivieren."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 12.8,
+        "p-mcv": 84,
+        "p-leuko": 6.2,
+        "p-thrombo": 260
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Blutungsanämie ausschließen."
+    },
+    {
+      "katalog_id": "lab-schwangerschaftstest",
+      "befund": "Negativ.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Bei jeder Blutungsstörung im Jugendalter, einfühlsam erfragen."
+    },
+    {
+      "katalog_id": "bild-sono-tv",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne Auffälligkeiten nicht erforderlich (bei Jugendlichen transabdominal)."
+    },
+    {
+      "katalog_id": "lab-gonadotropine",
+      "werte": {
+        "p-fsh": 5,
+        "p-lh": 4,
+        "p-e2": 60
+      },
+      "bewertung": "ueberfluessig",
+      "begruendung": "Hormonbestimmungen ohne Hinweise auf Endokrinopathie nicht nötig."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "PCOS",
+      "spricht_dagegen": "Weniger als 3 Jahre nach Menarche nicht diagnostizierbar, keine Hyperandrogenämie."
+    },
+    {
+      "name": "Von-Willebrand-Syndrom",
+      "spricht_dagegen": "Keine Blutungsanamnese, keine Hypermenorrhö."
+    },
+    {
+      "name": "Schilddrüsenstörung",
+      "spricht_dagegen": "Keine Symptome; bei Persistenz TSH."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Aufklärung: Die Hypothalamus-Hypophysen-Ovar-Achse reift; in den ersten Jahren sind Zyklen von 21–45 Tagen normal."
+    },
+    {
+      "katalog_id": "allg-nachsorge",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kalender weiterführen, Wiedervorstellung bei Intervallen über 90 Tagen, Blutungen über 7 Tage oder starken Blutungen."
+    },
+    {
+      "katalog_id": "med-kok",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ohne Beschwerden oder Kontrazeptionswunsch keine Hormontherapie."
+    },
+    {
+      "katalog_id": "ein-lng-iup",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nicht indiziert."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Menstruationszyklus als Vitalzeichen",
+      "warum": "Intervalle über 90 Tage, unter 21 Tagen oder Blutungen über 7 Tage abklären."
+    },
+    {
+      "hinweis": "Starke Blutungen bei Jugendlichen",
+      "warum": "An Gerinnungsstörungen denken."
+    }
+  ],
+  "musterloesung": "Eine 13-Jährige hat ein Jahr nach der Menarche unregelmäßige Zyklen von 21–50 Tagen ohne starke Blutungen, Anämie oder Hinweise auf Gerinnungs- oder Hormonstörungen: physiologische anovulatorische Zyklen in der Reifungsphase. Vorgehen: Aufklärung, Blutungskalender und klare Kriterien zur Wiedervorstellung; keine Hormontherapie.",
+  "merksatz": "Unregelmäßige Zyklen nach der Menarche sind meist physiologisch – Warnzeichen kennen und Kalender führen.",
+  "quellen": [
+    {
+      "titel": "ACOG Committee Opinion No. 651: Menstruation in girls and adolescents: using the menstrual cycle as a vital sign. Obstet Gynecol 2015;126:e143–e146",
+      "herausgeber": "ACOG",
+      "jahr": 2015,
+      "url": "https://doi.org/10.1097/AOG.0000000000001215"
+    }
+  ],
+  "stand": "2026-12"
+}

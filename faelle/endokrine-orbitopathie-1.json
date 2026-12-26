@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "id": "endokrine-orbitopathie-1",
+  "kurztitel": "Mit Schilddrüsenüberfunktion jetzt trockene, gerötete Augen",
+  "krankheitsname": "Leichte aktive endokrine Orbitopathie bei Morbus Basedow",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Endokrinologie",
+    "Augenheilkunde"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 39,
+    "geschlecht": "w",
+    "gewicht_kg": 60,
+    "setting": "Endokrinologische Ambulanz",
+    "vorstellung": "Eine 39-jährige Frau mit vor drei Monaten diagnostiziertem Morbus Basedow hat seit Wochen gerötete, tränende Augen mit Fremdkörpergefühl. Die Lider seien etwas geschwollen.",
+    "leitsymptome": [
+      "Augenrötung",
+      "Fremdkörpergefühl",
+      "Lidschwellung"
+    ],
+    "vitalwerte": {
+      "RR": "124/76 mmHg",
+      "HF": "84/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,7 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Thiamazol 10 mg.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Raucht 10 Zigaretten täglich.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Keine Doppelbilder, Sehen unverändert.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Leichte Lidschwellung, Bindehautrötung, Lidretraktion, Exophthalmus 19 mm beidseits, Motilität frei, Visus und Farbsehen normal.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-ft4",
+      "wert": 1.4,
+      "bewertung": "obligat",
+      "begruendung": "Euthyreose anstreben."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 0.3,
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Unter Thyreostatika verzögert."
+    },
+    {
+      "katalog_id": "lab-trak",
+      "wert": 8.4,
+      "bewertung": "obligat",
+      "begruendung": "Höhe der TRAK korreliert mit dem Orbitopathierisiko."
+    },
+    {
+      "katalog_id": "dia-augenkonsil",
+      "befund": "CAS 2/7, leichte Orbitopathie, keine Optikusbeteiligung.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Aktivität (Clinical Activity Score) und Schweregrad, Sehnervfunktion."
+    },
+    {
+      "katalog_id": "bild-mrt-orbita",
+      "befund": "Leicht verdickte Augenmuskeln.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei leichter Orbitopathie nicht erforderlich."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Konjunktivitis",
+      "spricht_dagegen": "Lidretraktion, Exophthalmus, Basedow."
+    },
+    {
+      "name": "Orbitaphlegmone",
+      "spricht_dagegen": "Kein Fieber, beidseitig, chronisch."
+    },
+    {
+      "name": "Orbitatumor",
+      "spricht_dagegen": "Beidseitiges Bild bei Basedow."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-rauchstopp",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Rauchen ist der wichtigste beeinflussbare Risikofaktor."
+    },
+    {
+      "katalog_id": "med-thiamazol",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Euthyreose stabil halten."
+    },
+    {
+      "katalog_id": "med-selen",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": "200 µg täglich",
+      "begruendung": "Bei leichter aktiver Orbitopathie Selen über 6 Monate."
+    },
+    {
+      "katalog_id": "allg-ambulant",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Benetzende Augentropfen, Sonnenbrille."
+    },
+    {
+      "katalog_id": "ein-radiojod",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Radiojodtherapie kann eine aktive Orbitopathie verschlechtern, besonders bei Rauchern; wenn nötig nur mit Steroidschutz."
+    },
+    {
+      "katalog_id": "med-methylprednisolon-iv",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Erst bei mittelschwerer bis schwerer aktiver Orbitopathie."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Optikusneuropathie erkennen",
+      "warum": "Visusverlust, Farbsinnstörung und Gesichtsfeldausfall sind Notfälle."
+    },
+    {
+      "hinweis": "Euthyreose",
+      "warum": "Sowohl Hyper- als auch Hypothyreose verschlechtern die Orbitopathie."
+    }
+  ],
+  "musterloesung": "Eine rauchende Basedow-Patientin hat Lidschwellung, Bindehautrötung, Lidretraktion und leichten Exophthalmus ohne Motilitätsstörung oder Optikusbeteiligung, CAS 2/7, TRAK erhöht: leichte aktive endokrine Orbitopathie. Therapie: Rauchstopp, stabile Euthyreose mit Thiamazol, Selen für 6 Monate und lokale Benetzung; keine Radiojodtherapie ohne Steroidschutz.",
+  "merksatz": "Leichte endokrine Orbitopathie: Rauchstopp, Euthyreose, Selen – keine Radiojodtherapie ohne Schutz.",
+  "quellen": [
+    {
+      "titel": "Bartalena L et al. The 2021 EUGOGO clinical practice guidelines for the medical management of Graves’ orbitopathy. Eur J Endocrinol 2021;185:G43–G67",
+      "herausgeber": "EUGOGO",
+      "jahr": 2021,
+      "url": "https://doi.org/10.1530/EJE-21-0479"
+    }
+  ],
+  "stand": "2026-12"
+}

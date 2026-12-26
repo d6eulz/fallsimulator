@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "id": "diabetische-retinopathie-3",
+  "kurztitel": "Plötzlich wie durch Rauch sehen nach der neuen Insulinpumpe",
+  "krankheitsname": "Proliferative diabetische Retinopathie mit Glaskörperblutung nach rascher HbA1c-Senkung",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Augenheilkunde",
+    "Diabetologie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 34,
+    "geschlecht": "m",
+    "gewicht_kg": 72,
+    "setting": "Augenklinik",
+    "vorstellung": "Ein 34-jähriger Mann mit Typ-1-Diabetes seit 20 Jahren sieht seit heute Morgen links wie durch dichten Rauch mit schwarzen Schlieren. Sein HbA1c wurde mit einer neuen Insulinpumpe in vier Monaten von 11,5 auf 7,0 % gesenkt.",
+    "leitsymptome": [
+      "plötzliche Sehverschlechterung",
+      "Schlieren"
+    ],
+    "vitalwerte": {
+      "RR": "138/86 mmHg",
+      "HF": "74/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Typ-1-Diabetes seit 20 Jahren, augenärztliche Kontrollen seit Jahren nicht wahrgenommen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Insulinpumpe mit CGM.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Kein Trauma."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Visus links Handbewegungen, rechts 0,8.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-augenkonsil",
+      "befund": "Links dichte Glaskörperblutung, rechts proliferative Retinopathie mit Papillenneovaskularisation.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Fundus links nicht einsehbar, rechts Neovaskularisationen an der Papille."
+    },
+    {
+      "katalog_id": "dia-oct",
+      "befund": "Kein Makulaödem rechts.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Makula rechts."
+    },
+    {
+      "katalog_id": "dia-fluoreszenzangio",
+      "befund": "Ausgedehnte periphere Ischämie rechts.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Ischämie und Proliferationen rechts."
+    },
+    {
+      "katalog_id": "lab-hba1c",
+      "wert": 7.0,
+      "bewertung": "sinnvoll",
+      "begruendung": "Aktuelle Einstellung."
+    },
+    {
+      "katalog_id": "lab-uacr",
+      "wert": 140,
+      "bewertung": "sinnvoll",
+      "begruendung": "Mikrovaskuläre Begleiterkrankung."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Netzhautablösung",
+      "spricht_dagegen": "Bei nicht einsehbarem Fundus Ultraschall des Auges nötig."
+    },
+    {
+      "name": "Hintere Glaskörperabhebung",
+      "spricht_dagegen": "Proliferative Retinopathie am Partnerauge."
+    },
+    {
+      "name": "Zentralvenenverschluss",
+      "spricht_dagegen": "Proliferationen beidseits durch Diabetes."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-laserkoagulation",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Proliferative Retinopathie: panretinale Laserkoagulation (rechts sofort, links wenn einsehbar)."
+    },
+    {
+      "katalog_id": "med-antivegf",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Anti-VEGF bringt Proliferationen rasch zur Rückbildung, auch vor Vitrektomie."
+    },
+    {
+      "katalog_id": "ein-vitrektomie",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei nicht resorbierender Glaskörperblutung oder Traktionsablatio."
+    },
+    {
+      "katalog_id": "allg-diabetesschulung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Gute Einstellung beibehalten, nicht wieder verschlechtern."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ohne Lasertherapie drohen Neovaskularisationsglaukom und Erblindung."
+    },
+    {
+      "katalog_id": "med-ass-po",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "ASS muss nicht abgesetzt werden, beeinflusst die Blutung kaum."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Early worsening",
+      "warum": "Rasche Senkung des HbA1c bei vorbestehender Retinopathie kann diese vorübergehend verschlechtern; vorher Augen kontrollieren."
+    },
+    {
+      "hinweis": "Kontrollen",
+      "warum": "Bei Typ-1-Diabetes ab 5 Jahren Diabetesdauer jährlich."
+    }
+  ],
+  "musterloesung": "Ein langjähriger Typ-1-Diabetiker ohne Augenkontrollen hat nach rascher HbA1c-Senkung eine Glaskörperblutung links; rechts zeigt sich eine proliferative Retinopathie mit Papillenneovaskularisation und peripherer Ischämie. Therapie: panretinale Laserkoagulation, Anti-VEGF, Vitrektomie bei nicht resorbierender Blutung und Beibehalten der guten Einstellung.",
+  "merksatz": "Vor rascher HbA1c-Senkung die Augen kontrollieren – proliferative Retinopathie braucht Laser und Anti-VEGF.",
+  "quellen": [
+    {
+      "titel": "Nationale VersorgungsLeitlinie Prävention und Therapie von Netzhautkomplikationen bei Diabetes, 2. Auflage",
+      "herausgeber": "BÄK, KBV, AWMF",
+      "jahr": 2015,
+      "url": "https://www.leitlinien.de/themen/diabetes"
+    }
+  ],
+  "stand": "2026-12"
+}

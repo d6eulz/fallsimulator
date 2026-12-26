@@ -1,0 +1,187 @@
+{
+  "schema": 1,
+  "id": "hypophyseninsuffizienz-2",
+  "kurztitel": "Nach der Geburt mit großem Blutverlust kommt keine Milch und keine Periode",
+  "krankheitsname": "Sheehan-Syndrom (postpartale Hypophysennekrose)",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Endokrinologie",
+    "Gynäkologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 33,
+    "geschlecht": "w",
+    "gewicht_kg": 58,
+    "setting": "Endokrinologische Ambulanz",
+    "vorstellung": "Eine 33-jährige Frau hatte vor 8 Monaten bei der Geburt eine schwere Blutung mit Transfusionen. Sie konnte nicht stillen, die Periode ist nicht wiedergekommen, sie ist erschöpft, friert und die Achsel- und Schambehaarung wird weniger.",
+    "leitsymptome": [
+      "Agalaktie",
+      "Amenorrhö",
+      "Erschöpfung"
+    ],
+    "vitalwerte": {
+      "RR": "96/60 mmHg",
+      "HF": "58/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,0 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Postpartale Blutung mit 8 Erythrozytenkonzentraten, seitdem keine Menstruation.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Keine Milchbildung nach der Geburt, Kälteintoleranz, Gewichtszunahme.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Blass, trocken, spärliche Axillar- und Schambehaarung.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Bradykard, langsam.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-cortisol",
+      "werte": {
+        "p-cortisol": 3.2,
+        "p-acth": 11
+      },
+      "bewertung": "obligat",
+      "begruendung": "Sekundäre Nebenniereninsuffizienz."
+    },
+    {
+      "katalog_id": "lab-ft4",
+      "wert": 0.5,
+      "bewertung": "obligat",
+      "begruendung": "Zentrale Hypothyreose."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 0.9,
+      "bewertung": "sinnvoll",
+      "begruendung": "Inadäquat niedrig-normal."
+    },
+    {
+      "katalog_id": "lab-gonadotropine",
+      "werte": {
+        "p-fsh": 1.2,
+        "p-lh": 0.6,
+        "p-e2": 12
+      },
+      "bewertung": "obligat",
+      "begruendung": "Hypogonadotroper Hypogonadismus."
+    },
+    {
+      "katalog_id": "lab-prl",
+      "wert": 2.1,
+      "bewertung": "obligat",
+      "begruendung": "Erniedrigtes Prolaktin erklärt die fehlende Milchbildung."
+    },
+    {
+      "katalog_id": "lab-schwangerschaftstest",
+      "befund": "Negativ.",
+      "bewertung": "obligat",
+      "begruendung": "Vor Diagnostik einer Amenorrhö."
+    },
+    {
+      "katalog_id": "bild-mrt-hypophyse",
+      "befund": "Partielle Empty Sella.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Leere oder kleine Sella."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Lymphozytäre Hypophysitis",
+      "spricht_dagegen": "Typische Anamnese mit schwerer postpartaler Blutung, Empty Sella."
+    },
+    {
+      "name": "Postpartale Depression",
+      "spricht_dagegen": "Hormonmangel nachgewiesen."
+    },
+    {
+      "name": "Prolaktinom",
+      "spricht_dagegen": "Prolaktin erniedrigt."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-hydrocortison",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Zuerst Glukokortikoidersatz."
+    },
+    {
+      "katalog_id": "med-levothyroxin-po",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nach Hydrocortison, Steuerung über fT4."
+    },
+    {
+      "katalog_id": "med-hormonersatz",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Östrogen-Gestagen-Ersatz; bei Kinderwunsch Gonadotropintherapie."
+    },
+    {
+      "katalog_id": "allg-stressdosis",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Notfallausweis."
+    },
+    {
+      "katalog_id": "med-desmopressin",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kein Hinweis auf Diabetes insipidus."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Typische Erstsymptome",
+      "warum": "Fehlende Milchbildung und ausbleibende Menstruation nach schwerer Geburtsblutung."
+    },
+    {
+      "hinweis": "Krise bei Stress",
+      "warum": "Infekte können eine Nebennierenkrise auslösen."
+    }
+  ],
+  "musterloesung": "Nach schwerer postpartaler Blutung hat eine junge Frau Agalaktie, Amenorrhö, Kälteintoleranz, Erschöpfung und Verlust der Sekundärbehaarung. Niedriges Cortisol, fT4, Gonadotropine und Prolaktin sowie eine partielle Empty Sella: Sheehan-Syndrom mit Hypophysenvorderlappeninsuffizienz. Therapie: Hydrocortison zuerst, dann Levothyroxin, Östrogen-Gestagen-Ersatz und Notfallausweis.",
+  "merksatz": "Keine Milch und keine Periode nach Geburtsblutung: Sheehan-Syndrom – Hydrocortison zuerst.",
+  "quellen": [
+    {
+      "titel": "Fleseriu M et al. Hormonal replacement in hypopituitarism in adults: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab 2016;101:3888–3921",
+      "herausgeber": "Endocrine Society",
+      "jahr": 2016,
+      "url": "https://doi.org/10.1210/jc.2016-2118"
+    }
+  ],
+  "stand": "2026-12"
+}

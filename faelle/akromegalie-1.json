@@ -1,0 +1,186 @@
+{
+  "schema": 1,
+  "id": "akromegalie-1",
+  "kurztitel": "Die Ringe passen nicht mehr und die Schuhgröße ist gewachsen",
+  "krankheitsname": "Akromegalie durch GH-produzierendes Hypophysenmakroadenom",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Endokrinologie",
+    "Neurochirurgie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 46,
+    "geschlecht": "m",
+    "gewicht_kg": 96,
+    "setting": "Endokrinologische Ambulanz",
+    "vorstellung": "Ein 46-jähriger Mann bemerkt, dass sein Ehering nicht mehr passt und er zwei Schuhgrößen größer braucht. Auf alten Fotos sieht er anders aus. Er schwitzt viel und schnarcht.",
+    "leitsymptome": [
+      "Vergrößerung von Händen und Füßen",
+      "Schwitzen",
+      "Schnarchen"
+    ],
+    "vitalwerte": {
+      "RR": "152/94 mmHg",
+      "HF": "78/min",
+      "AF": "16/min",
+      "SpO2": "96 %",
+      "Temp": "36,7 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Kopfschmerzen, Karpaltunnelbeschwerden beidseits, Gelenkschmerzen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Neu diagnostizierte Hypertonie und gestörte Glukosetoleranz.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Ehefrau berichtet über lautes Schnarchen mit Atemaussetzern."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Vergröberte Gesichtszüge, prominente Stirn, Prognathie, Zahnlücken, Makroglossie.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Breite, plumpe Hände und Füße, positives Tinel-Zeichen.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-igf1",
+      "wert": 780,
+      "bewertung": "obligat",
+      "begruendung": "Bestes Screening: alters- und geschlechtsadaptiert erhöht."
+    },
+    {
+      "katalog_id": "lab-gh-ogtt",
+      "befund": "GH-Nadir 4,8 ng/ml (keine Suppression).",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Fehlende GH-Suppression unter 1 ng/ml im oGTT bestätigt die Diagnose."
+    },
+    {
+      "katalog_id": "bild-mrt-hypophyse",
+      "befund": "Makroadenom 14 mm, Chiasma frei.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Lokalisation nach biochemischer Diagnose."
+    },
+    {
+      "katalog_id": "dia-perimetrie",
+      "befund": "Regelrecht.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Gesichtsfeld vor der Operation."
+    },
+    {
+      "katalog_id": "lab-prl",
+      "wert": 18,
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Kosekretion."
+    },
+    {
+      "katalog_id": "lab-hba1c",
+      "wert": 6.3,
+      "bewertung": "sinnvoll",
+      "begruendung": "Diabetes als Komplikation."
+    },
+    {
+      "katalog_id": "lab-cortisol",
+      "werte": {
+        "p-cortisol": 14,
+        "p-acth": 24
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Hypophysenfunktion präoperativ."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Konstitutionell grobe Züge",
+      "spricht_dagegen": "Veränderung im Vergleich zu alten Fotos, biochemisch bestätigt."
+    },
+    {
+      "name": "Prolaktinom",
+      "spricht_dagegen": "IGF-1 erhöht, fehlende GH-Suppression."
+    },
+    {
+      "name": "Ektope GHRH-Produktion",
+      "spricht_dagegen": "Hypophysenadenom nachgewiesen."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-transsphenoidal",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Therapie der ersten Wahl: transsphenoidale Adenomentfernung durch einen erfahrenen Hypophysenchirurgen."
+    },
+    {
+      "katalog_id": "allg-nachsorge",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "IGF-1 und GH nach 12 Wochen; Screening auf Komplikationen (Darmspiegelung, Echo, Schlafapnoe)."
+    },
+    {
+      "katalog_id": "med-somatostatinanalog",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Persistenz nach Operation oder präoperativ bei hohem Risiko."
+    },
+    {
+      "katalog_id": "med-ras-blocker",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hypertonie behandeln."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Unbehandelt erhöhte Mortalität durch kardiovaskuläre und metabolische Folgen."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Langsamer Verlauf",
+      "warum": "Diagnose meist 7–10 Jahre nach Beginn; alte Fotos helfen."
+    },
+    {
+      "hinweis": "Komplikationen",
+      "warum": "Kardiomyopathie, Diabetes, Schlafapnoe, Kolonpolypen, Arthrose."
+    }
+  ],
+  "musterloesung": "Ein 46-Jähriger mit Vergrößerung von Händen und Füßen, vergröberten Gesichtszügen, Hyperhidrose, Karpaltunnelsyndrom, Hypertonie und gestörter Glukosetoleranz hat ein IGF-1 von 780 ng/ml, keine GH-Suppression im oGTT und ein Hypophysenmakroadenom: Akromegalie. Therapie: transsphenoidale Operation, danach biochemische Kontrolle und Komplikationsscreening, bei Persistenz Somatostatinanaloga.",
+  "merksatz": "Akromegalie: IGF-1 als Screening, oGTT zur Bestätigung, transsphenoidale OP als erste Wahl.",
+  "quellen": [
+    {
+      "titel": "Fleseriu M et al. A Pituitary Society update to acromegaly management guidelines. Pituitary 2021;24:1–13",
+      "herausgeber": "Pituitary Society",
+      "jahr": 2021,
+      "url": "https://doi.org/10.1007/s11102-020-01091-7"
+    }
+  ],
+  "stand": "2026-12"
+}

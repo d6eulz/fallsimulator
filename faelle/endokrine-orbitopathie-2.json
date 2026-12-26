@@ -1,0 +1,183 @@
+{
+  "schema": 1,
+  "id": "endokrine-orbitopathie-2",
+  "kurztitel": "Doppelbilder und vorquellende Augen bei Basedow",
+  "krankheitsname": "Mittelschwere bis schwere aktive endokrine Orbitopathie",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Endokrinologie",
+    "Augenheilkunde"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 48,
+    "geschlecht": "m",
+    "gewicht_kg": 82,
+    "setting": "Orbitazentrum",
+    "vorstellung": "Ein 48-jähriger Mann mit Morbus Basedow sieht seit vier Wochen doppelt, vor allem beim Blick nach oben. Die Augen sind gerötet, schmerzen beim Bewegen und treten deutlich hervor.",
+    "leitsymptome": [
+      "Doppelbilder",
+      "Augenschmerz",
+      "Exophthalmus"
+    ],
+    "vitalwerte": {
+      "RR": "136/84 mmHg",
+      "HF": "78/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Thiamazol 15 mg.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Raucher.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Sehen unverändert scharf, Farben normal.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Exophthalmus 24 mm beidseits, Lid- und Bindehautschwellung, Karunkelschwellung, Hebung eingeschränkt, Bewegungsschmerz.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-augenkonsil",
+      "befund": "CAS 5/7, Motilitätsstörung, keine Optikusneuropathie (Visus 1,0, Farbsehen normal).",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Aktivität und Schweregrad."
+    },
+    {
+      "katalog_id": "bild-mrt-orbita",
+      "befund": "Verdickung der Mm. recti inferiores und mediales mit Ödem.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Muskelschwellung und Aktivität (Ödem)."
+    },
+    {
+      "katalog_id": "lab-ft4",
+      "wert": 1.3,
+      "bewertung": "obligat",
+      "begruendung": "Euthyreose."
+    },
+    {
+      "katalog_id": "lab-trak",
+      "wert": 14,
+      "bewertung": "sinnvoll",
+      "begruendung": "Aktivität."
+    },
+    {
+      "katalog_id": "lab-leber",
+      "werte": {
+        "p-alt": 28,
+        "p-ast": 24,
+        "p-ggt": 30,
+        "p-bili": 0.6
+      },
+      "bewertung": "obligat",
+      "begruendung": "Vor hochdosierter Steroidtherapie (Leberschädigung)."
+    },
+    {
+      "katalog_id": "lab-hepatitis",
+      "befund": "Negativ.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Vor Immunsuppression."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Myasthenia gravis",
+      "spricht_dagegen": "Muskelschwellung im MRT, Exophthalmus, kein Ermüden."
+    },
+    {
+      "name": "Orbitale Myositis",
+      "spricht_dagegen": "Beidseitig mit Basedow, typisches Muster der Muskeln."
+    },
+    {
+      "name": "Optikusneuropathie",
+      "spricht_dagegen": "Visus und Farbsehen normal."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-methylprednisolon-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "500 mg wöchentlich für 6 Wochen, dann 250 mg wöchentlich für 6 Wochen",
+      "begruendung": "Erste Wahl: i.v. Methylprednisolon über 12 Wochen, kumulativ 4,5 g."
+    },
+    {
+      "katalog_id": "allg-rauchstopp",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Verbessert das Ansprechen."
+    },
+    {
+      "katalog_id": "med-thiamazol",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Euthyreose."
+    },
+    {
+      "katalog_id": "allg-nachsorge",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nach der aktiven Phase ggf. Augenmuskel- oder Lidchirurgie."
+    },
+    {
+      "katalog_id": "med-prednisolon-po",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Intravenöse Pulse wirken besser und sind verträglicher als orale Steroide."
+    },
+    {
+      "katalog_id": "ein-radiojod",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "In der aktiven Phase verschlechtert Radiojod die Orbitopathie."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Kumulativdosis",
+      "warum": "Mehr als 8 g Methylprednisolon pro Zyklus erhöhen das Risiko für Leberversagen."
+    },
+    {
+      "hinweis": "Inaktive Phase",
+      "warum": "Rehabilitative Chirurgie erst nach mindestens 6 Monaten Inaktivität."
+    }
+  ],
+  "musterloesung": "Ein rauchender Basedow-Patient hat Doppelbilder, Bewegungsschmerz, deutlichen Exophthalmus und CAS 5/7 ohne Optikusneuropathie; das MRT zeigt geschwollene Augenmuskeln: mittelschwere bis schwere aktive endokrine Orbitopathie. Therapie: i.v. Methylprednisolon 4,5 g über 12 Wochen mit Leberkontrollen, Rauchstopp und Euthyreose; keine Radiojodtherapie in der aktiven Phase.",
+  "merksatz": "Aktive mittelschwere Orbitopathie: i.v. Methylprednisolon 4,5 g in 12 Wochen.",
+  "quellen": [
+    {
+      "titel": "Bartalena L et al. The 2021 EUGOGO clinical practice guidelines for the medical management of Graves’ orbitopathy. Eur J Endocrinol 2021;185:G43–G67",
+      "herausgeber": "EUGOGO",
+      "jahr": 2021,
+      "url": "https://doi.org/10.1530/EJE-21-0479"
+    }
+  ],
+  "stand": "2026-12"
+}

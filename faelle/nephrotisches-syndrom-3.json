@@ -1,0 +1,195 @@
+{
+  "schema": 1,
+  "id": "nephrotisches-syndrom-3",
+  "kurztitel": "Nephrotiker mit Flankenschmerz, Blut im Urin und Atemnot",
+  "krankheitsname": "Nierenvenenthrombose und Lungenembolie bei nephrotischem Syndrom",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Nephrologie",
+    "Angiologie",
+    "Innere"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 49,
+    "geschlecht": "w",
+    "gewicht_kg": 78,
+    "setting": "Notaufnahme",
+    "vorstellung": "Eine 49-jährige Frau mit vor einem Monat diagnostizierter membranöser Nephropathie hat plötzlich linksseitige Flankenschmerzen, roten Urin und seit heute Atemnot.",
+    "leitsymptome": [
+      "Flankenschmerz",
+      "Makrohämaturie",
+      "Dyspnoe"
+    ],
+    "vitalwerte": {
+      "RR": "128/80 mmHg",
+      "HF": "112/min",
+      "AF": "24/min",
+      "SpO2": "91 %",
+      "Temp": "37,4 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Membranöse Nephropathie, Albumin zuletzt 1,8 g/dl.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Ramipril, Torasemid, keine Antikoagulation.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Atemabhängiger Thoraxschmerz rechts."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Klopfschmerz linkes Nierenlager.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Tachypnoe, sonst unauffällig.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Ödeme beidseits."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-ct-pulmonalis",
+      "befund": "Segmentale Lungenembolie rechts.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Lungenembolie."
+    },
+    {
+      "katalog_id": "bild-ct-abdomen",
+      "befund": "Thrombus in der linken Nierenvene.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Nierenvenenthrombose in derselben Untersuchung."
+    },
+    {
+      "katalog_id": "lab-eiweiss",
+      "werte": {
+        "p-eiweiss": 4.0,
+        "p-albumin": 1.7
+      },
+      "bewertung": "obligat",
+      "begruendung": "Schweregrad der Hypalbuminämie."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 1.4,
+        "p-harnstoff": 44
+      },
+      "bewertung": "obligat",
+      "begruendung": "Nierenfunktion vor Kontrastmittel und Antikoagulation."
+    },
+    {
+      "katalog_id": "lab-troponin",
+      "wert": 12,
+      "bewertung": "sinnvoll",
+      "begruendung": "Rechtsherzbelastung."
+    },
+    {
+      "katalog_id": "lab-ddimer",
+      "wert": 4.2,
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei hoher klinischer Wahrscheinlichkeit direkt Bildgebung."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Nierenstein",
+      "spricht_dagegen": "Thrombus in der Nierenvene, Lungenembolie."
+    },
+    {
+      "name": "Pyelonephritis",
+      "spricht_dagegen": "Kein Fieber, Thrombus."
+    },
+    {
+      "name": "Pneumonie",
+      "spricht_dagegen": "CT zeigt Lungenembolie."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-enoxaparin-ther-sc",
+      "bewertung": "obligat",
+      "alternativgruppe": "Antikoagulation",
+      "dosierung": "1 mg/kg zweimal täglich, Anti-Xa-Kontrolle",
+      "begruendung": "Therapeutische Antikoagulation; Antithrombinverlust kann die Heparinwirkung mindern (Anti-Xa-Spiegel)."
+    },
+    {
+      "katalog_id": "med-phenprocoumon-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Antikoagulation",
+      "dosierung": null,
+      "begruendung": "Langfristig Vitamin-K-Antagonist, solange das nephrotische Syndrom besteht."
+    },
+    {
+      "katalog_id": "med-rituximab",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Grunderkrankung konsequent behandeln."
+    },
+    {
+      "katalog_id": "med-sauerstoff",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hypoxämie."
+    },
+    {
+      "katalog_id": "med-alteplase-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hämodynamisch stabile Patientin: keine systemische Lyse."
+    },
+    {
+      "katalog_id": "ein-cavafilter",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nur bei Kontraindikation gegen Antikoagulation."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Prophylaxe",
+      "warum": "Bei membranöser Nephropathie mit Albumin unter 2–2,5 g/dl Thromboseprophylaxe frühzeitig erwägen."
+    },
+    {
+      "hinweis": "DOAK",
+      "warum": "Bei nephrotischem Syndrom nur eingeschränkt untersucht."
+    }
+  ],
+  "musterloesung": "Eine Patientin mit membranöser Nephropathie und Albumin 1,7 g/dl hat Flankenschmerz, Makrohämaturie und Dyspnoe; das CT zeigt eine Nierenvenenthrombose links und eine segmentale Lungenembolie bei stabiler Hämodynamik. Therapie: therapeutische Antikoagulation mit niedermolekularem Heparin unter Anti-Xa-Kontrolle, später Vitamin-K-Antagonist, und konsequente Therapie der Nephropathie; keine Lyse.",
+  "merksatz": "Nephrotisches Syndrom mit Flankenschmerz und Hämaturie: Nierenvenenthrombose – antikoagulieren und Albumin im Blick behalten.",
+  "quellen": [
+    {
+      "titel": "KDIGO 2021 Clinical Practice Guideline for the Management of Glomerular Diseases. Kidney Int 2021;100(4S):S1–S276",
+      "herausgeber": "KDIGO",
+      "jahr": 2021,
+      "url": "https://doi.org/10.1016/j.kint.2021.05.021"
+    }
+  ],
+  "stand": "2026-12"
+}

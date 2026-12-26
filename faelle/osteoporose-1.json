@@ -1,0 +1,193 @@
+{
+  "schema": 1,
+  "id": "osteoporose-1",
+  "kurztitel": "Nach der Menopause ist die Mutter mit Hüftfraktur ein Warnsignal",
+  "krankheitsname": "Postmenopausale Osteoporose ohne Fraktur",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Allgemeinmedizin",
+    "Endokrinologie",
+    "Orthopädie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 66,
+    "geschlecht": "w",
+    "gewicht_kg": 54,
+    "setting": "Hausarztpraxis",
+    "vorstellung": "Eine 66-jährige schlanke Frau möchte wissen, ob sie Osteoporose hat. Ihre Mutter hatte mit 70 eine Hüftfraktur. Sie raucht und hat keine Beschwerden.",
+    "leitsymptome": [
+      "Frakturrisiko"
+    ],
+    "vitalwerte": {
+      "RR": "128/78 mmHg",
+      "HF": "72/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Mutter Schenkelhalsfraktur mit 70.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Raucht 15 Zigaretten täglich, wenig Bewegung, wenig Milchprodukte.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine Kortikoide, keine Aromatasehemmer.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Menopause mit 47."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-wirbelsaeule",
+      "befund": "Kein Größenverlust, keine Kyphose, kein Klopfschmerz.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "BMI 19,5, Aufstehtest ohne Arme sicher."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-dxa",
+      "befund": "T-Score Schenkelhals −2,7, LWS −2,4.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Knochendichte an LWS und Hüfte bei erhöhtem Risiko."
+    },
+    {
+      "katalog_id": "lab-calcium",
+      "wert": 2.36,
+      "bewertung": "obligat",
+      "begruendung": "Basislabor zum Ausschluss sekundärer Ursachen."
+    },
+    {
+      "katalog_id": "lab-knochen",
+      "werte": {
+        "p-phosphat": 1.1,
+        "p-ap": 82,
+        "p-25ohd": 18
+      },
+      "bewertung": "obligat",
+      "begruendung": "Phosphat, AP, Vitamin D."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 1.9,
+      "bewertung": "obligat",
+      "begruendung": "Hyperthyreose."
+    },
+    {
+      "katalog_id": "lab-elektrophorese",
+      "befund": "Unauffällig.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Myelom ausschließen."
+    },
+    {
+      "katalog_id": "bild-roe-ws",
+      "befund": "Keine Frakturen.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Stumme Wirbelkörperfrakturen."
+    },
+    {
+      "katalog_id": "bild-mrt-ws",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne Rückenschmerz nicht indiziert."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Osteomalazie",
+      "spricht_dagegen": "AP normal, Vitamin D nur mäßig erniedrigt."
+    },
+    {
+      "name": "Multiples Myelom",
+      "spricht_dagegen": "Elektrophorese unauffällig."
+    },
+    {
+      "name": "Primärer Hyperparathyreoidismus",
+      "spricht_dagegen": "Calcium normal."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-vitamin-d",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Basistherapie: Vitamin D 800–1000 IE und Calcium 1000 mg täglich (bevorzugt über die Nahrung)."
+    },
+    {
+      "katalog_id": "med-bisphosphonat-po",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Alendronat 70 mg einmal wöchentlich",
+      "begruendung": "Erhöhtes Frakturrisiko (Knochendichte, Alter, Rauchen, familiäre Hüftfraktur): spezifische Therapie mit Alendronat oder Risedronat."
+    },
+    {
+      "katalog_id": "allg-rauchstopp",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Rauchen erhöht das Frakturrisiko."
+    },
+    {
+      "katalog_id": "allg-sturzpr",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kraft- und Balancetraining."
+    },
+    {
+      "katalog_id": "allg-zahnstatus",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Zahnstatus vor antiresorptiver Therapie (Kiefernekrose)."
+    },
+    {
+      "katalog_id": "med-hormonersatz",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei 66-Jähriger ohne vasomotorische Beschwerden nicht zur Osteoporosetherapie."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Einnahme von Alendronat",
+      "warum": "Nüchtern mit Leitungswasser, 30 Minuten aufrecht bleiben."
+    },
+    {
+      "hinweis": "Risikobasiert",
+      "warum": "Die Therapieschwelle richtet sich nach dem 3-Jahres-Frakturrisiko, nicht nur nach dem T-Score."
+    }
+  ],
+  "musterloesung": "Eine schlanke Raucherin mit früher Menopause und familiärer Hüftfraktur hat einen T-Score von −2,7 am Schenkelhals ohne Fraktur; sekundäre Ursachen sind ausgeschlossen, Vitamin D ist niedrig. Diagnose: postmenopausale Osteoporose mit erhöhtem Frakturrisiko. Therapie: Calcium und Vitamin D, Alendronat, Rauchstopp, Sturzprävention und Zahnstatus.",
+  "merksatz": "Osteoporose wird nach Frakturrisiko behandelt: Basis mit Vitamin D und Bewegung, dann Bisphosphonat.",
+  "quellen": [
+    {
+      "titel": "DVO-Leitlinie Prophylaxe, Diagnostik und Therapie der Osteoporose (AWMF 183-001)",
+      "herausgeber": "DVO",
+      "jahr": 2023,
+      "url": "https://register.awmf.org/de/leitlinien/detail/183-001"
+    }
+  ],
+  "stand": "2026-12"
+}

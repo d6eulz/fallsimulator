@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "id": "anovulation-3",
+  "kurztitel": "Keine Periode, Milch aus der Brust und Kopfschmerzen",
+  "krankheitsname": "Anovulation durch Hyperprolaktinämie bei Prolaktinom",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Endokrinologie",
+    "Gynäkologie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 27,
+    "geschlecht": "w",
+    "gewicht_kg": 62,
+    "setting": "Endokrinologische Ambulanz",
+    "vorstellung": "Eine 27-jährige Frau hat seit sechs Monaten keine Regelblutung und bemerkt milchige Flüssigkeit aus beiden Brustwarzen. Sie hat häufiger Kopfschmerzen und wünscht sich ein Kind.",
+    "leitsymptome": [
+      "Amenorrhö",
+      "Galaktorrhö",
+      "Kopfschmerz"
+    ],
+    "vitalwerte": {
+      "RR": "118/74 mmHg",
+      "HF": "72/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine Antipsychotika, kein Metoclopramid, keine Opioide.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Vorher regelmäßige Zyklen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Keine Sehstörungen.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Gesichtsfeld fingerperimetrisch intakt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Galaktorrhö auf Druck beidseits.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-schwangerschaftstest",
+      "befund": "Negativ.",
+      "bewertung": "obligat",
+      "begruendung": "Häufigste Ursache von Amenorrhö und Hyperprolaktinämie."
+    },
+    {
+      "katalog_id": "lab-prl",
+      "wert": 186,
+      "bewertung": "obligat",
+      "begruendung": "Deutlich erhöht."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 1.9,
+      "bewertung": "obligat",
+      "begruendung": "Primäre Hypothyreose kann Prolaktin erhöhen."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 0.7,
+        "p-harnstoff": 24
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Niereninsuffizienz erhöht Prolaktin."
+    },
+    {
+      "katalog_id": "bild-mrt-hypophyse",
+      "befund": "Mikroadenom 7 mm.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Adenomnachweis."
+    },
+    {
+      "katalog_id": "lab-gonadotropine",
+      "werte": {
+        "p-fsh": 3.0,
+        "p-lh": 1.8,
+        "p-e2": 22
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Hypogonadotroper Zustand."
+    },
+    {
+      "katalog_id": "dia-perimetrie",
+      "befund": "Regelrecht.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei Mikroadenom ohne Chiasmakontakt nicht nötig."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Medikamentös bedingte Hyperprolaktinämie",
+      "spricht_dagegen": "Keine auslösenden Medikamente."
+    },
+    {
+      "name": "Hypothyreose",
+      "spricht_dagegen": "TSH normal."
+    },
+    {
+      "name": "Makroprolaktinämie",
+      "spricht_dagegen": "Symptomatisch mit Adenom; bei Diskrepanz Makroprolaktin bestimmen."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-cabergolin",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "0,25–0,5 mg zweimal wöchentlich",
+      "begruendung": "Dopaminagonist senkt Prolaktin, verkleinert das Adenom und stellt die Ovulation wieder her."
+    },
+    {
+      "katalog_id": "allg-schwangerschaftsplanung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei eingetretener Schwangerschaft Cabergolin meist absetzen; Mikroadenome wachsen selten."
+    },
+    {
+      "katalog_id": "allg-nachsorge",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Prolaktin und MRT im Verlauf."
+    },
+    {
+      "katalog_id": "ein-transsphenoidal",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nur bei Unverträglichkeit oder Resistenz gegenüber Dopaminagonisten."
+    },
+    {
+      "katalog_id": "med-metoclopramid-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Dopaminantagonisten erhöhen das Prolaktin."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Prolaktinom ist ein Sonderfall",
+      "warum": "Die medikamentöse Therapie ist hier erste Wahl, nicht die Operation."
+    },
+    {
+      "hinweis": "Hook-Effekt",
+      "warum": "Bei großen Adenomen kann Prolaktin falsch niedrig gemessen werden; Probe verdünnen."
+    }
+  ],
+  "musterloesung": "Eine 27-Jährige hat Amenorrhö, Galaktorrhö und Kopfschmerzen mit Prolaktin 186 ng/ml und einem 7-mm-Mikroadenom; Schwangerschaft, Medikamente, Hypothyreose und Niereninsuffizienz sind ausgeschlossen: hyperprolaktinämische Anovulation bei Prolaktinom. Therapie: Cabergolin, Beratung bei Kinderwunsch und Verlaufskontrollen; keine primäre Operation.",
+  "merksatz": "Amenorrhö mit Galaktorrhö: Prolaktin messen – Prolaktinom wird mit Cabergolin behandelt.",
+  "quellen": [
+    {
+      "titel": "Melmed S et al. Diagnosis and treatment of hyperprolactinemia: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab 2011;96:273–288",
+      "herausgeber": "Endocrine Society",
+      "jahr": 2011,
+      "url": "https://doi.org/10.1210/jc.2010-1692"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -1,0 +1,193 @@
+{
+  "schema": 1,
+  "id": "hypophyseninsuffizienz-1",
+  "kurztitel": "Nach der Hypophysenoperation müde und friert",
+  "krankheitsname": "Sekundäre Nebennierenrinden- und Schilddrüseninsuffizienz nach Hypophysenoperation",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Endokrinologie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 55,
+    "geschlecht": "m",
+    "gewicht_kg": 84,
+    "setting": "Endokrinologische Ambulanz",
+    "vorstellung": "Ein 55-jähriger Mann wurde vor sechs Wochen an einem hormoninaktiven Hypophysenmakroadenom operiert. Seitdem ist er müde, friert, hat keine Lust auf Sex und ist beim Aufstehen schwindelig.",
+    "leitsymptome": [
+      "Müdigkeit",
+      "Kälteintoleranz",
+      "Libidoverlust"
+    ],
+    "vitalwerte": {
+      "RR": "104/66 mmHg",
+      "HF": "62/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,1 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Gewichtszunahme 3 kg, trockene Haut.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine Hormontherapie.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vegetativ",
+      "antwort": "Durst und Urinmenge normal.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Blass, trocken, wenig Körperbehaarung.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Bradykard, leicht verlangsamt.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-cortisol",
+      "werte": {
+        "p-cortisol": 2.8,
+        "p-acth": 9
+      },
+      "bewertung": "obligat",
+      "begruendung": "Niedriges Cortisol bei niedrigem bis normalem ACTH: sekundäre Insuffizienz."
+    },
+    {
+      "katalog_id": "lab-ft4",
+      "wert": 0.6,
+      "bewertung": "obligat",
+      "begruendung": "Bei zentraler Hypothyreose ist fT4 niedrig, das TSH oft normal und damit irreführend."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 1.4,
+      "bewertung": "sinnvoll",
+      "begruendung": "Inadäquat normal."
+    },
+    {
+      "katalog_id": "lab-testo",
+      "wert": 1.1,
+      "bewertung": "obligat",
+      "begruendung": "Hypogonadotroper Hypogonadismus."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 133,
+        "p-k": 4.2,
+        "p-cl": 100
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Hyponatriämie möglich, Kalium normal bei sekundärer Insuffizienz."
+    },
+    {
+      "katalog_id": "lab-igf1",
+      "wert": 70,
+      "bewertung": "sinnvoll",
+      "begruendung": "Somatotrope Achse."
+    },
+    {
+      "katalog_id": "bild-mrt-hypophyse",
+      "befund": "Kein Resttumor.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Postoperative Kontrolle erst nach 3 Monaten geplant."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Primäre Hypothyreose",
+      "spricht_dagegen": "TSH inadäquat normal bei niedrigem fT4."
+    },
+    {
+      "name": "Primäre Nebenniereninsuffizienz",
+      "spricht_dagegen": "ACTH niedrig, Kalium normal, keine Hyperpigmentierung."
+    },
+    {
+      "name": "Depression",
+      "spricht_dagegen": "Hormonmangel nachgewiesen."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-hydrocortison",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "15–20 mg täglich, aufgeteilt",
+      "begruendung": "Zuerst Glukokortikoide ersetzen."
+    },
+    {
+      "katalog_id": "med-levothyroxin-po",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Erst nach Beginn der Hydrocortisontherapie; Steuerung über fT4, nicht über TSH."
+    },
+    {
+      "katalog_id": "med-testosteron",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hypogonadismus ersetzen, wenn keine Kontraindikationen."
+    },
+    {
+      "katalog_id": "allg-stressdosis",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Notfallausweis und Schulung zur Dosisanpassung."
+    },
+    {
+      "katalog_id": "med-fludrocortison",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei sekundärer Insuffizienz bleibt die Aldosteronregulation über das Renin-Angiotensin-System erhalten."
+    },
+    {
+      "katalog_id": "allg-laborkontrollen",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "fT4-Kontrolle nach 6 Wochen."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Reihenfolge",
+      "warum": "Levothyroxin vor Hydrocortison kann eine Nebennierenkrise auslösen."
+    },
+    {
+      "hinweis": "TSH bei zentraler Hypothyreose",
+      "warum": "Ist nicht verwertbar; fT4 steuern."
+    }
+  ],
+  "musterloesung": "Sechs Wochen nach Operation eines Hypophysenmakroadenoms hat ein Patient Müdigkeit, Kälteintoleranz, Libidoverlust und orthostatischen Schwindel. Niedriges Cortisol bei niedrigem ACTH, niedriges fT4 mit inadäquat normalem TSH und niedriges Testosteron zeigen eine sekundäre Nebennierenrinden-, Schilddrüsen- und Gonadeninsuffizienz. Therapie: zuerst Hydrocortison, dann Levothyroxin nach fT4, Testosteron, Notfallausweis; kein Fludrocortison.",
+  "merksatz": "Hypophyseninsuffizienz: erst Hydrocortison, dann Levothyroxin – und fT4 statt TSH steuern.",
+  "quellen": [
+    {
+      "titel": "Fleseriu M et al. Hormonal replacement in hypopituitarism in adults: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab 2016;101:3888–3921",
+      "herausgeber": "Endocrine Society",
+      "jahr": 2016,
+      "url": "https://doi.org/10.1210/jc.2016-2118"
+    }
+  ],
+  "stand": "2026-12"
+}

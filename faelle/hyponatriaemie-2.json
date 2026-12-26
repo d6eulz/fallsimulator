@@ -1,0 +1,200 @@
+{
+  "schema": 1,
+  "id": "hyponatriaemie-2",
+  "kurztitel": "Abgeschlagen, braungebrannt ohne Urlaub und niedriger Blutdruck",
+  "krankheitsname": "Hyponatriämie bei primärer Nebennierenrindeninsuffizienz (Morbus Addison)",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Endokrinologie",
+    "Innere"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 34,
+    "geschlecht": "w",
+    "gewicht_kg": 52,
+    "setting": "Notaufnahme",
+    "vorstellung": "Eine 34-jährige Frau ist seit Monaten erschöpft, hat 6 kg abgenommen, Übelkeit und Bauchschmerzen und mag sehr gern salzige Speisen. Ihre Haut sei dunkler geworden, obwohl sie nicht in der Sonne war. Heute ist sie beim Aufstehen kollabiert.",
+    "leitsymptome": [
+      "Erschöpfung",
+      "Gewichtsverlust",
+      "Hyperpigmentierung"
+    ],
+    "vitalwerte": {
+      "RR": "86/52 mmHg",
+      "HF": "108/min",
+      "AF": "18/min",
+      "SpO2": "98 %",
+      "Temp": "36,9 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Salzhunger, Schwindel beim Aufstehen, Übelkeit.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Hashimoto-Thyreoiditis, Vitiligo.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Levothyroxin 75 µg.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Hyperpigmentierung der Handlinien, Mundschleimhaut und Narben; Vitiligo-Flecken.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Exsikkiert, orthostatische Hypotonie.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 124,
+        "p-k": 5.9,
+        "p-cl": 94
+      },
+      "bewertung": "obligat",
+      "begruendung": "Hyponatriämie mit Hyperkaliämie."
+    },
+    {
+      "katalog_id": "lab-cortisol",
+      "werte": {
+        "p-cortisol": 2.1,
+        "p-acth": 820
+      },
+      "bewertung": "obligat",
+      "begruendung": "Niedriges Cortisol mit stark erhöhtem ACTH beweist die primäre Insuffizienz."
+    },
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 62,
+      "bewertung": "obligat",
+      "begruendung": "Hypoglykämie."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 1.4,
+        "p-harnstoff": 64
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Prärenales Nierenversagen."
+    },
+    {
+      "katalog_id": "lab-acth-test",
+      "befund": "Kein Cortisolanstieg.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei eindeutigem Befund und kritischer Patientin Therapie nicht verzögern."
+    },
+    {
+      "katalog_id": "lab-osmolalitaet",
+      "wert": 258,
+      "bewertung": "sinnvoll",
+      "begruendung": "Hypotone Hyponatriämie."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "SIADH",
+      "spricht_dagegen": "Hypovolämie, Hyperkaliämie und Hyperpigmentierung."
+    },
+    {
+      "name": "Sekundäre Nebenniereninsuffizienz",
+      "spricht_dagegen": "ACTH stark erhöht, Hyperpigmentierung, Hyperkaliämie."
+    },
+    {
+      "name": "Gastroenteritis",
+      "spricht_dagegen": "Monatelanger Verlauf, Hyperpigmentierung."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-hydrocortison",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "100 mg i.v., dann 200 mg/24 h",
+      "begruendung": "Bei Verdacht auf Krise sofort Hydrocortison, ohne auf Testergebnisse zu warten."
+    },
+    {
+      "katalog_id": "med-nacl-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Isotone Kochsalzlösung bei Hypovolämie."
+    },
+    {
+      "katalog_id": "med-glukose40-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hypoglykämie ausgleichen."
+    },
+    {
+      "katalog_id": "med-fludrocortison",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Langfristig Mineralokortikoidersatz zusätzlich zur Glukokortikoidtherapie."
+    },
+    {
+      "katalog_id": "allg-stressdosis",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Notfallausweis, Dosisverdopplung bei Fieber, Notfallset."
+    },
+    {
+      "katalog_id": "med-nacl3",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei hypovolämer Hyponatriämie durch Addison ist isotone Lösung mit Hydrocortison richtig; hypertone Lösung birgt Überkorrekturgefahr."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Überkorrektur",
+      "warum": "Nach Hydrocortison und Volumen steigt das Natrium oft schnell; nicht mehr als 10 mmol/l in 24 h."
+    },
+    {
+      "hinweis": "Autoimmun-Polyendokrinopathie",
+      "warum": "Hashimoto, Vitiligo und Addison treten gemeinsam auf."
+    }
+  ],
+  "musterloesung": "Eine junge Frau mit Hashimoto und Vitiligo hat Erschöpfung, Gewichtsverlust, Salzhunger, Hyperpigmentierung und eine orthostatische Synkope. Hyponatriämie mit Hyperkaliämie, Hypoglykämie, Cortisol 2,1 µg/dl bei ACTH 820 pg/ml: primäre Nebennierenrindeninsuffizienz mit drohender Krise. Therapie: sofort Hydrocortison, isotone NaCl-Lösung, Glukose, später Fludrocortison, Notfallausweis und Stressdosis-Schulung; Natriumanstieg überwachen.",
+  "merksatz": "Hyponatriämie plus Hyperkaliämie plus Hypotonie: an Addison denken – Hydrocortison sofort.",
+  "quellen": [
+    {
+      "titel": "Bornstein SR et al. Diagnosis and treatment of primary adrenal insufficiency: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab 2016;101:364–389",
+      "herausgeber": "Endocrine Society",
+      "jahr": 2016,
+      "url": "https://doi.org/10.1210/jc.2015-1710"
+    },
+    {
+      "titel": "Spasovski G et al. Clinical practice guideline on diagnosis and treatment of hyponatraemia. Eur J Endocrinol 2014;170:G1–G47",
+      "herausgeber": "ESE, ESICM, ERA-EDTA",
+      "jahr": 2014,
+      "url": "https://doi.org/10.1530/EJE-13-1020"
+    }
+  ],
+  "stand": "2026-12"
+}

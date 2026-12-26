@@ -1,0 +1,155 @@
+{
+  "schema": 1,
+  "id": "diabetische-retinopathie-1",
+  "kurztitel": "Erste Augenuntersuchung nach Diabetesdiagnose",
+  "krankheitsname": "Milde nichtproliferative diabetische Retinopathie ohne Makulaödem",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Augenheilkunde",
+    "Diabetologie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 59,
+    "geschlecht": "m",
+    "gewicht_kg": 94,
+    "setting": "Augenarztpraxis",
+    "vorstellung": "Ein 59-jähriger Mann mit seit sechs Jahren bekanntem Typ-2-Diabetes kommt zur ersten augenärztlichen Untersuchung. Er sieht gut.",
+    "leitsymptome": [
+      "keine Beschwerden"
+    ],
+    "vitalwerte": {
+      "RR": "148/90 mmHg",
+      "HF": "76/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Typ-2-Diabetes seit 6 Jahren, Hypertonie.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Metformin, Ramipril.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "HbA1c zuletzt 8,1 %."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Visus beidseits 1,0.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-augenkonsil",
+      "befund": "Vereinzelte Mikroaneurysmen und Punktblutungen beidseits, keine Neovaskularisationen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Funduskopie in Mydriasis."
+    },
+    {
+      "katalog_id": "dia-oct",
+      "befund": "Kein Makulaödem.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Makulaödem ausschließen."
+    },
+    {
+      "katalog_id": "lab-hba1c",
+      "wert": 8.1,
+      "bewertung": "obligat",
+      "begruendung": "Einstellung."
+    },
+    {
+      "katalog_id": "dia-fluoreszenzangio",
+      "befund": "Mikroaneurysmen.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei milder Retinopathie nicht nötig."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Hypertensive Retinopathie",
+      "spricht_dagegen": "Mikroaneurysmen typisch für Diabetes."
+    },
+    {
+      "name": "Venenastverschluss",
+      "spricht_dagegen": "Beidseitig, verstreut."
+    },
+    {
+      "name": "Proliferative Retinopathie",
+      "spricht_dagegen": "Keine Neovaskularisationen."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-nachsorge",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Augenärztliche Kontrolle jährlich."
+    },
+    {
+      "katalog_id": "allg-diabetesschulung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Blutzucker langsam verbessern, Blutdruck einstellen."
+    },
+    {
+      "katalog_id": "med-ras-blocker",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Blutdruck unter 140/80 mmHg."
+    },
+    {
+      "katalog_id": "ein-laserkoagulation",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei milder Retinopathie nicht indiziert; schädigt die Netzhaut."
+    },
+    {
+      "katalog_id": "med-antivegf",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kein Makulaödem."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Kontrollintervalle",
+      "warum": "Ohne Retinopathie und Risikofaktoren alle 2 Jahre, sonst jährlich oder häufiger."
+    },
+    {
+      "hinweis": "Rasche HbA1c-Senkung",
+      "warum": "Kann vorübergehend eine Retinopathie verschlechtern (early worsening)."
+    }
+  ],
+  "musterloesung": "Ein Typ-2-Diabetiker mit unzureichender Einstellung und Hypertonie hat bei normalem Visus vereinzelte Mikroaneurysmen und Punktblutungen ohne Neovaskularisationen oder Makulaödem: milde nichtproliferative diabetische Retinopathie. Vorgehen: jährliche augenärztliche Kontrolle, Verbesserung von Blutzucker und Blutdruck; keine Laser- oder Injektionstherapie.",
+  "merksatz": "Milde diabetische Retinopathie: Zucker und Blutdruck bessern, jährlich kontrollieren.",
+  "quellen": [
+    {
+      "titel": "Nationale VersorgungsLeitlinie Prävention und Therapie von Netzhautkomplikationen bei Diabetes, 2. Auflage",
+      "herausgeber": "BÄK, KBV, AWMF",
+      "jahr": 2015,
+      "url": "https://www.leitlinien.de/themen/diabetes"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "id": "nagma-3",
+  "kurztitel": "Diabetiker mit Kalium 6,4 und leichter Azidose",
+  "krankheitsname": "Hyperkaliämische renale tubuläre Azidose (Typ 4) bei hyporeninämischem Hypoaldosteronismus",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Nephrologie",
+    "Innere"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 68,
+    "geschlecht": "m",
+    "gewicht_kg": 84,
+    "setting": "Internistische Station",
+    "vorstellung": "Bei einem 68-jährigen Diabetiker fällt bei der Aufnahme wegen einer Knie-OP ein Kalium von 6,4 mmol/l auf. Er hat keine Beschwerden.",
+    "leitsymptome": [
+      "Hyperkaliämie",
+      "leichte Azidose"
+    ],
+    "vitalwerte": {
+      "RR": "146/84 mmHg",
+      "HF": "64/min",
+      "AF": "14/min",
+      "SpO2": "97 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Ramipril 10 mg, Spironolacton 25 mg, Ibuprofen bei Knieschmerzen, Trimethoprim seit 5 Tagen wegen Harnwegsinfekt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Typ-2-Diabetes seit 18 Jahren, diabetische Nephropathie.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Kein Erbrechen, kein Durchfall."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Knöchelödeme gering.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Kraft normal.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-ekg",
+      "befund": "Zeltförmige T-Wellen, QRS normal.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Hyperkaliämiezeichen."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 137,
+        "p-k": 6.4,
+        "p-cl": 110
+      },
+      "bewertung": "obligat",
+      "begruendung": "Hyperkaliämie, normale Anionenlücke."
+    },
+    {
+      "katalog_id": "lab-bga-venoes",
+      "werte": {
+        "p-ph": 7.32,
+        "p-pco2v": 38,
+        "p-hco3": 18,
+        "p-be": -6,
+        "p-laktat": 1.0,
+        "p-k": 6.4
+      },
+      "bewertung": "obligat",
+      "begruendung": "Leichte metabolische Azidose."
+    },
+    {
+      "katalog_id": "lab-egfr",
+      "wert": 44,
+      "bewertung": "obligat",
+      "begruendung": "Ausmaß der Nierenfunktionseinschränkung erklärt das Kalium allein nicht."
+    },
+    {
+      "katalog_id": "lab-renin-aldosteron",
+      "befund": "Renin und Aldosteron niedrig.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Niedriges Renin und Aldosteron sprechen für hyporeninämischen Hypoaldosteronismus."
+    },
+    {
+      "katalog_id": "lab-urin-ph",
+      "wert": 5.2,
+      "bewertung": "sinnvoll",
+      "begruendung": "Urin-pH meist unter 5,5 bei Typ 4."
+    },
+    {
+      "katalog_id": "lab-cortisol",
+      "werte": {
+        "p-cortisol": 14,
+        "p-acth": 26
+      },
+      "bewertung": "ueberfluessig",
+      "begruendung": "Kein Hinweis auf Nebenniereninsuffizienz."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Pseudohyperkaliämie",
+      "spricht_dagegen": "Bestätigung im Vollblut, EKG-Veränderungen."
+    },
+    {
+      "name": "Primäre Nebenniereninsuffizienz",
+      "spricht_dagegen": "Renin niedrig statt hoch, Cortisol normal."
+    },
+    {
+      "name": "Akutes Nierenversagen",
+      "spricht_dagegen": "eGFR stabil erniedrigt, Medikamente erklären das Bild."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-nephrotox-stopp",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Spironolacton, Ibuprofen und Trimethoprim absetzen, RAS-Blocker reduzieren."
+    },
+    {
+      "katalog_id": "med-insulin-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": "10 IE mit 25 g Glukose",
+      "begruendung": "Bei EKG-Veränderungen Kalium nach intrazellulär verschieben."
+    },
+    {
+      "katalog_id": "med-furosemid-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Schleifendiuretikum steigert die renale Kaliumausscheidung (oral im Verlauf)."
+    },
+    {
+      "katalog_id": "allg-ernaehrungsberatung",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kaliumarme Kost."
+    },
+    {
+      "katalog_id": "med-bicarb-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Azidose ausgleichen, senkt auch Kalium."
+    },
+    {
+      "katalog_id": "med-kcl-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Keine Kaliumzufuhr."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Typ-4-RTA",
+      "warum": "Häufigste RTA bei Erwachsenen, typisch bei diabetischer Nephropathie."
+    },
+    {
+      "hinweis": "Medikamentenkombination",
+      "warum": "RAS-Blocker, Aldosteronantagonist, NSAR und Trimethoprim zusammen sind gefährlich."
+    }
+  ],
+  "musterloesung": "Ein Diabetiker mit Nephropathie unter Ramipril, Spironolacton, Ibuprofen und Trimethoprim hat eine Hyperkaliämie von 6,4 mmol/l mit EKG-Veränderungen und eine leichte metabolische Azidose mit normaler Anionenlücke bei niedrigem Renin und Aldosteron: hyperkaliämische RTA Typ 4. Therapie: auslösende Medikamente absetzen bzw. reduzieren, Insulin-Glukose bei EKG-Veränderungen, Schleifendiuretikum, Bicarbonat und kaliumarme Kost.",
+  "merksatz": "Hyperkaliämie mit leichter Azidose beim Diabetiker: Typ-4-RTA – Medikamente prüfen.",
+  "quellen": [
+    {
+      "titel": "Kraut JA, Madias NE. Differential diagnosis of nongap metabolic acidosis: value of a systematic approach. Clin J Am Soc Nephrol 2012;7:671–679",
+      "jahr": 2012,
+      "url": "https://doi.org/10.2215/CJN.09450911"
+    }
+  ],
+  "stand": "2026-12"
+}

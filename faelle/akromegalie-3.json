@@ -1,0 +1,210 @@
+{
+  "schema": 1,
+  "id": "akromegalie-3",
+  "kurztitel": "Akromegaliepatient mit Atemnot und geschwollenen Beinen",
+  "krankheitsname": "Akromegalie mit Kardiomyopathie, Herzinsuffizienz und schwerer Schlafapnoe",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Endokrinologie",
+    "Kardiologie",
+    "Pneumologie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 58,
+    "geschlecht": "m",
+    "gewicht_kg": 112,
+    "setting": "Kardiologische Station",
+    "vorstellung": "Ein 58-jähriger Mann mit seit Jahren unzureichend behandelter Akromegalie kommt mit zunehmender Atemnot, nächtlichem Husten und Beinödemen. Er ist tagsüber ständig müde.",
+    "leitsymptome": [
+      "Dyspnoe",
+      "Ödeme",
+      "Tagesmüdigkeit"
+    ],
+    "vitalwerte": {
+      "RR": "158/96 mmHg",
+      "HF": "104/min",
+      "AF": "24/min",
+      "SpO2": "91 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Akromegalie seit 10 Jahren, Kontrolltermine nicht wahrgenommen, Somatostatinanalogon abgesetzt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Kann nur noch mit drei Kissen schlafen, schnarcht laut.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-herz",
+      "befund": "Dritter Herzton, Tachykardie.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Feuchte Rasselgeräusche basal.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Makroglossie, enger Rachen.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Beinödeme beidseits.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-echo",
+      "befund": "Biventrikuläre Dilatation, Ejektionsfraktion 30 %, Hypertrophie.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Akromegale Kardiomyopathie."
+    },
+    {
+      "katalog_id": "lab-ntprobnp",
+      "wert": 4200,
+      "bewertung": "obligat",
+      "begruendung": "Herzinsuffizienz."
+    },
+    {
+      "katalog_id": "lab-igf1",
+      "wert": 890,
+      "bewertung": "obligat",
+      "begruendung": "Krankheitsaktivität."
+    },
+    {
+      "katalog_id": "dia-polysomnographie",
+      "befund": "AHI 52/h.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Schwere obstruktive Schlafapnoe verschlechtert Herz und Hypertonie."
+    },
+    {
+      "katalog_id": "bild-roe-thorax",
+      "befund": "Kardiomegalie, Stauungszeichen.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Stauung."
+    },
+    {
+      "katalog_id": "lab-troponin",
+      "wert": 18,
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Ischämie abgrenzen."
+    },
+    {
+      "katalog_id": "bild-ct-pulmonalis",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Kein Hinweis auf Lungenembolie."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Ischämische Kardiomyopathie",
+      "spricht_dagegen": "Akromegalie mit sehr hohem IGF-1; Koronarien bei Bedarf abklären."
+    },
+    {
+      "name": "Hypertensive Herzerkrankung",
+      "spricht_dagegen": "Biventrikuläre Dilatation bei Akromegalie."
+    },
+    {
+      "name": "Obesitas-Hypoventilation",
+      "spricht_dagegen": "Schlafapnoe obstruktiv bei Makroglossie."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-furosemid-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Akute Dekompensation entstauen."
+    },
+    {
+      "katalog_id": "med-somatostatinanalog",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Normalisierung von GH und IGF-1 kann die Kardiomyopathie teilweise zurückbilden."
+    },
+    {
+      "katalog_id": "med-pegvisomant",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei unzureichendem Ansprechen."
+    },
+    {
+      "katalog_id": "allg-intensiv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Überwachung bei Dekompensation."
+    },
+    {
+      "katalog_id": "med-ras-blocker",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Leitliniengerechte Herzinsuffizienztherapie."
+    },
+    {
+      "katalog_id": "ein-intubation",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nicht nötig; bei Narkosen wegen schwierigen Atemwegs vorbereiten."
+    },
+    {
+      "katalog_id": "ein-transsphenoidal",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Operation erst nach kardialer Stabilisierung und Schlafapnoetherapie (Narkoserisiko)."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Schwieriger Atemweg",
+      "warum": "Makroglossie und Weichteilschwellung erschweren Intubation und Maskenbeatmung."
+    },
+    {
+      "hinweis": "Adhärenz",
+      "warum": "Akromegalie braucht lebenslange Kontrollen."
+    }
+  ],
+  "musterloesung": "Ein Patient mit lange unbehandelter Akromegalie (IGF-1 890 ng/ml) entwickelt eine dekompensierte Herzinsuffizienz bei biventrikulärer Kardiomyopathie mit EF 30 % und eine schwere obstruktive Schlafapnoe. Therapie: Entstauung und Herzinsuffizienztherapie, Schlafapnoetherapie, Wiederaufnahme von Somatostatinanaloga (ggf. Pegvisomant) und eine Operation erst nach Stabilisierung.",
+  "merksatz": "Akromegalie tötet über das Herz: Kardiomyopathie und Schlafapnoe behandeln, GH konsequent senken.",
+  "quellen": [
+    {
+      "titel": "Fleseriu M et al. A Pituitary Society update to acromegaly management guidelines. Pituitary 2021;24:1–13",
+      "herausgeber": "Pituitary Society",
+      "jahr": 2021,
+      "url": "https://doi.org/10.1007/s11102-020-01091-7"
+    }
+  ],
+  "stand": "2026-12"
+}

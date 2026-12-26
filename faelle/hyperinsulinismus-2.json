@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "id": "hyperinsulinismus-2",
+  "kurztitel": "Säugling spricht nicht auf Diazoxid an",
+  "krankheitsname": "Fokaler kongenitaler Hyperinsulinismus (paternale ABCC8-Variante)",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Kinderendokrinologie",
+    "Kinderchirurgie",
+    "Nuklearmedizin"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 0,
+    "geschlecht": "w",
+    "gewicht_kg": 4.1,
+    "setting": "Kinderendokrinologie",
+    "vorstellung": "Ein 3 Wochen altes Mädchen mit kongenitalem Hyperinsulinismus hat trotz maximal dosiertem Diazoxid weiter Hypoglykämien und braucht eine Glukoseinfusion.",
+    "leitsymptome": [
+      "Diazoxid-refraktäre Hypoglykämien"
+    ],
+    "vitalwerte": {
+      "RR": "68/40 mmHg",
+      "HF": "140/min",
+      "AF": "42/min",
+      "SpO2": "99 %",
+      "Temp": "36,8 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Diazoxid 15 mg/kg/Tag seit 7 Tagen, Hydrochlorothiazid.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Eltern gesund.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Gut genährt, Ödeme durch Diazoxid.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Unauffällig."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "gen-panel",
+      "befund": "Heterozygote ABCC8-Variante, vom Vater geerbt.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Eine einzelne paternal vererbte ABCC8- oder KCNJ11-Variante spricht für fokale Form."
+    },
+    {
+      "katalog_id": "bild-dopa-pet",
+      "befund": "Fokale Anreicherung im Pankreasschwanz.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "18F-DOPA-PET lokalisiert fokale Läsionen."
+    },
+    {
+      "katalog_id": "lab-insulin",
+      "werte": {
+        "p-insulin": 10,
+        "p-cpeptid": 1.6
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Hyperinsulinismus persistiert."
+    },
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 42,
+      "bewertung": "sinnvoll",
+      "begruendung": "Hypoglykämie."
+    },
+    {
+      "katalog_id": "bild-ct-abdomen",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Fokale Läsionen sind im CT nicht sichtbar."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Diffuser Hyperinsulinismus",
+      "spricht_dagegen": "Paternale Einzelvariante und fokale Anreicherung."
+    },
+    {
+      "name": "Insulinom",
+      "spricht_dagegen": "Säugling, genetischer Befund."
+    },
+    {
+      "name": "Diazoxid-Unterdosierung",
+      "spricht_dagegen": "Maximale Dosis ohne Ansprechen."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-pankreasresektion",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Fokale Form: gezielte partielle Pankreatektomie ist kurativ."
+    },
+    {
+      "katalog_id": "med-glukose10-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bis zur Operation Glukose sichern."
+    },
+    {
+      "katalog_id": "med-somatostatinanalog",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Octreotid zur Überbrückung."
+    },
+    {
+      "katalog_id": "med-diazoxid",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ohne Wirkung; absetzen."
+    },
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Elternberatung, Wiederholungsrisiko gering."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Fokal oder diffus",
+      "warum": "Die Unterscheidung entscheidet zwischen kurativer Teilresektion und konservativer Therapie."
+    },
+    {
+      "hinweis": "Diazoxid-Nebenwirkungen",
+      "warum": "Flüssigkeitsretention, Hypertrichose, selten pulmonale Hypertonie."
+    }
+  ],
+  "musterloesung": "Ein Säugling mit kongenitalem Hyperinsulinismus spricht nicht auf Diazoxid an; genetisch zeigt sich eine paternal vererbte heterozygote ABCC8-Variante, das 18F-DOPA-PET eine fokale Läsion im Pankreasschwanz: fokaler Hyperinsulinismus. Therapie: Glukose und Octreotid zur Überbrückung, dann kurative partielle Pankreatektomie.",
+  "merksatz": "Diazoxid-refraktärer Hyperinsulinismus: Genetik und DOPA-PET – fokale Formen sind operativ heilbar.",
+  "quellen": [
+    {
+      "titel": "Thornton PS et al. Recommendations from the Pediatric Endocrine Society for evaluation and management of persistent hypoglycemia in neonates, infants, and children. J Pediatr 2015;167:238–245",
+      "herausgeber": "Pediatric Endocrine Society",
+      "jahr": 2015,
+      "url": "https://doi.org/10.1016/j.jpeds.2015.03.057"
+    }
+  ],
+  "stand": "2026-12"
+}

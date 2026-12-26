@@ -1,0 +1,180 @@
+{
+  "schema": 1,
+  "id": "hyperinsulinismus-1",
+  "kurztitel": "Neugeborenes braucht immer mehr Glukose",
+  "krankheitsname": "Kongenitaler Hyperinsulinismus, Diazoxid-responsiv",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Neonatologie",
+    "Kinderendokrinologie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 0,
+    "geschlecht": "m",
+    "gewicht_kg": 4.3,
+    "setting": "Neonatologische Intensivstation",
+    "vorstellung": "Ein makrosomer Junge (4300 g) hat seit dem ersten Tag rezidivierende Hypoglykämien. Am vierten Tag benötigt er eine Glukosezufuhr von 12 mg/kg/min, um Werte über 60 mg/dl zu halten. Die Mutter hat keinen Diabetes.",
+    "leitsymptome": [
+      "persistierende Hypoglykämie",
+      "Zittrigkeit"
+    ],
+    "vitalwerte": {
+      "RR": "62/36 mmHg",
+      "HF": "146/min",
+      "AF": "46/min",
+      "SpO2": "99 %",
+      "Temp": "36,8 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Gestationsdiabetes ausgeschlossen, oGTT der Mutter normal.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Keine Hypoglykämien in der Familie."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Makrosom, zittrig vor Mahlzeiten.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Keine Hepatomegalie.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 38,
+      "bewertung": "obligat",
+      "begruendung": "Kritische Probe bei Glukose unter 50 mg/dl."
+    },
+    {
+      "katalog_id": "lab-insulin",
+      "werte": {
+        "p-insulin": 8,
+        "p-cpeptid": 1.4
+      },
+      "bewertung": "obligat",
+      "begruendung": "Nachweisbares Insulin und C-Peptid in der Hypoglykämie sind pathologisch."
+    },
+    {
+      "katalog_id": "lab-ketone",
+      "wert": 0.05,
+      "bewertung": "obligat",
+      "begruendung": "Supprimierte Ketone (und freie Fettsäuren) bei Hypoglykämie sprechen für Hyperinsulinismus."
+    },
+    {
+      "katalog_id": "lab-cortisol",
+      "werte": {
+        "p-cortisol": 12,
+        "p-acth": 30
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Cortisolmangel als Ursache ausschließen."
+    },
+    {
+      "katalog_id": "lab-ammoniak",
+      "wert": 40,
+      "bewertung": "sinnvoll",
+      "begruendung": "Hyperinsulinismus-Hyperammonämie-Syndrom."
+    },
+    {
+      "katalog_id": "gen-panel",
+      "befund": "Heterozygote dominante ABCC8-Variante.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "ABCC8, KCNJ11 und weitere Gene."
+    },
+    {
+      "katalog_id": "lab-stoffwechsel",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei eindeutigem Hyperinsulinismus nicht primär."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Transienter Hyperinsulinismus bei Diabetes der Mutter",
+      "spricht_dagegen": "Kein mütterlicher Diabetes, Persistenz über Tage."
+    },
+    {
+      "name": "Hypopituitarismus",
+      "spricht_dagegen": "Cortisol normal, kein Mikropenis."
+    },
+    {
+      "name": "Fettsäureoxidationsstörung",
+      "spricht_dagegen": "Ketone und Fettsäuren supprimiert, Insulin nachweisbar."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-glukose10-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Glukosezufuhr sichern, Ziel über 70 mg/dl."
+    },
+    {
+      "katalog_id": "med-diazoxid",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "5–15 mg/kg/Tag mit Diuretikum gegen Flüssigkeitsretention",
+      "begruendung": "Erste Wahl; bei Ansprechen keine Glukoseinfusion mehr nötig."
+    },
+    {
+      "katalog_id": "med-glucagon-im",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Notfallmedikament bei schwerer Hypoglykämie."
+    },
+    {
+      "katalog_id": "allg-notfallplan",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Elternschulung, Fastentest vor Entlassung."
+    },
+    {
+      "katalog_id": "ein-pankreasresektion",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Diazoxid-Ansprechen keine Operation."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Glukosebedarf",
+      "warum": "Über 8 mg/kg/min ist beim Neugeborenen verdächtig auf Hyperinsulinismus."
+    },
+    {
+      "hinweis": "Hirnschäden",
+      "warum": "Rezidivierende Hypoglykämien schädigen das Gehirn; Werte über 70 mg/dl anstreben."
+    }
+  ],
+  "musterloesung": "Ein makrosomes Neugeborenes ohne mütterlichen Diabetes hat persistierende Hypoglykämien mit Glukosebedarf von 12 mg/kg/min; in der kritischen Probe sind Insulin und C-Peptid nachweisbar, Ketone supprimiert: kongenitaler Hyperinsulinismus. Therapie: Glukose sichern, Diazoxid mit Ansprechen, Glucagon als Notfallmedikament und Elternschulung mit Fastentest; keine Operation.",
+  "merksatz": "Hoher Glukosebedarf und Insulin in der Hypoglykämie: Hyperinsulinismus – Diazoxid ist erste Wahl.",
+  "quellen": [
+    {
+      "titel": "Thornton PS et al. Recommendations from the Pediatric Endocrine Society for evaluation and management of persistent hypoglycemia in neonates, infants, and children. J Pediatr 2015;167:238–245",
+      "herausgeber": "Pediatric Endocrine Society",
+      "jahr": 2015,
+      "url": "https://doi.org/10.1016/j.jpeds.2015.03.057"
+    }
+  ],
+  "stand": "2026-12"
+}

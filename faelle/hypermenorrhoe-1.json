@@ -1,0 +1,182 @@
+{
+  "schema": 1,
+  "id": "hypermenorrhoe-1",
+  "kurztitel": "Starke Regelblutung mit nächtlichem Wechseln und ständiger Müdigkeit",
+  "krankheitsname": "Hypermenorrhö ohne strukturelle Ursache mit Eisenmangelanämie",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Gynäkologie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 38,
+    "geschlecht": "w",
+    "gewicht_kg": 68,
+    "setting": "Gynäkologische Praxis",
+    "vorstellung": "Eine 38-jährige Frau hat seit einem Jahr sehr starke Regelblutungen: Sie muss nachts Binden und Tampons doppelt verwenden und hat große Koagel. Sie ist ständig müde.",
+    "leitsymptome": [
+      "starke Regelblutung",
+      "Müdigkeit"
+    ],
+    "vitalwerte": {
+      "RR": "112/70 mmHg",
+      "HF": "92/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Regelmäßige Zyklen, 7 Tage Blutung, Koagel über 2,5 cm, abgeschlossene Familienplanung, Vorsorge aktuell.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Keine Blutungsneigung, keine Antikoagulation.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Blass, Mundwinkelrhagaden.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Uterus normal groß.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 9.6,
+        "p-mcv": 72,
+        "p-leuko": 6.0,
+        "p-thrombo": 380
+      },
+      "bewertung": "obligat",
+      "begruendung": "Eisenmangelanämie."
+    },
+    {
+      "katalog_id": "lab-ferritin",
+      "wert": 5,
+      "bewertung": "obligat",
+      "begruendung": "Eisenspeicher."
+    },
+    {
+      "katalog_id": "bild-sono-tv",
+      "befund": "Uterus normal groß, Endometrium 7 mm, keine Myome, kein Polyp.",
+      "bewertung": "obligat",
+      "begruendung": "Strukturelle Ursachen (PALM: Polyp, Adenomyose, Myom, Malignom)."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 2.0,
+      "bewertung": "sinnvoll",
+      "begruendung": "Schilddrüse."
+    },
+    {
+      "katalog_id": "lab-schwangerschaftstest",
+      "befund": "Negativ.",
+      "bewertung": "obligat",
+      "begruendung": "Ausschluss."
+    },
+    {
+      "katalog_id": "hist-abrasio",
+      "befund": "Nicht indiziert.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei unauffälliger Sonographie unter 45 Jahren ohne Risikofaktoren nicht routinemäßig."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Uterus myomatosus",
+      "spricht_dagegen": "Sonographie ohne Myome."
+    },
+    {
+      "name": "Von-Willebrand-Syndrom",
+      "spricht_dagegen": "Keine Blutungsanamnese."
+    },
+    {
+      "name": "Endometriumhyperplasie",
+      "spricht_dagegen": "Endometrium unauffällig, regelmäßige Zyklen."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-lng-iup",
+      "bewertung": "obligat",
+      "alternativgruppe": "Blutungstherapie",
+      "dosierung": null,
+      "begruendung": "Erste Wahl bei Hypermenorrhö ohne strukturelle Ursache: Levonorgestrel-IUP reduziert die Blutung um etwa 90 %."
+    },
+    {
+      "katalog_id": "med-txa",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Blutungstherapie",
+      "dosierung": "1 g dreimal täglich p.o. für bis zu 4 Tage",
+      "begruendung": "Tranexamsäure während der Blutung als nichthormonelle Alternative."
+    },
+    {
+      "katalog_id": "med-eisen-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Eisenmangelanämie ausgleichen."
+    },
+    {
+      "katalog_id": "ein-hysterektomie",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Erst nach Versagen konservativer Therapie."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Anämie und Lebensqualität erfordern Therapie."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Definition",
+      "warum": "Blutung, die die Lebensqualität beeinträchtigt; Wechsel nachts, Koagel über 2,5 cm und Anämie sind objektive Hinweise."
+    },
+    {
+      "hinweis": "PALM-COEIN",
+      "warum": "Strukturelle (PALM) und nichtstrukturelle (COEIN) Ursachen systematisch prüfen."
+    }
+  ],
+  "musterloesung": "Eine 38-Jährige mit abgeschlossener Familienplanung hat starke Regelblutungen mit Koageln und eine Eisenmangelanämie; Sonographie, TSH und Schwangerschaftstest sind unauffällig, eine Gerinnungsstörung ist anamnestisch unwahrscheinlich. Diagnose: Hypermenorrhö ohne strukturelle Ursache. Therapie: Levonorgestrel-IUP (Alternative Tranexamsäure) und Eisensubstitution.",
+  "merksatz": "Hypermenorrhö ohne strukturelle Ursache: Hormonspirale als erste Wahl – und Eisen auffüllen.",
+  "quellen": [
+    {
+      "titel": "Heavy menstrual bleeding: assessment and management (NG88)",
+      "herausgeber": "NICE",
+      "jahr": 2021,
+      "url": "https://www.nice.org.uk/guidance/ng88"
+    },
+    {
+      "titel": "Munro MG et al. The two FIGO systems for normal and abnormal uterine bleeding symptoms and classification of causes of abnormal uterine bleeding in the reproductive years: 2018 revisions. Int J Gynaecol Obstet 2018;143:393–408",
+      "herausgeber": "FIGO",
+      "jahr": 2018,
+      "url": "https://doi.org/10.1002/ijgo.12666"
+    }
+  ],
+  "stand": "2026-12"
+}

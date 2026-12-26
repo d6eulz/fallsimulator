@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "id": "ags-1",
+  "kurztitel": "Neugeborenes Mädchen mit unklarem Genitale und auffälligem Screening",
+  "krankheitsname": "Klassisches AGS (21-Hydroxylase-Mangel) mit Virilisierung beim Mädchen",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Kinderendokrinologie",
+    "Neonatologie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 0,
+    "geschlecht": "w",
+    "gewicht_kg": 3.2,
+    "setting": "Wochenbettstation",
+    "vorstellung": "Bei einem reifen Neugeborenen mit 46,XX fallen nach der Geburt eine vergrößerte Klitoris und verschmolzene Labien auf. Das Neugeborenenscreening zeigt ein stark erhöhtes 17-OH-Progesteron.",
+    "leitsymptome": [
+      "Genitalvirilisierung",
+      "auffälliges Screening"
+    ],
+    "vitalwerte": {
+      "RR": "62/36 mmHg",
+      "HF": "146/min",
+      "AF": "46/min",
+      "SpO2": "99 %",
+      "Temp": "36,8 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Trinkt gut, kein Erbrechen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Eltern gesund, nicht verwandt."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Klitorishypertrophie, Labioskrotalfusion (Prader III), keine tastbaren Gonaden, Hyperpigmentierung des Genitales.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-nbs",
+      "befund": "17-OH-Progesteron stark erhöht.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Screening."
+    },
+    {
+      "katalog_id": "lab-17ohp",
+      "wert": 180,
+      "bewertung": "obligat",
+      "begruendung": "Bestätigung im Serum."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 137,
+        "p-k": 5.4,
+        "p-cl": 103
+      },
+      "bewertung": "obligat",
+      "begruendung": "Salzverlust zeigt sich meist erst in der 2. Lebenswoche."
+    },
+    {
+      "katalog_id": "gen-karyotyp",
+      "befund": "46,XX.",
+      "bewertung": "obligat",
+      "begruendung": "Genitales Geschlecht klären."
+    },
+    {
+      "katalog_id": "bild-sono-abdomen",
+      "befund": "Uterus und Ovarien vorhanden.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Uterus und Ovarien darstellen."
+    },
+    {
+      "katalog_id": "lab-renin-aldosteron",
+      "befund": "Renin erhöht, Aldosteron niedrig.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Mineralokortikoidmangel (Salzverlust)."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Mütterliche Androgenexposition",
+      "spricht_dagegen": "Erhöhtes 17-OHP beim Kind."
+    },
+    {
+      "name": "46,XY-Störung der Geschlechtsentwicklung",
+      "spricht_dagegen": "Karyotyp 46,XX, Uterus vorhanden."
+    },
+    {
+      "name": "11-Beta-Hydroxylase-Mangel",
+      "spricht_dagegen": "17-OHP stark erhöht, Salzverlustzeichen statt Hypertonie."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-hydrocortison",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "10–15 mg/m² pro Tag in drei Dosen",
+      "begruendung": "Glukokortikoidersatz unterdrückt die ACTH-gesteuerte Androgenbildung."
+    },
+    {
+      "katalog_id": "med-fludrocortison",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Mineralokortikoid beim Salzverlust-Typ."
+    },
+    {
+      "katalog_id": "med-nacl-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kochsalzzusatz oral im Säuglingsalter."
+    },
+    {
+      "katalog_id": "allg-stressdosis",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Elternschulung mit Notfallplan."
+    },
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Behutsame Aufklärung, interdisziplinäres DSD-Team; keine übereilten Genitaloperationen."
+    },
+    {
+      "katalog_id": "med-dexamethason",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Kindern wachstumshemmend; Hydrocortison ist Mittel der Wahl."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Salzverlustkrise",
+      "warum": "Häufig in der 2.–3. Lebenswoche; deshalb Neugeborenenscreening."
+    },
+    {
+      "hinweis": "Genitaloperationen",
+      "warum": "Entscheidungen im spezialisierten Team mit den Eltern, nicht unter Zeitdruck."
+    }
+  ],
+  "musterloesung": "Ein 46,XX-Neugeborenes hat eine Genitalvirilisierung Prader III und ein stark erhöhtes 17-OH-Progesteron mit beginnendem Mineralokortikoidmangel: klassisches AGS mit 21-Hydroxylase-Mangel. Therapie: Hydrocortison, Fludrocortison und Kochsalz, Notfallschulung der Eltern und Betreuung im DSD-Team; kein Dexamethason.",
+  "merksatz": "Virilisiertes Mädchen mit hohem 17-OHP: AGS – Hydrocortison plus Fludrocortison, Salzverlust im Blick.",
+  "quellen": [
+    {
+      "titel": "Speiser PW et al. Congenital adrenal hyperplasia due to steroid 21-hydroxylase deficiency: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab 2018;103:4043–4088",
+      "herausgeber": "Endocrine Society",
+      "jahr": 2018,
+      "url": "https://doi.org/10.1210/jc.2018-01865"
+    }
+  ],
+  "stand": "2026-12"
+}

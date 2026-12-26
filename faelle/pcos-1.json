@@ -1,0 +1,194 @@
+{
+  "schema": 1,
+  "id": "pcos-1",
+  "kurztitel": "Seltene Regelblutungen, Akne und Haare am Kinn",
+  "krankheitsname": "Polyzystisches Ovarsyndrom (PCOS)",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Gynäkologie",
+    "Endokrinologie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 25,
+    "geschlecht": "w",
+    "gewicht_kg": 82,
+    "setting": "Gynäkologische Praxis",
+    "vorstellung": "Eine 25-jährige Frau hat nur alle zwei bis drei Monate eine Regelblutung, Akne und zupft sich täglich Haare am Kinn. Sie hat in den letzten Jahren zugenommen.",
+    "leitsymptome": [
+      "Oligomenorrhö",
+      "Hirsutismus",
+      "Akne"
+    ],
+    "vitalwerte": {
+      "RR": "128/80 mmHg",
+      "HF": "76/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Zyklen 60–90 Tage seit der Menarche, kein aktueller Kinderwunsch.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Mutter Typ-2-Diabetes.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Hirsutismus an Kinn, Oberlippe und Linea alba, Akne, Acanthosis nigricans im Nacken.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "BMI 30.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-schwangerschaftstest",
+      "befund": "Negativ.",
+      "bewertung": "obligat",
+      "begruendung": "Ausschluss vor Diagnostik."
+    },
+    {
+      "katalog_id": "lab-testo",
+      "wert": 0.72,
+      "bewertung": "obligat",
+      "begruendung": "Biochemische Hyperandrogenämie."
+    },
+    {
+      "katalog_id": "bild-sono-tv",
+      "befund": "Beidseits über 20 Follikel je Ovar.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Polyzystische Ovarmorphologie (bei Erwachsenen; alternativ AMH)."
+    },
+    {
+      "katalog_id": "lab-17ohp",
+      "wert": 1.2,
+      "bewertung": "obligat",
+      "begruendung": "Nicht-klassisches AGS ausschließen."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 1.8,
+      "bewertung": "obligat",
+      "begruendung": "Schilddrüsenstörung ausschließen."
+    },
+    {
+      "katalog_id": "lab-prl",
+      "wert": 14,
+      "bewertung": "obligat",
+      "begruendung": "Hyperprolaktinämie ausschließen."
+    },
+    {
+      "katalog_id": "lab-ogtt",
+      "werte": {
+        "p-ogtt0": 98,
+        "p-ogtt60": 172,
+        "p-ogtt120": 146
+      },
+      "bewertung": "obligat",
+      "begruendung": "Metabolisches Screening bei PCOS."
+    },
+    {
+      "katalog_id": "lab-lipide",
+      "werte": {
+        "p-chol": 206,
+        "p-ldl": 128,
+        "p-hdl": 42,
+        "p-tg": 180
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Dyslipidämie."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Nicht-klassisches AGS",
+      "spricht_dagegen": "17-OHP normal."
+    },
+    {
+      "name": "Hyperprolaktinämie",
+      "spricht_dagegen": "Prolaktin normal."
+    },
+    {
+      "name": "Androgenproduzierender Tumor",
+      "spricht_dagegen": "Langsamer Verlauf, Testosteron nur leicht erhöht, keine Virilisierung."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-lebensstil",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Gewichtsreduktion von 5–10 % verbessert Zyklus, Androgene und Stoffwechsel."
+    },
+    {
+      "katalog_id": "med-kok",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kombinierte Pille als erste Wahl gegen Hirsutismus und Zyklusstörung ohne Kinderwunsch."
+    },
+    {
+      "katalog_id": "med-metformin-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei gestörter Glukosetoleranz bzw. metabolischem Risiko zusätzlich."
+    },
+    {
+      "katalog_id": "med-antiandrogen",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei unzureichendem Effekt nach 6 Monaten ergänzend, nur mit sicherer Verhütung."
+    },
+    {
+      "katalog_id": "ein-laparoskopie",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ovarielles Drilling ist keine Ersttherapie."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Rotterdam-Kriterien",
+      "warum": "Zwei von drei: Oligo-/Anovulation, Hyperandrogenismus, polyzystische Ovarmorphologie bzw. erhöhtes AMH, nach Ausschluss anderer Ursachen."
+    },
+    {
+      "hinweis": "Langzeitrisiken",
+      "warum": "Typ-2-Diabetes, Endometriumhyperplasie, Depression, kardiovaskuläres Risiko."
+    }
+  ],
+  "musterloesung": "Eine 25-Jährige mit Oligomenorrhö seit der Menarche, Hirsutismus, Akne, Acanthosis nigricans, leicht erhöhtem Testosteron und polyzystischen Ovarien hat nach Ausschluss von AGS, Schilddrüsenstörung und Hyperprolaktinämie ein PCOS mit gestörter Glukosetoleranz. Therapie: Lebensstil mit Gewichtsreduktion, kombinierte Pille, Metformin bei metabolischem Risiko und gegebenenfalls Antiandrogen.",
+  "merksatz": "PCOS: zwei von drei Rotterdam-Kriterien nach Ausschluss – und den Stoffwechsel mitbehandeln.",
+  "quellen": [
+    {
+      "titel": "Teede HJ et al. Recommendations from the 2023 international evidence-based guideline for the assessment and management of polycystic ovary syndrome. Fertil Steril 2023;120:767–793",
+      "jahr": 2023,
+      "url": "https://doi.org/10.1016/j.fertnstert.2023.07.025"
+    }
+  ],
+  "stand": "2026-12"
+}

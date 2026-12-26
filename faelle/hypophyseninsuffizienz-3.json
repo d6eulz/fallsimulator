@@ -1,0 +1,209 @@
+{
+  "schema": 1,
+  "id": "hypophyseninsuffizienz-3",
+  "kurztitel": "Nach Absetzen des Kortisons Fieber, Erbrechen und Blutdruck 70",
+  "krankheitsname": "Nebennierenkrise bei tertiärer Nebennierenrindeninsuffizienz nach Langzeit-Glukokortikoidtherapie",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Endokrinologie",
+    "Notfallmedizin",
+    "Intensivmedizin"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 67,
+    "geschlecht": "w",
+    "gewicht_kg": 62,
+    "setting": "Notaufnahme",
+    "vorstellung": "Eine 67-jährige Frau mit Polymyalgia rheumatica hat ihr Prednisolon nach zwei Jahren vor zehn Tagen abrupt abgesetzt, weil sie sich gut fühlte. Seit gestern hat sie einen Harnwegsinfekt mit Fieber, erbricht, ist verwirrt und der Blutdruck ist sehr niedrig.",
+    "leitsymptome": [
+      "Hypotonie",
+      "Erbrechen",
+      "Verwirrtheit"
+    ],
+    "vitalwerte": {
+      "RR": "72/44 mmHg",
+      "HF": "118/min",
+      "AF": "22/min",
+      "SpO2": "96 %",
+      "Temp": "38,6 °C",
+      "GCS": "13"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Prednisolon 7,5–15 mg täglich über zwei Jahre, vor 10 Tagen abrupt abgesetzt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Brennen beim Wasserlassen, Fieber, Bauchschmerzen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Polymyalgia rheumatica, Osteoporose."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Exsikkiert, kaltschweißig, cushingoide Fettverteilung.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Diffuser Druckschmerz, kein Peritonismus.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Keine Hyperpigmentierung.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-cortisol",
+      "werte": {
+        "p-cortisol": 1.6,
+        "p-acth": 8
+      },
+      "bewertung": "obligat",
+      "begruendung": "Blut für Cortisol abnehmen, aber Therapie nicht verzögern."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 126,
+        "p-k": 4.3,
+        "p-cl": 94
+      },
+      "bewertung": "obligat",
+      "begruendung": "Hyponatriämie, Kalium meist normal bei sekundärer bzw. tertiärer Insuffizienz."
+    },
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 58,
+      "bewertung": "obligat",
+      "begruendung": "Hypoglykämie."
+    },
+    {
+      "katalog_id": "lab-urinstatus",
+      "befund": "Leukozyten +++, Nitrit positiv.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Auslöser."
+    },
+    {
+      "katalog_id": "lab-blutkultur",
+      "befund": "E. coli.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Sepsis."
+    },
+    {
+      "katalog_id": "lab-acth-test",
+      "befund": "Nicht durchgeführt.",
+      "bewertung": "kontraindiziert",
+      "begruendung": "Im Schock verzögert der Test die lebensrettende Therapie."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Septischer Schock allein",
+      "spricht_dagegen": "Abrupt abgesetztes Langzeitkortison, Hypoglykämie, Hyponatriämie, Cortisol 1,6 µg/dl."
+    },
+    {
+      "name": "Primäre Nebenniereninsuffizienz",
+      "spricht_dagegen": "ACTH niedrig, Kalium normal, keine Hyperpigmentierung."
+    },
+    {
+      "name": "Akutes Abdomen",
+      "spricht_dagegen": "Bauchschmerzen sind typisch für die Krise, kein Peritonismus."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-hydrocortison",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "100 mg i.v. Bolus",
+      "begruendung": "Sofort 100 mg i.v., dann 200 mg/24 h kontinuierlich oder 50 mg alle 6 h."
+    },
+    {
+      "katalog_id": "med-nacl-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Isotone Kochsalzlösung, 1 l in der ersten Stunde."
+    },
+    {
+      "katalog_id": "med-glukose40-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hypoglykämie korrigieren."
+    },
+    {
+      "katalog_id": "med-ceftriaxon-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Auslöser behandeln."
+    },
+    {
+      "katalog_id": "allg-stressdosis",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nach Stabilisierung langsames Ausschleichen, Notfallausweis und Schulung."
+    },
+    {
+      "katalog_id": "med-noradrenalin-iv",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Meist nach Hydrocortison und Volumen nicht mehr nötig."
+    },
+    {
+      "katalog_id": "med-fludrocortison",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hochdosiertes Hydrocortison wirkt ausreichend mineralokortikoid."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Tertiäre Insuffizienz",
+      "warum": "Exogene Glukokortikoide über Wochen supprimieren Hypothalamus und Hypophyse; niemals abrupt absetzen."
+    },
+    {
+      "hinweis": "Stressdosis",
+      "warum": "Bei Fieber, Erbrechen oder Operation Dosis erhöhen bzw. parenteral geben."
+    }
+  ],
+  "musterloesung": "Eine Patientin hat nach zweijähriger Prednisolontherapie abrupt abgesetzt und entwickelt bei Harnwegsinfekt Hypotonie, Erbrechen, Verwirrtheit, Hyponatriämie und Hypoglykämie bei Cortisol 1,6 µg/dl und niedrigem ACTH: Nebennierenkrise bei tertiärer Nebennierenrindeninsuffizienz. Therapie: sofort Hydrocortison 100 mg i.v., Volumen, Glukose, Antibiose, danach langsames Ausschleichen und Schulung; kein ACTH-Test im Schock.",
+  "merksatz": "Langzeitkortison nie abrupt absetzen – Krise: 100 mg Hydrocortison i.v. ohne Zögern.",
+  "quellen": [
+    {
+      "titel": "Fleseriu M et al. Hormonal replacement in hypopituitarism in adults: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab 2016;101:3888–3921",
+      "herausgeber": "Endocrine Society",
+      "jahr": 2016,
+      "url": "https://doi.org/10.1210/jc.2016-2118"
+    },
+    {
+      "titel": "Bornstein SR et al. Diagnosis and treatment of primary adrenal insufficiency: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab 2016;101:364–389",
+      "herausgeber": "Endocrine Society",
+      "jahr": 2016,
+      "url": "https://doi.org/10.1210/jc.2015-1710"
+    }
+  ],
+  "stand": "2026-12"
+}

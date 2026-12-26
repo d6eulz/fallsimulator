@@ -1,0 +1,187 @@
+{
+  "schema": 1,
+  "id": "hyponatriaemie-1",
+  "kurztitel": "Ältere Dame mit neuer Wassertablette ist etwas wackelig",
+  "krankheitsname": "Leichte thiazidinduzierte Hyponatriämie",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Innere",
+    "Geriatrie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 79,
+    "geschlecht": "w",
+    "gewicht_kg": 54,
+    "setting": "Hausarztpraxis",
+    "vorstellung": "Eine 79-jährige Frau ist seit zwei Wochen etwas unsicher beim Gehen und müde. Vor drei Wochen wurde Hydrochlorothiazid gegen den Bluthochdruck ergänzt. Sie trinkt viel Tee, weil man das im Alter solle.",
+    "leitsymptome": [
+      "Gangunsicherheit",
+      "Müdigkeit"
+    ],
+    "vitalwerte": {
+      "RR": "132/78 mmHg",
+      "HF": "72/min",
+      "AF": "14/min",
+      "SpO2": "97 %",
+      "Temp": "36,5 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Hydrochlorothiazid 25 mg seit drei Wochen, Candesartan.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Kein Erbrechen, keine Kopfschmerzen, kein Sturz.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Trinkt 3 l Tee täglich, isst wenig („Tee-und-Toast-Diät“).",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Leichte Gangunsicherheit, sonst unauffällig.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Normal hydriert, keine Ödeme.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 128,
+        "p-k": 3.4,
+        "p-cl": 92
+      },
+      "bewertung": "obligat",
+      "begruendung": "Schweregrad: leicht 130–134, mittel 125–129, schwer unter 125 mmol/l."
+    },
+    {
+      "katalog_id": "lab-osmolalitaet",
+      "wert": 262,
+      "bewertung": "obligat",
+      "begruendung": "Hypotone Hyponatriämie bestätigen (Pseudohyponatriämie und Hyperglykämie ausschließen)."
+    },
+    {
+      "katalog_id": "lab-urin-osmo",
+      "befund": "Urin-Osmolalität 360 mosmol/kg, Urin-Natrium 48 mmol/l.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Urin-Osmolalität und -Natrium; unter Thiazid ist das Urin-Natrium eingeschränkt verwertbar."
+    },
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 104,
+      "bewertung": "sinnvoll",
+      "begruendung": "Hyperglykämie ausschließen."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 2.2,
+      "bewertung": "sinnvoll",
+      "begruendung": "Hypothyreose ausschließen."
+    },
+    {
+      "katalog_id": "lab-cortisol",
+      "werte": {
+        "p-cortisol": 15,
+        "p-acth": 28
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Nebenniereninsuffizienz ausschließen."
+    },
+    {
+      "katalog_id": "bild-ct-schaedel",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne Sturz oder Bewusstseinsstörung nicht nötig."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "SIADH",
+      "spricht_dagegen": "Klarer zeitlicher Zusammenhang mit Thiazid; Diagnose erst nach Absetzen."
+    },
+    {
+      "name": "Hypothyreose",
+      "spricht_dagegen": "TSH normal."
+    },
+    {
+      "name": "Nebenniereninsuffizienz",
+      "spricht_dagegen": "Cortisol normal."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-nephrotox-stopp",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hydrochlorothiazid absetzen und durch anderes Antihypertensivum ersetzen."
+    },
+    {
+      "katalog_id": "allg-trinkmenge",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Trinkmenge normalisieren, mehr Salz und Eiweiß in der Nahrung."
+    },
+    {
+      "katalog_id": "allg-laborkontrollen",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Natrium nach wenigen Tagen kontrollieren."
+    },
+    {
+      "katalog_id": "allg-sturzpr",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Auch leichte Hyponatriämie erhöht Sturz- und Frakturrisiko."
+    },
+    {
+      "katalog_id": "med-nacl3",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hypertone Lösung ist nur bei schweren Symptomen indiziert."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Nie ganz harmlos",
+      "warum": "Chronische leichte Hyponatriämie verursacht Gangstörung, Stürze und Osteoporose."
+    },
+    {
+      "hinweis": "Thiazide",
+      "warum": "Häufigste Medikamentenursache, besonders bei älteren, schlanken Frauen."
+    }
+  ],
+  "musterloesung": "Eine schlanke 79-Jährige hat drei Wochen nach Beginn von Hydrochlorothiazid und bei hoher Teezufuhr eine hypotone Hyponatriämie von 128 mmol/l mit Gangunsicherheit; TSH, Cortisol und Glukose sind normal. Therapie: Thiazid absetzen, Trinkmenge normalisieren, salz- und eiweißreichere Kost, Natriumkontrollen und Sturzprävention; keine hypertone Lösung.",
+  "merksatz": "Leichte Hyponatriämie im Alter: an Thiazide denken – absetzen und Natrium kontrollieren.",
+  "quellen": [
+    {
+      "titel": "Spasovski G et al. Clinical practice guideline on diagnosis and treatment of hyponatraemia. Eur J Endocrinol 2014;170:G1–G47",
+      "herausgeber": "ESE, ESICM, ERA-EDTA",
+      "jahr": 2014,
+      "url": "https://doi.org/10.1530/EJE-13-1020"
+    }
+  ],
+  "stand": "2026-12"
+}

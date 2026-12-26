@@ -1,0 +1,159 @@
+{
+  "schema": 1,
+  "id": "diabetische-retinopathie-2",
+  "kurztitel": "Diabetiker sieht beim Lesen verschwommen",
+  "krankheitsname": "Visusminderndes diabetisches Makulaödem",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Augenheilkunde"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 63,
+    "geschlecht": "w",
+    "gewicht_kg": 82,
+    "setting": "Augenarztpraxis",
+    "vorstellung": "Eine 63-jährige Typ-2-Diabetikerin sieht seit Wochen beim Lesen mit dem rechten Auge verschwommen, gerade Linien wirken verzogen.",
+    "leitsymptome": [
+      "Visusminderung",
+      "Metamorphopsien"
+    ],
+    "vitalwerte": {
+      "RR": "152/88 mmHg",
+      "HF": "78/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Typ-2-Diabetes seit 15 Jahren, Hypertonie, Nephropathie.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Insulin, Metformin, Ramipril.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Visus rechts 0,5, links 0,9.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-oct",
+      "befund": "Zentrale Netzhautdicke 480 µm mit intraretinalen Zysten rechts.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Zentrumsbeteiligendes Makulaödem nachweisen und quantifizieren."
+    },
+    {
+      "katalog_id": "dia-augenkonsil",
+      "befund": "Mäßige nichtproliferative Retinopathie, harte Exsudate am hinteren Pol rechts.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Retinopathiestadium."
+    },
+    {
+      "katalog_id": "dia-fluoreszenzangio",
+      "befund": "Diffuse Leckage, keine ausgedehnte Ischämie.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Ischämie und Leckagen."
+    },
+    {
+      "katalog_id": "lab-hba1c",
+      "wert": 8.4,
+      "bewertung": "sinnvoll",
+      "begruendung": "Einstellung."
+    },
+    {
+      "katalog_id": "lab-uacr",
+      "wert": 260,
+      "bewertung": "sinnvoll",
+      "begruendung": "Nephropathie als Begleiterkrankung."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Altersabhängige Makuladegeneration",
+      "spricht_dagegen": "Diabetische Veränderungen, keine choroidale Neovaskularisation."
+    },
+    {
+      "name": "Venenastverschluss mit Makulaödem",
+      "spricht_dagegen": "Diffuses Muster, beidseitige Retinopathie."
+    },
+    {
+      "name": "Katarakt",
+      "spricht_dagegen": "OCT zeigt das Makulaödem."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-antivegf",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "Monatlich bis zur Stabilisierung, dann Intervalle verlängern",
+      "begruendung": "Zentrumsbeteiligendes visusminderndes Makulaödem: intravitreale Anti-VEGF-Injektionen als erste Wahl."
+    },
+    {
+      "katalog_id": "allg-diabetesschulung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Blutzucker und Blutdruck optimieren."
+    },
+    {
+      "katalog_id": "allg-nachsorge",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Engmaschige OCT-Kontrollen."
+    },
+    {
+      "katalog_id": "med-dexamethason",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Intravitreales Steroidimplantat bei Nichtansprechen bzw. bei Pseudophakie."
+    },
+    {
+      "katalog_id": "ein-laserkoagulation",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Panretinaler Laser behandelt kein Makulaödem ohne Proliferation."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Endophthalmitis",
+      "warum": "Seltene, aber schwere Komplikation der Injektionen; Warnzeichen erklären."
+    },
+    {
+      "hinweis": "Systemische Faktoren",
+      "warum": "Blutdruck, Lipide und Glukose beeinflussen das Ödem."
+    }
+  ],
+  "musterloesung": "Eine langjährige Diabetikerin hat Visusminderung und Metamorphopsien rechts, das OCT zeigt ein zentrumsbeteiligendes Makulaödem bei mäßiger nichtproliferativer Retinopathie: visusminderndes diabetisches Makulaödem. Therapie: intravitreale Anti-VEGF-Injektionen, Optimierung von Blutzucker und Blutdruck und engmaschige OCT-Kontrollen; bei Nichtansprechen Steroidimplantat.",
+  "merksatz": "Diabetisches Makulaödem: OCT sichert es, Anti-VEGF behandelt es.",
+  "quellen": [
+    {
+      "titel": "Nationale VersorgungsLeitlinie Prävention und Therapie von Netzhautkomplikationen bei Diabetes, 2. Auflage",
+      "herausgeber": "BÄK, KBV, AWMF",
+      "jahr": 2015,
+      "url": "https://www.leitlinien.de/themen/diabetes"
+    }
+  ],
+  "stand": "2026-12"
+}

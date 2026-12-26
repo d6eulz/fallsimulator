@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "id": "anovulation-2",
+  "kurztitel": "Langstreckenläuferin hat seit acht Monaten keine Periode",
+  "krankheitsname": "Funktionelle hypothalamische Amenorrhö (relative Energiedefizienz im Sport)",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Gynäkologie",
+    "Endokrinologie",
+    "Sportmedizin"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 22,
+    "geschlecht": "w",
+    "gewicht_kg": 48,
+    "setting": "Gynäkologische Endokrinologie",
+    "vorstellung": "Eine 22-jährige Leistungssportlerin (Halbmarathon) hat seit acht Monaten keine Regelblutung. Sie trainiert zwölf Stunden pro Woche, achtet streng auf ihre Ernährung und hatte im Frühjahr eine Stressfraktur am Fuß.",
+    "leitsymptome": [
+      "sekundäre Amenorrhö",
+      "Stressfraktur"
+    ],
+    "vitalwerte": {
+      "RR": "96/58 mmHg",
+      "HF": "48/min",
+      "AF": "12/min",
+      "SpO2": "99 %",
+      "Temp": "36,1 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Zwölf Stunden Training pro Woche, Kalorienzählen, kein Erbrechen, keine Laxanzien.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Früher regelmäßige Zyklen, keine hormonelle Verhütung.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Stressfraktur Metatarsale II.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "BMI 17,6, Bradykardie, kalte Akren, keine Hirsutismuszeichen, keine Galaktorrhö.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-schwangerschaftstest",
+      "befund": "Negativ.",
+      "bewertung": "obligat",
+      "begruendung": "Zuerst ausschließen."
+    },
+    {
+      "katalog_id": "lab-gonadotropine",
+      "werte": {
+        "p-fsh": 3.1,
+        "p-lh": 1.2,
+        "p-e2": 14
+      },
+      "bewertung": "obligat",
+      "begruendung": "Niedrige bis normale Gonadotropine mit niedrigem Östradiol zeigen eine hypothalamische Ursache."
+    },
+    {
+      "katalog_id": "lab-prl",
+      "wert": 8,
+      "bewertung": "obligat",
+      "begruendung": "Hyperprolaktinämie ausschließen."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 1.6,
+      "bewertung": "obligat",
+      "begruendung": "Schilddrüse."
+    },
+    {
+      "katalog_id": "bild-dxa",
+      "befund": "Z-Score LWS −2,1.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Knochendichte bei Amenorrhö über 6 Monate und Stressfraktur."
+    },
+    {
+      "katalog_id": "bild-mrt-hypophyse",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei eindeutiger Energiedefizienz und normalem Prolaktin nicht primär."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Anorexia nervosa",
+      "spricht_dagegen": "Kein Untergewicht im Sinne der Anorexie bisher, aber restriktives Essverhalten genau erfragen."
+    },
+    {
+      "name": "PCOS",
+      "spricht_dagegen": "Niedriges LH und Östradiol, kein Hyperandrogenismus."
+    },
+    {
+      "name": "Prämature Ovarialinsuffizienz",
+      "spricht_dagegen": "FSH nicht erhöht."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-energiebilanz",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Energieverfügbarkeit erhöhen, Trainingsumfang reduzieren; Ernährungsberatung mit Sportmedizin."
+    },
+    {
+      "katalog_id": "allg-psychotherapie",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kognitive Verhaltenstherapie bei restriktivem Essverhalten."
+    },
+    {
+      "katalog_id": "med-vitamin-d",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Calcium und Vitamin D."
+    },
+    {
+      "katalog_id": "med-hormonersatz",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Persistenz trotz Lebensstiländerung kurzfristig transdermales Östradiol mit zyklischem Gestagen zum Knochenschutz."
+    },
+    {
+      "katalog_id": "med-kok",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Pille kaschiert die Amenorrhö und schützt den Knochen nicht ausreichend."
+    },
+    {
+      "katalog_id": "med-bisphosphonat-po",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei jungen Frauen mit Kinderwunsch-Potenzial nicht indiziert."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Triade",
+      "warum": "Energiedefizit, Amenorrhö und Osteoporose (Female Athlete Triad bzw. RED-S)."
+    },
+    {
+      "hinweis": "Essstörung",
+      "warum": "Immer aktiv screenen."
+    }
+  ],
+  "musterloesung": "Eine untergewichtige Langstreckenläuferin mit hohem Trainingsumfang und restriktiver Ernährung hat seit acht Monaten Amenorrhö, Bradykardie, eine Stressfraktur, niedrige Gonadotropine und Östradiol bei normalem Prolaktin und TSH sowie verminderte Knochendichte: funktionelle hypothalamische Amenorrhö bei relativer Energiedefizienz. Therapie: Energiebilanz ausgleichen, Training reduzieren, Essverhalten psychotherapeutisch angehen, Calcium und Vitamin D, bei Persistenz transdermaler Hormonersatz.",
+  "merksatz": "Amenorrhö mit niedrigem LH und Östradiol bei Sportlerinnen: Energiedefizit – Kalorien statt Pille.",
+  "quellen": [
+    {
+      "titel": "Gordon CM et al. Functional hypothalamic amenorrhea: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab 2017;102:1413–1439",
+      "herausgeber": "Endocrine Society",
+      "jahr": 2017,
+      "url": "https://doi.org/10.1210/jc.2017-00131"
+    }
+  ],
+  "stand": "2026-12"
+}

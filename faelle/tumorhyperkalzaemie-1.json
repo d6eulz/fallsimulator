@@ -1,0 +1,183 @@
+{
+  "schema": 1,
+  "id": "tumorhyperkalzaemie-1",
+  "kurztitel": "Lungenkrebspatient mit Durst, Übelkeit und Verstopfung",
+  "krankheitsname": "Humorale Hyperkalzämie durch PTHrP bei Plattenepithelkarzinom der Lunge",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Onkologie",
+    "Endokrinologie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 67,
+    "geschlecht": "m",
+    "gewicht_kg": 70,
+    "setting": "Onkologische Ambulanz",
+    "vorstellung": "Ein 67-jähriger Mann mit Plattenepithelkarzinom der Lunge unter Chemotherapie ist seit einer Woche durstig, übel, verstopft und müde.",
+    "leitsymptome": [
+      "Polydipsie",
+      "Übelkeit",
+      "Obstipation"
+    ],
+    "vitalwerte": {
+      "RR": "118/72 mmHg",
+      "HF": "92/min",
+      "AF": "16/min",
+      "SpO2": "95 %",
+      "Temp": "36,7 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Plattenepithelkarzinom der Lunge, keine Knochenmetastasen bekannt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine Thiazide, kein Vitamin D, kein Calcium.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Trinkt viel, lässt viel Urin."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Leicht exsikkiert, wach, orientiert.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-calcium",
+      "wert": 3.05,
+      "bewertung": "obligat",
+      "begruendung": "Hyperkalzämie, albuminkorrigiert."
+    },
+    {
+      "katalog_id": "lab-pth",
+      "wert": 6,
+      "bewertung": "obligat",
+      "begruendung": "Supprimiertes PTH schließt einen pHPT aus."
+    },
+    {
+      "katalog_id": "lab-pthrp",
+      "wert": 8.4,
+      "bewertung": "obligat",
+      "begruendung": "Erhöhtes PTHrP beweist die humorale Tumorhyperkalzämie."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 1.2,
+        "p-harnstoff": 48
+      },
+      "bewertung": "obligat",
+      "begruendung": "Nierenfunktion vor Bisphosphonat."
+    },
+    {
+      "katalog_id": "lab-knochen",
+      "werte": {
+        "p-phosphat": 0.7,
+        "p-ap": 110,
+        "p-25ohd": 28
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Phosphat und Vitamin D."
+    },
+    {
+      "katalog_id": "dia-ekg",
+      "befund": "QTc 360 ms.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "QT-Verkürzung."
+    },
+    {
+      "katalog_id": "bild-skelettszinti",
+      "befund": "Keine Metastasen.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "PTHrP erklärt die Hyperkalzämie; Szintigraphie ändert die Akuttherapie nicht."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Osteolytische Knochenmetastasen",
+      "spricht_dagegen": "PTHrP erhöht, keine Metastasen bekannt."
+    },
+    {
+      "name": "Primärer Hyperparathyreoidismus",
+      "spricht_dagegen": "PTH supprimiert."
+    },
+    {
+      "name": "Calcitriol-vermittelte Hyperkalzämie (Lymphom, Granulome)",
+      "spricht_dagegen": "PTHrP erhöht, Plattenepithelkarzinom."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-nacl-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Rehydratation mit isotoner Kochsalzlösung."
+    },
+    {
+      "katalog_id": "med-zoledronat",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "4 mg i.v. über 15 min (Nierenfunktion beachten)",
+      "begruendung": "Bisphosphonat i.v. als Standard bei Tumorhyperkalzämie."
+    },
+    {
+      "katalog_id": "allg-tumorboard",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Die Hyperkalzämie zeigt aktive Tumorerkrankung; Tumortherapie anpassen."
+    },
+    {
+      "katalog_id": "allg-laborkontrollen",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Calcium nach 2–4 Tagen."
+    },
+    {
+      "katalog_id": "med-vitamin-d",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Calcium- und Vitamin-D-Zufuhr stoppen."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Prognose",
+      "warum": "Tumorhyperkalzämie ist oft Zeichen fortgeschrittener Erkrankung."
+    },
+    {
+      "hinweis": "Kiefernekrose",
+      "warum": "Vor wiederholter Antiresorption Zahnstatus prüfen."
+    }
+  ],
+  "musterloesung": "Ein Patient mit Plattenepithelkarzinom der Lunge hat Polydipsie, Übelkeit und Obstipation bei Calcium 3,05 mmol/l, supprimiertem PTH und erhöhtem PTHrP: humorale Tumorhyperkalzämie. Therapie: isotone Rehydratation, Zoledronat, Absetzen von Calcium und Vitamin D und Anpassung der Tumortherapie.",
+  "merksatz": "Hyperkalzämie mit supprimiertem PTH: Tumor – PTHrP bestimmen, rehydrieren, Bisphosphonat geben.",
+  "quellen": [
+    {
+      "titel": "El-Hajj Fuleihan G et al. Treatment of hypercalcemia of malignancy in adults: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab 2023;108:507–528",
+      "herausgeber": "Endocrine Society",
+      "jahr": 2023,
+      "url": "https://doi.org/10.1210/clinem/dgac621"
+    }
+  ],
+  "stand": "2026-12"
+}

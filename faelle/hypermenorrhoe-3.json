@@ -1,0 +1,211 @@
+{
+  "schema": 1,
+  "id": "hypermenorrhoe-3",
+  "kurztitel": "Fünfzehnjährige blutet seit zehn Tagen und ist kreidebleich",
+  "krankheitsname": "Akute schwere Hypermenorrhö bei Von-Willebrand-Syndrom",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Kinder- und Jugendgynäkologie",
+    "Hämostaseologie",
+    "Notfallmedizin"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 15,
+    "geschlecht": "w",
+    "gewicht_kg": 50,
+    "setting": "Kinder-Notaufnahme",
+    "vorstellung": "Eine 15-jährige Schülerin blutet seit zehn Tagen stark aus der Scheide, muss stündlich Binden wechseln und ist heute beim Aufstehen kollabiert. Sie hatte schon immer leicht blaue Flecken und lange Nasenbluten.",
+    "leitsymptome": [
+      "starke Blutung",
+      "Kollaps",
+      "Blässe"
+    ],
+    "vitalwerte": {
+      "RR": "94/54 mmHg",
+      "HF": "124/min",
+      "AF": "20/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Menarche mit 12, Blutungen immer stark, nicht sexuell aktiv.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Häufiges Nasenbluten, starke Nachblutung nach Zahnextraktion.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Mutter hat ebenfalls sehr starke Regelblutungen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Ibuprofen gegen Unterbauchschmerzen.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Blass, mehrere Hämatome an den Beinen.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Orthostatische Tachykardie.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 6.8,
+        "p-mcv": 76,
+        "p-leuko": 7.2,
+        "p-thrombo": 310
+      },
+      "bewertung": "obligat",
+      "begruendung": "Schwere Anämie."
+    },
+    {
+      "katalog_id": "lab-gerinnung",
+      "werte": {
+        "p-quick": 98,
+        "p-inr": 1.0,
+        "p-aptt": 42
+      },
+      "bewertung": "obligat",
+      "begruendung": "Globaltests können normal sein; aPTT leicht verlängert."
+    },
+    {
+      "katalog_id": "lab-gerinnung-vwf",
+      "befund": "Von-Willebrand-Faktor-Antigen 28 %, Aktivität 24 %, Faktor VIII 35 %: Typ 1.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Vor Hormon- oder Faktortherapie Blut abnehmen."
+    },
+    {
+      "katalog_id": "lab-blutgruppe",
+      "befund": "A Rh positiv, Kreuzprobe läuft.",
+      "bewertung": "obligat",
+      "begruendung": "Transfusionsbereitschaft."
+    },
+    {
+      "katalog_id": "lab-schwangerschaftstest",
+      "befund": "Negativ.",
+      "bewertung": "obligat",
+      "begruendung": "Einfühlsam auch bei verneinter sexueller Aktivität."
+    },
+    {
+      "katalog_id": "bild-sono-tv",
+      "befund": "Unauffälliger Uterus.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Transabdominal strukturelle Ursache ausschließen."
+    },
+    {
+      "katalog_id": "hist-abrasio",
+      "befund": "Nicht durchgeführt.",
+      "bewertung": "kontraindiziert",
+      "begruendung": "Bei Jugendlichen mit Gerinnungsstörung keine Abrasio als Blutstillung; hormonell und hämostaseologisch behandeln."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Anovulatorische Blutung allein",
+      "spricht_dagegen": "Blutungsanamnese und Familienanamnese sprechen für Gerinnungsstörung."
+    },
+    {
+      "name": "Immunthrombozytopenie",
+      "spricht_dagegen": "Thrombozyten normal."
+    },
+    {
+      "name": "Schwangerschaftskomplikation",
+      "spricht_dagegen": "Test negativ."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-txa",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "10 mg/kg i.v. alle 8 h",
+      "begruendung": "Tranexamsäure i.v. bzw. oral."
+    },
+    {
+      "katalog_id": "med-desmopressin",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "0,3 µg/kg i.v. bzw. s.c.",
+      "begruendung": "Desmopressin setzt beim Typ 1 vWF frei (Test auf Ansprechen; Flüssigkeit beschränken wegen Hyponatriämie)."
+    },
+    {
+      "katalog_id": "med-kok",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hochdosierte hormonelle Therapie zur Blutstillung und anschließend Zyklusregulation."
+    },
+    {
+      "katalog_id": "med-ek",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Kreislaufinstabilität oder weiterem Hb-Abfall."
+    },
+    {
+      "katalog_id": "med-eisen-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nach Stabilisierung."
+    },
+    {
+      "katalog_id": "med-ibuprofen-po",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "NSAR hemmen die Thrombozytenfunktion und verstärken die Blutung."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Gerinnungsstörung suchen",
+      "warum": "Etwa jede fünfte Jugendliche mit starker Regelblutung hat eine Blutungsneigung, am häufigsten Von-Willebrand."
+    },
+    {
+      "hinweis": "Desmopressin",
+      "warum": "Wiederholte Gaben führen zu Tachyphylaxie und Hyponatriämie."
+    }
+  ],
+  "musterloesung": "Eine 15-Jährige mit lebenslanger Blutungsneigung und familiärer Hypermenorrhö hat eine akute schwere Regelblutung mit Hb 6,8 g/dl und orthostatischer Tachykardie. Die Gerinnungsdiagnostik zeigt ein Von-Willebrand-Syndrom Typ 1. Therapie: Tranexamsäure, Desmopressin, hochdosierte hormonelle Therapie, Transfusionsbereitschaft und später Eisen; NSAR absetzen, keine Abrasio.",
+  "merksatz": "Starke Regelblutung bei Jugendlichen mit Blutungsanamnese: an Von-Willebrand denken – Tranexamsäure und Desmopressin.",
+  "quellen": [
+    {
+      "titel": "Connell NT et al. ASH ISTH NHF WFH 2021 guidelines on the management of von Willebrand disease. Blood Adv 2021;5:301–325",
+      "herausgeber": "ASH, ISTH, NHF, WFH",
+      "jahr": 2021,
+      "url": "https://doi.org/10.1182/bloodadvances.2020003264"
+    },
+    {
+      "titel": "Heavy menstrual bleeding: assessment and management (NG88)",
+      "herausgeber": "NICE",
+      "jahr": 2021,
+      "url": "https://www.nice.org.uk/guidance/ng88"
+    }
+  ],
+  "stand": "2026-12"
+}

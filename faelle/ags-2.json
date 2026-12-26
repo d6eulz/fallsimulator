@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "id": "ags-2",
+  "kurztitel": "Junge Frau mit Bartwuchs und unregelmäßiger Periode",
+  "krankheitsname": "Nicht-klassisches AGS (Late-onset-AGS)",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Endokrinologie",
+    "Gynäkologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 23,
+    "geschlecht": "w",
+    "gewicht_kg": 60,
+    "setting": "Endokrinologische Ambulanz",
+    "vorstellung": "Eine 23-jährige Frau hat seit der Pubertät verstärkten Haarwuchs im Gesicht und am Bauch, Akne und Zyklen von 40–60 Tagen. Sie wünscht sich in einigen Jahren Kinder.",
+    "leitsymptome": [
+      "Hirsutismus",
+      "Akne",
+      "Oligomenorrhö"
+    ],
+    "vitalwerte": {
+      "RR": "116/72 mmHg",
+      "HF": "72/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Eltern stammen aus einer Region mit hoher Häufigkeit, ein Bruder war früh sehr groß und kam früh in die Pubertät.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Menarche mit 12, nie regelmäßig.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine Hormonpräparate."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Hirsutismus (Ferriman-Gallwey 14), Akne.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Normalgewichtig, Körpergröße 154 cm.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-17ohp",
+      "wert": 8.2,
+      "bewertung": "obligat",
+      "begruendung": "Basales 17-OHP morgens in der Follikelphase; bei Grenzwerten ACTH-Test."
+    },
+    {
+      "katalog_id": "lab-acth-test",
+      "befund": "17-OHP nach ACTH 32 ng/ml.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "17-OHP-Anstieg über 10 ng/ml im ACTH-Test bestätigt."
+    },
+    {
+      "katalog_id": "lab-testo",
+      "wert": 0.9,
+      "bewertung": "obligat",
+      "begruendung": "Hyperandrogenämie."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 1.6,
+      "bewertung": "sinnvoll",
+      "begruendung": "Schilddrüse."
+    },
+    {
+      "katalog_id": "lab-prl",
+      "wert": 12,
+      "bewertung": "sinnvoll",
+      "begruendung": "Hyperprolaktinämie."
+    },
+    {
+      "katalog_id": "bild-sono-tv",
+      "befund": "Ovarien normal.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Ovarmorphologie."
+    },
+    {
+      "katalog_id": "gen-gezielt",
+      "befund": "Compound-heterozygot, eine milde und eine schwere Variante.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "CYP21A2-Analyse für Familienplanung (Partnerstatus)."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "PCO-Syndrom",
+      "spricht_dagegen": "Stark erhöhtes 17-OHP mit ACTH-Anstieg."
+    },
+    {
+      "name": "Androgenproduzierender Tumor",
+      "spricht_dagegen": "Langsamer Verlauf seit der Pubertät, Testosteron nur mäßig erhöht."
+    },
+    {
+      "name": "Cushing-Syndrom",
+      "spricht_dagegen": "Keine Stigmata."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-kok",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hormonelle Kontrazeption (ggf. mit antiandrogenem Gestagen) gegen Hirsutismus und Zyklusstörung ohne Kinderwunsch."
+    },
+    {
+      "katalog_id": "med-antiandrogen",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ergänzend bei ausgeprägtem Hirsutismus mit sicherer Verhütung."
+    },
+    {
+      "katalog_id": "allg-humangenetik",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Schwere Variante: Partner testen, Risiko für klassisches AGS beim Kind."
+    },
+    {
+      "katalog_id": "med-hydrocortison",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei nicht-klassischem AGS ohne Kinderwunsch nicht routinemäßig; bei Kinderwunsch bzw. Infertilität erwägen."
+    },
+    {
+      "katalog_id": "allg-stressdosis",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei nicht-klassischem AGS meist keine Nebenniereninsuffizienz."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Häufigste DD des PCOS",
+      "warum": "17-OHP bei Hyperandrogenämie immer bestimmen."
+    },
+    {
+      "hinweis": "Bruder",
+      "warum": "Früher Pubertätsbeginn bei Jungen kann ein Hinweis sein."
+    }
+  ],
+  "musterloesung": "Eine junge Frau mit seit der Pubertät bestehendem Hirsutismus, Akne und Oligomenorrhö hat ein basal erhöhtes 17-OHP mit deutlichem Anstieg im ACTH-Test und eine CYP21A2-Compound-Heterozygotie: nicht-klassisches AGS. Therapie: hormonelle Kontrazeption, gegebenenfalls Antiandrogen, genetische Beratung zum Partnerstatus; Hydrocortison erst bei Kinderwunsch erwägen.",
+  "merksatz": "Hirsutismus und Zyklusstörung: 17-OHP messen – nicht-klassisches AGS ist die wichtigste DD zum PCOS.",
+  "quellen": [
+    {
+      "titel": "Speiser PW et al. Congenital adrenal hyperplasia due to steroid 21-hydroxylase deficiency: an Endocrine Society clinical practice guideline. J Clin Endocrinol Metab 2018;103:4043–4088",
+      "herausgeber": "Endocrine Society",
+      "jahr": 2018,
+      "url": "https://doi.org/10.1210/jc.2018-01865"
+    }
+  ],
+  "stand": "2026-12"
+}

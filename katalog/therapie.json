@@ -3299,6 +3299,77 @@
     "Kinderwunsch",
     "Präkonzeption"
    ]
+  },
+  {
+   "id": "med-arginin-iv",
+   "name": "L-Arginin i.v.",
+   "kategorie": "Medikament",
+   "applikationsweg": "i.v.",
+   "suchbegriffe": [
+    "Arginin",
+    "MELAS",
+    "schlaganfallähnliche Episode"
+   ]
+  },
+  {
+   "id": "med-glucagon-dauer",
+   "name": "Glucagon als Dauerinfusion",
+   "kategorie": "Medikament",
+   "applikationsweg": "i.v./s.c.",
+   "suchbegriffe": [
+    "Glucagon",
+    "Hyperinsulinismus"
+   ]
+  },
+  {
+   "id": "allg-dauerernaehrung",
+   "name": "Häufige Mahlzeiten bzw. kontinuierliche Sondenernährung",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Sondenernährung",
+    "nächtliche Ernährung"
+   ]
+  },
+  {
+   "id": "med-cabergolin",
+   "name": "Cabergolin",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Dopaminagonist",
+    "Prolaktinom",
+    "Bromocriptin"
+   ]
+  },
+  {
+   "id": "med-rituximab",
+   "name": "Rituximab",
+   "kategorie": "Medikament",
+   "applikationsweg": "i.v.",
+   "suchbegriffe": [
+    "Anti-CD20",
+    "membranöse Nephropathie"
+   ]
+  },
+  {
+   "id": "ein-myomresektion",
+   "name": "Hysteroskopische Myomresektion",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Myom",
+    "Hysteroskopie",
+    "Myomektomie"
+   ]
+  },
+  {
+   "id": "allg-energiebilanz",
+   "name": "Ausgleich der Energiebilanz (mehr Kalorien, weniger Training)",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "RED-S",
+    "Energieverfügbarkeit",
+    "Gewichtszunahme"
+   ]
   }
  ]
 }

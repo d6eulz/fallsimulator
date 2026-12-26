@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "id": "nagma-1",
+  "kurztitel": "Nach drei Tagen wässrigem Durchfall schwach und atmet tief",
+  "krankheitsname": "Metabolische Azidose mit normaler Anionenlücke durch Diarrhö",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Innere",
+    "Nephrologie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 44,
+    "geschlecht": "w",
+    "gewicht_kg": 62,
+    "setting": "Notaufnahme",
+    "vorstellung": "Eine 44-jährige Frau hat nach einer Fernreise seit drei Tagen 10–15 wässrige Stühle täglich. Sie ist schwach, hat Muskelkrämpfe und atmet tief.",
+    "leitsymptome": [
+      "wässrige Diarrhö",
+      "Schwäche",
+      "vertiefte Atmung"
+    ],
+    "vitalwerte": {
+      "RR": "98/60 mmHg",
+      "HF": "108/min",
+      "AF": "24/min",
+      "SpO2": "98 %",
+      "Temp": "37,6 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-reise",
+      "antwort": "Vor einer Woche aus Indien zurück.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine Laxanzien, keine Diuretika.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Gesund."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Lebhafte Darmgeräusche, weich.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Trockene Schleimhäute.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-bga-venoes",
+      "werte": {
+        "p-ph": 7.28,
+        "p-pco2v": 30,
+        "p-hco3": 14,
+        "p-be": -11,
+        "p-laktat": 1.4,
+        "p-k": 2.9
+      },
+      "bewertung": "obligat",
+      "begruendung": "Metabolische Azidose."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 138,
+        "p-k": 2.9,
+        "p-cl": 114
+      },
+      "bewertung": "obligat",
+      "begruendung": "Anionenlücke berechnen: Na − (Cl + HCO3) = 138 − (114 + 14) = 10 mmol/l, normal."
+    },
+    {
+      "katalog_id": "lab-urin-elyte",
+      "werte": {
+        "p-urin-na": 30,
+        "p-urin-k": 20,
+        "p-urin-cl": 80
+      },
+      "bewertung": "obligat",
+      "begruendung": "Negative Urin-Anionenlücke (Na + K − Cl) zeigt intakte renale Säureausscheidung: extrarenaler Bicarbonatverlust."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 1.3,
+        "p-harnstoff": 54
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Prärenales Nierenversagen."
+    },
+    {
+      "katalog_id": "lab-ketone",
+      "wert": 0.4,
+      "bewertung": "sinnvoll",
+      "begruendung": "Ketoazidose ausschließen."
+    },
+    {
+      "katalog_id": "lab-urinkultur",
+      "befund": "Steril.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Kein Hinweis auf Harnwegsinfekt."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Ketoazidose",
+      "spricht_dagegen": "Normale Anionenlücke, Ketone niedrig."
+    },
+    {
+      "name": "Renale tubuläre Azidose",
+      "spricht_dagegen": "Negative Urin-Anionenlücke."
+    },
+    {
+      "name": "Laktatazidose",
+      "spricht_dagegen": "Laktat normal."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-balanciert-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Volumenersatz mit balancierter Lösung (enthält Bicarbonatvorläufer, weniger Chlorid)."
+    },
+    {
+      "katalog_id": "med-kcl-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hypokaliämie ausgleichen, möglichst vor bzw. mit Azidosekorrektur."
+    },
+    {
+      "katalog_id": "allg-laborkontrollen",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Elektrolyt- und BGA-Kontrollen."
+    },
+    {
+      "katalog_id": "med-nacl-iv",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Große Mengen 0,9 % NaCl verstärken die hyperchlorämische Azidose."
+    },
+    {
+      "katalog_id": "med-loperamid",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Reisediarrhö ohne Fieber möglich, aber nicht vorrangig."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Anionenlücke",
+      "warum": "Normal etwa 8–12 mmol/l; bei Hypalbuminämie nach unten korrigieren."
+    },
+    {
+      "hinweis": "Kalium zuerst",
+      "warum": "Bicarbonatgabe senkt Kalium weiter."
+    }
+  ],
+  "musterloesung": "Eine Reiserückkehrerin mit profuser wässriger Diarrhö hat eine metabolische Azidose (HCO3 14 mmol/l) mit normaler Anionenlücke, Hyperchlorämie, Hypokaliämie und negativer Urin-Anionenlücke: extrarenaler Bicarbonatverlust durch Diarrhö. Therapie: balancierte Volumentherapie und Kaliumersatz; große Mengen NaCl 0,9 % vermeiden.",
+  "merksatz": "Normale Anionenlücke: Urin-Anionenlücke negativ heißt Darm, positiv heißt Niere.",
+  "quellen": [
+    {
+      "titel": "Kraut JA, Madias NE. Differential diagnosis of nongap metabolic acidosis: value of a systematic approach. Clin J Am Soc Nephrol 2012;7:671–679",
+      "jahr": 2012,
+      "url": "https://doi.org/10.2215/CJN.09450911"
+    }
+  ],
+  "stand": "2026-12"
+}

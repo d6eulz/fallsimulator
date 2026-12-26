@@ -1,0 +1,195 @@
+{
+  "schema": 1,
+  "id": "hyponatriaemie-3",
+  "kurztitel": "Nach dem Marathon Kopfschmerzen, Erbrechen und ein Krampfanfall",
+  "krankheitsname": "Schwere symptomatische akute Hyponatriämie (belastungsassoziiert)",
+  "module": [
+    "stoffwechsel-endokrinologie"
+  ],
+  "fachgebiete": [
+    "Notfallmedizin",
+    "Intensivmedizin"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 31,
+    "geschlecht": "w",
+    "gewicht_kg": 56,
+    "setting": "Notaufnahme",
+    "vorstellung": "Eine 31-jährige Läuferin bricht nach einem Marathon zusammen. Sie hatte an jeder Station Wasser getrunken. Im Zielbereich klagte sie über Kopfschmerzen und Übelkeit, dann krampfte sie.",
+    "leitsymptome": [
+      "Krampfanfall",
+      "Erbrechen",
+      "Kopfschmerz"
+    ],
+    "vitalwerte": {
+      "RR": "128/78 mmHg",
+      "HF": "96/min",
+      "AF": "20/min",
+      "SpO2": "96 %",
+      "Temp": "37,4 °C",
+      "GCS": "11"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Laufzeit über 5 Stunden, nach eigenen Angaben mehr als 6 l Wasser getrunken; Gewicht nach dem Lauf 1,5 kg höher als vorher.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Ibuprofen vor dem Start.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Gesund."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Somnolent, postiktal, keine Seitenzeichen.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Leichte Lidödeme, Finger geschwollen.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 117,
+        "p-k": 3.8,
+        "p-cl": 84
+      },
+      "bewertung": "obligat",
+      "begruendung": "Akute schwere Hyponatriämie."
+    },
+    {
+      "katalog_id": "lab-osmolalitaet",
+      "wert": 244,
+      "bewertung": "obligat",
+      "begruendung": "Hypoton."
+    },
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 94,
+      "bewertung": "obligat",
+      "begruendung": "Hypoglykämie als Anfallsursache ausschließen."
+    },
+    {
+      "katalog_id": "lab-ck",
+      "wert": 2400,
+      "bewertung": "sinnvoll",
+      "begruendung": "Rhabdomyolyse nach Langstrecke."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 1.0,
+        "p-harnstoff": 26
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Nierenfunktion."
+    },
+    {
+      "katalog_id": "bild-ct-schaedel",
+      "befund": "Leichtes generalisiertes Hirnödem.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Nach Stabilisierung andere Anfallsursachen ausschließen; Therapie nicht verzögern."
+    },
+    {
+      "katalog_id": "lab-urin-osmo",
+      "befund": "Urin-Osmolalität 280 mosmol/kg.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei schwerer Symptomatik erst behandeln."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Hitzschlag",
+      "spricht_dagegen": "Temperatur nur leicht erhöht, Natrium 117 mmol/l."
+    },
+    {
+      "name": "Hypoglykämie",
+      "spricht_dagegen": "Glukose normal."
+    },
+    {
+      "name": "Epilepsie",
+      "spricht_dagegen": "Hyponatriämie erklärt den Anfall."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-nacl3",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "150 ml über 20 min, bis zu zweimal wiederholen",
+      "begruendung": "Schwere Symptome: 150 ml NaCl 3 % über 20 min, ggf. wiederholen, bis Natrium um 5 mmol/l gestiegen ist."
+    },
+    {
+      "katalog_id": "allg-trinkmenge",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Keine hypotone Flüssigkeit."
+    },
+    {
+      "katalog_id": "allg-intensiv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Natriumkontrollen alle 2–4 Stunden; Anstieg in den ersten 24 h höchstens 10 mmol/l."
+    },
+    {
+      "katalog_id": "med-desmopressin",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei drohender Überkorrektur durch Wasserdiurese Desmopressin mit Glukoselösung (Clamp)."
+    },
+    {
+      "katalog_id": "med-nacl-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Isotone Kochsalzlösung kann bei hoher ADH-Wirkung das Natrium sogar senken und ist zu langsam."
+    },
+    {
+      "katalog_id": "med-ibuprofen-po",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "NSAR verstärken die ADH-Wirkung."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Osmotisches Demyelinisierungssyndrom",
+      "warum": "Bei chronischer Hyponatriämie droht es bei zu schneller Korrektur; Grenzwert 10 mmol/l in 24 h."
+    },
+    {
+      "hinweis": "Belastungshyponatriämie",
+      "warum": "Übermäßiges Trinken ist der Hauptrisikofaktor, nicht der Salzverlust."
+    }
+  ],
+  "musterloesung": "Eine Marathonläuferin mit übermäßiger Wasserzufuhr, Gewichtszunahme und NSAR-Einnahme hat Kopfschmerz, Erbrechen und einen Krampfanfall bei Natrium 117 mmol/l: schwere symptomatische akute Hyponatriämie. Therapie: 150 ml NaCl 3 % als Bolus, bei Bedarf wiederholt, bis Natrium um 5 mmol/l steigt, keine hypotonen Flüssigkeiten, engmaschige Kontrollen mit Korrekturgrenze, bei Überkorrektur Desmopressin-Clamp.",
+  "merksatz": "Hyponatriämie mit Krampfanfall: 150 ml NaCl 3 % – erst plus 5, dann höchstens 10 mmol/l in 24 h.",
+  "quellen": [
+    {
+      "titel": "Spasovski G et al. Clinical practice guideline on diagnosis and treatment of hyponatraemia. Eur J Endocrinol 2014;170:G1–G47",
+      "herausgeber": "ESE, ESICM, ERA-EDTA",
+      "jahr": 2014,
+      "url": "https://doi.org/10.1530/EJE-13-1020"
+    }
+  ],
+  "stand": "2026-12"
+}
