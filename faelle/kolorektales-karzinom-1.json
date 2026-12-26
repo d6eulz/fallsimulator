@@ -11,7 +11,7 @@
     "Viszeralchirurgie",
     "Onkologie"
   ],
-  "schwierigkeit": "mittel",
+  "schwierigkeit": "leicht",
   "status": "entwurf",
   "patient": {
     "alter": 67,
