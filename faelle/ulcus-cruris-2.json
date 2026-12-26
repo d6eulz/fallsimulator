@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "id": "ulcus-cruris-2",
+  "kurztitel": "Beinwunde wird unter Kompression schmerzhafter",
+  "krankheitsname": "Gemischt arteriell-venöses Ulcus cruris",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Angiologie",
+    "Phlebologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 76,
+    "geschlecht": "m",
+    "gewicht_kg": 80,
+    "setting": "Angiologische Ambulanz",
+    "vorstellung": "Ein 76-jähriger Mann mit seit Monaten bestehender Beinwunde wird vom Pflegedienst geschickt: Seit der neuen Kompressionsbinde sind die Schmerzen stärker, nachts hängt er das Bein aus dem Bett.",
+    "leitsymptome": [
+      "Ulkus",
+      "Schmerzen unter Kompression"
+    ],
+    "vitalwerte": {
+      "RR": "152/84 mmHg",
+      "HF": "78/min",
+      "AF": "14/min",
+      "SpO2": "97 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Thrombose links vor 20 Jahren, Raucher, Typ-2-Diabetes.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Schmerzen nachts, besser bei herabhängendem Bein.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Ulkus 4 cm am lateralen Unterschenkel, teils am Knöchel, Ödem, Hyperpigmentierung; Fußpulse nicht tastbar, Fuß kühl.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-abi",
+      "befund": "ABI 0,62.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Arterielle Komponente quantifizieren."
+    },
+    {
+      "katalog_id": "bild-duplex-arterien",
+      "befund": "Hochgradige Stenose der A. femoralis superficialis links.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Lokalisation der arteriellen Stenosen."
+    },
+    {
+      "katalog_id": "dia-duplex-reflux",
+      "befund": "Postthrombotischer Reflux der V. poplitea.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Venöse Komponente."
+    },
+    {
+      "katalog_id": "lab-hba1c",
+      "wert": 7.8,
+      "bewertung": "sinnvoll",
+      "begruendung": "Einstellung."
+    },
+    {
+      "katalog_id": "lab-crp",
+      "wert": 9,
+      "bewertung": "sinnvoll",
+      "begruendung": "Infektion."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Rein venöses Ulkus",
+      "spricht_dagegen": "ABI 0,62, nicht tastbare Fußpulse, Ruheschmerz."
+    },
+    {
+      "name": "Martorell-Ulkus",
+      "spricht_dagegen": "Laterale Lage möglich, aber arterielle Stenose erklärt das Bild."
+    },
+    {
+      "name": "Kalziphylaxie",
+      "spricht_dagegen": "Keine terminale Niereninsuffizienz."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-revask-bein",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Arterielle Komponente zuerst behandeln."
+    },
+    {
+      "katalog_id": "allg-kompression",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nur modifizierte, reduzierte Kompression bei ABI 0,5–0,8 unter engmaschiger Kontrolle."
+    },
+    {
+      "katalog_id": "allg-wundversorgung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Phasengerechte Wundtherapie."
+    },
+    {
+      "katalog_id": "allg-rauchstopp",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Wundheilung und Gefäße."
+    },
+    {
+      "katalog_id": "med-statin",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "pAVK."
+    },
+    {
+      "katalog_id": "ein-hauttransplantation",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Erst nach Verbesserung der Durchblutung."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Kompression bei pAVK",
+      "warum": "Starke Kompression kann bei arterieller Minderdurchblutung Nekrosen verursachen."
+    },
+    {
+      "hinweis": "Gemischte Ulzera",
+      "warum": "Etwa jedes siebte Ulcus cruris hat eine arterielle Komponente."
+    }
+  ],
+  "musterloesung": "Ein Raucher mit Diabetes und Zustand nach Thrombose hat ein Ulkus mit zunehmenden Schmerzen unter Kompression, nicht tastbaren Fußpulsen und ABI 0,62 bei Femoralisstenose und postthrombotischem Reflux: gemischt arteriell-venöses Ulcus cruris. Therapie: zuerst Revaskularisation, nur modifizierte Kompression, phasengerechte Wundtherapie, Rauchstopp und Statin.",
+  "merksatz": "Ulkus, das unter Kompression mehr schmerzt: ABI messen – erst die Arterie, dann die Vene.",
+  "quellen": [
+    {
+      "titel": "S2k-Leitlinie Diagnostik und Therapie des Ulcus cruris venosum (AWMF 037-009)",
+      "herausgeber": "DGP",
+      "url": "https://register.awmf.org/de/leitlinien/detail/037-009"
+    },
+    {
+      "titel": "Mazzolai L et al. 2024 ESC Guidelines for the management of peripheral arterial and aortic diseases. Eur Heart J 2024;45:3538–3700",
+      "herausgeber": "ESC",
+      "jahr": 2024,
+      "url": "https://doi.org/10.1093/eurheartj/ehae179"
+    }
+  ],
+  "stand": "2026-12"
+}

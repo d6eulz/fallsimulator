@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "id": "ulcus-cruris-3",
+  "kurztitel": "Unterschenkelgeschwür seit zwölf Jahren, jetzt mit wulstigem Rand",
+  "krankheitsname": "Plattenepithelkarzinom in einem langjährigen Ulcus cruris (Marjolin-Ulkus)",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Dermatologie",
+    "Phlebologie",
+    "Plastische Chirurgie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 79,
+    "geschlecht": "w",
+    "gewicht_kg": 66,
+    "setting": "Dermatologische Klinik",
+    "vorstellung": "Eine 79-jährige Frau hat seit zwölf Jahren ein Ulcus cruris venosum am rechten Unterschenkel. Seit einigen Monaten wächst der Rand wulstig, blutet leicht und riecht unangenehm. Kompression und Wundauflagen helfen nicht mehr.",
+    "leitsymptome": [
+      "therapierefraktäres Ulkus",
+      "wulstiger Rand",
+      "Kontaktblutung"
+    ],
+    "vitalwerte": {
+      "RR": "138/80 mmHg",
+      "HF": "76/min",
+      "AF": "14/min",
+      "SpO2": "97 %",
+      "Temp": "36,7 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Postthrombotisches Syndrom rechts, Ulkus seit 12 Jahren.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Kompressionsstrümpfe.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Ulkus 6 × 5 cm mit exophytischem, wulstigem Randanteil, Blutung bei Berührung, vergrößerter Leistenlymphknoten rechts.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "hist-wundbiopsie",
+      "befund": "Gut differenziertes invasives Plattenepithelkarzinom.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Bei therapierefraktärem oder atypischem Ulkus (über 3 Monate ohne Heilung) mehrere Randbiopsien."
+    },
+    {
+      "katalog_id": "bild-sono-lk",
+      "befund": "Suspekter Leistenlymphknoten rechts 2 cm.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Lymphknotenstaging."
+    },
+    {
+      "katalog_id": "dia-abi",
+      "befund": "ABI 1,0.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Durchblutung vor Operation."
+    },
+    {
+      "katalog_id": "bild-ct-staging",
+      "befund": "Keine Fernmetastasen.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Fernmetastasen."
+    },
+    {
+      "katalog_id": "lab-wundabstrich",
+      "befund": "Mischflora.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Erklärt das Problem nicht."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Hypergranulation",
+      "spricht_dagegen": "Histologie zeigt Karzinom."
+    },
+    {
+      "name": "Pyoderma gangraenosum",
+      "spricht_dagegen": "Kein livider unterminierter Rand, Histologie."
+    },
+    {
+      "name": "Basalzellkarzinom",
+      "spricht_dagegen": "Histologie Plattenepithelkarzinom."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-exzision-ulkus",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Exzision mit Sicherheitsabstand und Defektdeckung (Spalthaut)."
+    },
+    {
+      "katalog_id": "allg-tumorboard",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Lymphknotenmetastase: Lymphknotendissektion bzw. Nachbestrahlung im Tumorboard."
+    },
+    {
+      "katalog_id": "allg-kompression",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nach Abheilung weiter."
+    },
+    {
+      "katalog_id": "allg-nachsorge",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Onkologische Nachsorge."
+    },
+    {
+      "katalog_id": "allg-wundversorgung",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Weitere konservative Wundtherapie verzögert die Tumorbehandlung."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Biopsie",
+      "warum": "Jedes Ulkus, das nach 3 Monaten adäquater Therapie nicht heilt oder atypisch aussieht, biopsieren."
+    },
+    {
+      "hinweis": "Marjolin-Ulkus",
+      "warum": "Plattenepithelkarzinome in chronischen Wunden metastasieren häufiger."
+    }
+  ],
+  "musterloesung": "Bei einer Patientin mit seit zwölf Jahren bestehendem venösem Ulkus entwickelt sich ein wulstiger, blutender Rand und ein vergrößerter Leistenlymphknoten. Die Randbiopsie zeigt ein invasives Plattenepithelkarzinom (Marjolin-Ulkus) mit suspekter Leistenlymphknotenmetastase. Therapie: Exzision mit Defektdeckung, Lymphknotentherapie nach Tumorboard und onkologische Nachsorge.",
+  "merksatz": "Chronisches Ulkus, das nicht heilt oder sich verändert: biopsieren – an das Plattenepithelkarzinom denken.",
+  "quellen": [
+    {
+      "titel": "S2k-Leitlinie Diagnostik und Therapie des Ulcus cruris venosum (AWMF 037-009)",
+      "herausgeber": "DGP",
+      "url": "https://register.awmf.org/de/leitlinien/detail/037-009"
+    }
+  ],
+  "stand": "2026-12"
+}

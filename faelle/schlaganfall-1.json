@@ -1,0 +1,198 @@
+{
+  "schema": 1,
+  "id": "schlaganfall-1",
+  "kurztitel": "Für zwanzig Minuten konnte er nicht sprechen und die rechte Hand war schwach",
+  "krankheitsname": "Transitorische ischämische Attacke bei symptomatischer Carotisstenose links",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Neurologie",
+    "Gefäßchirurgie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 68,
+    "geschlecht": "m",
+    "gewicht_kg": 86,
+    "setting": "Notaufnahme",
+    "vorstellung": "Ein 68-jähriger Mann konnte heute Morgen für etwa 20 Minuten nicht richtig sprechen, die rechte Hand war schwach. Jetzt ist alles wieder normal.",
+    "leitsymptome": [
+      "vorübergehende Aphasie",
+      "Armparese rechts"
+    ],
+    "vitalwerte": {
+      "RR": "162/94 mmHg",
+      "HF": "72/min",
+      "AF": "14/min",
+      "SpO2": "97 %",
+      "Temp": "36,6 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Symptombeginn 7:30 Uhr, vollständige Rückbildung nach 20 Minuten. Vor einer Woche kurz Sehverlust auf dem linken Auge wie ein Vorhang.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Hypertonie, Typ-2-Diabetes, Raucher.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Metformin, Amlodipin.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Aktuell keine Ausfälle.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Strömungsgeräusch über der linken Carotis.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-herz",
+      "befund": "Rhythmisch."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Kleine DWI-Läsion links frontal.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Sofortige Bildgebung auch bei TIA; diffusionsgewichtete Läsionen erhöhen das Risiko."
+    },
+    {
+      "katalog_id": "dia-duplex-hals",
+      "befund": "Stenose der linken A. carotis interna 80 % (NASCET).",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Carotisstenose als Ursache."
+    },
+    {
+      "katalog_id": "dia-ekg",
+      "befund": "Sinusrhythmus.",
+      "bewertung": "obligat",
+      "begruendung": "Vorhofflimmern ausschließen."
+    },
+    {
+      "katalog_id": "dia-langzeit-ekg",
+      "befund": "Kein Vorhofflimmern.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Paroxysmales Vorhofflimmern."
+    },
+    {
+      "katalog_id": "lab-lipide",
+      "werte": {
+        "p-chol": 238,
+        "p-ldl": 156,
+        "p-hdl": 38,
+        "p-tg": 220
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "LDL."
+    },
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 134,
+      "bewertung": "obligat",
+      "begruendung": "Hypoglykämie als Mimic ausschließen."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Hypoglykämie",
+      "spricht_dagegen": "Glukose normal."
+    },
+    {
+      "name": "Fokaler Anfall",
+      "spricht_dagegen": "Negative Symptome, keine Kloni, Amaurosis fugax vorher."
+    },
+    {
+      "name": "Migräneaura",
+      "spricht_dagegen": "Keine positiven, sich ausbreitenden Symptome, Gefäßbefund."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-carotis",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Symptomatische Stenose 70–99 %: Carotis-Endarteriektomie möglichst innerhalb von 2 Wochen."
+    },
+    {
+      "katalog_id": "med-ass-po",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "100 mg täglich (Aufsättigung 300 mg)",
+      "begruendung": "Sofort Thrombozytenfunktionshemmung."
+    },
+    {
+      "katalog_id": "med-statin",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hochintensives Statin, LDL-Ziel unter 55 mg/dl."
+    },
+    {
+      "katalog_id": "allg-stroke-unit",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "TIA mit hohem Rezidivrisiko stationär abklären."
+    },
+    {
+      "katalog_id": "allg-rauchstopp",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Sekundärprävention."
+    },
+    {
+      "katalog_id": "med-alteplase-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Symptome vollständig zurückgebildet: keine Lyse."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "TIA ist ein Notfall",
+      "warum": "Hohes Schlaganfallrisiko in den ersten Tagen; sofortige Abklärung."
+    },
+    {
+      "hinweis": "Amaurosis fugax",
+      "warum": "Ist ein Carotis-Symptom."
+    }
+  ],
+  "musterloesung": "Ein 68-Jähriger mit vaskulären Risikofaktoren hatte eine 20-minütige Aphasie mit Armparese rechts und eine Woche zuvor eine Amaurosis fugax links. MRT mit kleiner DWI-Läsion, Duplex mit 80%iger Stenose der linken A. carotis interna: TIA bzw. kleiner Infarkt bei symptomatischer Carotisstenose. Therapie: ASS, hochintensives Statin, Stroke Unit und Carotis-Endarteriektomie innerhalb von 2 Wochen; keine Lyse.",
+  "merksatz": "TIA mit symptomatischer Carotisstenose über 70 %: innerhalb von 2 Wochen operieren.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Diagnostik, Therapie und Nachsorge der extracraniellen Carotisstenose (AWMF 004-028)",
+      "herausgeber": "DGG",
+      "jahr": 2022,
+      "url": "https://register.awmf.org/de/leitlinien/detail/004-028"
+    },
+    {
+      "titel": "S3-Leitlinie Sekundärprophylaxe ischämischer Schlaganfall und transitorische ischämische Attacke, Teil 1 (AWMF 030-133)",
+      "herausgeber": "DGN, DSG",
+      "jahr": 2022,
+      "url": "https://register.awmf.org/de/leitlinien/detail/030-133"
+    }
+  ],
+  "stand": "2026-12"
+}

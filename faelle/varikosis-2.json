@@ -1,0 +1,160 @@
+{
+  "schema": 1,
+  "id": "varikosis-2",
+  "kurztitel": "Rote, harte, schmerzhafte Krampfader am Unterschenkel",
+  "krankheitsname": "Oberflächliche Venenthrombose (Varikophlebitis) der V. saphena magna",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Phlebologie",
+    "Angiologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 58,
+    "geschlecht": "w",
+    "gewicht_kg": 78,
+    "setting": "Angiologische Ambulanz",
+    "vorstellung": "Eine 58-jährige Frau mit bekannten Krampfadern hat seit drei Tagen einen roten, harten, schmerzhaften Strang an der Innenseite des rechten Unterschenkels bis zum Knie.",
+    "leitsymptome": [
+      "schmerzhafter Venenstrang",
+      "Rötung"
+    ],
+    "vitalwerte": {
+      "RR": "134/82 mmHg",
+      "HF": "78/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "37,2 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Varikose, keine Tumorerkrankung, keine Thrombosen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine Hormone.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Druckschmerzhafter, geröteter, verhärteter Venenstrang über 12 cm medial am Unterschenkel bis zum Knie, Wade weich.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-sono-beinvenen",
+      "befund": "Thrombus in der V. saphena magna über 12 cm, Abstand zur Mündung 25 cm, tiefe Venen frei.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Ausdehnung, Abstand zur Mündung und Beteiligung tiefer Venen."
+    },
+    {
+      "katalog_id": "lab-ddimer",
+      "wert": 1.4,
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Klinisch und sonographisch gesichert."
+    },
+    {
+      "katalog_id": "lab-thrombophilie",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei Varikophlebitis nicht routinemäßig."
+    },
+    {
+      "katalog_id": "lab-crp",
+      "wert": 12,
+      "bewertung": "sinnvoll",
+      "begruendung": "Erysipel abgrenzen."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Erysipel",
+      "spricht_dagegen": "Strangförmig entlang der Vene, kein Fieber, keine flächige Rötung."
+    },
+    {
+      "name": "Tiefe Beinvenenthrombose",
+      "spricht_dagegen": "Tiefe Venen frei."
+    },
+    {
+      "name": "Lymphangitis",
+      "spricht_dagegen": "Thrombus in der Vene nachgewiesen."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-fondaparinux",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "2,5 mg s.c. täglich für 45 Tage",
+      "begruendung": "Oberflächliche Venenthrombose über 5 cm Länge: Fondaparinux 2,5 mg für 45 Tage."
+    },
+    {
+      "katalog_id": "allg-kompression",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kompression lindert Beschwerden."
+    },
+    {
+      "katalog_id": "allg-mobilisation",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Keine Bettruhe."
+    },
+    {
+      "katalog_id": "med-ibuprofen-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Symptomatisch kurzzeitig."
+    },
+    {
+      "katalog_id": "ein-varizen",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nach Abheilung Sanierung der Varikose."
+    },
+    {
+      "katalog_id": "med-amoxclav-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Keine bakterielle Infektion; Antibiotika sind nicht indiziert."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Mündungsnah",
+      "warum": "Thrombus unter 3 cm von der Mündung: wie eine tiefe Venenthrombose behandeln."
+    },
+    {
+      "hinweis": "Immer Sonographie",
+      "warum": "Bei jeder oberflächlichen Thrombose tiefe Venen mitbeurteilen."
+    }
+  ],
+  "musterloesung": "Eine Patientin mit Varikose hat einen 12 cm langen, schmerzhaften, geröteten Strang medial am Unterschenkel; die Sonographie zeigt eine oberflächliche Venenthrombose der V. saphena magna weit entfernt von der Mündung bei freien tiefen Venen. Therapie: Fondaparinux 2,5 mg für 45 Tage, Kompression, Mobilisation und spätere Varizensanierung; keine Antibiotika.",
+  "merksatz": "Oberflächliche Venenthrombose über 5 cm: Fondaparinux 45 Tage – nahe der Mündung wie eine tiefe Thrombose.",
+  "quellen": [
+    {
+      "titel": "S2k-Leitlinie Diagnostik und Therapie der Venenthrombose und Lungenembolie (AWMF 065-002)",
+      "herausgeber": "DGA",
+      "jahr": 2023,
+      "url": "https://register.awmf.org/de/leitlinien/detail/065-002"
+    }
+  ],
+  "stand": "2026-12"
+}

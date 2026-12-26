@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "id": "arterienverschluss-netzhaut-3",
+  "kurztitel": "Ältere Frau erblindet auf einem Auge und hat Kauschmerzen",
+  "krankheitsname": "Zentralarterienverschluss durch Riesenzellarteriitis",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Augenheilkunde",
+    "Rheumatologie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 78,
+    "geschlecht": "w",
+    "gewicht_kg": 60,
+    "setting": "Augenklinik",
+    "vorstellung": "Eine 78-jährige Frau sieht seit heute Morgen rechts nichts mehr. Seit Wochen hat sie Kopfschmerzen an den Schläfen, Schmerzen beim Kauen, ist müde und hat abgenommen.",
+    "leitsymptome": [
+      "akuter Visusverlust",
+      "Schläfenkopfschmerz",
+      "Kauschmerz"
+    ],
+    "vitalwerte": {
+      "RR": "142/80 mmHg",
+      "HF": "82/min",
+      "AF": "14/min",
+      "SpO2": "97 %",
+      "Temp": "37,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Vor einer Woche kurz verschwommen sehen rechts. Morgensteifigkeit in den Schultern.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine Kortikoide.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Visus rechts Lichtwahrnehmung, kirschroter Fleck, blasse geschwollene Papille; A. temporalis rechts verdickt, druckdolent, pulslos.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Schultergürtel druckschmerzhaft.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-bsg",
+      "wert": 96,
+      "bewertung": "obligat",
+      "begruendung": "Deutlich erhöht."
+    },
+    {
+      "katalog_id": "lab-crp",
+      "wert": 78,
+      "bewertung": "obligat",
+      "begruendung": "Deutlich erhöht."
+    },
+    {
+      "katalog_id": "dia-duplex-temporalis",
+      "befund": "Halo-Zeichen beidseits.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Halo-Zeichen stützt die Diagnose; Biopsie nicht abwarten."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 11.2,
+        "p-leuko": 10.0,
+        "p-thrombo": 520
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Thrombozytose, Anämie."
+    },
+    {
+      "katalog_id": "dia-ekg",
+      "befund": "Sinusrhythmus.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Embolische Ursache abgrenzen."
+    },
+    {
+      "katalog_id": "bild-ct-schaedel",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne neurologische Ausfälle nicht nötig."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Embolischer Zentralarterienverschluss",
+      "spricht_dagegen": "Kauschmerz, Schläfenkopfschmerz, hohe Entzündungswerte, Halo."
+    },
+    {
+      "name": "Nichtarteriitische anteriore ischämische Optikusneuropathie",
+      "spricht_dagegen": "Kirschroter Fleck, BSG stark erhöht."
+    },
+    {
+      "name": "Polymyalgia rheumatica allein",
+      "spricht_dagegen": "Augenbeteiligung."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-methylprednisolon-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "500–1000 mg i.v. an 3 Tagen, dann Prednisolon oral",
+      "begruendung": "Sofort hochdosierte Glukokortikoide, um das zweite Auge zu schützen, noch vor der Biopsie."
+    },
+    {
+      "katalog_id": "med-prednisolon-po",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Anschließend langsam ausschleichend über Monate."
+    },
+    {
+      "katalog_id": "allg-nachsorge",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Temporalarterienbiopsie innerhalb von 1–2 Wochen; Osteoporoseprophylaxe unter Steroiden."
+    },
+    {
+      "katalog_id": "med-vitamin-d",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Knochenschutz unter Kortison."
+    },
+    {
+      "katalog_id": "med-alteplase-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Arteriitische Ursache: Lyse ist nicht sinnvoll und gefährlich."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ohne sofortige Steroide droht die Erblindung des zweiten Auges."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Zweites Auge",
+      "warum": "Bei Riesenzellarteriitis kann das Partnerauge innerhalb von Tagen erblinden."
+    },
+    {
+      "hinweis": "Tocilizumab",
+      "warum": "Zur Steroideinsparung bei Riesenzellarteriitis zugelassen."
+    }
+  ],
+  "musterloesung": "Eine 78-Jährige mit Schläfenkopfschmerz, Kauschmerz, Schultersteifigkeit, Gewichtsverlust, BSG 96 mm/h, CRP 78 mg/l und Halo-Zeichen hat einen Zentralarterienverschluss rechts: arteriitischer Verschluss bei Riesenzellarteriitis. Therapie: sofort hochdosierte Methylprednisolon-Pulse vor der Biopsie, dann ausschleichendes Prednisolon, Biopsie und Knochenschutz; keine Lyse.",
+  "merksatz": "Älterer Mensch, Sehverlust und Kauschmerz: Riesenzellarteriitis – Kortison sofort, sonst erblindet das zweite Auge.",
+  "quellen": [
+    {
+      "titel": "Mac Grory B et al. Management of central retinal artery occlusion: a scientific statement from the American Heart Association. Stroke 2021;52:e282–e294",
+      "herausgeber": "AHA",
+      "jahr": 2021,
+      "url": "https://doi.org/10.1161/STR.0000000000000366"
+    }
+  ],
+  "stand": "2026-12"
+}

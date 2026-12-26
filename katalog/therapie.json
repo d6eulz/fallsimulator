@@ -3370,6 +3370,211 @@
     "Energieverfügbarkeit",
     "Gewichtszunahme"
    ]
+  },
+  {
+   "id": "ein-thrombektomie-hirn",
+   "name": "Mechanische Thrombektomie",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Thrombektomie",
+    "Stent-Retriever",
+    "endovaskulär"
+   ]
+  },
+  {
+   "id": "allg-stroke-unit",
+   "name": "Behandlung auf einer Stroke Unit",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Stroke Unit",
+    "Schlaganfallstation"
+   ]
+  },
+  {
+   "id": "ein-carotis",
+   "name": "Carotis-Endarteriektomie bzw. Stent",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "TEA",
+    "Carotis-Stent",
+    "Endarteriektomie"
+   ]
+  },
+  {
+   "id": "med-p2y12",
+   "name": "Potenter P2Y12-Hemmer (Ticagrelor bzw. Prasugrel)",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Ticagrelor",
+    "Prasugrel",
+    "DAPT"
+   ]
+  },
+  {
+   "id": "ein-cabg",
+   "name": "Koronare Bypassoperation",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "ACVB",
+    "Bypass"
+   ]
+  },
+  {
+   "id": "med-pcsk9",
+   "name": "PCSK9-Hemmer bzw. Inclisiran",
+   "kategorie": "Medikament",
+   "applikationsweg": "s.c.",
+   "suchbegriffe": [
+    "Evolocumab",
+    "Alirocumab",
+    "Inclisiran"
+   ]
+  },
+  {
+   "id": "med-ezetimib",
+   "name": "Ezetimib",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Cholesterinresorptionshemmer"
+   ]
+  },
+  {
+   "id": "allg-gehtraining",
+   "name": "Strukturiertes, überwachtes Gehtraining",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Gefäßsport",
+    "Gehtraining"
+   ]
+  },
+  {
+   "id": "ein-revask-bein",
+   "name": "Revaskularisation der Beinarterien (endovaskulär oder operativ)",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "PTA",
+    "Bypass",
+    "Stent",
+    "Revaskularisation"
+   ]
+  },
+  {
+   "id": "med-ccb",
+   "name": "Calciumantagonist (z. B. Amlodipin)",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Amlodipin",
+    "Dihydropyridin"
+   ]
+  },
+  {
+   "id": "med-mra",
+   "name": "Mineralokortikoidrezeptor-Antagonist (Spironolacton)",
+   "kategorie": "Medikament",
+   "applikationsweg": "p.o.",
+   "suchbegriffe": [
+    "Spironolacton",
+    "Eplerenon"
+   ]
+  },
+  {
+   "id": "med-urapidil",
+   "name": "Urapidil",
+   "kategorie": "Medikament",
+   "applikationsweg": "i.v.",
+   "suchbegriffe": [
+    "Alphablocker",
+    "hypertensiver Notfall"
+   ]
+  },
+  {
+   "id": "allg-salz",
+   "name": "Kochsalzreduktion, Gewichtsabnahme, Bewegung, wenig Alkohol",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Salz",
+    "Lebensstil",
+    "Blutdruck"
+   ]
+  },
+  {
+   "id": "ein-varizen",
+   "name": "Endovenöse thermische Ablation bzw. Crossektomie mit Stripping",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Laser",
+    "Radiofrequenz",
+    "Stripping",
+    "Crossektomie"
+   ]
+  },
+  {
+   "id": "ein-sklero",
+   "name": "Schaumsklerosierung",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Verödung",
+    "Sklerotherapie"
+   ]
+  },
+  {
+   "id": "ein-hauttransplantation",
+   "name": "Spalthauttransplantation",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Hauttransplantation",
+    "Mesh-graft"
+   ]
+  },
+  {
+   "id": "allg-bulbusmassage",
+   "name": "Bulbusmassage bzw. Vorderkammerpunktion",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Bulbusmassage",
+    "Parazentese",
+    "Augeninnendruck senken"
+   ]
+  },
+  {
+   "id": "allg-thrombose-pause",
+   "name": "Östrogenhaltige Kontrazeption absetzen",
+   "kategorie": "Allgemeinmaßnahme",
+   "suchbegriffe": [
+    "Pille absetzen",
+    "Kontrazeption"
+   ]
+  },
+  {
+   "id": "med-fondaparinux",
+   "name": "Fondaparinux",
+   "kategorie": "Medikament",
+   "applikationsweg": "s.c.",
+   "suchbegriffe": [
+    "Arixtra",
+    "Thrombophlebitis"
+   ]
+  },
+  {
+   "id": "ein-aortenrep",
+   "name": "Aortenaneurysma-Versorgung (EVAR oder offen)",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "EVAR",
+    "Aortenprothese"
+   ]
+  },
+  {
+   "id": "ein-exzision-ulkus",
+   "name": "Exzision mit Sicherheitsabstand und Defektdeckung",
+   "kategorie": "Eingriff",
+   "suchbegriffe": [
+    "Exzision",
+    "Tumorresektion"
+   ]
   }
  ]
 }

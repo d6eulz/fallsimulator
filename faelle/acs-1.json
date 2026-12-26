@@ -1,0 +1,201 @@
+{
+  "schema": 1,
+  "id": "acs-1",
+  "kurztitel": "Drückender Brustschmerz seit einer Stunde mit Ausstrahlung in den linken Arm",
+  "krankheitsname": "ST-Hebungsinfarkt (Vorderwand)",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Kardiologie",
+    "Notfallmedizin"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 58,
+    "geschlecht": "m",
+    "gewicht_kg": 92,
+    "setting": "Notaufnahme",
+    "vorstellung": "Ein 58-jähriger Mann hat seit einer Stunde starken, drückenden Schmerz hinter dem Brustbein, der in den linken Arm ausstrahlt. Er ist kaltschweißig und hat Angst.",
+    "leitsymptome": [
+      "retrosternaler Schmerz",
+      "Kaltschweißigkeit"
+    ],
+    "vitalwerte": {
+      "RR": "146/90 mmHg",
+      "HF": "96/min",
+      "AF": "18/min",
+      "SpO2": "96 %",
+      "Temp": "36,6 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Schmerz begann in Ruhe vor 60 Minuten, Nitrospray brachte keine Besserung.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Raucher, Hypertonie, Hypercholesterinämie.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine Antikoagulation, keine Blutungen.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-herz",
+      "befund": "Rhythmisch, keine Geräusche.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Keine Rasselgeräusche.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Kaltschweißig.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-ekg",
+      "befund": "ST-Hebungen in V1–V5.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Innerhalb von 10 Minuten nach Erstkontakt."
+    },
+    {
+      "katalog_id": "lab-troponin",
+      "wert": 240,
+      "bewertung": "sinnvoll",
+      "begruendung": "Beim STEMI nicht abwarten."
+    },
+    {
+      "katalog_id": "dia-echo",
+      "befund": "Hypokinesie der Vorderwand.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Wandbewegungsstörung, Komplikationen; Revaskularisation nicht verzögern."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 1.0,
+        "p-harnstoff": 34
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Kontrastmittel."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 139,
+        "p-k": 4.1,
+        "p-cl": 102
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Rhythmusstörungen."
+    },
+    {
+      "katalog_id": "bild-ct-pulmonalis",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Kein Anhalt für Lungenembolie."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Aortendissektion",
+      "spricht_dagegen": "Kein Reißschmerz in den Rücken, keine Pulsdifferenz."
+    },
+    {
+      "name": "Lungenembolie",
+      "spricht_dagegen": "ST-Hebungen in einem Koronarterritorium."
+    },
+    {
+      "name": "Perikarditis",
+      "spricht_dagegen": "Keine diffusen ST-Hebungen, kein lageabhängiger Schmerz."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-pci",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Primäre PCI innerhalb von 120 Minuten nach Diagnose."
+    },
+    {
+      "katalog_id": "med-ass-po",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "150–300 mg p.o. bzw. 75–250 mg i.v.",
+      "begruendung": "Sofort."
+    },
+    {
+      "katalog_id": "med-ufh-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "70–100 IE/kg",
+      "begruendung": "Antikoagulation zur PCI."
+    },
+    {
+      "katalog_id": "med-p2y12",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Duale Plättchenhemmung für 12 Monate."
+    },
+    {
+      "katalog_id": "med-statin",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hochintensiv."
+    },
+    {
+      "katalog_id": "med-morphin-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei starken Schmerzen."
+    },
+    {
+      "katalog_id": "med-sauerstoff",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nur bei Sättigung unter 90 %."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Zeit ist Muskel",
+      "warum": "Kontakt-zu-Ballon-Zeit unter 90 Minuten anstreben."
+    },
+    {
+      "hinweis": "Sauerstoff",
+      "warum": "Routinemäßiger Sauerstoff ohne Hypoxämie bringt keinen Nutzen."
+    }
+  ],
+  "musterloesung": "Ein Raucher mit Hypertonie hat seit einer Stunde typischen Brustschmerz und ST-Hebungen in V1–V5: Vorderwand-STEMI. Therapie: ASS, Heparin, P2Y12-Hemmer, sofortige primäre PCI innerhalb von 120 Minuten, Statin und Analgesie; Sauerstoff nur bei Hypoxämie.",
+  "merksatz": "STEMI: EKG in 10 Minuten, PCI in unter 120 Minuten.",
+  "quellen": [
+    {
+      "titel": "Byrne RA et al. 2023 ESC Guidelines for the management of acute coronary syndromes. Eur Heart J 2023;44:3720–3826",
+      "herausgeber": "ESC",
+      "jahr": 2023,
+      "url": "https://doi.org/10.1093/eurheartj/ehad191"
+    }
+  ],
+  "stand": "2026-12"
+}

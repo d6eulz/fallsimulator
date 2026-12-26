@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "id": "sinusvenenthrombose-3",
+  "kurztitel": "Trotz Heparin wird die junge Frau immer bewusstloser",
+  "krankheitsname": "Ausgedehnte Sinusvenenthrombose mit raumforderndem Infarkt und drohender Einklemmung",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Neurologie",
+    "Neurochirurgie",
+    "Intensivmedizin"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 34,
+    "geschlecht": "w",
+    "gewicht_kg": 64,
+    "setting": "Neurologische Intensivstation",
+    "vorstellung": "Eine 34-jährige Frau mit Sinusvenenthrombose unter Heparin wird innerhalb von 6 Stunden zunehmend somnolent, die linke Pupille ist weiter.",
+    "leitsymptome": [
+      "Bewusstseinsverschlechterung",
+      "Anisokorie"
+    ],
+    "vitalwerte": {
+      "RR": "168/92 mmHg",
+      "HF": "58/min",
+      "AF": "12/min",
+      "SpO2": "97 %",
+      "Temp": "37,0 °C",
+      "GCS": "8"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Seit gestern Heparin therapeutisch, aPTT im Zielbereich.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Morbus Crohn, Raucherin, orale Kontrazeption.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "GCS 8, Pupille links weit, Hemiplegie rechts.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-ct-schaedel",
+      "befund": "Raumfordernder hämorrhagischer Venenstauungsinfarkt links temporal mit Mittellinienverlagerung 9 mm.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Ursache der Verschlechterung."
+    },
+    {
+      "katalog_id": "lab-gerinnung",
+      "werte": {
+        "p-quick": 92,
+        "p-inr": 1.0,
+        "p-aptt": 68
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Antikoagulationsniveau."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 12.0,
+        "p-leuko": 11.0,
+        "p-thrombo": 220
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Heparininduzierte Thrombozytopenie ausschließen."
+    },
+    {
+      "katalog_id": "bild-mrt-venos",
+      "befund": "Thrombose von Sinus transversus, sigmoideus und Vena Labbé links.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausdehnung der Thrombose."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Heparininduzierte Thrombozytopenie",
+      "spricht_dagegen": "Thrombozyten normal."
+    },
+    {
+      "name": "Status epilepticus",
+      "spricht_dagegen": "Raumforderung erklärt die Einklemmung."
+    },
+    {
+      "name": "Rethrombose ohne Raumforderung",
+      "spricht_dagegen": "CT mit Mittellinienverlagerung."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-kraniotomie",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Drohende Einklemmung durch raumfordernden Infarkt: Dekompressionskraniektomie ist lebensrettend."
+    },
+    {
+      "katalog_id": "ein-intubation",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "GCS 8."
+    },
+    {
+      "katalog_id": "med-osmotherapie",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Überbrückung bis zur Operation."
+    },
+    {
+      "katalog_id": "med-enoxaparin-ther-sc",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Antikoagulation nach der Operation fortsetzen (perioperativ kurz pausieren)."
+    },
+    {
+      "katalog_id": "ein-katheter-reperfusion",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Endovaskuläre Thrombektomie ist bei Einklemmung keine Alternative zur Dekompression."
+    },
+    {
+      "katalog_id": "med-dexamethason",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kortikosteroide verschlechtern die Prognose bei Sinusvenenthrombose."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Dekompression",
+      "warum": "Bei Sinusvenenthrombose mit Einklemmungszeichen ist das Outcome nach Kraniektomie oft gut."
+    },
+    {
+      "hinweis": "Keine Steroide",
+      "warum": "Ohne Nutzen, mit Schaden."
+    }
+  ],
+  "musterloesung": "Eine Patientin mit ausgedehnter Sinusvenenthrombose verschlechtert sich unter Heparin auf GCS 8 mit Anisokorie; das CT zeigt einen raumfordernden hämorrhagischen Stauungsinfarkt mit Mittellinienverlagerung. Therapie: Intubation, Osmotherapie zur Überbrückung, notfallmäßige Dekompressionskraniektomie und Fortsetzung der Antikoagulation nach der Operation; keine Kortikosteroide.",
+  "merksatz": "Sinusvenenthrombose mit Einklemmung: Dekompressionskraniektomie rettet Leben – Steroide schaden.",
+  "quellen": [
+    {
+      "titel": "Ferro JM et al. European Stroke Organization guideline for the diagnosis and treatment of cerebral venous thrombosis. Eur J Neurol 2017;24:1203–1213",
+      "herausgeber": "ESO",
+      "jahr": 2017,
+      "url": "https://doi.org/10.1111/ene.13381"
+    }
+  ],
+  "stand": "2026-12"
+}

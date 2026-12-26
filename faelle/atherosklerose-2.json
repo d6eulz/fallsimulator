@@ -1,0 +1,187 @@
+{
+  "schema": 1,
+  "id": "atherosklerose-2",
+  "kurztitel": "Zufällig entdeckte hochgradige Verengung der Halsschlagader",
+  "krankheitsname": "Asymptomatische Carotisstenose 75 %",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Angiologie",
+    "Gefäßchirurgie",
+    "Neurologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 71,
+    "geschlecht": "m",
+    "gewicht_kg": 82,
+    "setting": "Angiologische Ambulanz",
+    "vorstellung": "Bei einem 71-jährigen Mann wurde bei einer Routineuntersuchung ein Strömungsgeräusch am Hals gehört. Die Duplexsonographie zeigt eine hochgradige Stenose der rechten A. carotis interna. Er hatte nie neurologische Symptome.",
+    "leitsymptome": [
+      "asymptomatische Carotisstenose"
+    ],
+    "vitalwerte": {
+      "RR": "138/80 mmHg",
+      "HF": "70/min",
+      "AF": "14/min",
+      "SpO2": "97 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "KHK mit Stent vor 3 Jahren, Hypertonie, Typ-2-Diabetes.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Keine Sehstörungen, keine Lähmungen, keine Sprachstörungen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "ASS, Atorvastatin 20 mg, Ramipril, Metformin.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Unauffällig.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Strömungsgeräusch rechts.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-duplex-hals",
+      "befund": "Stenose der rechten A. carotis interna 75 % (NASCET), keine Progression zu Voraufnahme vor 1 Jahr.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Stenosegrad nach NASCET."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Keine Infarkte.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Stumme Infarkte erhöhen das Schlaganfallrisiko."
+    },
+    {
+      "katalog_id": "lab-lipide",
+      "werte": {
+        "p-chol": 168,
+        "p-ldl": 92,
+        "p-hdl": 42,
+        "p-tg": 170
+      },
+      "bewertung": "obligat",
+      "begruendung": "LDL-Ziel."
+    },
+    {
+      "katalog_id": "lab-hba1c",
+      "wert": 7.0,
+      "bewertung": "sinnvoll",
+      "begruendung": "Einstellung."
+    },
+    {
+      "katalog_id": "bild-cta-hirn",
+      "befund": "Stenose bestätigt.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Nur vor geplanter Intervention."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Symptomatische Stenose",
+      "spricht_dagegen": "Keine Symptome in den letzten 6 Monaten."
+    },
+    {
+      "name": "Pseudookklusion",
+      "spricht_dagegen": "Duplex zeigt Fluss."
+    },
+    {
+      "name": "Carotisdissektion",
+      "spricht_dagegen": "Atherosklerotische Plaque an der Bifurkation."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-statin",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Optimale medikamentöse Therapie: Statin intensivieren, LDL unter 55 mg/dl."
+    },
+    {
+      "katalog_id": "med-ass-po",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Plättchenhemmung fortführen."
+    },
+    {
+      "katalog_id": "med-ras-blocker",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Blutdruck kontrollieren."
+    },
+    {
+      "katalog_id": "ein-carotis",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei asymptomatischer Stenose 60–99 % nur bei niedrigem OP-Risiko (unter 3 %) und Hinweisen auf erhöhtes Schlaganfallrisiko erwägen."
+    },
+    {
+      "katalog_id": "allg-nachsorge",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Duplexkontrollen."
+    },
+    {
+      "katalog_id": "med-alteplase-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Keine Indikation."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Asymptomatisch",
+      "warum": "Das jährliche Schlaganfallrisiko unter optimaler Therapie ist niedrig; Operation nur ausgewählt."
+    },
+    {
+      "hinweis": "Gefäßpatient",
+      "warum": "Carotisstenose ist ein Marker für generalisierte Atherosklerose."
+    }
+  ],
+  "musterloesung": "Ein Gefäßpatient mit KHK und Diabetes hat eine stabile, asymptomatische 75%ige Stenose der rechten A. carotis interna ohne stumme Infarkte bei LDL 92 mg/dl. Vorgehen: optimale medikamentöse Therapie mit intensiviertem Statin (LDL unter 55 mg/dl), ASS, Blutdruckkontrolle und Duplexkontrollen; Operation nur bei niedrigem OP-Risiko und zusätzlichen Risikomerkmalen.",
+  "merksatz": "Asymptomatische Carotisstenose: zuerst optimal medikamentös – operiert wird nur ausgewählt.",
+  "quellen": [
+    {
+      "titel": "S3-Leitlinie Diagnostik, Therapie und Nachsorge der extracraniellen Carotisstenose (AWMF 004-028)",
+      "herausgeber": "DGG",
+      "jahr": 2022,
+      "url": "https://register.awmf.org/de/leitlinien/detail/004-028"
+    },
+    {
+      "titel": "Visseren FLJ et al. 2021 ESC Guidelines on cardiovascular disease prevention in clinical practice. Eur Heart J 2021;42:3227–3337",
+      "herausgeber": "ESC",
+      "jahr": 2021,
+      "url": "https://doi.org/10.1093/eurheartj/ehab484"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "id": "rop-3",
+  "kurztitel": "Extrem Frühgeborenes mit rasch fortschreitender Netzhauterkrankung",
+  "krankheitsname": "Aggressive Frühgeborenenretinopathie (A-ROP) in Zone I",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Augenheilkunde",
+    "Neonatologie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 0,
+    "geschlecht": "w",
+    "gewicht_kg": 0.9,
+    "setting": "Neonatologische Intensivstation",
+    "vorstellung": "Ein in der 23+5 Woche mit 560 g geborenes Mädchen ist 31 Wochen korrigiert. Beim ersten Screening fällt eine sehr zentrale, flache Netzhauterkrankung mit stark gestauten Gefäßen auf.",
+    "leitsymptome": [
+      "extrem Frühgeborenes",
+      "auffälliges Screening"
+    ],
+    "vitalwerte": {
+      "RR": "40/22 mmHg",
+      "HF": "162/min",
+      "AF": "56/min",
+      "SpO2": "93 %",
+      "Temp": "36,7 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Beatmet bis vor einer Woche, bronchopulmonale Dysplasie, schwankende Sauerstoffsättigungen.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "CPAP, FiO2 0,3.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-rop",
+      "befund": "Beidseits A-ROP in Zone I mit ausgeprägter Plus-Erkrankung.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Aggressive ROP: posterior, ausgeprägte Plus-Erkrankung, flache Neovaskularisationen ohne klassische Stadienfolge."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 11.0,
+        "p-leuko": 10.2,
+        "p-thrombo": 210
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Vorbereitung."
+    },
+    {
+      "katalog_id": "bild-sono-schaedel",
+      "befund": "Hirnblutung Grad I links, alt.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Neurologische Begleitbefunde."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Typ-2-ROP",
+      "spricht_dagegen": "Zone I mit ausgeprägter Plus-Erkrankung."
+    },
+    {
+      "name": "Klassische ROP Zone II",
+      "spricht_dagegen": "Zentrale Lage, schneller Verlauf."
+    },
+    {
+      "name": "Persistierender hyperplastischer Glaskörper",
+      "spricht_dagegen": "Gefäßbefund passt zu ROP."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-antivegf",
+      "bewertung": "obligat",
+      "alternativgruppe": "Behandlung",
+      "dosierung": null,
+      "begruendung": "Bei A-ROP in Zone I Anti-VEGF dringlich, oft vorteilhaft gegenüber Laser in Zone I."
+    },
+    {
+      "katalog_id": "ein-laserkoagulation",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Behandlung",
+      "dosierung": null,
+      "begruendung": "Alternative bzw. bei Reaktivierung."
+    },
+    {
+      "katalog_id": "allg-nachsorge",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nach Anti-VEGF Kontrollen bis zur vollständigen Vaskularisation, Reaktivierung bis 65 Wochen postmenstruell möglich."
+    },
+    {
+      "katalog_id": "allg-intensiv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Sauerstoffschwankungen vermeiden."
+    },
+    {
+      "katalog_id": "ein-vitrektomie",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nur bei Netzhautablösung (Stadium 4–5)."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Reaktivierung",
+      "warum": "Nach Anti-VEGF späte Rückfälle möglich; Kontrollen nicht zu früh beenden."
+    },
+    {
+      "hinweis": "Systemische Effekte",
+      "warum": "Mögliche Wirkung von Anti-VEGF auf die Organentwicklung ist noch unklar."
+    }
+  ],
+  "musterloesung": "Ein extrem Frühgeborenes der 23. Woche mit bronchopulmonaler Dysplasie und schwankenden Sättigungen zeigt beim ersten Screening beidseits eine aggressive ROP in Zone I. Therapie: dringlich intravitreales Anti-VEGF (alternativ Laser), stabile Sauerstoffziele und langfristige Kontrollen wegen möglicher Reaktivierung.",
+  "merksatz": "A-ROP in Zone I: dringlich Anti-VEGF – und lange kontrollieren wegen Reaktivierung.",
+  "quellen": [
+    {
+      "titel": "S2k-Leitlinie Augenärztliche Screening-Untersuchung bei Frühgeborenen (AWMF 024-010)",
+      "herausgeber": "GNPI, DOG",
+      "url": "https://register.awmf.org/de/leitlinien/detail/024-010"
+    },
+    {
+      "titel": "Chiang MF et al. International Classification of Retinopathy of Prematurity, Third Edition. Ophthalmology 2021;128:e51–e68",
+      "jahr": 2021,
+      "url": "https://doi.org/10.1016/j.ophtha.2021.05.031"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "id": "hypercholesterinaemie-1",
+  "kurztitel": "Cholesterin beim Check-up erhöht, sonst gesund",
+  "krankheitsname": "Polygene Hypercholesterinämie mit moderatem Risiko",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Allgemeinmedizin"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 48,
+    "geschlecht": "w",
+    "gewicht_kg": 70,
+    "setting": "Hausarztpraxis",
+    "vorstellung": "Eine 48-jährige Frau hat beim Check-up ein LDL-Cholesterin von 168 mg/dl. Sie raucht nicht, ist normalgewichtig und hat keine Herzkrankheit in der Familie.",
+    "leitsymptome": [
+      "erhöhtes LDL"
+    ],
+    "vitalwerte": {
+      "RR": "126/78 mmHg",
+      "HF": "70/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Keine frühen Herzinfarkte.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Nichtraucherin, viel Käse und Wurst, wenig Bewegung.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Keine Xanthome, kein Arcus lipoides.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-lipide",
+      "werte": {
+        "p-chol": 252,
+        "p-ldl": 168,
+        "p-hdl": 58,
+        "p-tg": 130
+      },
+      "bewertung": "obligat",
+      "begruendung": "Lipidprofil."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 2.0,
+      "bewertung": "obligat",
+      "begruendung": "Hypothyreose als sekundäre Ursache."
+    },
+    {
+      "katalog_id": "lab-hba1c",
+      "wert": 5.4,
+      "bewertung": "sinnvoll",
+      "begruendung": "Diabetes."
+    },
+    {
+      "katalog_id": "lab-uprot",
+      "wert": 80,
+      "bewertung": "sinnvoll",
+      "begruendung": "Nephrotisches Syndrom als Ursache."
+    },
+    {
+      "katalog_id": "lab-lpa",
+      "wert": 30,
+      "bewertung": "sinnvoll",
+      "begruendung": "Einmalig."
+    },
+    {
+      "katalog_id": "gen-gezielt",
+      "befund": "Keine pathogene Variante.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne Hinweise auf familiäre Hypercholesterinämie nicht nötig."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Familiäre Hypercholesterinämie",
+      "spricht_dagegen": "LDL unter 190 mg/dl, keine Xanthome, keine Familienanamnese."
+    },
+    {
+      "name": "Hypothyreose",
+      "spricht_dagegen": "TSH normal."
+    },
+    {
+      "name": "Nephrotisches Syndrom",
+      "spricht_dagegen": "Keine Proteinurie."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-ernaehrungsberatung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Weniger gesättigte Fette, mehr Ballaststoffe, Gewicht halten."
+    },
+    {
+      "katalog_id": "allg-ausdauertraining",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Regelmäßige Bewegung."
+    },
+    {
+      "katalog_id": "allg-laborkontrollen",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Lipide nach 3 Monaten."
+    },
+    {
+      "katalog_id": "med-statin",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei niedrigem bis moderatem 10-Jahres-Risiko erst nach Lebensstiltherapie und gemeinsamer Entscheidung."
+    },
+    {
+      "katalog_id": "med-pcsk9",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Keine Indikation bei moderatem Risiko."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Sekundäre Ursachen",
+      "warum": "Hypothyreose, Nephrose, Cholestase, Medikamente ausschließen."
+    },
+    {
+      "hinweis": "Gesamtrisiko zählt",
+      "warum": "Behandlungsentscheidung nach Risiko, nicht nur nach LDL."
+    }
+  ],
+  "musterloesung": "Eine Nichtraucherin ohne Familienanamnese hat ein LDL von 168 mg/dl ohne Xanthome; sekundäre Ursachen sind ausgeschlossen, das Gesamtrisiko ist moderat. Diagnose: polygene Hypercholesterinämie. Vorgehen: Ernährungs- und Bewegungstherapie, Kontrolle nach 3 Monaten und Statin nach gemeinsamer Risikoabwägung.",
+  "merksatz": "Erhöhtes LDL: sekundäre Ursachen ausschließen, Gesamtrisiko berechnen, zuerst Lebensstil.",
+  "quellen": [
+    {
+      "titel": "Mach F et al. 2019 ESC/EAS Guidelines for the management of dyslipidaemias. Eur Heart J 2020;41:111–188",
+      "herausgeber": "ESC, EAS",
+      "jahr": 2019,
+      "url": "https://doi.org/10.1093/eurheartj/ehz455"
+    }
+  ],
+  "stand": "2026-12"
+}

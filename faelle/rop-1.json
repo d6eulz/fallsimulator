@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "id": "rop-1",
+  "kurztitel": "Erstes Augenscreening bei einem Frühgeborenen",
+  "krankheitsname": "Frühgeborenenretinopathie Stadium 1 in Zone II ohne Plus",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Neonatologie",
+    "Augenheilkunde"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 0,
+    "geschlecht": "w",
+    "gewicht_kg": 1.4,
+    "setting": "Neonatologische Intensivstation",
+    "vorstellung": "Ein in der 28. Schwangerschaftswoche mit 980 g geborenes Mädchen hat in der 32. Woche (korrigiert) das erste ophthalmologische Screening. Es atmet ohne Unterstützung.",
+    "leitsymptome": [
+      "Frühgeburt"
+    ],
+    "vitalwerte": {
+      "RR": "42/24 mmHg",
+      "HF": "158/min",
+      "AF": "52/min",
+      "SpO2": "95 %",
+      "Temp": "36,8 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Geboren mit 28+0 SSW, 980 g; 10 Tage CPAP, Sauerstoff zeitweise bis 30 %.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Keine Sepsis, keine Hirnblutung."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Gedeiht, Sättigungsziele 90–95 %.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-rop",
+      "befund": "Beidseits Stadium 1 (Demarkationslinie) in Zone II, keine Plus-Erkrankung.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Screening bei Gestationsalter unter 31 Wochen bzw. Geburtsgewicht unter 1500 g."
+    },
+    {
+      "katalog_id": "bild-sono-schaedel",
+      "befund": "Unauffällig.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Begleitend Hirnblutung ausschließen (Frühgeborenenroutine)."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Keine Indikation."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Physiologisch unreife Netzhaut",
+      "spricht_dagegen": "Demarkationslinie zeigt Stadium 1."
+    },
+    {
+      "name": "Behandlungsbedürftige ROP",
+      "spricht_dagegen": "Stadium 1 Zone II ohne Plus."
+    },
+    {
+      "name": "Aggressive ROP",
+      "spricht_dagegen": "Zone II, langsame Entwicklung, kein Plus."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-nachsorge",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kontrollen alle 1–2 Wochen bis zur vollständigen Vaskularisation bzw. Regression."
+    },
+    {
+      "katalog_id": "allg-intensiv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Sauerstoffziele einhalten, Hyperoxie vermeiden."
+    },
+    {
+      "katalog_id": "ein-laserkoagulation",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Stadium 1 Zone II ohne Plus ist nicht behandlungsbedürftig."
+    },
+    {
+      "katalog_id": "med-antivegf",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Keine Behandlungsindikation."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Risikofaktoren",
+      "warum": "Niedriges Gestationsalter und Gewicht, schwankende und hohe Sauerstoffkonzentrationen."
+    },
+    {
+      "hinweis": "Screening",
+      "warum": "Erstuntersuchung in der 6. Lebenswoche, nicht vor 31 Wochen postmenstruell."
+    }
+  ],
+  "musterloesung": "Bei einem Frühgeborenen der 28. Woche zeigt das erste Screening eine ROP Stadium 1 in Zone II ohne Plus-Erkrankung. Vorgehen: keine Behandlung, Kontrollen alle 1–2 Wochen bis zur vollständigen Vaskularisation und konsequente Einhaltung der Sauerstoffziele.",
+  "merksatz": "ROP Stadium 1 in Zone II ohne Plus: kontrollieren, nicht behandeln.",
+  "quellen": [
+    {
+      "titel": "S2k-Leitlinie Augenärztliche Screening-Untersuchung bei Frühgeborenen (AWMF 024-010)",
+      "herausgeber": "GNPI, DOG",
+      "url": "https://register.awmf.org/de/leitlinien/detail/024-010"
+    },
+    {
+      "titel": "Chiang MF et al. International Classification of Retinopathy of Prematurity, Third Edition. Ophthalmology 2021;128:e51–e68",
+      "jahr": 2021,
+      "url": "https://doi.org/10.1016/j.ophtha.2021.05.031"
+    }
+  ],
+  "stand": "2026-12"
+}

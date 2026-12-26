@@ -1,0 +1,180 @@
+{
+  "schema": 1,
+  "id": "hypertonie-2",
+  "kurztitel": "Trotz drei Blutdruckmedikamenten 168/100 und niedriges Kalium",
+  "krankheitsname": "Therapieresistente Hypertonie bei primärem Hyperaldosteronismus",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Innere",
+    "Endokrinologie",
+    "Nephrologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 48,
+    "geschlecht": "w",
+    "gewicht_kg": 76,
+    "setting": "Hypertonieambulanz",
+    "vorstellung": "Eine 48-jährige Frau hat trotz Ramipril, Amlodipin und Hydrochlorothiazid in voller Dosis Blutdruckwerte um 168/100 mmHg. Sie hat Muskelkrämpfe und muss nachts häufig Wasser lassen.",
+    "leitsymptome": [
+      "therapieresistente Hypertonie",
+      "Muskelkrämpfe"
+    ],
+    "vitalwerte": {
+      "RR": "168/100 mmHg",
+      "HF": "72/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Ramipril 10 mg, Amlodipin 10 mg, Hydrochlorothiazid 25 mg; Einnahme laut Medikamentenspiegel regelmäßig.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Kein Lakritz, keine NSAR, keine Kontrazeptiva.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Hypertonie seit dem 35. Lebensjahr."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-herz",
+      "befund": "Hebender Herzspitzenstoß.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Keine Cushing-Stigmata.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-abdm",
+      "befund": "24-h-Mittelwert 158/98 mmHg.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Pseudoresistenz ausschließen."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 144,
+        "p-k": 2.9,
+        "p-cl": 100
+      },
+      "bewertung": "obligat",
+      "begruendung": "Hypokaliämie unter Thiazid."
+    },
+    {
+      "katalog_id": "lab-renin-aldosteron",
+      "befund": "Aldosteron hoch, Renin supprimiert, Quotient deutlich erhöht.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Aldosteron-Renin-Quotient als Screening (Medikamenteneinfluss beachten)."
+    },
+    {
+      "katalog_id": "bild-ct-abdomen",
+      "befund": "Nebennierenadenom links 14 mm.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Nach Bestätigungstest Nebennierenbildgebung."
+    },
+    {
+      "katalog_id": "dia-echo",
+      "befund": "Linksventrikuläre Hypertrophie.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Endorganschaden."
+    },
+    {
+      "katalog_id": "lab-metanephrine",
+      "befund": "Normal.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Phäochromozytom bei Nebennierenraumforderung ausschließen."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Nichtadhärenz",
+      "spricht_dagegen": "Medikamentenspiegel bestätigen die Einnahme."
+    },
+    {
+      "name": "Cushing-Syndrom",
+      "spricht_dagegen": "Keine Stigmata."
+    },
+    {
+      "name": "Nierenarterienstenose",
+      "spricht_dagegen": "Renin supprimiert statt erhöht."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-mra",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Spironolacton ist das wirksamste Viertmedikament und behandelt den Hyperaldosteronismus."
+    },
+    {
+      "katalog_id": "med-kcl-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hypokaliämie ausgleichen (oral im Verlauf)."
+    },
+    {
+      "katalog_id": "allg-nachsorge",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nebennierenvenenkatheter zur Seitenlokalisation, bei einseitiger Produktion laparoskopische Adrenalektomie."
+    },
+    {
+      "katalog_id": "allg-salz",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Salzrestriktion."
+    },
+    {
+      "katalog_id": "med-thiazid",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Verstärkt die Hypokaliämie; kann nach Spironolacton reduziert werden."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Screening",
+      "warum": "Bei resistenter Hypertonie, Hypokaliämie oder Nebenniereninzidentalom Aldosteron-Renin-Quotient bestimmen."
+    },
+    {
+      "hinweis": "Häufig",
+      "warum": "Primärer Hyperaldosteronismus ist die häufigste endokrine Hypertonieursache."
+    }
+  ],
+  "musterloesung": "Eine 48-Jährige hat trotz Dreifachtherapie eine in der Langzeitmessung bestätigte Hypertonie, Hypokaliämie, supprimiertes Renin und hohes Aldosteron sowie ein Nebennierenadenom links: therapieresistente Hypertonie bei primärem Hyperaldosteronismus. Therapie: Spironolacton, Kaliumausgleich, Seitenlokalisation per Nebennierenvenenkatheter und bei einseitiger Ursache Adrenalektomie.",
+  "merksatz": "Resistente Hypertonie mit niedrigem Kalium: Aldosteron-Renin-Quotient – Spironolacton hilft fast immer.",
+  "quellen": [
+    {
+      "titel": "Mancia G et al. 2023 ESH Guidelines for the management of arterial hypertension. J Hypertens 2023;41:1874–2071",
+      "herausgeber": "ESH",
+      "jahr": 2023,
+      "url": "https://doi.org/10.1097/HJH.0000000000003480"
+    }
+  ],
+  "stand": "2026-12"
+}

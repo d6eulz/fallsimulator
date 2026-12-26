@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "id": "lungenembolie-2",
+  "kurztitel": "Schwangere in der 30. Woche mit Atemnot und Brustschmerz",
+  "krankheitsname": "Lungenembolie in der Schwangerschaft",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Gynäkologie",
+    "Innere",
+    "Angiologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 32,
+    "geschlecht": "w",
+    "gewicht_kg": 76,
+    "setting": "Kreißsaal",
+    "vorstellung": "Eine 32-jährige Schwangere in der 30. Woche hat seit heute stechende Schmerzen rechts im Brustkorb und ist kurzatmig. Das linke Bein ist seit Tagen dicker.",
+    "leitsymptome": [
+      "Dyspnoe",
+      "pleuritischer Schmerz",
+      "Beinschwellung"
+    ],
+    "vitalwerte": {
+      "RR": "118/72 mmHg",
+      "HF": "108/min",
+      "AF": "22/min",
+      "SpO2": "94 %",
+      "Temp": "37,0 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Zweite Schwangerschaft, bisher unauffällig.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Mutter hatte eine Thrombose im Wochenbett.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Eisen, Folsäure."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Linkes Bein 3 cm umfangsvermehrt, Wadendruckschmerz.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Unauffällig."
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-sono-beinvenen",
+      "befund": "Thrombose der V. femoralis links.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Zuerst Kompressionssonographie: Nachweis einer Thrombose sichert die Therapieindikation ohne Strahlung."
+    },
+    {
+      "katalog_id": "lab-ddimer",
+      "wert": 2.4,
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "In der Schwangerschaft physiologisch erhöht, wenig aussagekräftig."
+    },
+    {
+      "katalog_id": "bild-ct-pulmonalis",
+      "befund": "Subsegmentale Embolien rechts.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Bei unauffälliger Sonographie und weiterem Verdacht trotz Strahlung vertretbar (geringe fetale Dosis)."
+    },
+    {
+      "katalog_id": "dia-echo",
+      "befund": "Normale RV-Funktion.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Rechtsherzbelastung."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 11.2,
+        "p-leuko": 9.6,
+        "p-thrombo": 220
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Thrombozyten vor Heparin."
+    },
+    {
+      "katalog_id": "bild-szinti-lunge",
+      "befund": "Segmentale Perfusionsdefekte rechts.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Perfusionsszintigraphie als Alternative bei normalem Röntgenbild."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Pneumonie",
+      "spricht_dagegen": "Kein Fieber, Thrombose nachgewiesen."
+    },
+    {
+      "name": "Peripartale Kardiomyopathie",
+      "spricht_dagegen": "Normale Herzfunktion."
+    },
+    {
+      "name": "Präeklampsie",
+      "spricht_dagegen": "Normaler Blutdruck."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-enoxaparin-ther-sc",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "1 mg/kg zweimal täglich",
+      "begruendung": "Niedermolekulares Heparin gewichtsadaptiert in der gesamten Schwangerschaft und mindestens 6 Wochen postpartal (insgesamt mindestens 3 Monate)."
+    },
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Geburtsplanung: Heparin 24 Stunden vor geplanter Geburt bzw. Periduralanästhesie pausieren."
+    },
+    {
+      "katalog_id": "allg-kompression",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Symptomlinderung."
+    },
+    {
+      "katalog_id": "med-apixaban-po",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "DOAK sind plazentagängig und in der Schwangerschaft kontraindiziert."
+    },
+    {
+      "katalog_id": "med-phenprocoumon-po",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Vitamin-K-Antagonisten sind teratogen und erhöhen das Blutungsrisiko des Fetus."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Stillzeit",
+      "warum": "Heparin und Vitamin-K-Antagonisten sind in der Stillzeit möglich, DOAK nicht."
+    },
+    {
+      "hinweis": "Prophylaxe künftig",
+      "warum": "In weiteren Schwangerschaften Heparinprophylaxe."
+    }
+  ],
+  "musterloesung": "Eine Schwangere in der 30. Woche mit familiärer Belastung hat Dyspnoe, pleuritischen Schmerz und eine Femoralvenenthrombose links; die Bildgebung zeigt subsegmentale Embolien ohne Rechtsherzbelastung. Therapie: gewichtsadaptiertes niedermolekulares Heparin bis mindestens 6 Wochen postpartal und Geburtsplanung mit Pausierung vor Entbindung; keine DOAK, keine Vitamin-K-Antagonisten.",
+  "merksatz": "Lungenembolie in der Schwangerschaft: niedermolekulares Heparin – DOAK und Marcumar sind tabu.",
+  "quellen": [
+    {
+      "titel": "Konstantinides SV et al. 2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism. Eur Heart J 2020;41:543–603",
+      "herausgeber": "ESC, ERS",
+      "jahr": 2019,
+      "url": "https://doi.org/10.1093/eurheartj/ehz405"
+    },
+    {
+      "titel": "S2k-Leitlinie Diagnostik und Therapie der Venenthrombose und Lungenembolie (AWMF 065-002)",
+      "herausgeber": "DGA",
+      "jahr": 2023,
+      "url": "https://register.awmf.org/de/leitlinien/detail/065-002"
+    }
+  ],
+  "stand": "2026-12"
+}

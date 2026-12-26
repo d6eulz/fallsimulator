@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "id": "acs-2",
+  "kurztitel": "Diabetikerin mit Übelkeit und Müdigkeit seit dem Morgen",
+  "krankheitsname": "NSTEMI mit atypischer Präsentation",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Kardiologie",
+    "Innere"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 71,
+    "geschlecht": "w",
+    "gewicht_kg": 74,
+    "setting": "Notaufnahme",
+    "vorstellung": "Eine 71-jährige Diabetikerin fühlt sich seit dem Morgen schlapp, ist leicht übel und kurzatmig. Brustschmerzen hat sie kaum, nur ein „komisches Gefühl“ im Oberbauch.",
+    "leitsymptome": [
+      "Übelkeit",
+      "Dyspnoe",
+      "Oberbauchdruck"
+    ],
+    "vitalwerte": {
+      "RR": "152/86 mmHg",
+      "HF": "88/min",
+      "AF": "18/min",
+      "SpO2": "96 %",
+      "Temp": "36,7 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Typ-2-Diabetes seit 20 Jahren, Niereninsuffizienz G3a, Hypertonie.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Insulin, Metformin, Ramipril.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Beschwerden seit 6 Stunden, kein Fieber.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Weich, kein Druckschmerz.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-herz",
+      "befund": "Rhythmisch, leises Systolikum.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-ekg",
+      "befund": "ST-Senkungen in V4–V6, keine ST-Hebungen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Ischämiezeichen."
+    },
+    {
+      "katalog_id": "lab-troponin",
+      "wert": 86,
+      "bewertung": "obligat",
+      "begruendung": "Hochsensitives Troponin mit 0/1-h-Algorithmus."
+    },
+    {
+      "katalog_id": "lab-egfr",
+      "wert": 52,
+      "bewertung": "sinnvoll",
+      "begruendung": "Kontrastmittel und Dosierungen."
+    },
+    {
+      "katalog_id": "lab-lipase",
+      "wert": 32,
+      "bewertung": "sinnvoll",
+      "begruendung": "Pankreatitis als Ursache der Oberbauchbeschwerden ausschließen."
+    },
+    {
+      "katalog_id": "dia-echo",
+      "befund": "Hypokinesie lateral.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Wandbewegung."
+    },
+    {
+      "katalog_id": "dia-koronarangio",
+      "befund": "Hochgradige Stenose des R. circumflexus.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Invasive Strategie innerhalb von 24 Stunden bei NSTEMI."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Gastritis",
+      "spricht_dagegen": "Troponinanstieg, ST-Senkungen."
+    },
+    {
+      "name": "Typ-2-Infarkt",
+      "spricht_dagegen": "Kein Missverhältnis von Angebot und Bedarf (keine Anämie, Tachykardie oder Hypotonie)."
+    },
+    {
+      "name": "Lungenembolie",
+      "spricht_dagegen": "EKG und Echo sprechen für Koronarischämie."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-pci",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "PCI der Culprit-Läsion."
+    },
+    {
+      "katalog_id": "med-ass-po",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Thrombozytenhemmung."
+    },
+    {
+      "katalog_id": "med-p2y12",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Duale Plättchenhemmung."
+    },
+    {
+      "katalog_id": "med-enoxaparin-ther-sc",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Antikoagulation bis zur Koronarangiographie (Dosis nach Niere)."
+    },
+    {
+      "katalog_id": "med-statin",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hochintensiv."
+    },
+    {
+      "katalog_id": "med-sglt2",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nach Stabilisierung kardiorenaler Schutz."
+    },
+    {
+      "katalog_id": "allg-ambulant",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "NSTEMI erfordert stationäre Überwachung und invasive Abklärung."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Atypische Symptome",
+      "warum": "Frauen, Ältere und Diabetiker haben häufig keine typischen Brustschmerzen."
+    },
+    {
+      "hinweis": "Metformin",
+      "warum": "Vor und nach Kontrastmittel bei eingeschränkter Nierenfunktion pausieren."
+    }
+  ],
+  "musterloesung": "Eine ältere Diabetikerin hat seit Stunden Übelkeit, Schwäche und Dyspnoe ohne typischen Brustschmerz. ST-Senkungen lateral und ein hs-Troponin von 86 ng/l sichern einen NSTEMI. Therapie: ASS, P2Y12-Hemmer, Antikoagulation, Koronarangiographie innerhalb von 24 Stunden mit PCI der Circumflexstenose, Statin und später SGLT2-Hemmer.",
+  "merksatz": "Diabetiker, Frauen und Ältere haben oft keinen typischen Brustschmerz – EKG und Troponin entscheiden.",
+  "quellen": [
+    {
+      "titel": "Byrne RA et al. 2023 ESC Guidelines for the management of acute coronary syndromes. Eur Heart J 2023;44:3720–3826",
+      "herausgeber": "ESC",
+      "jahr": 2023,
+      "url": "https://doi.org/10.1093/eurheartj/ehad191"
+    }
+  ],
+  "stand": "2026-12"
+}

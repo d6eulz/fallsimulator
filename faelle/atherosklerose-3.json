@@ -1,0 +1,178 @@
+{
+  "schema": 1,
+  "id": "atherosklerose-3",
+  "kurztitel": "Pulsierende Masse im Bauch bei einem Raucher",
+  "krankheitsname": "Infrarenales Bauchaortenaneurysma 5,8 cm bei generalisierter Atherosklerose",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Gefäßchirurgie",
+    "Angiologie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 69,
+    "geschlecht": "m",
+    "gewicht_kg": 86,
+    "setting": "Gefäßchirurgische Ambulanz",
+    "vorstellung": "Bei einem 69-jährigen Raucher wurde im Rahmen des Aneurysma-Screenings eine Bauchaortenerweiterung gefunden. Er hat keine Bauch- oder Rückenschmerzen.",
+    "leitsymptome": [
+      "Bauchaortenaneurysma",
+      "keine Beschwerden"
+    ],
+    "vitalwerte": {
+      "RR": "148/86 mmHg",
+      "HF": "72/min",
+      "AF": "14/min",
+      "SpO2": "96 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Raucht seit 50 Jahren.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "pAVK Fontaine IIa, Hypertonie, COPD.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Bruder an rupturiertem Aneurysma verstorben.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-abdomen",
+      "befund": "Pulsierende Resistenz periumbilikal, nicht druckschmerzhaft.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-sono-aorta",
+      "befund": "Infrarenales Aneurysma 5,8 cm.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Durchmesser."
+    },
+    {
+      "katalog_id": "bild-ct-abdomen",
+      "befund": "Infrarenales Aneurysma 5,9 cm, Hals 2 cm, EVAR-geeignet.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "CT-Angiographie zur Planung (EVAR-Eignung)."
+    },
+    {
+      "katalog_id": "dia-echo",
+      "befund": "Normale Pumpfunktion.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Kardiale Risikoabschätzung vor dem Eingriff."
+    },
+    {
+      "katalog_id": "dia-spirometrie",
+      "befund": "Mittelgradige Obstruktion.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "COPD vor Operation."
+    },
+    {
+      "katalog_id": "lab-egfr",
+      "wert": 68,
+      "bewertung": "sinnvoll",
+      "begruendung": "Kontrastmittel."
+    },
+    {
+      "katalog_id": "dia-koronarangio",
+      "befund": "Nicht durchgeführt.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne Angina oder Ischämiezeichen nicht routinemäßig."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Symptomatisches bzw. rupturiertes Aneurysma",
+      "spricht_dagegen": "Keine Schmerzen, kreislaufstabil."
+    },
+    {
+      "name": "Entzündliches Aneurysma",
+      "spricht_dagegen": "Keine Wandverdickung, kein CRP-Anstieg."
+    },
+    {
+      "name": "Retroperitonealer Tumor",
+      "spricht_dagegen": "Erweiterte Aorta."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-aortenrep",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ab 5,5 cm beim Mann elektive Versorgung; bei geeigneter Anatomie EVAR."
+    },
+    {
+      "katalog_id": "allg-rauchstopp",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Rauchen beschleunigt das Aneurysmawachstum."
+    },
+    {
+      "katalog_id": "med-statin",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Generalisierte Atherosklerose."
+    },
+    {
+      "katalog_id": "med-ass-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei pAVK."
+    },
+    {
+      "katalog_id": "allg-humangenetik",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Familienangehörige (Geschwister) per Ultraschall screenen."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ab 5,5 cm überwiegt das Rupturrisiko das Operationsrisiko."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Screening",
+      "warum": "Männer ab 65 Jahren einmal Ultraschall der Bauchaorta."
+    },
+    {
+      "hinweis": "Ruptur",
+      "warum": "Plötzlicher Rücken- oder Bauchschmerz mit Schock: sofortiger Notfall."
+    }
+  ],
+  "musterloesung": "Ein Raucher mit pAVK und Familienanamnese hat ein asymptomatisches infrarenales Bauchaortenaneurysma von 5,8–5,9 cm mit EVAR-geeigneter Anatomie. Therapie: elektive Versorgung (EVAR), Rauchstopp, Statin, ASS und Ultraschallscreening der Geschwister.",
+  "merksatz": "Bauchaortenaneurysma beim Mann ab 5,5 cm: elektiv versorgen – und die Geschwister screenen.",
+  "quellen": [
+    {
+      "titel": "Mazzolai L et al. 2024 ESC Guidelines for the management of peripheral arterial and aortic diseases. Eur Heart J 2024;45:3538–3700",
+      "herausgeber": "ESC",
+      "jahr": 2024,
+      "url": "https://doi.org/10.1093/eurheartj/ehae179"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -1,0 +1,196 @@
+{
+  "schema": 1,
+  "id": "schlaganfall-2",
+  "kurztitel": "Beim Frühstück plötzlich hängender Mundwinkel und schwacher Arm",
+  "krankheitsname": "Akuter ischämischer Schlaganfall im Lysefenster bei neu entdecktem Vorhofflimmern",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Neurologie",
+    "Notfallmedizin"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 74,
+    "geschlecht": "w",
+    "gewicht_kg": 68,
+    "setting": "Notaufnahme",
+    "vorstellung": "Eine 74-jährige Frau hat vor 70 Minuten beim Frühstück plötzlich eine Schwäche des linken Armes und einen hängenden linken Mundwinkel bekommen. Ihr Mann hat sofort den Notruf gewählt.",
+    "leitsymptome": [
+      "Hemiparese links",
+      "Fazialisparese",
+      "Dysarthrie"
+    ],
+    "vitalwerte": {
+      "RR": "172/92 mmHg",
+      "HF": "104/min, unregelmäßig",
+      "AF": "16/min",
+      "SpO2": "96 %",
+      "Temp": "36,6 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Symptombeginn sicher 7:10 Uhr beobachtet.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Ramipril, keine Antikoagulation.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Hypertonie, keine Blutungen, keine Operationen in letzter Zeit.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Zentrale Fazialisparese links, Armparese links 3/5, Beinparese 4/5, Dysarthrie, Neglect links.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-herz",
+      "befund": "Absolute Arrhythmie.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "test-nihss",
+      "befund": "NIHSS 8.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Schweregrad."
+    },
+    {
+      "katalog_id": "bild-ct-schaedel",
+      "befund": "Keine Blutung, keine demarkierte Ischämie.",
+      "bewertung": "obligat",
+      "begruendung": "Blutung ausschließen vor Lyse."
+    },
+    {
+      "katalog_id": "bild-cta-hirn",
+      "befund": "Kein Großgefäßverschluss, Perfusionsdefizit im Mediaterritorium rechts.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Großgefäßverschluss ausschließen."
+    },
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 118,
+      "bewertung": "obligat",
+      "begruendung": "Hypo- und Hyperglykämie vor Lyse."
+    },
+    {
+      "katalog_id": "lab-gerinnung",
+      "werte": {
+        "p-quick": 96,
+        "p-inr": 1.0,
+        "p-aptt": 28
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Bei fehlender Antikoagulation Lyse nicht abwarten."
+    },
+    {
+      "katalog_id": "dia-ekg",
+      "befund": "Tachykardes Vorhofflimmern.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Vorhofflimmern."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Intrazerebrale Blutung",
+      "spricht_dagegen": "CT ohne Blutung."
+    },
+    {
+      "name": "Todd-Parese",
+      "spricht_dagegen": "Kein Anfall."
+    },
+    {
+      "name": "Hypoglykämie",
+      "spricht_dagegen": "Glukose normal."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-alteplase-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "0,9 mg/kg, 10 % als Bolus, Rest über 60 min",
+      "begruendung": "Lyse innerhalb von 4,5 Stunden bei behinderndem Defizit ohne Kontraindikation."
+    },
+    {
+      "katalog_id": "allg-stroke-unit",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Monitoring, Schluckscreening, Frühmobilisation."
+    },
+    {
+      "katalog_id": "med-apixaban-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Antikoagulation wegen Vorhofflimmern nach Infarktgröße früh beginnen (nicht in den ersten 24 h nach Lyse)."
+    },
+    {
+      "katalog_id": "med-urapidil",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Blutdruck vor Lyse unter 185/110, danach unter 180/105 mmHg."
+    },
+    {
+      "katalog_id": "ein-thrombektomie-hirn",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kein Großgefäßverschluss."
+    },
+    {
+      "katalog_id": "med-ass-po",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Keine Thrombozytenhemmer in den ersten 24 Stunden nach Lyse."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Time is brain",
+      "warum": "Lyse so früh wie möglich, Tür-zu-Nadel-Zeit unter 60 Minuten."
+    },
+    {
+      "hinweis": "Blutdruck",
+      "warum": "Vor und nach Lyse Grenzwerte beachten."
+    }
+  ],
+  "musterloesung": "Eine 74-Jährige hat seit 70 Minuten eine Hemiparese links mit Fazialisparese, Dysarthrie und Neglect (NIHSS 8) und ein neu entdecktes Vorhofflimmern. CT ohne Blutung, kein Großgefäßverschluss. Therapie: i.v. Lyse mit Alteplase, Blutdruckgrenzen, Stroke Unit und frühe orale Antikoagulation nach 24 Stunden; keine Thrombozytenhemmer in den ersten 24 Stunden.",
+  "merksatz": "Ischämischer Schlaganfall unter 4,5 Stunden ohne Kontraindikation: lysieren – Blutdruck unter 185/110.",
+  "quellen": [
+    {
+      "titel": "S2e-Leitlinie Akuttherapie des ischämischen Schlaganfalls (AWMF 030-046)",
+      "herausgeber": "DGN",
+      "jahr": 2022,
+      "url": "https://register.awmf.org/de/leitlinien/detail/030-046"
+    },
+    {
+      "titel": "S3-Leitlinie Sekundärprophylaxe ischämischer Schlaganfall und transitorische ischämische Attacke, Teil 1 (AWMF 030-133)",
+      "herausgeber": "DGN, DSG",
+      "jahr": 2022,
+      "url": "https://register.awmf.org/de/leitlinien/detail/030-133"
+    }
+  ],
+  "stand": "2026-12"
+}

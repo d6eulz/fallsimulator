@@ -1,0 +1,185 @@
+{
+  "schema": 1,
+  "id": "sinusvenenthrombose-1",
+  "kurztitel": "Seit einer Woche zunehmende Kopfschmerzen unter der Pille",
+  "krankheitsname": "Zerebrale Sinusvenenthrombose mit isoliertem Kopfschmerz",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Neurologie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 26,
+    "geschlecht": "w",
+    "gewicht_kg": 62,
+    "setting": "Notaufnahme",
+    "vorstellung": "Eine 26-jährige Frau hat seit einer Woche zunehmende, dumpfe Kopfschmerzen, die im Liegen und beim Husten schlimmer werden. Schmerzmittel helfen kaum. Sie nimmt seit zwei Monaten eine neue Pille.",
+    "leitsymptome": [
+      "progredienter Kopfschmerz"
+    ],
+    "vitalwerte": {
+      "RR": "122/78 mmHg",
+      "HF": "76/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,8 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Kombinierte Pille (Ethinylestradiol, Desogestrel) seit 2 Monaten.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Kein Fieber, keine Sehstörungen, kein Krampfanfall.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Keine Migräne bekannt.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Keine fokalen Ausfälle, kein Meningismus.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Fundus: beginnende Papillenschwellung beidseits.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-mrt-venos",
+      "befund": "Thrombose des Sinus transversus und sigmoideus rechts, kein Parenchymschaden.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "MRT mit MR-Venographie ist die Methode der Wahl."
+    },
+    {
+      "katalog_id": "lab-ddimer",
+      "wert": 1.6,
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Ein normales D-Dimer schließt eine Sinusvenenthrombose nicht sicher aus."
+    },
+    {
+      "katalog_id": "lab-schwangerschaftstest",
+      "befund": "Negativ.",
+      "bewertung": "obligat",
+      "begruendung": "Vor Antikoagulation."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 13.2,
+        "p-leuko": 7.0,
+        "p-thrombo": 240
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Vor Antikoagulation."
+    },
+    {
+      "katalog_id": "lab-thrombophilie",
+      "befund": "Heterozygote Faktor-V-Leiden-Mutation.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Bei jungen Patientinnen ergänzend."
+    },
+    {
+      "katalog_id": "dia-lumbalpunktion",
+      "befund": "Nicht durchgeführt.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei gesicherter Diagnose nicht nötig."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Migräne",
+      "spricht_dagegen": "Progredienter Kopfschmerz mit Papillenschwellung."
+    },
+    {
+      "name": "Idiopathische intrakranielle Hypertension",
+      "spricht_dagegen": "Thrombose in der MR-Venographie."
+    },
+    {
+      "name": "Meningitis",
+      "spricht_dagegen": "Kein Fieber, kein Meningismus."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-enoxaparin-ther-sc",
+      "bewertung": "obligat",
+      "alternativgruppe": "Akut-Antikoagulation",
+      "dosierung": "1 mg/kg zweimal täglich",
+      "begruendung": "Akut gewichtsadaptiertes Heparin, auch bei Stauungsblutung."
+    },
+    {
+      "katalog_id": "med-ufh-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Akut-Antikoagulation",
+      "dosierung": null,
+      "begruendung": "Alternative, gut steuerbar."
+    },
+    {
+      "katalog_id": "med-phenprocoumon-po",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Anschließend orale Antikoagulation für 3–12 Monate (DOAK als Alternative zunehmend etabliert)."
+    },
+    {
+      "katalog_id": "allg-thrombose-pause",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Östrogenhaltige Pille absetzen, auf östrogenfreie Verhütung wechseln."
+    },
+    {
+      "katalog_id": "med-alteplase-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Keine systemische Lyse."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Diagnose oft verzögert",
+      "warum": "Neu auftretender, zunehmender Kopfschmerz bei jungen Frauen mit Risikofaktoren: an Sinusvenenthrombose denken."
+    },
+    {
+      "hinweis": "Risikofaktoren",
+      "warum": "Östrogene, Schwangerschaft und Wochenbett, Thrombophilie, Infektionen im Kopfbereich."
+    }
+  ],
+  "musterloesung": "Eine 26-Jährige mit neuer östrogenhaltiger Pille hat seit einer Woche zunehmende Kopfschmerzen mit beginnender Papillenschwellung ohne fokale Ausfälle. Die MR-Venographie zeigt eine Thrombose von Sinus transversus und sigmoideus rechts, zusätzlich Faktor-V-Leiden heterozygot. Therapie: niedermolekulares Heparin, danach orale Antikoagulation für 3–12 Monate und Absetzen der Pille.",
+  "merksatz": "Neuer zunehmender Kopfschmerz unter der Pille: an Sinusvenenthrombose denken – MR-Venographie.",
+  "quellen": [
+    {
+      "titel": "Ferro JM et al. European Stroke Organization guideline for the diagnosis and treatment of cerebral venous thrombosis. Eur J Neurol 2017;24:1203–1213",
+      "herausgeber": "ESO",
+      "jahr": 2017,
+      "url": "https://doi.org/10.1111/ene.13381"
+    },
+    {
+      "titel": "S2k-Leitlinie Zerebrale Venen- und Sinusthrombose (AWMF 030-098)",
+      "herausgeber": "DGN",
+      "jahr": 2018,
+      "url": "https://register.awmf.org/de/leitlinien/detail/030-098"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -1,0 +1,201 @@
+{
+  "schema": 1,
+  "id": "hypertonie-1",
+  "kurztitel": "Bei drei Arztbesuchen Blutdruck um 160/100",
+  "krankheitsname": "Arterielle Hypertonie Grad 2 (Erstdiagnose)",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Allgemeinmedizin",
+    "Innere"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 52,
+    "geschlecht": "m",
+    "gewicht_kg": 94,
+    "setting": "Hausarztpraxis",
+    "vorstellung": "Ein 52-jähriger Mann hatte bei drei Praxisbesuchen Blutdruckwerte um 160/100 mmHg. Er hat keine Beschwerden.",
+    "leitsymptome": [
+      "erhöhter Blutdruck"
+    ],
+    "vitalwerte": {
+      "RR": "162/102 mmHg",
+      "HF": "78/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Isst salzreich, trinkt täglich zwei Bier, wenig Bewegung, Nichtraucher.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Vater mit 60 Herzinfarkt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine NSAR, kein Lakritz.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "BMI 31.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-herz",
+      "befund": "Unauffällig.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-abdm",
+      "befund": "24-h-Mittelwert 152/96 mmHg.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Bestätigung außerhalb der Praxis."
+    },
+    {
+      "katalog_id": "lab-egfr",
+      "wert": 88,
+      "bewertung": "obligat",
+      "begruendung": "Endorganschaden Niere."
+    },
+    {
+      "katalog_id": "lab-uacr",
+      "wert": 42,
+      "bewertung": "obligat",
+      "begruendung": "Albuminurie als Endorganschaden."
+    },
+    {
+      "katalog_id": "dia-ekg",
+      "befund": "Sokolow-Index grenzwertig.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Linksherzhypertrophie."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 141,
+        "p-k": 4.2,
+        "p-cl": 103
+      },
+      "bewertung": "obligat",
+      "begruendung": "Hypokaliämie als Hinweis auf Hyperaldosteronismus."
+    },
+    {
+      "katalog_id": "lab-lipide",
+      "werte": {
+        "p-chol": 226,
+        "p-ldl": 146,
+        "p-hdl": 40,
+        "p-tg": 190
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Gesamtrisiko."
+    },
+    {
+      "katalog_id": "lab-metanephrine",
+      "befund": "Normal.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne Anfälle oder Hinweise nicht nötig."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Weißkittelhypertonie",
+      "spricht_dagegen": "Auch die Langzeitmessung ist erhöht."
+    },
+    {
+      "name": "Primärer Hyperaldosteronismus",
+      "spricht_dagegen": "Normales Kalium; bei Grad 2 dennoch Screening erwägen."
+    },
+    {
+      "name": "Nierenarterienstenose",
+      "spricht_dagegen": "Normale Nierenfunktion, keine Strömungsgeräusche."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-ras-blocker",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei Grad 2 Start mit Zweierkombination als Fixkombination, z. B. RAS-Blocker plus Calciumantagonist."
+    },
+    {
+      "katalog_id": "med-ccb",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kombinationspartner."
+    },
+    {
+      "katalog_id": "allg-salz",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Salz unter 5 g täglich, Gewicht, Bewegung, Alkohol reduzieren."
+    },
+    {
+      "katalog_id": "med-statin",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kardiovaskuläres Gesamtrisiko."
+    },
+    {
+      "katalog_id": "allg-laborkontrollen",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kalium und Kreatinin nach Beginn des RAS-Blockers."
+    },
+    {
+      "katalog_id": "med-metoprolol-iv",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Betablocker sind ohne spezielle Indikation keine Erstwahl (und nicht i.v.)."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Zielwert",
+      "warum": "Bei Verträglichkeit unter 130/80 mmHg (ab 65 Jahren 130–139 systolisch)."
+    },
+    {
+      "hinweis": "Endorganschäden",
+      "warum": "Albuminurie zeigt ein erhöhtes Risiko."
+    }
+  ],
+  "musterloesung": "Ein übergewichtiger Mann mit familiärer Belastung hat in der Praxis und in der Langzeitmessung eine Hypertonie Grad 2 mit beginnender Albuminurie. Therapie: Fixkombination aus RAS-Blocker und Calciumantagonist, Lebensstilmaßnahmen mit Salzreduktion, Statin nach Gesamtrisiko und Laborkontrollen.",
+  "merksatz": "Hypertonie Grad 2: Langzeitmessung bestätigt, Zweierkombination startet.",
+  "quellen": [
+    {
+      "titel": "Mancia G et al. 2023 ESH Guidelines for the management of arterial hypertension. J Hypertens 2023;41:1874–2071",
+      "herausgeber": "ESH",
+      "jahr": 2023,
+      "url": "https://doi.org/10.1097/HJH.0000000000003480"
+    },
+    {
+      "titel": "McEvoy JW et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. Eur Heart J 2024;45:3912–4018",
+      "herausgeber": "ESC",
+      "jahr": 2024,
+      "url": "https://doi.org/10.1093/eurheartj/ehae178"
+    }
+  ],
+  "stand": "2026-12"
+}

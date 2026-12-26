@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "id": "pavk-2",
+  "kurztitel": "Trotz Gehtraining kommt er keine hundert Meter weit",
+  "krankheitsname": "pAVK mit limitierender Claudicatio bei Beckenarterienstenose (Fontaine IIb)",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Angiologie",
+    "Gefäßchirurgie",
+    "Interventionelle Radiologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 61,
+    "geschlecht": "w",
+    "gewicht_kg": 68,
+    "setting": "Angiologische Ambulanz",
+    "vorstellung": "Eine 61-jährige Frau hat trotz sechs Monaten Gehtraining und Rauchstopp nach 80 Metern Schmerzen in Gesäß und Oberschenkel rechts. Sie kann ihren Beruf als Postbotin nicht mehr ausüben.",
+    "leitsymptome": [
+      "Claudicatio Gesäß und Oberschenkel",
+      "Gehstrecke unter 200 m"
+    ],
+    "vitalwerte": {
+      "RR": "146/84 mmHg",
+      "HF": "72/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Rauchstopp vor 8 Monaten, Gehtraining dreimal pro Woche.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "ASS, Atorvastatin 80 mg.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Keine Herzerkrankung bekannt."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Leistenpuls rechts abgeschwächt mit Strömungsgeräusch, distale Pulse rechts schwach, Haut intakt.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-abi",
+      "befund": "ABI rechts 0,58.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Schweregrad."
+    },
+    {
+      "katalog_id": "bild-duplex-arterien",
+      "befund": "Hochgradige Stenose der A. iliaca communis rechts.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Lokalisation."
+    },
+    {
+      "katalog_id": "bild-cta-bein",
+      "befund": "Kurzstreckige hochgradige Stenose der A. iliaca communis rechts, gute Abstromgefäße.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Planung der Revaskularisation."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 0.8,
+        "p-harnstoff": 30
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Kontrastmittel."
+    },
+    {
+      "katalog_id": "dia-ekg",
+      "befund": "Unauffällig.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Koronare Herzkrankheit."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Ischialgie",
+      "spricht_dagegen": "Belastungsabhängig mit Pulsdefizit und Strömungsgeräusch."
+    },
+    {
+      "name": "Coxarthrose",
+      "spricht_dagegen": "Vaskulärer Befund erklärt die Beschwerden."
+    },
+    {
+      "name": "Kritische Ischämie",
+      "spricht_dagegen": "Kein Ruheschmerz, keine Wunde."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-revask-bein",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Limitierende Claudicatio trotz konservativer Therapie bei kurzer Beckenstenose: endovaskuläre Therapie (Stent)."
+    },
+    {
+      "katalog_id": "med-clopidogrel-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nach Stent kurzfristig duale Plättchenhemmung."
+    },
+    {
+      "katalog_id": "med-statin",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Fortführen."
+    },
+    {
+      "katalog_id": "allg-gehtraining",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Auch nach Intervention fortführen."
+    },
+    {
+      "katalog_id": "ein-amputation",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Keine Indikation."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Lebensqualität",
+      "warum": "Revaskularisation bei Claudicatio dient der Lebensqualität, nicht dem Beinerhalt."
+    },
+    {
+      "hinweis": "Beckenarterien",
+      "warum": "Kurze Läsionen werden bevorzugt endovaskulär behandelt."
+    }
+  ],
+  "musterloesung": "Eine Patientin mit Rauchstopp und Gehtraining hat weiterhin eine berufslimitierende Claudicatio unter 100 m bei hochgradiger kurzstreckiger Stenose der A. iliaca communis rechts: pAVK Fontaine IIb. Therapie: endovaskuläre Revaskularisation mit Stent, Plättchenhemmung, Statin und Fortsetzung des Gehtrainings.",
+  "merksatz": "Limitierende Claudicatio trotz Training: Revaskularisation für die Lebensqualität.",
+  "quellen": [
+    {
+      "titel": "Mazzolai L et al. 2024 ESC Guidelines for the management of peripheral arterial and aortic diseases. Eur Heart J 2024;45:3538–3700",
+      "herausgeber": "ESC",
+      "jahr": 2024,
+      "url": "https://doi.org/10.1093/eurheartj/ehae179"
+    },
+    {
+      "titel": "S3-Leitlinie Diagnostik, Therapie und Nachsorge der peripheren arteriellen Verschlusskrankheit (AWMF 065-003)",
+      "herausgeber": "DGA",
+      "url": "https://register.awmf.org/de/leitlinien/detail/065-003"
+    }
+  ],
+  "stand": "2026-12"
+}

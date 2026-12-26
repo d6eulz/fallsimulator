@@ -1,0 +1,198 @@
+{
+  "schema": 1,
+  "id": "hypertonie-3",
+  "kurztitel": "Blutdruck 230/130, Kopfschmerzen, Erbrechen und Sehstörungen",
+  "krankheitsname": "Hypertensiver Notfall mit hypertensiver Enzephalopathie",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Innere",
+    "Notfallmedizin",
+    "Intensivmedizin"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 44,
+    "geschlecht": "m",
+    "gewicht_kg": 88,
+    "setting": "Notaufnahme",
+    "vorstellung": "Ein 44-jähriger Mann hat seit gestern starke Kopfschmerzen, erbricht und sieht verschwommen. Seit einer Stunde ist er verwirrt. Er hat seine Blutdrucktabletten vor Monaten abgesetzt.",
+    "leitsymptome": [
+      "Kopfschmerz",
+      "Sehstörung",
+      "Verwirrtheit"
+    ],
+    "vitalwerte": {
+      "RR": "232/134 mmHg",
+      "HF": "96/min",
+      "AF": "18/min",
+      "SpO2": "97 %",
+      "Temp": "36,8 °C",
+      "GCS": "13"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Ramipril und Amlodipin vor 4 Monaten eigenmächtig abgesetzt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Kein Kokain, keine Amphetamine.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Hypertonie seit 10 Jahren."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Verwirrt, keine fokalen Ausfälle, kein Meningismus.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Fundus: Papillenödem, Blutungen und Cotton-wool-Herde.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-ct-schaedel",
+      "befund": "Keine Blutung.",
+      "bewertung": "obligat",
+      "begruendung": "Blutung ausschließen."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Okzipitales vasogenes Ödem beidseits (PRES).",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Posteriores reversibles Enzephalopathie-Syndrom (PRES)."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 2.1,
+        "p-harnstoff": 72
+      },
+      "bewertung": "obligat",
+      "begruendung": "Hypertensive Nephropathie."
+    },
+    {
+      "katalog_id": "lab-urinstatus",
+      "befund": "Eiweiß ++, Erythrozyten +.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Proteinurie, Hämaturie."
+    },
+    {
+      "katalog_id": "lab-troponin",
+      "wert": 28,
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Myokardischämie."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 13.0,
+        "p-leuko": 9.0,
+        "p-thrombo": 180
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Thrombotische Mikroangiopathie."
+    },
+    {
+      "katalog_id": "lab-drogenscreening",
+      "befund": "Negativ.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Sympathomimetika."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Intrazerebrale Blutung",
+      "spricht_dagegen": "CT ohne Blutung."
+    },
+    {
+      "name": "Schlaganfall",
+      "spricht_dagegen": "Keine fokalen Zeichen, PRES im MRT."
+    },
+    {
+      "name": "Hypertensive Dringlichkeit ohne Organschaden",
+      "spricht_dagegen": "Enzephalopathie, Papillenödem und Nierenschaden."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-urapidil",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kontrollierte i.v. Senkung: mittlerer arterieller Druck in der ersten Stunde um höchstens 20–25 %."
+    },
+    {
+      "katalog_id": "allg-intensiv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Arterielle Blutdruckmessung, engmaschige Neurologie."
+    },
+    {
+      "katalog_id": "med-ras-blocker",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nach Stabilisierung orale Therapie wieder aufnehmen."
+    },
+    {
+      "katalog_id": "med-nitro-sl",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Unkontrollierte schnelle Senkung riskiert zerebrale und renale Minderperfusion."
+    },
+    {
+      "katalog_id": "allg-ambulant",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hypertensiver Notfall mit Organschaden muss stationär behandelt werden."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Notfall versus Dringlichkeit",
+      "warum": "Notfall heißt akuter Endorganschaden; ohne Organschaden orale Therapie und langsame Senkung."
+    },
+    {
+      "hinweis": "Nicht zu schnell",
+      "warum": "Autoregulation ist nach oben verschoben; zu rasche Senkung kann Infarkte auslösen."
+    }
+  ],
+  "musterloesung": "Ein Hypertoniker nach Absetzen der Medikation hat Blutdruck 232/134 mmHg mit Kopfschmerz, Erbrechen, Verwirrtheit, Papillenödem, PRES im MRT, Nierenfunktionsverschlechterung und leichter Troponinerhöhung: hypertensiver Notfall mit hypertensiver Enzephalopathie. Therapie: Intensivüberwachung, kontrollierte i.v. Senkung mit Urapidil (höchstens 20–25 % in der ersten Stunde) und später orale Kombinationstherapie.",
+  "merksatz": "Hypertensiver Notfall: Organschaden entscheidet – i.v. senken, aber höchstens 25 % in der ersten Stunde.",
+  "quellen": [
+    {
+      "titel": "Mancia G et al. 2023 ESH Guidelines for the management of arterial hypertension. J Hypertens 2023;41:1874–2071",
+      "herausgeber": "ESH",
+      "jahr": 2023,
+      "url": "https://doi.org/10.1097/HJH.0000000000003480"
+    },
+    {
+      "titel": "McEvoy JW et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. Eur Heart J 2024;45:3912–4018",
+      "herausgeber": "ESC",
+      "jahr": 2024,
+      "url": "https://doi.org/10.1093/eurheartj/ehae178"
+    }
+  ],
+  "stand": "2026-12"
+}

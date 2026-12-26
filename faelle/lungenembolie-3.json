@@ -1,0 +1,201 @@
+{
+  "schema": 1,
+  "id": "lungenembolie-3",
+  "kurztitel": "Nach der Hüft-OP plötzlich Atemnot und Blutdruck 70",
+  "krankheitsname": "Hochrisiko-Lungenembolie mit obstruktivem Schock",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Intensivmedizin",
+    "Innere",
+    "Notfallmedizin"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 66,
+    "geschlecht": "w",
+    "gewicht_kg": 78,
+    "setting": "Unfallchirurgische Station",
+    "vorstellung": "Eine 66-jährige Frau hat zwölf Tage nach einer Hüftprothese beim Aufstehen plötzlich schwerste Atemnot bekommen und ist kurz bewusstlos geworden. Der Blutdruck liegt bei 72/44 mmHg.",
+    "leitsymptome": [
+      "Synkope",
+      "akute Dyspnoe",
+      "Schock"
+    ],
+    "vitalwerte": {
+      "RR": "72/44 mmHg",
+      "HF": "132/min",
+      "AF": "32/min",
+      "SpO2": "84 %",
+      "Temp": "36,8 °C",
+      "GCS": "13"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Thromboseprophylaxe vor drei Tagen bei Entlassung aus dem Krankenhaus beendet.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine Antikoagulation.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Keine Blutungen, keine Hirnerkrankung, Operation vor 12 Tagen.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Gestaute Halsvenen.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-haut",
+      "befund": "Kaltschweißig, zyanotisch.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Seitengleich belüftet.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-echo",
+      "befund": "Massiv dilatierter, hypokinetischer rechter Ventrikel, flottierender Thrombus im rechten Vorhof.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Bei Schock bettseitig: Rechtsherzbelastung reicht als Grundlage für die Reperfusion, wenn CT nicht sofort möglich."
+    },
+    {
+      "katalog_id": "bild-ct-pulmonalis",
+      "befund": "Reitender Embolus der Pulmonalisbifurkation.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Wenn sofort verfügbar und Patientin transportfähig."
+    },
+    {
+      "katalog_id": "lab-troponin",
+      "wert": 210,
+      "bewertung": "sinnvoll",
+      "begruendung": "Myokardschaden."
+    },
+    {
+      "katalog_id": "lab-bga-arteriell",
+      "werte": {
+        "p-ph": 7.26,
+        "p-pco2a": 32,
+        "p-po2a": 52,
+        "p-hco3": 14,
+        "p-be": -11,
+        "p-sao2": 84,
+        "p-laktat": 5.2
+      },
+      "bewertung": "obligat",
+      "begruendung": "Hypoxämie und Laktat."
+    },
+    {
+      "katalog_id": "lab-ddimer",
+      "wert": 12,
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Im Schock ohne Entscheidungswert."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Kardiogener Schock bei Myokardinfarkt",
+      "spricht_dagegen": "Rechtsherzdilatation, Thrombus im Vorhof."
+    },
+    {
+      "name": "Perikardtamponade",
+      "spricht_dagegen": "Kein Perikarderguss."
+    },
+    {
+      "name": "Spannungspneumothorax",
+      "spricht_dagegen": "Seitengleiches Atemgeräusch."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-ufh-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "80 IE/kg Bolus",
+      "begruendung": "Sofort unfraktioniertes Heparin."
+    },
+    {
+      "katalog_id": "med-alteplase-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": "Reperfusion",
+      "dosierung": "100 mg über 2 h bzw. 0,6 mg/kg über 15 min bei Reanimation",
+      "begruendung": "Hochrisiko-Lungenembolie: systemische Thrombolyse; 12 Tage nach großer Operation relative Kontraindikation, bei Lebensgefahr Nutzen überwiegend."
+    },
+    {
+      "katalog_id": "ein-katheter-reperfusion",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Reperfusion",
+      "dosierung": null,
+      "begruendung": "Kathetergestützte Therapie oder chirurgische Embolektomie bei erhöhtem Blutungsrisiko bzw. Lyseversagen."
+    },
+    {
+      "katalog_id": "med-noradrenalin-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kreislaufunterstützung."
+    },
+    {
+      "katalog_id": "med-sauerstoff",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hypoxämie."
+    },
+    {
+      "katalog_id": "med-nacl-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Große Volumenboli überdehnen den rechten Ventrikel; höchstens 500 ml."
+    },
+    {
+      "katalog_id": "ein-intubation",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Narkoseeinleitung kann zum Kreislaufstillstand führen; nur wenn unvermeidbar."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Echo reicht",
+      "warum": "Bei instabilem Patienten genügt die Rechtsherzbelastung im Echo für die Lyseentscheidung."
+    },
+    {
+      "hinweis": "Volumen",
+      "warum": "Vorsichtig: Der rechte Ventrikel ist bereits überlastet."
+    }
+  ],
+  "musterloesung": "Zwölf Tage nach Hüftprothese entwickelt eine Patientin nach Ende der Prophylaxe eine Synkope mit obstruktivem Schock, gestauten Halsvenen und echokardiographisch massiver Rechtsherzbelastung mit Vorhofthrombus; das CT zeigt einen reitenden Embolus: Hochrisiko-Lungenembolie. Therapie: Heparin, systemische Thrombolyse trotz relativer Kontraindikation (alternativ Katheter oder Embolektomie), Noradrenalin und Sauerstoff; keine großen Volumenboli.",
+  "merksatz": "Lungenembolie mit Schock: Echo zeigt den rechten Ventrikel – sofort lysieren.",
+  "quellen": [
+    {
+      "titel": "Konstantinides SV et al. 2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism. Eur Heart J 2020;41:543–603",
+      "herausgeber": "ESC, ERS",
+      "jahr": 2019,
+      "url": "https://doi.org/10.1093/eurheartj/ehz405"
+    }
+  ],
+  "stand": "2026-12"
+}

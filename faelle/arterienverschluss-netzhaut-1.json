@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "id": "arterienverschluss-netzhaut-1",
+  "kurztitel": "Ein Teil des Gesichtsfeldes ist plötzlich weg",
+  "krankheitsname": "Arterienastverschluss der Netzhaut durch Carotisembolie",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Augenheilkunde",
+    "Neurologie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 66,
+    "geschlecht": "m",
+    "gewicht_kg": 84,
+    "setting": "Augenklinik",
+    "vorstellung": "Ein 66-jähriger Mann bemerkt seit dem Morgen einen schmerzlosen Ausfall im oberen Gesichtsfeld des rechten Auges. Die Sehschärfe ist sonst gut.",
+    "leitsymptome": [
+      "akuter Gesichtsfeldausfall"
+    ],
+    "vitalwerte": {
+      "RR": "158/90 mmHg",
+      "HF": "72/min",
+      "AF": "14/min",
+      "SpO2": "97 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Beginn vor 6 Stunden, keine Kopfschmerzen, keine Kauschmerzen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Hypertonie, Raucher, Hypercholesterinämie.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Visus rechts 0,9; Funduskopie: Ödem der unteren Netzhauthälfte, glänzender Embolus in einer Arterienastgabel.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Unauffällig.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-perimetrie",
+      "befund": "Oberer Gesichtsfeldausfall rechts.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Dokumentation des Ausfalls."
+    },
+    {
+      "katalog_id": "dia-duplex-hals",
+      "befund": "Stenose der rechten A. carotis interna 70 % mit ulzerierter Plaque.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Retinaler Arterienverschluss ist ein Schlaganfalläquivalent: Emboliequelle suchen."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Kleiner frischer DWI-Herd rechts parietal.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Begleitende stumme Hirninfarkte."
+    },
+    {
+      "katalog_id": "dia-ekg",
+      "befund": "Sinusrhythmus.",
+      "bewertung": "obligat",
+      "begruendung": "Vorhofflimmern."
+    },
+    {
+      "katalog_id": "lab-bsg",
+      "wert": 12,
+      "bewertung": "sinnvoll",
+      "begruendung": "Riesenzellarteriitis ausschließen."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Riesenzellarteriitis",
+      "spricht_dagegen": "BSG normal, keine Kauschmerzen."
+    },
+    {
+      "name": "Venenastverschluss",
+      "spricht_dagegen": "Netzhautödem ohne Blutungen, Embolus sichtbar."
+    },
+    {
+      "name": "Anteriore ischämische Optikusneuropathie",
+      "spricht_dagegen": "Netzhautödem statt Papillenschwellung."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-stroke-unit",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Wie TIA bzw. Schlaganfall abklären und behandeln."
+    },
+    {
+      "katalog_id": "med-ass-po",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Thrombozytenhemmung."
+    },
+    {
+      "katalog_id": "med-statin",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hochintensiv."
+    },
+    {
+      "katalog_id": "ein-carotis",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Symptomatische Stenose 70 %: Carotis-Endarteriektomie zeitnah."
+    },
+    {
+      "katalog_id": "allg-bulbusmassage",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Konservative Maßnahmen sind ohne belegten Nutzen."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Schlaganfalläquivalent",
+      "warum": "Retinale Ischämie geht mit erhöhtem Schlaganfallrisiko einher."
+    },
+    {
+      "hinweis": "Embolus sichtbar",
+      "warum": "Cholesterinembolus (Hollenhorst-Plaque) weist auf die Carotis."
+    }
+  ],
+  "musterloesung": "Ein vaskulärer Risikopatient hat einen akuten Gesichtsfeldausfall rechts mit Netzhautödem und sichtbarem Embolus: Arterienastverschluss. Die Abklärung zeigt eine symptomatische 70%ige Carotisstenose rechts und einen stummen Hirninfarkt. Therapie: Stroke-Unit-Abklärung, ASS, Statin und zeitnahe Carotis-Endarteriektomie.",
+  "merksatz": "Retinaler Arterienverschluss ist ein Schlaganfall des Auges – wie TIA abklären.",
+  "quellen": [
+    {
+      "titel": "Mac Grory B et al. Management of central retinal artery occlusion: a scientific statement from the American Heart Association. Stroke 2021;52:e282–e294",
+      "herausgeber": "AHA",
+      "jahr": 2021,
+      "url": "https://doi.org/10.1161/STR.0000000000000366"
+    },
+    {
+      "titel": "S3-Leitlinie Diagnostik, Therapie und Nachsorge der extracraniellen Carotisstenose (AWMF 004-028)",
+      "herausgeber": "DGG",
+      "jahr": 2022,
+      "url": "https://register.awmf.org/de/leitlinien/detail/004-028"
+    }
+  ],
+  "stand": "2026-12"
+}

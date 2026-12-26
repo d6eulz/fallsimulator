@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "id": "varikosis-3",
+  "kurztitel": "Krampfaderentzündung am Oberschenkel bis in die Leiste",
+  "krankheitsname": "Aszendierende Varikophlebitis der V. saphena magna mit Thrombuszapfen in die V. femoralis communis",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Angiologie",
+    "Phlebologie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 64,
+    "geschlecht": "m",
+    "gewicht_kg": 92,
+    "setting": "Notaufnahme",
+    "vorstellung": "Ein 64-jähriger Mann hat seit fünf Tagen eine schmerzhafte, gerötete Krampfader an der Innenseite des linken Oberschenkels, die sich bis in die Leiste ausdehnt. Seit heute ist das ganze Bein etwas dicker.",
+    "leitsymptome": [
+      "schmerzhafte Vene Oberschenkel",
+      "Beinschwellung"
+    ],
+    "vitalwerte": {
+      "RR": "142/86 mmHg",
+      "HF": "84/min",
+      "AF": "16/min",
+      "SpO2": "97 %",
+      "Temp": "37,4 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Varikose, vor 6 Monaten Prostatakarzinom diagnostiziert.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Antihormonelle Therapie.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Hat die Rötung mit Quarkwickeln behandelt."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Geröteter Strang vom Knie bis zur Leiste, Oberschenkel leicht geschwollen, Wade weich.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-sono-beinvenen",
+      "befund": "Thrombus der V. saphena magna bis zur Mündung mit flottierendem Zapfen 2 cm in die V. femoralis communis.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Mündungsnahe Ausdehnung und tiefe Venen."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 13.8,
+        "p-leuko": 8.6,
+        "p-thrombo": 260
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Vor Antikoagulation."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 1.0,
+        "p-harnstoff": 36
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Dosierung der Antikoagulation."
+    },
+    {
+      "katalog_id": "bild-ct-pulmonalis",
+      "befund": "Keine Lungenembolie.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne Atemnot oder Thoraxschmerz nicht routinemäßig."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Isolierte oberflächliche Venenthrombose",
+      "spricht_dagegen": "Thrombus reicht in die tiefe Vene."
+    },
+    {
+      "name": "Erysipel",
+      "spricht_dagegen": "Strangförmig, Thrombus nachgewiesen."
+    },
+    {
+      "name": "Lymphödem",
+      "spricht_dagegen": "Akuter Verlauf mit Thrombose."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-apixaban-po",
+      "bewertung": "obligat",
+      "alternativgruppe": "Antikoagulation",
+      "dosierung": null,
+      "begruendung": "Übertritt in die V. femoralis communis: therapeutische Antikoagulation wie bei tiefer Venenthrombose, mindestens 3 Monate (bei aktivem Tumor länger)."
+    },
+    {
+      "katalog_id": "med-enoxaparin-ther-sc",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Antikoagulation",
+      "dosierung": null,
+      "begruendung": "Gleichwertige Alternative, bei Tumorpatienten etabliert."
+    },
+    {
+      "katalog_id": "allg-kompression",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Symptomatisch."
+    },
+    {
+      "katalog_id": "allg-mobilisation",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Keine Bettruhe."
+    },
+    {
+      "katalog_id": "med-fondaparinux",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Prophylaktische Dosis reicht bei Beteiligung des tiefen Systems nicht."
+    },
+    {
+      "katalog_id": "ein-cavafilter",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ohne Kontraindikation gegen Antikoagulation kein Filter."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Krebs als Risikofaktor",
+      "warum": "Aktive Tumorerkrankung erhöht das Thrombose- und Rezidivrisiko."
+    },
+    {
+      "hinweis": "Mündungsnah sonographieren",
+      "warum": "Klinische Ausdehnung unterschätzt oft den Thrombus."
+    }
+  ],
+  "musterloesung": "Ein Patient mit Varikose und aktivem Prostatakarzinom hat eine aufsteigende Varikophlebitis der V. saphena magna, deren Thrombus 2 cm in die V. femoralis communis reicht. Therapie: therapeutische Antikoagulation wie bei tiefer Venenthrombose (DOAK oder niedermolekulares Heparin) für mindestens 3 Monate, Mobilisation und Kompression; keine prophylaktische Dosis, kein Cavafilter.",
+  "merksatz": "Varikophlebitis bis in die tiefe Vene: therapeutisch antikoagulieren wie bei einer Thrombose.",
+  "quellen": [
+    {
+      "titel": "S2k-Leitlinie Diagnostik und Therapie der Venenthrombose und Lungenembolie (AWMF 065-002)",
+      "herausgeber": "DGA",
+      "jahr": 2023,
+      "url": "https://register.awmf.org/de/leitlinien/detail/065-002"
+    }
+  ],
+  "stand": "2026-12"
+}

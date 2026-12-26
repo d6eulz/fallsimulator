@@ -173,7 +173,7 @@
     {
       "katalog_id": "med-antipsychotikum-po",
       "bewertung": "sinnvoll",
-      "alternativgruppe": "Antipsychotikum",
+      "alternativgruppe": null,
       "dosierung": "12,5–25 mg abends",
       "begruendung": "Bei Parkinson-Syndrom ist niedrig dosiertes Quetiapin bei Eigengefährdung vorzuziehen, kurzzeitig."
     },

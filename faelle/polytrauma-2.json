@@ -131,7 +131,7 @@
     {
       "katalog_id": "ein-nadeldekompression",
       "bewertung": "obligat",
-      "alternativgruppe": "Entlastung",
+      "alternativgruppe": null,
       "dosierung": "2. ICR medioklavikulär oder 4.–5. ICR vordere Axillarlinie",
       "begruendung": "Sofortige Entlastung bei Kreislaufinstabilität; alternativ direkt chirurgische Thorakostomie."
     },

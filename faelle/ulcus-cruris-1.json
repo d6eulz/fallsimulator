@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "id": "ulcus-cruris-1",
+  "kurztitel": "Offene Stelle am Innenknöchel, die seit zwei Monaten nicht heilt",
+  "krankheitsname": "Ulcus cruris venosum bei Stammvarikose",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Phlebologie",
+    "Dermatologie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 66,
+    "geschlecht": "w",
+    "gewicht_kg": 84,
+    "setting": "Phlebologische Praxis",
+    "vorstellung": "Eine 66-jährige Frau hat seit zwei Monaten eine nässende, offene Stelle oberhalb des linken Innenknöchels. Das Bein ist abends dick und die Haut dort braun verfärbt.",
+    "leitsymptome": [
+      "chronische Wunde",
+      "Beinschwellung"
+    ],
+    "vitalwerte": {
+      "RR": "134/82 mmHg",
+      "HF": "74/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,7 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Krampfadern seit Jahrzehnten, nie behandelt.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Kein Diabetes, keine Herzkrankheit."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Flaches Ulkus 3 × 2 cm oberhalb des Innenknöchels mit fibrinbelegtem Grund, Hyperpigmentierung, Atrophie blanche, Ödem; Fußpulse tastbar.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-abi",
+      "befund": "ABI 1,0.",
+      "bewertung": "obligat",
+      "begruendung": "Vor Kompressionstherapie arterielle Durchblutung prüfen."
+    },
+    {
+      "katalog_id": "dia-duplex-reflux",
+      "befund": "Stammvarikose der V. saphena magna links mit Reflux bis zum Knöchel, tiefe Venen suffizient.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Venöse Ursache sichern."
+    },
+    {
+      "katalog_id": "lab-hba1c",
+      "wert": 5.6,
+      "bewertung": "sinnvoll",
+      "begruendung": "Diabetes als Heilungsstörung."
+    },
+    {
+      "katalog_id": "lab-wundabstrich",
+      "befund": "Hautflora.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne klinische Infektzeichen keine Routine-Abstriche."
+    },
+    {
+      "katalog_id": "hist-wundbiopsie",
+      "befund": "Nicht durchgeführt.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Erst bei fehlender Heilung trotz Therapie oder atypischem Aspekt."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Arterielles Ulkus",
+      "spricht_dagegen": "ABI normal, typische Lokalisation am Innenknöchel."
+    },
+    {
+      "name": "Diabetisches Ulkus",
+      "spricht_dagegen": "Kein Diabetes, Lokalisation."
+    },
+    {
+      "name": "Pyoderma gangraenosum",
+      "spricht_dagegen": "Kein livider unterminierter Rand."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-kompression",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kompressionstherapie ist die Basis der Ulkusheilung."
+    },
+    {
+      "katalog_id": "allg-wundversorgung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Phasengerechte Wundreinigung und feuchte Wundauflage."
+    },
+    {
+      "katalog_id": "ein-varizen",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Frühe Ausschaltung des Refluxes beschleunigt die Heilung und senkt Rezidive."
+    },
+    {
+      "katalog_id": "allg-mobilisation",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bewegung, Sprunggelenksmobilität."
+    },
+    {
+      "katalog_id": "med-amoxclav-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ohne Infektzeichen keine Antibiotika."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Vor Kompression ABI",
+      "warum": "Bei ABI unter 0,5 ist starke Kompression kontraindiziert."
+    },
+    {
+      "hinweis": "Rezidive",
+      "warum": "Ohne Refluxbehandlung und dauerhafte Kompression häufig."
+    }
+  ],
+  "musterloesung": "Eine Frau mit langjähriger unbehandelter Varikose hat ein Ulkus oberhalb des Innenknöchels mit Hyperpigmentierung und Atrophie blanche; ABI normal, Duplex mit Stammvarikose der V. saphena magna. Therapie: Kompression, phasengerechte Wundtherapie und frühe endovenöse Ausschaltung des Refluxes; keine Antibiotika ohne Infekt.",
+  "merksatz": "Ulcus cruris venosum: Kompression heilt – vorher ABI messen, früh den Reflux beseitigen.",
+  "quellen": [
+    {
+      "titel": "S2k-Leitlinie Diagnostik und Therapie des Ulcus cruris venosum (AWMF 037-009)",
+      "herausgeber": "DGP",
+      "url": "https://register.awmf.org/de/leitlinien/detail/037-009"
+    },
+    {
+      "titel": "De Maeseneer MG et al. European Society for Vascular Surgery (ESVS) 2022 Clinical Practice Guidelines on the Management of Chronic Venous Disease of the Lower Limbs. Eur J Vasc Endovasc Surg 2022;63:184–267",
+      "herausgeber": "ESVS",
+      "jahr": 2022,
+      "url": "https://doi.org/10.1016/j.ejvs.2021.12.024"
+    }
+  ],
+  "stand": "2026-12"
+}

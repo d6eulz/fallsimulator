@@ -1,0 +1,189 @@
+{
+  "schema": 1,
+  "id": "sinusvenenthrombose-2",
+  "kurztitel": "Wöchnerin mit Kopfschmerzen und erstem Krampfanfall",
+  "krankheitsname": "Sinusvenenthrombose im Wochenbett mit Stauungsblutung und Krampfanfall",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Neurologie",
+    "Gynäkologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 31,
+    "geschlecht": "w",
+    "gewicht_kg": 70,
+    "setting": "Notaufnahme",
+    "vorstellung": "Eine 31-jährige Frau hat zehn Tage nach der Geburt ihres zweiten Kindes seit drei Tagen starke Kopfschmerzen. Heute hatte sie einen generalisierten Krampfanfall, danach ist das rechte Bein schwach.",
+    "leitsymptome": [
+      "Kopfschmerz",
+      "Krampfanfall",
+      "Beinparese"
+    ],
+    "vitalwerte": {
+      "RR": "138/84 mmHg",
+      "HF": "92/min",
+      "AF": "16/min",
+      "SpO2": "98 %",
+      "Temp": "37,3 °C",
+      "GCS": "14"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-gyn",
+      "antwort": "Spontangeburt vor 10 Tagen, stillt, keine Präeklampsie.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Kopfschmerz seit 3 Tagen, heute Krampfanfall.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Beinbetonte Parese rechts 4/5, leicht verlangsamt, kein Meningismus.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "bild-mrt-venos",
+      "befund": "Thrombose des Sinus sagittalis superior und kortikaler Venen links, Stauungsblutung parietal links 2 cm.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Diagnose."
+    },
+    {
+      "katalog_id": "bild-ct-schaedel",
+      "befund": "Parietale Blutung links.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Erstbildgebung im Notfall."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 11.6,
+        "p-leuko": 10.4,
+        "p-thrombo": 310
+      },
+      "bewertung": "obligat",
+      "begruendung": "Thrombozyten."
+    },
+    {
+      "katalog_id": "dia-eeg",
+      "befund": "Herdbefund links parietal.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Anfallsbereitschaft."
+    },
+    {
+      "katalog_id": "lab-urinstatus",
+      "befund": "Kein Eiweiß.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Eklampsie ausschließen."
+    },
+    {
+      "katalog_id": "lab-crp",
+      "wert": 8,
+      "bewertung": "sinnvoll",
+      "begruendung": "Infektion."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Postpartale Eklampsie",
+      "spricht_dagegen": "Kein Hypertonus, keine Proteinurie, Sinusthrombose nachgewiesen."
+    },
+    {
+      "name": "Primäre intrazerebrale Blutung",
+      "spricht_dagegen": "Thrombose als Ursache der Stauungsblutung."
+    },
+    {
+      "name": "Reversibles zerebrales Vasokonstriktionssyndrom",
+      "spricht_dagegen": "Thrombose in der MR-Venographie."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-enoxaparin-ther-sc",
+      "bewertung": "obligat",
+      "alternativgruppe": "Akut-Antikoagulation",
+      "dosierung": "1 mg/kg zweimal täglich",
+      "begruendung": "Antikoagulation auch bei Stauungsblutung, da sie die Ursache behandelt."
+    },
+    {
+      "katalog_id": "med-ufh-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Akut-Antikoagulation",
+      "dosierung": null,
+      "begruendung": "Alternative."
+    },
+    {
+      "katalog_id": "med-levetiracetam",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nach Anfall mit Parenchymläsion Antiepileptikum; stillverträglich."
+    },
+    {
+      "katalog_id": "allg-stroke-unit",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Neurologische Überwachung."
+    },
+    {
+      "katalog_id": "allg-angehoerige",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Stillen unter Heparin möglich."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Verzicht auf Antikoagulation wegen der Blutung verschlechtert die Prognose."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Blutung ist keine Kontraindikation",
+      "warum": "Stauungsblutungen bei Sinusthrombose werden antikoaguliert."
+    },
+    {
+      "hinweis": "Wochenbett",
+      "warum": "Zeitraum mit dem höchsten Risiko für Sinusvenenthrombosen."
+    }
+  ],
+  "musterloesung": "Eine Wöchnerin hat Kopfschmerzen, einen Krampfanfall und eine Beinparese rechts. Die Bildgebung zeigt eine Thrombose des Sinus sagittalis superior mit kortikalen Venen und einer parietalen Stauungsblutung. Therapie: Heparin trotz Blutung, Levetiracetam, Überwachung auf der Stroke Unit; Stillen ist unter Heparin möglich.",
+  "merksatz": "Sinusthrombose mit Stauungsblutung: trotzdem heparinisieren – die Blutung ist Folge, nicht Grund zum Aufhören.",
+  "quellen": [
+    {
+      "titel": "Ferro JM et al. European Stroke Organization guideline for the diagnosis and treatment of cerebral venous thrombosis. Eur J Neurol 2017;24:1203–1213",
+      "herausgeber": "ESO",
+      "jahr": 2017,
+      "url": "https://doi.org/10.1111/ene.13381"
+    },
+    {
+      "titel": "S2k-Leitlinie Zerebrale Venen- und Sinusthrombose (AWMF 030-098)",
+      "herausgeber": "DGN",
+      "jahr": 2018,
+      "url": "https://register.awmf.org/de/leitlinien/detail/030-098"
+    }
+  ],
+  "stand": "2026-12"
+}

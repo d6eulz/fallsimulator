@@ -1,0 +1,186 @@
+{
+  "schema": 1,
+  "id": "hypercholesterinaemie-2",
+  "kurztitel": "LDL 280 und Knoten an den Achillessehnen",
+  "krankheitsname": "Heterozygote familiäre Hypercholesterinämie",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Innere",
+    "Lipidologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 38,
+    "geschlecht": "m",
+    "gewicht_kg": 80,
+    "setting": "Lipidambulanz",
+    "vorstellung": "Ein 38-jähriger Mann hat ein LDL-Cholesterin von 280 mg/dl. Sein Vater hatte mit 45 Jahren einen Herzinfarkt. Er hat Verdickungen an den Achillessehnen bemerkt.",
+    "leitsymptome": [
+      "stark erhöhtes LDL",
+      "Sehnenverdickungen"
+    ],
+    "vitalwerte": {
+      "RR": "128/80 mmHg",
+      "HF": "68/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Vater Herzinfarkt mit 45, Onkel mit 50; zwei Kinder (8 und 11 Jahre).",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Nichtraucher, sportlich.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Sehnenxanthome an beiden Achillessehnen.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Arcus lipoides corneae.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-lipide",
+      "werte": {
+        "p-chol": 362,
+        "p-ldl": 280,
+        "p-hdl": 48,
+        "p-tg": 150
+      },
+      "bewertung": "obligat",
+      "begruendung": "LDL über 190 mg/dl beim Erwachsenen ist verdächtig auf FH."
+    },
+    {
+      "katalog_id": "gen-gezielt",
+      "befund": "Pathogene LDLR-Variante.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Sicherung (LDLR, APOB, PCSK9) und Grundlage des Kaskadenscreenings."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 1.8,
+      "bewertung": "obligat",
+      "begruendung": "Sekundäre Ursache ausschließen."
+    },
+    {
+      "katalog_id": "lab-lpa",
+      "wert": 60,
+      "bewertung": "sinnvoll",
+      "begruendung": "Zusätzlicher Risikofaktor."
+    },
+    {
+      "katalog_id": "bild-ct-koronar",
+      "befund": "Kalkscore 85.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Subklinische Atherosklerose (Kalkscore) zur Risikoabschätzung."
+    },
+    {
+      "katalog_id": "lab-ck",
+      "wert": 120,
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausgangswert vor Statin."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Polygene Hypercholesterinämie",
+      "spricht_dagegen": "LDL über 190 mg/dl, Sehnenxanthome, Familienanamnese, Genbefund."
+    },
+    {
+      "name": "Hypothyreose",
+      "spricht_dagegen": "TSH normal."
+    },
+    {
+      "name": "Familiäre kombinierte Hyperlipidämie",
+      "spricht_dagegen": "Triglyzeride normal."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-statin",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hochintensives Statin; Ziel LDL-Senkung um mindestens 50 % und unter 70 mg/dl (bei weiteren Risikofaktoren unter 55 mg/dl)."
+    },
+    {
+      "katalog_id": "med-ezetimib",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kombination ist meist nötig, um das Ziel zu erreichen."
+    },
+    {
+      "katalog_id": "med-pcsk9",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Wenn Statin plus Ezetimib nicht ausreichen."
+    },
+    {
+      "katalog_id": "allg-humangenetik",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kaskadenscreening: Kinder ab dem Kleinkindalter testen, Statin bei Kindern ab etwa 8–10 Jahren."
+    },
+    {
+      "katalog_id": "allg-ernaehrungsberatung",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ergänzend."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Lebenslang hohes LDL führt zu früher KHK."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Dutch Lipid Clinic Network Score",
+      "warum": "Familienanamnese, LDL, Xanthome und Genetik ergeben die Diagnose."
+    },
+    {
+      "hinweis": "Kinder",
+      "warum": "Kinder mit FH profitieren von früher Statintherapie."
+    }
+  ],
+  "musterloesung": "Ein 38-Jähriger mit LDL 280 mg/dl, Sehnenxanthomen, Arcus lipoides und früher KHK in der Familie hat eine pathogene LDLR-Variante: heterozygote familiäre Hypercholesterinämie. Therapie: hochintensives Statin plus Ezetimib, bei Bedarf PCSK9-Hemmer, und Kaskadenscreening der Kinder.",
+  "merksatz": "LDL über 190 mg/dl mit Xanthomen: familiäre Hypercholesterinämie – kombiniert senken und die Familie testen.",
+  "quellen": [
+    {
+      "titel": "Mach F et al. 2019 ESC/EAS Guidelines for the management of dyslipidaemias. Eur Heart J 2020;41:111–188",
+      "herausgeber": "ESC, EAS",
+      "jahr": 2019,
+      "url": "https://doi.org/10.1093/eurheartj/ehz455"
+    }
+  ],
+  "stand": "2026-12"
+}

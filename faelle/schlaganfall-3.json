@@ -1,0 +1,185 @@
+{
+  "schema": 1,
+  "id": "schlaganfall-3",
+  "kurztitel": "Unter Blutverdünner plötzlich halbseitig gelähmt und sprachlos",
+  "krankheitsname": "Akuter Mediahauptstammverschluss unter Apixaban",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Neurologie",
+    "Neuroradiologie",
+    "Notfallmedizin"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 79,
+    "geschlecht": "m",
+    "gewicht_kg": 80,
+    "setting": "Notaufnahme",
+    "vorstellung": "Ein 79-jähriger Mann ist vor 2 Stunden plötzlich nicht mehr in der Lage, zu sprechen und den rechten Arm zu bewegen. Er nimmt Apixaban wegen Vorhofflimmern, letzte Einnahme heute Morgen vor 5 Stunden.",
+    "leitsymptome": [
+      "Aphasie",
+      "Hemiplegie rechts",
+      "Blickwendung"
+    ],
+    "vitalwerte": {
+      "RR": "168/88 mmHg",
+      "HF": "88/min, unregelmäßig",
+      "AF": "16/min",
+      "SpO2": "95 %",
+      "Temp": "36,7 °C",
+      "GCS": "12"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Apixaban 5 mg zweimal täglich, letzte Einnahme vor 5 Stunden.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Symptombeginn beobachtet vor 2 Stunden.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Vorhofflimmern, Hypertonie."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Globale Aphasie, Hemiplegie rechts, Blickwendung nach links, Hemianopsie rechts.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-herz",
+      "befund": "Absolute Arrhythmie.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "test-nihss",
+      "befund": "NIHSS 19.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Schweregrad."
+    },
+    {
+      "katalog_id": "bild-ct-schaedel",
+      "befund": "Keine Blutung, ASPECTS 8.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Blutung ausschließen."
+    },
+    {
+      "katalog_id": "bild-cta-hirn",
+      "befund": "Verschluss der linken A. cerebri media im M1-Segment, gute Kollateralen.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Großgefäßverschluss nachweisen."
+    },
+    {
+      "katalog_id": "lab-gerinnung",
+      "werte": {
+        "p-quick": 78,
+        "p-inr": 1.2,
+        "p-aptt": 34
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Gerinnung."
+    },
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 126,
+      "bewertung": "obligat",
+      "begruendung": "Mimic ausschließen."
+    },
+    {
+      "katalog_id": "lab-niere",
+      "werte": {
+        "p-krea": 1.1,
+        "p-harnstoff": 40
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Kontrastmittel und Apixaban-Elimination."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Intrazerebrale Blutung unter Antikoagulation",
+      "spricht_dagegen": "CT ohne Blutung."
+    },
+    {
+      "name": "Postiktale Parese",
+      "spricht_dagegen": "Gefäßverschluss nachgewiesen."
+    },
+    {
+      "name": "Basilarisverschluss",
+      "spricht_dagegen": "Hemisphärensyndrom mit Mediaverschluss."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-thrombektomie-hirn",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Großgefäßverschluss im vorderen Kreislauf: mechanische Thrombektomie so schnell wie möglich, auch unter Antikoagulation."
+    },
+    {
+      "katalog_id": "allg-stroke-unit",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Anschließend Stroke Unit bzw. Intensivstation."
+    },
+    {
+      "katalog_id": "med-urapidil",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Blutdruckmanagement nach Thrombektomie."
+    },
+    {
+      "katalog_id": "med-alteplase-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Einnahme eines DOAK innerhalb der letzten 48 Stunden ohne spezifische Spiegelmessung ist eine Kontraindikation für die Lyse."
+    },
+    {
+      "katalog_id": "med-ppsb",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Antagonisierung ist für die Thrombektomie nicht nötig."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Thrombektomie unter DOAK",
+      "warum": "Antikoagulation ist keine Kontraindikation für die Thrombektomie."
+    },
+    {
+      "hinweis": "Zeitfenster",
+      "warum": "Bis 6 Stunden regelhaft, bis 24 Stunden nach Bildgebungsauswahl."
+    }
+  ],
+  "musterloesung": "Ein 79-Jähriger unter Apixaban (letzte Einnahme vor 5 Stunden) hat seit 2 Stunden eine globale Aphasie, Hemiplegie rechts und Blickwendung (NIHSS 19). CT ohne Blutung, CTA mit M1-Verschluss links. Therapie: sofortige mechanische Thrombektomie ohne Lyse (DOAK-Einnahme ist Kontraindikation für Alteplase), danach Stroke Unit und Blutdruckmanagement.",
+  "merksatz": "Großgefäßverschluss: Thrombektomie – auch unter DOAK, wenn Lyse verboten ist.",
+  "quellen": [
+    {
+      "titel": "S2e-Leitlinie Akuttherapie des ischämischen Schlaganfalls (AWMF 030-046)",
+      "herausgeber": "DGN",
+      "jahr": 2022,
+      "url": "https://register.awmf.org/de/leitlinien/detail/030-046"
+    }
+  ],
+  "stand": "2026-12"
+}

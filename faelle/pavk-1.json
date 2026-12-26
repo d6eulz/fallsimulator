@@ -1,0 +1,188 @@
+{
+  "schema": 1,
+  "id": "pavk-1",
+  "kurztitel": "Nach 300 Metern Wadenschmerzen, nach dem Stehenbleiben ist es weg",
+  "krankheitsname": "pAVK mit Claudicatio intermittens (Fontaine IIa)",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Angiologie",
+    "Allgemeinmedizin"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 66,
+    "geschlecht": "m",
+    "gewicht_kg": 84,
+    "setting": "Angiologische Ambulanz",
+    "vorstellung": "Ein 66-jähriger Raucher bekommt beim Gehen nach etwa 300 Metern Schmerzen in der linken Wade. Wenn er stehen bleibt, ist der Schmerz nach einer Minute weg.",
+    "leitsymptome": [
+      "belastungsabhängiger Wadenschmerz"
+    ],
+    "vitalwerte": {
+      "RR": "152/88 mmHg",
+      "HF": "76/min",
+      "AF": "14/min",
+      "SpO2": "97 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Raucht seit 45 Jahren 20 Zigaretten täglich.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Hypertonie, Hypercholesterinämie.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Amlodipin.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Fußpulse links nicht tastbar, Kniekehlenpuls schwach, Haut intakt.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-abi",
+      "befund": "ABI links 0,68, rechts 0,94.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "ABI unter 0,9 sichert die pAVK."
+    },
+    {
+      "katalog_id": "bild-duplex-arterien",
+      "befund": "Kurzstreckiger Verschluss der A. femoralis superficialis links mit guter Kollateralisierung.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Lokalisation."
+    },
+    {
+      "katalog_id": "lab-lipide",
+      "werte": {
+        "p-chol": 246,
+        "p-ldl": 164,
+        "p-hdl": 40,
+        "p-tg": 210
+      },
+      "bewertung": "obligat",
+      "begruendung": "LDL."
+    },
+    {
+      "katalog_id": "lab-hba1c",
+      "wert": 6.0,
+      "bewertung": "sinnvoll",
+      "begruendung": "Diabetes."
+    },
+    {
+      "katalog_id": "dia-laufband",
+      "befund": "Schmerzfreie Gehstrecke 280 m.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Objektive Gehstrecke."
+    },
+    {
+      "katalog_id": "bild-cta-bein",
+      "befund": "Verschluss der A. femoralis superficialis.",
+      "auffaellig": true,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne geplante Revaskularisation nicht nötig."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Spinalkanalstenose",
+      "spricht_dagegen": "Besserung im Stehen ohne Vornüberbeugen, fehlende Pulse."
+    },
+    {
+      "name": "Venöse Claudicatio",
+      "spricht_dagegen": "Pulsstatus und ABI."
+    },
+    {
+      "name": "Arthrose",
+      "spricht_dagegen": "Belastungsabhängiger Muskelschmerz mit Pulsdefizit."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-gehtraining",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Strukturiertes Gehtraining verlängert die Gehstrecke deutlich."
+    },
+    {
+      "katalog_id": "allg-rauchstopp",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Wichtigste Maßnahme gegen Progression."
+    },
+    {
+      "katalog_id": "med-statin",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hochintensiv, LDL unter 55 mg/dl."
+    },
+    {
+      "katalog_id": "med-clopidogrel-po",
+      "bewertung": "obligat",
+      "alternativgruppe": "Plättchenhemmung",
+      "dosierung": null,
+      "begruendung": "Thrombozytenhemmung bei symptomatischer pAVK."
+    },
+    {
+      "katalog_id": "med-ass-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Plättchenhemmung",
+      "dosierung": null,
+      "begruendung": "Gleichwertige Alternative."
+    },
+    {
+      "katalog_id": "ein-revask-bein",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei 300 m Gehstrecke zunächst konservativ."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "ABI über 1,3",
+      "warum": "Mediasklerose (Diabetes, Niereninsuffizienz) verfälscht den ABI; dann Zehendruck."
+    },
+    {
+      "hinweis": "Gesamtrisiko",
+      "warum": "pAVK-Patienten haben ein hohes Herzinfarkt- und Schlaganfallrisiko."
+    }
+  ],
+  "musterloesung": "Ein Raucher hat eine Claudicatio nach 300 m mit fehlenden Fußpulsen links, ABI 0,68 und kurzem Verschluss der A. femoralis superficialis: pAVK Fontaine IIa. Therapie: strukturiertes Gehtraining, Rauchstopp, hochintensives Statin und Thrombozytenhemmung; keine Revaskularisation.",
+  "merksatz": "Claudicatio: Gehtraining, Rauchstopp, Statin, Plättchenhemmer – erst dann über Revaskularisation reden.",
+  "quellen": [
+    {
+      "titel": "Mazzolai L et al. 2024 ESC Guidelines for the management of peripheral arterial and aortic diseases. Eur Heart J 2024;45:3538–3700",
+      "herausgeber": "ESC",
+      "jahr": 2024,
+      "url": "https://doi.org/10.1093/eurheartj/ehae179"
+    },
+    {
+      "titel": "S3-Leitlinie Diagnostik, Therapie und Nachsorge der peripheren arteriellen Verschlusskrankheit (AWMF 065-003)",
+      "herausgeber": "DGA",
+      "url": "https://register.awmf.org/de/leitlinien/detail/065-003"
+    }
+  ],
+  "stand": "2026-12"
+}

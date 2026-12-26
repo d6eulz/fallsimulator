@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "id": "hypercholesterinaemie-3",
+  "kurztitel": "Nach Herzinfarkt LDL trotz maximalem Statin zu hoch",
+  "krankheitsname": "Hypercholesterinämie mit sehr hohem Risiko nach Myokardinfarkt, Statintherapie unzureichend, erhöhtes Lp(a)",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Kardiologie",
+    "Lipidologie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 54,
+    "geschlecht": "w",
+    "gewicht_kg": 66,
+    "setting": "Kardiologische Ambulanz",
+    "vorstellung": "Eine 54-jährige Frau hatte vor vier Monaten einen Herzinfarkt. Unter Atorvastatin 80 mg liegt das LDL bei 98 mg/dl. Sie klagt über Muskelschmerzen und möchte das Statin am liebsten absetzen.",
+    "leitsymptome": [
+      "LDL nicht im Ziel",
+      "Muskelschmerzen"
+    ],
+    "vitalwerte": {
+      "RR": "126/76 mmHg",
+      "HF": "64/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Atorvastatin 80 mg, ASS, Ticagrelor, Bisoprolol, Ramipril.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Muskelschmerzen in den Oberschenkeln, keine Schwäche, kein dunkler Urin.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Mutter mit 58 Herzinfarkt.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Keine Muskelschwäche, keine Druckdolenz.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-lipide",
+      "werte": {
+        "p-chol": 172,
+        "p-ldl": 98,
+        "p-hdl": 50,
+        "p-tg": 120
+      },
+      "bewertung": "obligat",
+      "begruendung": "LDL-Ziel nach Infarkt unter 55 mg/dl und Senkung um mindestens 50 %."
+    },
+    {
+      "katalog_id": "lab-lpa",
+      "wert": 210,
+      "bewertung": "obligat",
+      "begruendung": "Erklärt das Residualrisiko."
+    },
+    {
+      "katalog_id": "lab-ck",
+      "wert": 180,
+      "bewertung": "obligat",
+      "begruendung": "Statin-assoziierte Muskelsymptome einordnen."
+    },
+    {
+      "katalog_id": "lab-tsh",
+      "wert": 2.1,
+      "bewertung": "sinnvoll",
+      "begruendung": "Hypothyreose verstärkt Muskelsymptome."
+    },
+    {
+      "katalog_id": "lab-knochen",
+      "werte": {
+        "p-phosphat": 1.1,
+        "p-ap": 70,
+        "p-25ohd": 28
+      },
+      "bewertung": "ueberfluessig",
+      "begruendung": "Ohne Hinweise auf Osteomalazie keine Routine."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Statin-Myopathie mit Rhabdomyolyse",
+      "spricht_dagegen": "CK kaum erhöht, keine Schwäche."
+    },
+    {
+      "name": "Hypothyreose",
+      "spricht_dagegen": "TSH normal."
+    },
+    {
+      "name": "Polymyalgia rheumatica",
+      "spricht_dagegen": "Keine Schulterbeteiligung, kein Entzündungsnachweis."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-ezetimib",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Zusätzlich zum Statin als nächster Schritt."
+    },
+    {
+      "katalog_id": "med-pcsk9",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei weiterhin verfehltem Ziel bzw. Statinintoleranz PCSK9-Hemmer; senken auch Lp(a) moderat."
+    },
+    {
+      "katalog_id": "med-statin",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Statin möglichst beibehalten, ggf. Präparatwechsel oder Dosisreduktion bei Beschwerden."
+    },
+    {
+      "katalog_id": "allg-lebensstil",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kardiologische Rehabilitation."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Statin ersatzlos abzusetzen, erhöht das Reinfarktrisiko deutlich."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Lp(a)",
+      "warum": "Genetisch bestimmt, durch Lebensstil kaum beeinflussbar; erhöht das Risiko unabhängig vom LDL."
+    },
+    {
+      "hinweis": "Nocebo",
+      "warum": "Ein großer Teil statinassoziierter Muskelsymptome ist nicht statinbedingt; Rechallenge erwägen."
+    }
+  ],
+  "musterloesung": "Vier Monate nach Myokardinfarkt hat eine Patientin unter Atorvastatin 80 mg ein LDL von 98 mg/dl, ein stark erhöhtes Lp(a) und Muskelschmerzen ohne relevante CK-Erhöhung. Vorgehen: Statin möglichst beibehalten, Ezetimib ergänzen, bei weiter verfehltem Ziel (unter 55 mg/dl) PCSK9-Hemmer und Rehabilitation; kein ersatzloses Absetzen des Statins.",
+  "merksatz": "Nach Infarkt LDL unter 55 mg/dl: Statin, dann Ezetimib, dann PCSK9-Hemmer – und Lp(a) einmal messen.",
+  "quellen": [
+    {
+      "titel": "Mach F et al. 2019 ESC/EAS Guidelines for the management of dyslipidaemias. Eur Heart J 2020;41:111–188",
+      "herausgeber": "ESC, EAS",
+      "jahr": 2019,
+      "url": "https://doi.org/10.1093/eurheartj/ehz455"
+    }
+  ],
+  "stand": "2026-12"
+}

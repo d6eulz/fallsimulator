@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "id": "lungenembolie-1",
+  "kurztitel": "Nach Langstreckenflug Wadenschmerz und Atemnot beim Treppensteigen",
+  "krankheitsname": "Lungenembolie mit niedrigem Risiko (sPESI 0)",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Innere",
+    "Angiologie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 41,
+    "geschlecht": "m",
+    "gewicht_kg": 82,
+    "setting": "Notaufnahme",
+    "vorstellung": "Ein 41-jähriger Mann ist vor fünf Tagen von einem 12-Stunden-Flug zurückgekommen. Seitdem schmerzt die rechte Wade, seit gestern ist er beim Treppensteigen kurzatmig.",
+    "leitsymptome": [
+      "Belastungsdyspnoe",
+      "Wadenschmerz"
+    ],
+    "vitalwerte": {
+      "RR": "134/82 mmHg",
+      "HF": "92/min",
+      "AF": "18/min",
+      "SpO2": "96 %",
+      "Temp": "37,1 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-reise",
+      "antwort": "Langstreckenflug ohne Bewegung vor 5 Tagen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Keine Tumorerkrankung, keine Thrombosen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Rechte Wade geschwollen, druckschmerzhaft.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Unauffällig.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-ddimer",
+      "wert": 3.8,
+      "bewertung": "sinnvoll",
+      "begruendung": "Bei hoher klinischer Wahrscheinlichkeit nicht nötig, sonst zum Ausschluss."
+    },
+    {
+      "katalog_id": "bild-ct-pulmonalis",
+      "befund": "Segmentale Embolien rechts, RV/LV-Quotient unter 1.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Nachweis."
+    },
+    {
+      "katalog_id": "bild-sono-beinvenen",
+      "befund": "Thrombose der V. poplitea rechts.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Thrombosequelle."
+    },
+    {
+      "katalog_id": "lab-troponin",
+      "wert": 8,
+      "bewertung": "sinnvoll",
+      "begruendung": "Risikostratifizierung."
+    },
+    {
+      "katalog_id": "dia-echo",
+      "befund": "Normale RV-Funktion.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei sPESI 0 ohne Rechtsherzbelastung im CT nicht nötig."
+    },
+    {
+      "katalog_id": "lab-thrombophilie",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei provozierter Thrombose ohne Konsequenz."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Pneumonie",
+      "spricht_dagegen": "Kein Fieber, keine Infiltrate."
+    },
+    {
+      "name": "Muskelzerrung",
+      "spricht_dagegen": "Thrombose nachgewiesen."
+    },
+    {
+      "name": "Akutes Koronarsyndrom",
+      "spricht_dagegen": "Troponin normal, Embolien nachgewiesen."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-apixaban-po",
+      "bewertung": "obligat",
+      "alternativgruppe": "Antikoagulation",
+      "dosierung": "10 mg zweimal täglich für 7 Tage, dann 5 mg zweimal täglich",
+      "begruendung": "DOAK als Standard bei niedrigem Risiko."
+    },
+    {
+      "katalog_id": "med-rivaroxaban-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Antikoagulation",
+      "dosierung": null,
+      "begruendung": "Gleichwertige Alternative."
+    },
+    {
+      "katalog_id": "allg-ambulant",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei sPESI 0 frühe Entlassung bzw. ambulante Therapie möglich."
+    },
+    {
+      "katalog_id": "allg-mobilisation",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Keine Bettruhe nötig."
+    },
+    {
+      "katalog_id": "med-alteplase-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Keine Lyse bei niedrigem Risiko."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Dauer",
+      "warum": "Bei provozierter Lungenembolie mindestens 3 Monate Antikoagulation."
+    },
+    {
+      "hinweis": "Risikostratifizierung",
+      "warum": "Schock, sPESI, Rechtsherzbelastung und Troponin bestimmen den Behandlungsort."
+    }
+  ],
+  "musterloesung": "Ein Mann hat nach einem Langstreckenflug eine Poplitealvenenthrombose und segmentale Lungenembolien ohne Rechtsherzbelastung, Troponin normal, sPESI 0: Lungenembolie mit niedrigem Risiko. Therapie: Apixaban (oder Rivaroxaban) für mindestens 3 Monate, frühe Entlassung bzw. ambulante Behandlung, keine Bettruhe, keine Lyse.",
+  "merksatz": "Niedrigrisiko-Lungenembolie: DOAK und nach Hause – keine Bettruhe, keine Lyse.",
+  "quellen": [
+    {
+      "titel": "Konstantinides SV et al. 2019 ESC Guidelines for the diagnosis and management of acute pulmonary embolism. Eur Heart J 2020;41:543–603",
+      "herausgeber": "ESC, ERS",
+      "jahr": 2019,
+      "url": "https://doi.org/10.1093/eurheartj/ehz405"
+    },
+    {
+      "titel": "S2k-Leitlinie Diagnostik und Therapie der Venenthrombose und Lungenembolie (AWMF 065-002)",
+      "herausgeber": "DGA",
+      "jahr": 2023,
+      "url": "https://register.awmf.org/de/leitlinien/detail/065-002"
+    }
+  ],
+  "stand": "2026-12"
+}

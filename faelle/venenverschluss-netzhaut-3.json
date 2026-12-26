@@ -1,0 +1,153 @@
+{
+  "schema": 1,
+  "id": "venenverschluss-netzhaut-3",
+  "kurztitel": "Rotes, schmerzendes Auge drei Monate nach Venenverschluss",
+  "krankheitsname": "Neovaskularisationsglaukom nach ischämischem Zentralvenenverschluss",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Augenheilkunde"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 74,
+    "geschlecht": "m",
+    "gewicht_kg": 80,
+    "setting": "Augenklinik",
+    "vorstellung": "Ein 74-jähriger Mann hatte vor drei Monaten einen Zentralvenenverschluss rechts und hat die Kontrollen nicht wahrgenommen. Jetzt ist das rechte Auge rot, schmerzt stark und er hat Kopfschmerzen und Übelkeit.",
+    "leitsymptome": [
+      "Augenschmerz",
+      "rotes Auge",
+      "Übelkeit"
+    ],
+    "vitalwerte": {
+      "RR": "164/94 mmHg",
+      "HF": "82/min",
+      "AF": "14/min",
+      "SpO2": "97 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Zentralvenenverschluss rechts vor 3 Monaten, Hypertonie, Diabetes.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Metformin, Ramipril.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Rechts Visus Handbewegungen, Bindehaut injiziert, Hornhaut ödematös, Gefäßneubildungen auf der Iris (Rubeosis iridis), Augendruck 52 mmHg.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-augenkonsil",
+      "befund": "Rubeosis iridis, Neovaskularisationen im Kammerwinkel, Augendruck 52 mmHg.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Rubeosis und Kammerwinkel (Gonioskopie)."
+    },
+    {
+      "katalog_id": "dia-fluoreszenzangio",
+      "befund": "Ausgedehnte kapilläre Nichtperfusion.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Ausmaß der Ischämie."
+    },
+    {
+      "katalog_id": "lab-hba1c",
+      "wert": 7.6,
+      "bewertung": "sinnvoll",
+      "begruendung": "Diabetes als zusätzlicher Faktor."
+    },
+    {
+      "katalog_id": "bild-ct-schaedel",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Kopfschmerz durch Augendruck erklärt."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Akutes Winkelblockglaukom",
+      "spricht_dagegen": "Rubeosis iridis nach Venenverschluss."
+    },
+    {
+      "name": "Uveitis",
+      "spricht_dagegen": "Neovaskularisationen statt Entzündungszellen."
+    },
+    {
+      "name": "Migräne",
+      "spricht_dagegen": "Hoher Augendruck."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-antivegf",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Anti-VEGF bringt Neovaskularisationen rasch zur Rückbildung."
+    },
+    {
+      "katalog_id": "ein-laserkoagulation",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Panretinale Laserkoagulation beseitigt den ischämischen Stimulus."
+    },
+    {
+      "katalog_id": "allg-nachsorge",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Drucksenkende Tropfen und systemisch (Acetazolamid); bei Versagen Glaukomchirurgie."
+    },
+    {
+      "katalog_id": "med-ondansetron-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Übelkeit."
+    },
+    {
+      "katalog_id": "allg-bulbusmassage",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kein Nutzen."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Prävention",
+      "warum": "Nach ischämischem Venenverschluss engmaschige Kontrollen; Rubeosis früh lasern."
+    },
+    {
+      "hinweis": "Prognose",
+      "warum": "Visusprognose beim Neovaskularisationsglaukom schlecht."
+    }
+  ],
+  "musterloesung": "Drei Monate nach einem ischämischen Zentralvenenverschluss ohne Kontrollen hat ein Patient ein rotes, schmerzendes Auge mit Rubeosis iridis, Kammerwinkelneovaskularisationen und Augendruck 52 mmHg: Neovaskularisationsglaukom. Therapie: Anti-VEGF, panretinale Laserkoagulation und Drucksenkung, bei Versagen Glaukomchirurgie.",
+  "merksatz": "Rotes, schmerzhaftes Auge nach Venenverschluss: Neovaskularisationsglaukom – Anti-VEGF, Laser, Drucksenkung.",
+  "quellen": [
+    {
+      "titel": "Schmidt-Erfurth U et al. Guidelines for the management of retinal vein occlusion by the European Society of Retina Specialists (EURETINA). Ophthalmologica 2019;242:123–162",
+      "herausgeber": "EURETINA",
+      "jahr": 2019,
+      "url": "https://doi.org/10.1159/000502041"
+    }
+  ],
+  "stand": "2026-12"
+}

@@ -145,7 +145,7 @@
     {
       "katalog_id": "ein-spondylodese",
       "bewertung": "obligat",
-      "alternativgruppe": "Dens",
+      "alternativgruppe": null,
       "dosierung": null,
       "begruendung": "Dislozierte Typ-II-Frakturen heilen konservativ oft nicht (Pseudarthrose); bei operationsfähigen Älteren wird stabilisiert, z. B. dorsale Fusion C1/C2."
     },

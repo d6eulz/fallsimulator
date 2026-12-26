@@ -1,0 +1,176 @@
+{
+  "schema": 1,
+  "id": "atherosklerose-1",
+  "kurztitel": "Gesunder Mittfünfziger möchte wissen, wie hoch sein Herzinfarktrisiko ist",
+  "krankheitsname": "Subklinische Atherosklerose mit hohem kardiovaskulärem Risiko",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Allgemeinmedizin",
+    "Kardiologie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 56,
+    "geschlecht": "m",
+    "gewicht_kg": 90,
+    "setting": "Hausarztpraxis",
+    "vorstellung": "Ein 56-jähriger Mann ohne Beschwerden möchte sein Herzinfarktrisiko wissen. Er raucht, hat einen leicht erhöhten Blutdruck und sein Bruder hatte mit 52 einen Herzinfarkt.",
+    "leitsymptome": [
+      "kardiovaskuläres Risiko"
+    ],
+    "vitalwerte": {
+      "RR": "146/88 mmHg",
+      "HF": "74/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Bruder Herzinfarkt mit 52 Jahren.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Raucht 15 Zigaretten täglich, Bürotätigkeit.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "BMI 29, Bauchumfang 104 cm.",
+      "auffaellig": true
+    },
+    {
+      "katalog_id": "ku-herz",
+      "befund": "Unauffällig.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "lab-lipide",
+      "werte": {
+        "p-chol": 238,
+        "p-ldl": 158,
+        "p-hdl": 42,
+        "p-tg": 180
+      },
+      "bewertung": "obligat",
+      "begruendung": "Grundlage der Risikoberechnung (SCORE2)."
+    },
+    {
+      "katalog_id": "lab-hba1c",
+      "wert": 5.8,
+      "bewertung": "obligat",
+      "begruendung": "Diabetes."
+    },
+    {
+      "katalog_id": "lab-lpa",
+      "wert": 150,
+      "bewertung": "sinnvoll",
+      "begruendung": "Einmal im Leben bestimmen, besonders bei familiärer Belastung."
+    },
+    {
+      "katalog_id": "dia-duplex-hals",
+      "befund": "Nicht stenosierende Plaques in beiden Carotisbifurkationen.",
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Plaques reklassifizieren das Risiko nach oben."
+    },
+    {
+      "katalog_id": "lab-egfr",
+      "wert": 86,
+      "bewertung": "sinnvoll",
+      "begruendung": "Niereninsuffizienz als Risikofaktor."
+    },
+    {
+      "katalog_id": "dia-koronarangio",
+      "befund": "Nicht durchgeführt.",
+      "bewertung": "kontraindiziert",
+      "begruendung": "Ohne Symptome oder Ischämienachweis keine invasive Diagnostik."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Familiäre Hypercholesterinämie",
+      "spricht_dagegen": "LDL unter 190 mg/dl, keine Xanthome."
+    },
+    {
+      "name": "Stabile KHK",
+      "spricht_dagegen": "Keine Angina."
+    },
+    {
+      "name": "Niedriges Risiko",
+      "spricht_dagegen": "Rauchen, Familienanamnese, Lp(a) und Plaques."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-rauchstopp",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Wirksamste Einzelmaßnahme."
+    },
+    {
+      "katalog_id": "med-statin",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hohes Risiko mit Plaques und erhöhtem Lp(a): Statin mit LDL-Ziel unter 70 mg/dl."
+    },
+    {
+      "katalog_id": "allg-lebensstil",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ernährung, Bewegung, Gewicht."
+    },
+    {
+      "katalog_id": "med-ras-blocker",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Blutdruck senken, wenn Lebensstil nicht ausreicht."
+    },
+    {
+      "katalog_id": "med-ass-po",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "ASS in der Primärprävention ohne manifeste Erkrankung nicht routinemäßig."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Risikomodifikatoren",
+      "warum": "Familienanamnese, Lp(a), Plaques und Kalkscore können die Behandlungsentscheidung verschieben."
+    },
+    {
+      "hinweis": "ASS",
+      "warum": "In der Primärprävention überwiegt meist das Blutungsrisiko."
+    }
+  ],
+  "musterloesung": "Ein beschwerdefreier Raucher mit grenzwertiger Hypertonie, LDL 158 mg/dl, früher KHK in der Familie, erhöhtem Lp(a) und Carotisplaques hat eine subklinische Atherosklerose mit hohem kardiovaskulärem Risiko. Vorgehen: Rauchstopp, Lebensstil, Statin mit LDL-Ziel unter 70 mg/dl und Blutdrucksenkung; kein ASS, keine Herzkatheteruntersuchung.",
+  "merksatz": "Primärprävention: Risiko berechnen, Plaques und Lp(a) einbeziehen – Statin ja, ASS meist nein.",
+  "quellen": [
+    {
+      "titel": "Visseren FLJ et al. 2021 ESC Guidelines on cardiovascular disease prevention in clinical practice. Eur Heart J 2021;42:3227–3337",
+      "herausgeber": "ESC",
+      "jahr": 2021,
+      "url": "https://doi.org/10.1093/eurheartj/ehab484"
+    }
+  ],
+  "stand": "2026-12"
+}

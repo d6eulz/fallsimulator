@@ -1,0 +1,175 @@
+{
+  "schema": 1,
+  "id": "arterienverschluss-netzhaut-2",
+  "kurztitel": "Plötzlich auf einem Auge fast blind, ohne Schmerzen",
+  "krankheitsname": "Zentralarterienverschluss der Netzhaut (akut, im Zeitfenster)",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Augenheilkunde",
+    "Neurologie",
+    "Notfallmedizin"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 71,
+    "geschlecht": "w",
+    "gewicht_kg": 70,
+    "setting": "Notaufnahme",
+    "vorstellung": "Eine 71-jährige Frau sieht seit zwei Stunden auf dem linken Auge fast nichts mehr. Es tut nicht weh. Vorher war das Sehen normal.",
+    "leitsymptome": [
+      "akuter schmerzloser Visusverlust"
+    ],
+    "vitalwerte": {
+      "RR": "164/88 mmHg",
+      "HF": "84/min, unregelmäßig",
+      "AF": "14/min",
+      "SpO2": "97 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Beginn vor 2 Stunden, keine Kopf- oder Kauschmerzen, keine Polymyalgie.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Hypertonie, Palpitationen.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine Antikoagulation.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Visus links Handbewegungen, relativer afferenter Pupillendefekt links, Fundus: blasse, ödematöse Netzhaut mit kirschrotem Fleck, segmentierte Blutsäule.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-herz",
+      "befund": "Absolute Arrhythmie.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-augenkonsil",
+      "befund": "Zentralarterienverschluss links mit kirschrotem Fleck.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Diagnose."
+    },
+    {
+      "katalog_id": "dia-ekg",
+      "befund": "Vorhofflimmern.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Vorhofflimmern als Emboliequelle."
+    },
+    {
+      "katalog_id": "lab-bsg",
+      "wert": 14,
+      "bewertung": "obligat",
+      "begruendung": "Riesenzellarteriitis vor einer Lyse ausschließen."
+    },
+    {
+      "katalog_id": "lab-crp",
+      "wert": 3,
+      "bewertung": "obligat",
+      "begruendung": "Arteriitis."
+    },
+    {
+      "katalog_id": "bild-ct-schaedel",
+      "befund": "Keine Blutung.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Vor möglicher Lyse Blutung ausschließen."
+    },
+    {
+      "katalog_id": "dia-duplex-hals",
+      "befund": "Keine relevante Stenose.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Weitere Emboliequelle."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Riesenzellarteriitis",
+      "spricht_dagegen": "BSG und CRP normal, keine Symptome."
+    },
+    {
+      "name": "Zentralvenenverschluss",
+      "spricht_dagegen": "Keine Blutungen, kirschroter Fleck."
+    },
+    {
+      "name": "Glaskörperblutung",
+      "spricht_dagegen": "Netzhaut einsehbar."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "allg-stroke-unit",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Behandlung wie ein akuter Schlaganfall."
+    },
+    {
+      "katalog_id": "med-alteplase-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Eine i.v. Lyse innerhalb von 4,5 Stunden kann nach Ausschluss von Kontraindikationen erwogen werden (Evidenz begrenzt, Studien laufen)."
+    },
+    {
+      "katalog_id": "med-apixaban-po",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Vorhofflimmern: Antikoagulation zur Sekundärprävention (nicht innerhalb von 24 h nach Lyse)."
+    },
+    {
+      "katalog_id": "allg-bulbusmassage",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bulbusmassage und Vorderkammerpunktion haben keinen belegten Nutzen."
+    },
+    {
+      "katalog_id": "ein-hbo",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nicht als Standard verfügbar oder belegt."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Zeitkritisch",
+      "warum": "Netzhaut toleriert Ischämie nur kurz; wie Schlaganfall sofort handeln."
+    },
+    {
+      "hinweis": "Riesenzellarteriitis",
+      "warum": "Bei älteren Patienten immer BSG und CRP bestimmen."
+    }
+  ],
+  "musterloesung": "Eine 71-Jährige mit neu entdecktem Vorhofflimmern hat seit zwei Stunden einen schmerzlosen Visusverlust links mit kirschrotem Fleck und RAPD; BSG und CRP sind normal: embolischer Zentralarterienverschluss. Therapie: Behandlung wie ein akuter Schlaganfall auf der Stroke Unit, i.v. Lyse im Zeitfenster erwägen, danach Antikoagulation; keine Bulbusmassage.",
+  "merksatz": "Zentralarterienverschluss: Schlaganfall des Auges – Stroke Unit, Lyse erwägen, Emboliequelle behandeln.",
+  "quellen": [
+    {
+      "titel": "Mac Grory B et al. Management of central retinal artery occlusion: a scientific statement from the American Heart Association. Stroke 2021;52:e282–e294",
+      "herausgeber": "AHA",
+      "jahr": 2021,
+      "url": "https://doi.org/10.1161/STR.0000000000000366"
+    }
+  ],
+  "stand": "2026-12"
+}

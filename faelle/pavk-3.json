@@ -1,0 +1,190 @@
+{
+  "schema": 1,
+  "id": "pavk-3",
+  "kurztitel": "Diabetiker mit Wunde am Zeh, die nicht heilt, und Schmerzen nachts",
+  "krankheitsname": "Chronische extremitätenbedrohende Ischämie (Fontaine IV) bei Diabetes mit Mediasklerose",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Angiologie",
+    "Gefäßchirurgie",
+    "Diabetologie"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 72,
+    "geschlecht": "m",
+    "gewicht_kg": 78,
+    "setting": "Gefäßchirurgische Station",
+    "vorstellung": "Ein 72-jähriger Diabetiker hat seit sechs Wochen eine schwarze Stelle an der linken Großzehe. Nachts schmerzt der Fuß stark, er lässt das Bein aus dem Bett hängen.",
+    "leitsymptome": [
+      "Zehennekrose",
+      "Ruheschmerz"
+    ],
+    "vitalwerte": {
+      "RR": "148/80 mmHg",
+      "HF": "84/min",
+      "AF": "16/min",
+      "SpO2": "97 %",
+      "Temp": "37,2 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Typ-2-Diabetes seit 25 Jahren, Niereninsuffizienz G3b, KHK.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Insulin, ASS, Atorvastatin.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Ruheschmerz seit drei Wochen, besser bei herabhängendem Bein.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Trockene Nekrose der Großzehenkuppe links, Fuß kühl, blass bei Hochlagerung, Fußpulse nicht tastbar.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-neuro",
+      "befund": "Polyneuropathie mit aufgehobenem Vibrationsempfinden.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-abi",
+      "befund": "ABI links 1,4 (inkompressibel), Zehendruck 22 mmHg.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Bei Mediasklerose falsch hoch; Zehendruck bzw. TcPO2 ergänzen."
+    },
+    {
+      "katalog_id": "bild-duplex-arterien",
+      "befund": "Langstreckige Verschlüsse der Unterschenkelarterien links.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Lokalisation."
+    },
+    {
+      "katalog_id": "bild-cta-bein",
+      "befund": "Verschluss der A. tibialis anterior und posterior, A. fibularis offen bis zum Fuß.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Planung (bei Niereninsuffizienz MRA bzw. DSA mit wenig Kontrastmittel)."
+    },
+    {
+      "katalog_id": "lab-crp",
+      "wert": 18,
+      "auffaellig": true,
+      "bewertung": "sinnvoll",
+      "begruendung": "Infektion der Nekrose."
+    },
+    {
+      "katalog_id": "bild-roe-extremitaet",
+      "befund": "Keine Osteolyse.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Osteomyelitis."
+    },
+    {
+      "katalog_id": "lab-wundabstrich",
+      "befund": "Hautflora.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei trockener Nekrose ohne Infektzeichen ohne Konsequenz."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Diabetisches neuropathisches Ulkus",
+      "spricht_dagegen": "Ruheschmerz, Zehendruck 22 mmHg, Nekrose an der Zehenkuppe."
+    },
+    {
+      "name": "Cholesterinembolie",
+      "spricht_dagegen": "Langstreckige Verschlüsse, keine Livedo."
+    },
+    {
+      "name": "Vaskulitis",
+      "spricht_dagegen": "Typisches Muster bei Diabetes."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-revask-bein",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Chronische extremitätenbedrohende Ischämie: so rasch wie möglich revaskularisieren (endovaskulär oder Bypass)."
+    },
+    {
+      "katalog_id": "med-morphin-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Schmerztherapie."
+    },
+    {
+      "katalog_id": "allg-wundversorgung",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Trockene Nekrose trocken halten, Druckentlastung."
+    },
+    {
+      "katalog_id": "med-rivaroxaban-po",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nach Revaskularisation zusätzlich zu ASS niedrig dosiert (2,5 mg zweimal täglich)."
+    },
+    {
+      "katalog_id": "ein-amputation",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Erst nach Revaskularisation Grenzzonenamputation, nicht primär."
+    },
+    {
+      "katalog_id": "allg-kompression",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kompression verschlechtert die Perfusion bei kritischer Ischämie."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Mediasklerose",
+      "warum": "Inkompressible Arterien (ABI über 1,3) bei Diabetes und Niereninsuffizienz: Zehendruck messen."
+    },
+    {
+      "hinweis": "Zeit ist Gewebe",
+      "warum": "Ohne Revaskularisation drohen Majoramputation und Tod."
+    }
+  ],
+  "musterloesung": "Ein Diabetiker mit Niereninsuffizienz hat Ruheschmerz und eine Zehennekrose links. Der ABI ist durch Mediasklerose falsch hoch, der Zehendruck mit 22 mmHg kritisch erniedrigt, die Unterschenkelarterien sind verschlossen: chronische extremitätenbedrohende Ischämie (Fontaine IV). Therapie: rasche Revaskularisation, Schmerztherapie, trockene Wundversorgung und Druckentlastung, danach ASS plus niedrig dosiertes Rivaroxaban; keine Kompression, keine primäre Amputation.",
+  "merksatz": "Diabetiker mit Ruheschmerz und Nekrose: ABI lügt bei Mediasklerose – Zehendruck messen und rasch revaskularisieren.",
+  "quellen": [
+    {
+      "titel": "Mazzolai L et al. 2024 ESC Guidelines for the management of peripheral arterial and aortic diseases. Eur Heart J 2024;45:3538–3700",
+      "herausgeber": "ESC",
+      "jahr": 2024,
+      "url": "https://doi.org/10.1093/eurheartj/ehae179"
+    },
+    {
+      "titel": "S3-Leitlinie Diagnostik, Therapie und Nachsorge der peripheren arteriellen Verschlusskrankheit (AWMF 065-003)",
+      "herausgeber": "DGA",
+      "url": "https://register.awmf.org/de/leitlinien/detail/065-003"
+    }
+  ],
+  "stand": "2026-12"
+}

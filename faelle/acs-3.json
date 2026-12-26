@@ -1,0 +1,195 @@
+{
+  "schema": 1,
+  "id": "acs-3",
+  "kurztitel": "Nach Nitrospray beim Hinterwandinfarkt bricht der Blutdruck zusammen",
+  "krankheitsname": "Inferiorer STEMI mit rechtsventrikulärer Beteiligung und Hypotonie",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Kardiologie",
+    "Notfallmedizin",
+    "Intensivmedizin"
+  ],
+  "schwierigkeit": "schwer",
+  "status": "entwurf",
+  "patient": {
+    "alter": 63,
+    "geschlecht": "m",
+    "gewicht_kg": 86,
+    "setting": "Notaufnahme",
+    "vorstellung": "Ein 63-jähriger Mann hat seit 90 Minuten starke Brustschmerzen mit Übelkeit. Der Rettungsdienst hat ihm Nitrospray gegeben, danach fiel der Blutdruck auf 78/46 mmHg.",
+    "leitsymptome": [
+      "Brustschmerz",
+      "Hypotonie",
+      "Übelkeit"
+    ],
+    "vitalwerte": {
+      "RR": "78/46 mmHg",
+      "HF": "52/min",
+      "AF": "18/min",
+      "SpO2": "95 %",
+      "Temp": "36,5 °C",
+      "GCS": "15"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Schmerzbeginn vor 90 Minuten, nach Nitro Schwindel.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Raucher, Diabetes.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine Phosphodiesterasehemmer."
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Gestaute Halsvenen.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-lunge",
+      "befund": "Keine Rasselgeräusche.",
+      "auffaellig": true,
+      "wichtig": true
+    },
+    {
+      "katalog_id": "ku-herz",
+      "befund": "Bradykard.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-ekg",
+      "befund": "ST-Hebungen in II, III, aVF und V4R, AV-Block I.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Mit rechtspräkordialen Ableitungen (V4R)."
+    },
+    {
+      "katalog_id": "dia-echo",
+      "befund": "Rechter Ventrikel dilatiert und hypokinetisch, linker Ventrikel inferior hypokinetisch.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Rechtsventrikuläre Dysfunktion."
+    },
+    {
+      "katalog_id": "lab-troponin",
+      "wert": 180,
+      "bewertung": "sinnvoll",
+      "begruendung": "Nicht abwarten."
+    },
+    {
+      "katalog_id": "lab-elektrolyte",
+      "werte": {
+        "p-na": 138,
+        "p-k": 4.4,
+        "p-cl": 101
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Rhythmusstörungen."
+    },
+    {
+      "katalog_id": "bild-roe-thorax",
+      "befund": "Keine Stauung.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Verzögert die Revaskularisation."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Lungenembolie",
+      "spricht_dagegen": "ST-Hebungen inferior, rechtsventrikuläre Infarktzeichen."
+    },
+    {
+      "name": "Perikardtamponade",
+      "spricht_dagegen": "Kein Erguss."
+    },
+    {
+      "name": "Aortendissektion mit Koronarbeteiligung",
+      "spricht_dagegen": "Keine Pulsdifferenz; bei Verdacht Bildgebung."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-pci",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Sofortige primäre PCI der rechten Koronararterie."
+    },
+    {
+      "katalog_id": "med-nacl-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": "250–500 ml Bolus, wiederholt nach Klinik",
+      "begruendung": "Rechtsventrikulärer Infarkt ist vorlastabhängig: vorsichtige Volumengabe."
+    },
+    {
+      "katalog_id": "med-ass-po",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Thrombozytenhemmung."
+    },
+    {
+      "katalog_id": "med-ufh-iv",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Antikoagulation."
+    },
+    {
+      "katalog_id": "med-noradrenalin-iv",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bei persistierender Hypotonie trotz Volumen."
+    },
+    {
+      "katalog_id": "med-nitro-sl",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Nitrate senken die Vorlast und sind beim rechtsventrikulären Infarkt kontraindiziert."
+    },
+    {
+      "katalog_id": "med-furosemid-iv",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Diuretika verschlechtern die Vorlast."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Rechtsherzinfarkt",
+      "warum": "Trias: Hypotonie, gestaute Halsvenen, klare Lunge; V4R ableiten."
+    },
+    {
+      "hinweis": "Bradykardie",
+      "warum": "AV-Blockierungen sind beim Hinterwandinfarkt häufig; Schrittmacherbereitschaft."
+    }
+  ],
+  "musterloesung": "Ein Patient mit inferiorem STEMI wird nach Nitrospray hypoton und bradykard mit gestauten Halsvenen und klarer Lunge; ST-Hebungen in V4R und Echo zeigen eine rechtsventrikuläre Beteiligung. Therapie: vorsichtige Volumengabe, ASS, Heparin, sofortige PCI der rechten Koronararterie, gegebenenfalls Noradrenalin; keine Nitrate, keine Diuretika.",
+  "merksatz": "Hinterwandinfarkt mit Hypotonie nach Nitro: V4R ableiten – Volumen statt Nitrat.",
+  "quellen": [
+    {
+      "titel": "Byrne RA et al. 2023 ESC Guidelines for the management of acute coronary syndromes. Eur Heart J 2023;44:3720–3826",
+      "herausgeber": "ESC",
+      "jahr": 2023,
+      "url": "https://doi.org/10.1093/eurheartj/ehad191"
+    }
+  ],
+  "stand": "2026-12"
+}

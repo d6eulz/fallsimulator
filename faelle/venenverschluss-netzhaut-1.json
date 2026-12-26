@@ -1,0 +1,174 @@
+{
+  "schema": 1,
+  "id": "venenverschluss-netzhaut-1",
+  "kurztitel": "Ein Schatten im oberen Gesichtsfeld seit gestern",
+  "krankheitsname": "Venenastverschluss ohne Makulaödem",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Augenheilkunde"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 64,
+    "geschlecht": "m",
+    "gewicht_kg": 88,
+    "setting": "Augenarztpraxis",
+    "vorstellung": "Ein 64-jähriger Mann bemerkt seit gestern einen grauen Schatten im unteren Gesichtsfeld des rechten Auges. Lesen geht noch gut.",
+    "leitsymptome": [
+      "Gesichtsfeldschatten"
+    ],
+    "vitalwerte": {
+      "RR": "168/98 mmHg",
+      "HF": "76/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Bluthochdruck, nicht behandelt; Raucher.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Keine.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Visus rechts 0,9, links 1,0.",
+      "auffaellig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-augenkonsil",
+      "befund": "Streifenförmige Blutungen und Cotton-wool-Herde im oberen temporalen Quadranten rechts mit gestauter Vene.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Funduskopie."
+    },
+    {
+      "katalog_id": "dia-oct",
+      "befund": "Kein Makulaödem.",
+      "bewertung": "obligat",
+      "begruendung": "Makulaödem ausschließen."
+    },
+    {
+      "katalog_id": "dia-abdm",
+      "befund": "Mittelwert 158/96 mmHg.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Hypertonie als wichtigster Risikofaktor."
+    },
+    {
+      "katalog_id": "lab-hba1c",
+      "wert": 5.8,
+      "bewertung": "sinnvoll",
+      "begruendung": "Diabetes."
+    },
+    {
+      "katalog_id": "lab-lipide",
+      "werte": {
+        "p-chol": 232,
+        "p-ldl": 150,
+        "p-hdl": 42,
+        "p-tg": 190
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Gefäßrisiko."
+    },
+    {
+      "katalog_id": "lab-thrombophilie",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Bei älteren Patienten mit vaskulären Risikofaktoren nicht routinemäßig."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Diabetische Retinopathie",
+      "spricht_dagegen": "Sektorförmige Blutungen entlang einer Vene, kein Diabetes."
+    },
+    {
+      "name": "Hypertensive Retinopathie",
+      "spricht_dagegen": "Einseitig und sektorförmig."
+    },
+    {
+      "name": "Arterienastverschluss",
+      "spricht_dagegen": "Blutungen statt Netzhautödem."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-ras-blocker",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Hypertonie behandeln."
+    },
+    {
+      "katalog_id": "allg-rauchstopp",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Gefäßrisiko."
+    },
+    {
+      "katalog_id": "allg-nachsorge",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Kontrollen auf Makulaödem und Neovaskularisationen."
+    },
+    {
+      "katalog_id": "med-antivegf",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Ohne Makulaödem nicht indiziert."
+    },
+    {
+      "katalog_id": "ein-laserkoagulation",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Erst bei Neovaskularisationen."
+    },
+    {
+      "katalog_id": "med-ass-po",
+      "bewertung": "ueberfluessig",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Keine nachgewiesene Wirkung auf den Venenverschluss."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Systemische Abklärung",
+      "warum": "Retinaler Venenverschluss ist ein Marker für kardiovaskuläres Risiko."
+    },
+    {
+      "hinweis": "Komplikationen",
+      "warum": "Makulaödem und Neovaskularisationen auch Monate später möglich."
+    }
+  ],
+  "musterloesung": "Ein unbehandelter Hypertoniker hat einen Venenastverschluss rechts mit sektorförmigen Blutungen und gutem Visus ohne Makulaödem. Vorgehen: Blutdruckeinstellung, Rauchstopp, kardiovaskuläre Risikoabklärung und augenärztliche Kontrollen auf Makulaödem und Neovaskularisationen; keine Injektion oder Laser.",
+  "merksatz": "Venenastverschluss ohne Makulaödem: Blutdruck einstellen und kontrollieren.",
+  "quellen": [
+    {
+      "titel": "Schmidt-Erfurth U et al. Guidelines for the management of retinal vein occlusion by the European Society of Retina Specialists (EURETINA). Ophthalmologica 2019;242:123–162",
+      "herausgeber": "EURETINA",
+      "jahr": 2019,
+      "url": "https://doi.org/10.1159/000502041"
+    }
+  ],
+  "stand": "2026-12"
+}

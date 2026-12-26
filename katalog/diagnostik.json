@@ -985,6 +985,26 @@
     "min": 1.0,
     "max": 6.0
    }
+  },
+  {
+   "id": "p-lpa",
+   "name": "Lipoprotein(a)",
+   "einheit": "nmol/l",
+   "normal": 40,
+   "referenz": {
+    "min": null,
+    "max": 75
+   }
+  },
+  {
+   "id": "p-bsg",
+   "name": "BSG (1. Stunde)",
+   "einheit": "mm/h",
+   "normal": 10,
+   "referenz": {
+    "min": null,
+    "max": 20
+   }
   }
  ],
  "eintraege": [
@@ -3257,6 +3277,257 @@
     "Menstruationskalender",
     "PBAC",
     "Zyklus"
+   ]
+  },
+  {
+   "id": "lab-lpa",
+   "name": "Lipoprotein(a)",
+   "kategorie": "Labor",
+   "parameter": [
+    "p-lpa"
+   ],
+   "suchbegriffe": [
+    "Lp(a)",
+    "Lipoprotein a"
+   ]
+  },
+  {
+   "id": "lab-bsg",
+   "name": "Blutsenkungsgeschwindigkeit",
+   "kategorie": "Labor",
+   "parameter": [
+    "p-bsg"
+   ],
+   "suchbegriffe": [
+    "BSG",
+    "Senkung",
+    "Riesenzellarteriitis"
+   ]
+  },
+  {
+   "id": "test-nihss",
+   "name": "NIHSS-Score",
+   "kategorie": "Testverfahren",
+   "normalbefund": "0 Punkte.",
+   "suchbegriffe": [
+    "Schlaganfallskala",
+    "NIHSS"
+   ]
+  },
+  {
+   "id": "bild-cta-hirn",
+   "name": "CT-Angiographie und CT-Perfusion des Kopfes",
+   "kategorie": "Bildgebung",
+   "normalbefund": "Regelrechte intra- und extrakranielle Gefäße, keine Perfusionsstörung.",
+   "suchbegriffe": [
+    "CTA",
+    "Perfusion",
+    "Gefäßverschluss",
+    "Schlaganfall"
+   ]
+  },
+  {
+   "id": "dia-duplex-hals",
+   "name": "Duplexsonographie der hirnversorgenden Arterien",
+   "kategorie": "Bildgebung",
+   "normalbefund": "Keine relevante Stenose.",
+   "suchbegriffe": [
+    "Karotis",
+    "Carotis",
+    "Doppler",
+    "Halsgefäße"
+   ]
+  },
+  {
+   "id": "dia-langzeit-ekg",
+   "name": "Langzeit-EKG bzw. Monitoring auf Vorhofflimmern",
+   "kategorie": "EKG und Funktion",
+   "normalbefund": "Sinusrhythmus, kein Vorhofflimmern.",
+   "suchbegriffe": [
+    "Holter",
+    "Event-Rekorder",
+    "Vorhofflimmern"
+   ]
+  },
+  {
+   "id": "dia-tee",
+   "name": "Transösophageale Echokardiographie",
+   "kategorie": "EKG und Funktion",
+   "normalbefund": "Kein Thrombus, kein PFO, keine Vegetation.",
+   "suchbegriffe": [
+    "TEE",
+    "Schluckecho",
+    "PFO"
+   ]
+  },
+  {
+   "id": "dia-abi",
+   "name": "Knöchel-Arm-Index",
+   "kategorie": "EKG und Funktion",
+   "normalbefund": "ABI 1,0–1,3.",
+   "suchbegriffe": [
+    "ABI",
+    "Dopplerdruck",
+    "Knöchel-Arm-Index"
+   ]
+  },
+  {
+   "id": "bild-duplex-arterien",
+   "name": "Arterielle Duplexsonographie der Beine",
+   "kategorie": "Bildgebung",
+   "normalbefund": "Keine Stenosen.",
+   "suchbegriffe": [
+    "Beinarterien",
+    "Duplex",
+    "pAVK"
+   ]
+  },
+  {
+   "id": "bild-cta-bein",
+   "name": "CT- bzw. MR-Angiographie der Becken-Bein-Arterien",
+   "kategorie": "Bildgebung",
+   "normalbefund": "Regelrechte Becken-Bein-Arterien.",
+   "suchbegriffe": [
+    "Angiographie",
+    "Becken-Bein"
+   ]
+  },
+  {
+   "id": "dia-laufband",
+   "name": "Gehstreckentest auf dem Laufband",
+   "kategorie": "EKG und Funktion",
+   "normalbefund": "Keine Einschränkung der Gehstrecke.",
+   "suchbegriffe": [
+    "Gehstrecke",
+    "Laufband"
+   ]
+  },
+  {
+   "id": "dia-abdm",
+   "name": "24-h-Blutdruckmessung",
+   "kategorie": "EKG und Funktion",
+   "normalbefund": "Mittelwert unter 130/80 mmHg.",
+   "suchbegriffe": [
+    "ABDM",
+    "Langzeitblutdruck"
+   ]
+  },
+  {
+   "id": "dia-duplex-reflux",
+   "name": "Venöse Duplexsonographie mit Refluxprüfung",
+   "kategorie": "Bildgebung",
+   "normalbefund": "Suffiziente Venenklappen, kein Reflux.",
+   "suchbegriffe": [
+    "Varikose",
+    "Reflux",
+    "Stammvene",
+    "Mündungsklappe"
+   ]
+  },
+  {
+   "id": "bild-mrt-venos",
+   "name": "MRT mit MR-Venographie des Kopfes",
+   "kategorie": "Bildgebung",
+   "normalbefund": "Regelrecht perfundierte Sinus und Venen.",
+   "suchbegriffe": [
+    "Sinusvenenthrombose",
+    "MR-Venographie"
+   ]
+  },
+  {
+   "id": "lab-thrombophilie",
+   "name": "Thrombophiliediagnostik",
+   "kategorie": "Labor",
+   "normalbefund": "Keine Thrombophilie nachweisbar.",
+   "suchbegriffe": [
+    "Faktor-V-Leiden",
+    "Prothrombinmutation",
+    "Antiphospholipid"
+   ]
+  },
+  {
+   "id": "lab-wundabstrich",
+   "name": "Wundabstrich",
+   "kategorie": "Mikrobiologie",
+   "normalbefund": "Kein pathogener Erreger.",
+   "suchbegriffe": [
+    "Abstrich",
+    "Wunde",
+    "Kultur"
+   ]
+  },
+  {
+   "id": "dia-rop",
+   "name": "ROP-Screening (indirekte Ophthalmoskopie)",
+   "kategorie": "Sonstige",
+   "normalbefund": "Vollständig vaskularisierte Netzhaut, keine ROP.",
+   "suchbegriffe": [
+    "Frühgeborenenretinopathie",
+    "Screening",
+    "Ophthalmoskopie"
+   ]
+  },
+  {
+   "id": "dia-koronarangio",
+   "name": "Koronarangiographie",
+   "kategorie": "EKG und Funktion",
+   "normalbefund": "Keine relevanten Stenosen.",
+   "suchbegriffe": [
+    "Herzkatheter",
+    "Koronarien"
+   ]
+  },
+  {
+   "id": "bild-ct-koronar",
+   "name": "CT-Koronarangiographie",
+   "kategorie": "Bildgebung",
+   "normalbefund": "Keine Koronarstenose, kein Kalk.",
+   "suchbegriffe": [
+    "Koronar-CT",
+    "Kalkscore"
+   ]
+  },
+  {
+   "id": "lab-metanephrine",
+   "name": "Metanephrine im Plasma",
+   "kategorie": "Labor",
+   "normalbefund": "Im Normbereich.",
+   "suchbegriffe": [
+    "Phäochromozytom",
+    "Katecholamine"
+   ]
+  },
+  {
+   "id": "dia-duplex-temporalis",
+   "name": "Duplexsonographie der Temporalarterien",
+   "kategorie": "Bildgebung",
+   "normalbefund": "Kein Halo-Zeichen.",
+   "suchbegriffe": [
+    "Halo",
+    "Riesenzellarteriitis",
+    "Temporalis"
+   ]
+  },
+  {
+   "id": "bild-sono-aorta",
+   "name": "Sonographie der Bauchaorta",
+   "kategorie": "Bildgebung",
+   "normalbefund": "Aortendurchmesser unter 3 cm.",
+   "suchbegriffe": [
+    "Aneurysma",
+    "AAA",
+    "Screening"
+   ]
+  },
+  {
+   "id": "hist-wundbiopsie",
+   "name": "Biopsie des Wundrandes",
+   "kategorie": "Histologie und Genetik",
+   "normalbefund": "Granulationsgewebe ohne Malignität.",
+   "suchbegriffe": [
+    "Biopsie",
+    "Ulkus",
+    "Plattenepithelkarzinom"
    ]
   }
  ]

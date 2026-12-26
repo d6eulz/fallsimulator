@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "id": "varikosis-1",
+  "kurztitel": "Schwere Beine am Abend und geschlängelte Venen am Unterschenkel",
+  "krankheitsname": "Symptomatische Stammvarikose der V. saphena magna",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Phlebologie",
+    "Gefäßchirurgie"
+  ],
+  "schwierigkeit": "leicht",
+  "status": "entwurf",
+  "patient": {
+    "alter": 52,
+    "geschlecht": "w",
+    "gewicht_kg": 70,
+    "setting": "Phlebologische Praxis",
+    "vorstellung": "Eine 52-jährige Verkäuferin hat abends schwere, geschwollene Beine und juckende, geschlängelte Venen am linken Unterschenkel. Die Beschwerden sind im Sommer schlimmer.",
+    "leitsymptome": [
+      "Schweregefühl",
+      "Varizen",
+      "abendliche Schwellung"
+    ],
+    "vitalwerte": {
+      "RR": "128/78 mmHg",
+      "HF": "72/min",
+      "AF": "14/min",
+      "SpO2": "99 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-sozial",
+      "antwort": "Steht beruflich viel, drei Schwangerschaften.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-familie",
+      "antwort": "Mutter mit Krampfadern.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Keine Thrombosen.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-extremitaeten",
+      "befund": "Varizen an der Innenseite des linken Ober- und Unterschenkels, Knöchelödem abends, keine Hautveränderungen, Fußpulse tastbar.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-duplex-reflux",
+      "befund": "Insuffiziente Mündungsklappe der V. saphena magna links mit Reflux bis Unterschenkelmitte, tiefe Venen frei.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Goldstandard: Reflux und Ausdehnung."
+    },
+    {
+      "katalog_id": "dia-abi",
+      "befund": "ABI 1,1.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Vor Kompressionstherapie pAVK ausschließen."
+    },
+    {
+      "katalog_id": "bild-sono-beinvenen",
+      "befund": "Keine Thrombose.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Kompressionssonographie ersetzt keine Refluxdiagnostik; tiefe Venen in der Duplexuntersuchung bereits beurteilt."
+    },
+    {
+      "katalog_id": "lab-ddimer",
+      "wert": 0.3,
+      "bewertung": "ueberfluessig",
+      "begruendung": "Kein Thromboseverdacht."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Postthrombotisches Syndrom",
+      "spricht_dagegen": "Keine Thrombose in der Anamnese, tiefe Venen frei."
+    },
+    {
+      "name": "Lymphödem",
+      "spricht_dagegen": "Fußrücken frei, abendliche Zunahme mit Varizen."
+    },
+    {
+      "name": "Herzinsuffizienz",
+      "spricht_dagegen": "Einseitig mit Varizen."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-varizen",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Endovenöse thermische Ablation ist bei symptomatischer Stammvarikose die bevorzugte Therapie."
+    },
+    {
+      "katalog_id": "allg-kompression",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Symptomlinderung, auch nach Eingriff."
+    },
+    {
+      "katalog_id": "ein-sklero",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Seitenastvarizen ergänzend."
+    },
+    {
+      "katalog_id": "allg-mobilisation",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Bewegung, Venengymnastik, Beine hochlegen."
+    },
+    {
+      "katalog_id": "med-enoxaparin-ther-sc",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Keine Indikation für therapeutische Antikoagulation."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "CEAP",
+      "warum": "Klassifikation nach klinischem Bild, Ätiologie, Anatomie und Pathophysiologie."
+    },
+    {
+      "hinweis": "Komplikationen",
+      "warum": "Thrombophlebitis, Varizenblutung, Hautveränderungen und Ulkus."
+    }
+  ],
+  "musterloesung": "Eine Frau mit stehendem Beruf und familiärer Belastung hat symptomatische Varizen links; die Duplexsonographie zeigt eine Stammvarikose der V. saphena magna mit Mündungsklappeninsuffizienz bei freien tiefen Venen. Therapie: endovenöse thermische Ablation, ergänzend Sklerosierung der Seitenäste, Kompression und Bewegung.",
+  "merksatz": "Symptomatische Stammvarikose: Duplex zeigt den Reflux, endovenöse Ablation beseitigt ihn.",
+  "quellen": [
+    {
+      "titel": "De Maeseneer MG et al. European Society for Vascular Surgery (ESVS) 2022 Clinical Practice Guidelines on the Management of Chronic Venous Disease of the Lower Limbs. Eur J Vasc Endovasc Surg 2022;63:184–267",
+      "herausgeber": "ESVS",
+      "jahr": 2022,
+      "url": "https://doi.org/10.1016/j.ejvs.2021.12.024"
+    },
+    {
+      "titel": "S2k-Leitlinie Diagnostik und Therapie der Varikose (AWMF 037-018)",
+      "herausgeber": "DGP",
+      "jahr": 2019,
+      "url": "https://register.awmf.org/de/leitlinien/detail/037-018"
+    }
+  ],
+  "stand": "2026-12"
+}

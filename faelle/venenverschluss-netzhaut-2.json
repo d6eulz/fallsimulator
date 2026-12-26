@@ -1,0 +1,161 @@
+{
+  "schema": 1,
+  "id": "venenverschluss-netzhaut-2",
+  "kurztitel": "Seit dem Aufwachen sieht sie rechts verschwommen",
+  "krankheitsname": "Zentralvenenverschluss mit Makulaödem",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Augenheilkunde"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 69,
+    "geschlecht": "w",
+    "gewicht_kg": 72,
+    "setting": "Augenklinik",
+    "vorstellung": "Eine 69-jährige Frau bemerkt seit dem Aufwachen, dass sie rechts nur noch verschwommen sieht. Schmerzen hat sie nicht.",
+    "leitsymptome": [
+      "schmerzlose Visusminderung"
+    ],
+    "vitalwerte": {
+      "RR": "158/92 mmHg",
+      "HF": "74/min",
+      "AF": "14/min",
+      "SpO2": "98 %",
+      "Temp": "36,6 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-vorerkrankungen",
+      "antwort": "Hypertonie, Glaukom rechts.",
+      "wichtig": true
+    },
+    {
+      "katalog_id": "an-medikamente",
+      "antwort": "Amlodipin, Latanoprost-Augentropfen.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-kopf-hals",
+      "befund": "Visus rechts 0,3, links 0,9.",
+      "auffaellig": true,
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-augenkonsil",
+      "befund": "Blutungen in allen vier Quadranten, gestaute geschlängelte Venen, Papillenschwellung rechts.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Funduskopie."
+    },
+    {
+      "katalog_id": "dia-oct",
+      "befund": "Zystoides Makulaödem 620 µm.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Makulaödem."
+    },
+    {
+      "katalog_id": "dia-fluoreszenzangio",
+      "befund": "Nicht-ischämischer Typ.",
+      "bewertung": "sinnvoll",
+      "begruendung": "Ischämische versus nicht-ischämische Form."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 13.4,
+        "p-leuko": 7.2,
+        "p-thrombo": 250
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Hyperviskosität."
+    },
+    {
+      "katalog_id": "lab-glukose",
+      "wert": 102,
+      "bewertung": "sinnvoll",
+      "begruendung": "Diabetes."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "Diabetische Retinopathie",
+      "spricht_dagegen": "Einseitig, alle Quadranten akut, kein Diabetes."
+    },
+    {
+      "name": "Zentralarterienverschluss",
+      "spricht_dagegen": "Blutungen statt kirschrotem Fleck."
+    },
+    {
+      "name": "Okuläres Ischämiesyndrom",
+      "spricht_dagegen": "Venenstauung mit Blutungen in allen Quadranten."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "med-antivegf",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Makulaödem nach Zentralvenenverschluss: intravitreale Anti-VEGF-Injektionen."
+    },
+    {
+      "katalog_id": "med-ras-blocker",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Blutdruck optimieren."
+    },
+    {
+      "katalog_id": "allg-nachsorge",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Monatlich auf Neovaskularisationen (Iris, Kammerwinkel) achten."
+    },
+    {
+      "katalog_id": "med-dexamethason",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Intravitreales Steroid bei unzureichendem Ansprechen."
+    },
+    {
+      "katalog_id": "ein-laserkoagulation",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Gitterlaser bei Zentralvenenverschluss verbessert den Visus nicht."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Glaukom",
+      "warum": "Ist ein Risikofaktor für Zentralvenenverschluss; Augendruck kontrollieren."
+    },
+    {
+      "hinweis": "90-Tage-Glaukom",
+      "warum": "Neovaskularisationsglaukom entwickelt sich oft innerhalb von drei Monaten."
+    }
+  ],
+  "musterloesung": "Eine Hypertonikerin mit Glaukom hat eine akute schmerzlose Visusminderung rechts mit Blutungen in allen Quadranten und zystoidem Makulaödem: nicht-ischämischer Zentralvenenverschluss mit Makulaödem. Therapie: intravitreale Anti-VEGF-Injektionen, Blutdruck- und Augendruckkontrolle und monatliche Kontrollen auf Neovaskularisationen.",
+  "merksatz": "Zentralvenenverschluss mit Makulaödem: Anti-VEGF – und auf das 90-Tage-Glaukom achten.",
+  "quellen": [
+    {
+      "titel": "Schmidt-Erfurth U et al. Guidelines for the management of retinal vein occlusion by the European Society of Retina Specialists (EURETINA). Ophthalmologica 2019;242:123–162",
+      "herausgeber": "EURETINA",
+      "jahr": 2019,
+      "url": "https://doi.org/10.1159/000502041"
+    }
+  ],
+  "stand": "2026-12"
+}

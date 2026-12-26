@@ -1,0 +1,141 @@
+{
+  "schema": 1,
+  "id": "rop-2",
+  "kurztitel": "Frühgeborenes mit erweiterten Netzhautgefäßen beim Kontrollscreening",
+  "krankheitsname": "Behandlungsbedürftige Frühgeborenenretinopathie (Typ 1)",
+  "module": [
+    "gefaesse"
+  ],
+  "fachgebiete": [
+    "Augenheilkunde",
+    "Neonatologie"
+  ],
+  "schwierigkeit": "mittel",
+  "status": "entwurf",
+  "patient": {
+    "alter": 0,
+    "geschlecht": "m",
+    "gewicht_kg": 1.6,
+    "setting": "Neonatologische Intensivstation",
+    "vorstellung": "Ein in der 26. Woche geborener Junge (780 g) ist jetzt 35 Wochen korrigiert. Beim Kontrollscreening fallen deutlich erweiterte und geschlängelte Netzhautgefäße auf.",
+    "leitsymptome": [
+      "Frühgeburt",
+      "auffälliges Screening"
+    ],
+    "vitalwerte": {
+      "RR": "42/24 mmHg",
+      "HF": "158/min",
+      "AF": "52/min",
+      "SpO2": "94 %",
+      "Temp": "36,8 °C"
+    }
+  },
+  "anamnese": [
+    {
+      "katalog_id": "an-aktuell",
+      "antwort": "Lange Beatmung, Sepsis in der 3. Lebenswoche, wiederholte Transfusionen.",
+      "wichtig": true
+    }
+  ],
+  "untersuchung": [
+    {
+      "katalog_id": "ku-allgemein",
+      "befund": "Stabil, Raumluft.",
+      "wichtig": true
+    }
+  ],
+  "diagnostik": [
+    {
+      "katalog_id": "dia-rop",
+      "befund": "Beidseits Stadium 3 in Zone II mit Plus-Erkrankung.",
+      "auffaellig": true,
+      "bewertung": "obligat",
+      "begruendung": "Stadium, Zone und Plus-Erkrankung."
+    },
+    {
+      "katalog_id": "lab-bb",
+      "werte": {
+        "p-hb": 10.4,
+        "p-leuko": 9.0,
+        "p-thrombo": 260
+      },
+      "bewertung": "sinnvoll",
+      "begruendung": "Narkosevorbereitung."
+    },
+    {
+      "katalog_id": "bild-mrt-schaedel",
+      "befund": "Unauffällig.",
+      "bewertung": "ueberfluessig",
+      "begruendung": "Keine Indikation."
+    }
+  ],
+  "differenzialdiagnosen": [
+    {
+      "name": "ROP Stadium 2 ohne Plus",
+      "spricht_dagegen": "Extraretinale Proliferationen und Plus."
+    },
+    {
+      "name": "Familiäre exsudative Vitreoretinopathie",
+      "spricht_dagegen": "Frühgeburt mit typischer Lokalisation."
+    },
+    {
+      "name": "Retinoblastom",
+      "spricht_dagegen": "Gefäßbefund statt Tumor."
+    }
+  ],
+  "therapie": [
+    {
+      "katalog_id": "ein-laserkoagulation",
+      "bewertung": "obligat",
+      "alternativgruppe": "Behandlung",
+      "dosierung": null,
+      "begruendung": "Typ-1-ROP: Behandlung innerhalb von 48–72 Stunden mit Laserkoagulation der avaskulären Netzhaut oder Anti-VEGF."
+    },
+    {
+      "katalog_id": "med-antivegf",
+      "bewertung": "sinnvoll",
+      "alternativgruppe": "Behandlung",
+      "dosierung": null,
+      "begruendung": "Gleichwertige Option; erfordert längere Nachkontrollen wegen Reaktivierung."
+    },
+    {
+      "katalog_id": "allg-nachsorge",
+      "bewertung": "obligat",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Engmaschige Kontrollen, später Refraktion und Schielkontrollen."
+    },
+    {
+      "katalog_id": "allg-abwarten",
+      "bewertung": "kontraindiziert",
+      "alternativgruppe": null,
+      "dosierung": null,
+      "begruendung": "Unbehandelt drohen Netzhautablösung und Erblindung."
+    }
+  ],
+  "cave": [
+    {
+      "hinweis": "Typ-1-ROP",
+      "warum": "Zone I jede ROP mit Plus, Zone I Stadium 3 ohne Plus, Zone II Stadium 2–3 mit Plus."
+    },
+    {
+      "hinweis": "Langzeitfolgen",
+      "warum": "Myopie, Strabismus, Amblyopie."
+    }
+  ],
+  "musterloesung": "Ein extrem Frühgeborenes mit Risikofaktoren hat beim Kontrollscreening beidseits eine ROP Stadium 3 in Zone II mit Plus-Erkrankung: behandlungsbedürftige Typ-1-ROP. Therapie: innerhalb von 48–72 Stunden Laserkoagulation (oder Anti-VEGF), danach engmaschige und langfristige augenärztliche Kontrollen.",
+  "merksatz": "Typ-1-ROP muss innerhalb von 72 Stunden behandelt werden – Laser oder Anti-VEGF.",
+  "quellen": [
+    {
+      "titel": "S2k-Leitlinie Augenärztliche Screening-Untersuchung bei Frühgeborenen (AWMF 024-010)",
+      "herausgeber": "GNPI, DOG",
+      "url": "https://register.awmf.org/de/leitlinien/detail/024-010"
+    },
+    {
+      "titel": "Chiang MF et al. International Classification of Retinopathy of Prematurity, Third Edition. Ophthalmology 2021;128:e51–e68",
+      "jahr": 2021,
+      "url": "https://doi.org/10.1016/j.ophtha.2021.05.031"
+    }
+  ],
+  "stand": "2026-12"
+}
